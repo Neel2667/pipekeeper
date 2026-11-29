@@ -3,61 +3,69 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-11-28T20:01:36+00:00",
+ "collected_at": "2026-11-29T01:15:21+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 855,
+ "total_tracked": 875,
  "jobs": [
   {
-   "title": "PreProduction Coordinator (Remote, India)",
-   "org": "Wordbank LLC",
-   "location": "India",
-   "detail": "$10\u2013$10/h",
+   "title": "Senior Accounting Associate",
+   "org": "Savvital",
+   "location": "Philippines",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Support Client / Ventes Outbound pour Freelances Francophones 100 % T\u00e9l\u00e9travail",
-   "org": "AetherCore",
-   "location": "United Kingdom",
-   "detail": "$15\u2013$20/h",
+   "title": "Backend Software Engineer - AI Finance Agent",
+   "org": "Bjak",
+   "location": "Netherlands",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Lavoro Freelance da Remoto: Supporto Clienti e Vendite Outbound",
-   "org": "AetherCore",
-   "location": "United Kingdom",
-   "detail": "$15\u2013$20/h",
+   "title": "Technical Product Manager",
+   "org": "Bjak",
+   "location": "Taiwan",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "French-English Interpreter",
-   "org": "Magi-K",
+   "title": "Polish to/from English - Translator and Editor",
+   "org": "GLOBAL LANGUAGE STRATEGIES",
    "location": "United States",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Remote Jobs That Value Your Multilingual Skills",
+   "title": "Digital Content Curator - French - Greece",
    "org": "AetherCore",
-   "location": "Bulgaria, Greece, Malta, Portugal, Romania, Spain",
+   "location": "Greece",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "English Speaker Freelance Data Entry role - fully remote",
+   "title": "Klantenservicemedewerker met Nederlands \u2013 Griekenland (Remote/Relocation)",
    "org": "AetherCore",
    "location": "Greece",
-   "detail": "Part Time",
+   "detail": "$1,300\u2013$1,500/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Freelance of vast - GIS-ontwikkelaar - GIS-systemen (Junior)",
+   "title": "Product Lead - AI Neobank App",
+   "org": "Bjak",
+   "location": "Portugal",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Directeur des syst\u00e8mes d\u2019information (Freelance possible)",
    "org": "EngiFlex",
    "location": "Belgium",
    "detail": "Contractor",
@@ -65,41 +73,33 @@
    "new_this_run": true
   },
   {
-   "title": "Head of Business Performance & Support",
-   "org": "Capita",
-   "location": "United Kingdom",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Oracle Technical Analyst \u2013 Order to Cash",
-   "org": "McGraw Hill",
-   "location": "India",
+   "title": "Your Language Skills Can Take You Places Remote Jobs Available!",
+   "org": "AetherCore",
+   "location": "Bulgaria, Greece, Malta, Portugal, Romania, Spain",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Consultant en recrutement ind\u00e9pendant H/F - Toulouse",
-   "org": "Hunteed",
-   "location": "France",
-   "detail": "Contractor",
+   "title": "Value Stream Leader / Product Leader | Contract Intelligence",
+   "org": "Clicksign",
+   "location": "Brazil",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Remote German-Speaking Travel Advisor - Work in Greece!",
+   "title": "Spanish Speaker customer support agent FULL REMOTE freelance",
    "org": "AetherCore",
-   "location": "Greece",
-   "detail": "$1,300\u2013$1,300/m",
+   "location": "United Kingdom",
+   "detail": "$15\u2013$15/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Entry-Level Virtual Care Navigator (Trainees Welcome)",
-   "org": "GoToTelemed",
-   "location": "United States",
+   "title": "Product Manager - AI Neobank App",
+   "org": "Bjak",
+   "location": "Netherlands",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
@@ -328,6 +328,11 @@
   },
   {
    "at": "2026-11-28T20:01:36+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-11-29T01:15:21+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -6317,6 +6322,146 @@
    "title": "Senior DevOps/SRE Engineer with Kubernetes, Terraform, AWS and python",
    "org": "CodiLime",
    "location": "Poland"
+  },
+  "senior accounting associate|savvital|philippines": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Senior Accounting Associate",
+   "org": "Savvital",
+   "location": "Philippines"
+  },
+  "backend software engineer - ai finance agent|bjak|netherlands": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Backend Software Engineer - AI Finance Agent",
+   "org": "Bjak",
+   "location": "Netherlands"
+  },
+  "technical product manager|bjak|taiwan": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Technical Product Manager",
+   "org": "Bjak",
+   "location": "Taiwan"
+  },
+  "polish to/from english - translator and editor|global language strategies|united states": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Polish to/from English - Translator and Editor",
+   "org": "GLOBAL LANGUAGE STRATEGIES",
+   "location": "United States"
+  },
+  "digital content curator - french - greece|aethercore|greece": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Digital Content Curator - French - Greece",
+   "org": "AetherCore",
+   "location": "Greece"
+  },
+  "klantenservicemedewerker met nederlands \u2013 griekenland (remote/relocation)|aethercore|greece": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Klantenservicemedewerker met Nederlands \u2013 Griekenland (Remote/Relocation)",
+   "org": "AetherCore",
+   "location": "Greece"
+  },
+  "product lead - ai neobank app|bjak|portugal": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Product Lead - AI Neobank App",
+   "org": "Bjak",
+   "location": "Portugal"
+  },
+  "directeur des syst\u00e8mes d\u2019information (freelance possible)|engiflex|belgium": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Directeur des syst\u00e8mes d\u2019information (Freelance possible)",
+   "org": "EngiFlex",
+   "location": "Belgium"
+  },
+  "your language skills can take you places remote jobs available!|aethercore|bulgaria, greece, malta, portugal, romania, spain": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Your Language Skills Can Take You Places Remote Jobs Available!",
+   "org": "AetherCore",
+   "location": "Bulgaria, Greece, Malta, Portugal, Romania, Spain"
+  },
+  "value stream leader / product leader | contract intelligence|clicksign|brazil": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Value Stream Leader / Product Leader | Contract Intelligence",
+   "org": "Clicksign",
+   "location": "Brazil"
+  },
+  "spanish speaker customer support agent full remote freelance|aethercore|united kingdom": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Spanish Speaker customer support agent FULL REMOTE freelance",
+   "org": "AetherCore",
+   "location": "United Kingdom"
+  },
+  "product manager - ai neobank app|bjak|netherlands": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Product Manager - AI Neobank App",
+   "org": "Bjak",
+   "location": "Netherlands"
+  },
+  "ot compliance engineer (gxp), lithuania|yadimen consulting limited|lithuania": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "OT Compliance Engineer (GxP), Lithuania",
+   "org": "Yadimen Consulting Limited",
+   "location": "Lithuania"
+  },
+  "trasferisciti in grecia - opportunit\u00e0 ad atene e da remoto|aethercore|greece": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Trasferisciti in Grecia - Opportunit\u00e0 ad Atene e da remoto",
+   "org": "AetherCore",
+   "location": "Greece"
+  },
+  "operations intern|clera|united states": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Operations Intern",
+   "org": "Clera",
+   "location": "United States"
+  },
+  "german speaking sales or digital marketing - relocation|aethercore|bulgaria": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "German speaking Sales or Digital Marketing - relocation",
+   "org": "AetherCore",
+   "location": "Bulgaria"
+  },
+  "applied ai engineer - ai finance agent|bjak|germany": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Applied AI Engineer - AI Finance Agent",
+   "org": "Bjak",
+   "location": "Germany"
+  },
+  "product lead - ai neobank app|bjak|indonesia": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Product Lead - AI Neobank App",
+   "org": "Bjak",
+   "location": "Indonesia"
+  },
+  "technical customer support engineer, north america|hercules|united states": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Technical Customer Support Engineer, North America",
+   "org": "Hercules",
+   "location": "United States"
+  },
+  "commercial insurance producer, trucking & large accounts|pullsure|united states": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Commercial Insurance Producer, Trucking & Large Accounts",
+   "org": "Pullsure",
+   "location": "United States"
   }
  }
 }

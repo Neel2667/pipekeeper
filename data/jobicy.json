@@ -3,18 +3,98 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-11-28T20:01:36+00:00",
+ "collected_at": "2026-11-29T01:15:21+00:00",
  "jobs_on_board": 50,
- "new_this_run": 49,
- "total_tracked": 1469,
+ "new_this_run": 8,
+ "total_tracked": 1477,
  "jobs": [
+  {
+   "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164721-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai",
+   "new_this_run": true
+  },
+  {
+   "title": "Sales Development Representative (Permanent work from home)",
+   "org": "Lightspeed Commerce",
+   "location": "Philippines",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164720-sales-development-representative-permanent-work-from-home",
+   "new_this_run": true
+  },
+  {
+   "title": "Partner Solutions Architect",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164719-partner-solutions-architect-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Actuary, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/164718-actuary-uk-3",
+   "new_this_run": false
+  },
+  {
+   "title": "Director, Power Procurement",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/164717-director-power-procurement",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Software Engineer",
+   "org": "Pleo",
+   "location": "Denmark, Germany, Netherlands, Portugal, Spain, UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164716-staff-software-engineer-20",
+   "new_this_run": true
+  },
+  {
+   "title": "Actuarial Associate, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
+   "new_this_run": false
+  },
+  {
+   "title": "Email Deliverability Consultant",
+   "org": "Braze",
+   "location": "France",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164714-email-deliverability-consultant",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive, Enterprise - Financial Services",
+   "org": "Braze",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/164713-account-executive-enterprise-financial-services-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Sales Manager - France",
+   "org": "Cloudbeds",
+   "location": "France",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164712-sales-manager-france",
+   "new_this_run": true
+  },
   {
    "title": "Customer Experience - 4th hire, build with AI",
    "org": "Kovo",
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/164711-customer-experience-4th-hire-build-with-ai",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "AI Support Engineer - Toronto (Weekend Shift)",
@@ -22,87 +102,7 @@
    "location": "Canada",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior People Business Partner",
-   "org": "Happy Money",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/164709-senior-people-business-partner-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior/Staff AI Research Engineer",
-   "org": "Hume AI",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164707-senior-staff-ai-research-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Agent Engineer - US Remote",
-   "org": "TRM Labs",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164706-staff-agent-engineer-us-remote",
-   "new_this_run": true
-  },
-  {
-   "title": "Field Support Technician",
-   "org": "Inspiren",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164705-field-support-technician",
-   "new_this_run": true
-  },
-  {
-   "title": "Principal/Staff Product Manager, Platform",
-   "org": "Fieldguide",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164704-principal-staff-product-manager-platform",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
-   "org": "Kovo",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164703-product-manager-new-vertical-ex-founder-or-ex-private-equity",
-   "new_this_run": true
-  },
-  {
-   "title": "Dedicated Support Engineer - Toronto",
-   "org": "OpenAI",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164702-dedicated-support-engineer-toronto",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Loan Fulfillment Specialist (Personal Loans)",
-   "org": "Happy Money",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164701-senior-loan-fulfillment-specialist-personal-loans",
-   "new_this_run": true
-  },
-  {
-   "title": "Director of Success Architects",
-   "org": "GitLab",
-   "location": "Singapore",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/164700-director-of-success-architects",
-   "new_this_run": true
-  },
-  {
-   "title": "KA and Business Development Leader",
-   "org": "Ajax Systems",
-   "location": "France",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/164699-ka-and-business-development-leader",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
@@ -330,6 +330,11 @@
    "at": "2026-11-28T20:01:36+00:00",
    "jobs": 50,
    "new": 49
+  },
+  {
+   "at": "2026-11-29T01:15:21+00:00",
+   "jobs": 50,
+   "new": 8
   }
  ],
  "jobs_seen": {
@@ -1399,7 +1404,7 @@
   },
   "actuarial associate, uk|lemonade|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Actuarial Associate, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -4283,7 +4288,7 @@
   },
   "senior front-end engineer (next.js/react) - real estate|truelogic|mexico": {
    "first_seen": "2026-11-20T11:50:15+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Front-End Engineer (Next.js/React) - Real Estate",
    "org": "Truelogic",
    "location": "Mexico"
@@ -5746,7 +5751,7 @@
   },
   "actuary, uk|lemonade|uk": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-22T21:45:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Actuary, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -10275,273 +10280,273 @@
   },
   "customer experience - 4th hire, build with ai|kovo|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Customer Experience - 4th hire, build with AI",
    "org": "Kovo",
    "location": "USA"
   },
   "ai support engineer - toronto (weekend shift)|openai|canada": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "AI Support Engineer - Toronto (Weekend Shift)",
    "org": "OpenAI",
    "location": "Canada"
   },
   "senior people business partner|happy money|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior People Business Partner",
    "org": "Happy Money",
    "location": "USA"
   },
   "senior/staff ai research engineer|hume ai|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior/Staff AI Research Engineer",
    "org": "Hume AI",
    "location": "USA"
   },
   "staff agent engineer - us remote|trm labs|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Staff Agent Engineer - US Remote",
    "org": "TRM Labs",
    "location": "USA"
   },
   "field support technician|inspiren|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Field Support Technician",
    "org": "Inspiren",
    "location": "USA"
   },
   "principal/staff product manager, platform|fieldguide|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Principal/Staff Product Manager, Platform",
    "org": "Fieldguide",
    "location": "USA"
   },
   "product manager - new vertical (ex-founder or ex-private equity)|kovo|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
    "org": "Kovo",
    "location": "USA"
   },
   "dedicated support engineer - toronto|openai|canada": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Dedicated Support Engineer - Toronto",
    "org": "OpenAI",
    "location": "Canada"
   },
   "senior loan fulfillment specialist (personal loans)|happy money|usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Loan Fulfillment Specialist (Personal Loans)",
    "org": "Happy Money",
    "location": "USA"
   },
   "director of success architects|gitlab|singapore": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Director of Success Architects",
    "org": "GitLab",
    "location": "Singapore"
   },
   "ka and business development leader|ajax systems|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "KA and Business Development Leader",
    "org": "Ajax Systems",
    "location": "France"
   },
   "event coordinator - berne|fever|germany": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Event Coordinator - Berne",
    "org": "Fever",
    "location": "Germany"
   },
   "candidate experience specialist, contractor (aus)|gitlab|australia": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Candidate Experience Specialist, Contractor (AUS)",
    "org": "GitLab",
    "location": "Australia"
   },
   "country manager - france|ajax systems|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Country Manager - France",
    "org": "Ajax Systems",
    "location": "France"
   },
   "senior sales engineer - uk|samsara|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Sales Engineer - UK",
    "org": "Samsara",
    "location": "UK"
   },
   "senior sales engineer - enterprise uk&i|samsara|ireland, uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Sales Engineer - Enterprise UK&I",
    "org": "Samsara",
    "location": "Ireland, UK"
   },
   "mid-market account executive - mexico|samsara|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Mid-Market Account Executive - Mexico",
    "org": "Samsara",
    "location": "Mexico"
   },
   "manager, mid-market sales engineering-mexico|samsara|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Manager, Mid-Market Sales Engineering-Mexico",
    "org": "Samsara",
    "location": "Mexico"
   },
   "senior back-end engineer (.net/azure) - creative, media & social (mexico)|truelogic|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
    "org": "Truelogic",
    "location": "Mexico"
   },
   "manager, account management|samsara|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Manager, Account Management",
    "org": "Samsara",
    "location": "UK"
   },
   "sr. mobile engineer (ios and android) - travel industry|truelogic|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Sr. Mobile Engineer (iOS and Android) - Travel Industry",
    "org": "Truelogic",
    "location": "Mexico"
   },
   "installation coordinator|samsara|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Installation Coordinator",
    "org": "Samsara",
    "location": "Mexico"
   },
   "tmf specialist|alimentiv|germany, hungary, poland, romania, uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "TMF Specialist",
    "org": "Alimentiv",
    "location": "Germany, Hungary, Poland, Romania, UK"
   },
   "senior data engineer - real estate - brazil|truelogic|brazil": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Data Engineer - Real Estate - Brazil",
    "org": "Truelogic",
    "location": "Brazil"
   },
   "enterprise core sales engineer - france|samsara|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Enterprise Core Sales Engineer - France",
    "org": "Samsara",
    "location": "France"
   },
   "clinical operations lead (maternity cover )|alimentiv|australia": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Clinical Operations Lead (Maternity Cover )",
    "org": "Alimentiv",
    "location": "Australia"
   },
   "partner solution architect - data & ai security|veeam software|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Partner Solution Architect - Data & AI Security",
    "org": "Veeam Software",
    "location": "UK"
   },
   "staff product manager, core ux|consensys|emea, usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Staff Product Manager, Core UX",
    "org": "Consensys",
    "location": "EMEA, USA"
   },
   "senior back-end engineer (.net/azure) - creative, media & social (brazil)|truelogic|brazil": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
    "org": "Truelogic",
    "location": "Brazil"
   },
   "b2b marketing - france|elevenlabs|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "B2B Marketing - France",
    "org": "Elevenlabs",
    "location": "France"
   },
   "enterprise core sales engineer - dach|samsara|austria, germany, switzerland": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Enterprise Core Sales Engineer - DACH",
    "org": "Samsara",
    "location": "Austria, Germany, Switzerland"
   },
   "clinical operations lead (australia)|alimentiv|australia": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Clinical Operations Lead (Australia)",
    "org": "Alimentiv",
    "location": "Australia"
   },
   "senior/staff software engineer, data pipeline|bloomreach|europe": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior/Staff Software Engineer, Data Pipeline",
    "org": "Bloomreach",
    "location": "Europe"
   },
   "lead observability engineer|capital.com|bulgaria, cyprus, poland": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Lead Observability Engineer",
    "org": "capital.com",
    "location": "Bulgaria, Cyprus, Poland"
   },
   "operations associate|coingecko|malaysia": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Operations Associate",
    "org": "CoinGecko",
    "location": "Malaysia"
   },
   "noc engineer|consensys|emea": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "NOC Engineer",
    "org": "Consensys",
    "location": "EMEA"
   },
   "senior application security engineer|revenuecat|emea, latam, canada, usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Senior Application Security Engineer",
    "org": "RevenueCat",
    "location": "EMEA, LATAM, Canada, USA"
   },
   "developer advocate|elevenlabs|europe, usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
    "title": "Developer Advocate",
    "org": "Elevenlabs",
    "location": "Europe, USA"
@@ -10615,6 +10620,62 @@
    "title": "AI Engineer (FTC)",
    "org": "Masabi",
    "location": "UK"
+  },
+  "senior ai infrastructure systems engineer (r&d / gpu / ai)|nebius|europe": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "sales development representative (permanent work from home)|lightspeed commerce|philippines": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Sales Development Representative (Permanent work from home)",
+   "org": "Lightspeed Commerce",
+   "location": "Philippines"
+  },
+  "partner solutions architect|nebius|europe": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Partner Solutions Architect",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "director, power procurement|nebius|europe": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Director, Power Procurement",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "staff software engineer|pleo|denmark, germany, netherlands, portugal, spain, uk": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Staff Software Engineer",
+   "org": "Pleo",
+   "location": "Denmark, Germany, Netherlands, Portugal, Spain, UK"
+  },
+  "email deliverability consultant|braze|france": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Email Deliverability Consultant",
+   "org": "Braze",
+   "location": "France"
+  },
+  "account executive, enterprise - financial services|braze|australia": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Account Executive, Enterprise - Financial Services",
+   "org": "Braze",
+   "location": "Australia"
+  },
+  "sales manager - france|cloudbeds|france": {
+   "first_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-11-29T01:15:21+00:00",
+   "title": "Sales Manager - France",
+   "org": "Cloudbeds",
+   "location": "France"
   }
  }
 }
