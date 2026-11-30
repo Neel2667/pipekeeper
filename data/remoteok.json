@@ -3,11 +3,19 @@
  "name": "RemoteOK \u2014 remote tech jobs",
  "category": "jobs",
  "source": "https://remoteok.com/api",
- "collected_at": "2026-11-29T17:50:34+00:00",
+ "collected_at": "2026-11-30T00:13:58+00:00",
  "jobs_on_board": 100,
- "new_this_run": 0,
- "total_tracked": 446,
+ "new_this_run": 1,
+ "total_tracked": 447,
  "jobs": [
+  {
+   "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+   "org": "Truelogic Software",
+   "location": "Latin America",
+   "detail": "exec",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+   "new_this_run": true
+  },
   {
    "title": "Appointment Setter",
    "org": "Convertros",
@@ -94,14 +102,6 @@
    "location": "US Only",
    "detail": "$105,600\u2013$196,240",
    "url": "https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247",
-   "new_this_run": false
-  },
-  {
-   "title": "Commercial Business Development Manager - Syringes",
-   "org": "Gerresheimer",
-   "location": "US Only",
-   "detail": "sales",
-   "url": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
    "new_this_run": false
   }
  ],
@@ -345,6 +345,11 @@
    "at": "2026-11-29T17:50:34+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-11-30T00:13:58+00:00",
+   "jobs": 100,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -2520,28 +2525,28 @@
   },
   "commercial manager - europe|lyra health|uk only": {
    "first_seen": "2026-11-26T18:59:47+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Commercial Manager - Europe",
    "org": "Lyra Health",
    "location": "UK Only"
   },
   "seo - manager|bounteous|us only": {
    "first_seen": "2026-11-26T18:59:47+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "SEO - Manager",
    "org": "Bounteous",
    "location": "US Only"
   },
   "manager, account managment|agiloft|us only": {
    "first_seen": "2026-11-26T18:59:47+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Manager, Account Managment",
    "org": "agiloft",
    "location": "US Only"
   },
   "creative director|luxury presence|us only": {
    "first_seen": "2026-11-26T18:59:47+00:00",
-   "last_seen": "2026-11-29T01:15:03+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Creative Director",
    "org": "Luxury Presence",
    "location": "US Only"
@@ -2793,7 +2798,7 @@
   },
   "client account executive|jobgether|us only": {
    "first_seen": "2026-11-27T02:10:23+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Client Account Executive",
    "org": "Jobgether",
    "location": "US Only"
@@ -2807,336 +2812,336 @@
   },
   "traveling account executive - neurology/rare disease|jobgether|us only": {
    "first_seen": "2026-11-27T02:10:23+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Traveling Account Executive - Neurology/Rare Disease",
    "org": "Jobgether",
    "location": "US Only"
   },
   "product marketing manager - ostro|veeva systems|us only": {
    "first_seen": "2026-11-27T02:10:23+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Product Marketing Manager - Ostro",
    "org": "Veeva Systems",
    "location": "US Only"
   },
   "sr dynamics 365 app developer (remote)|protective life|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Sr Dynamics 365 App Developer (remote)",
    "org": "Protective Life",
    "location": "US Only"
   },
   "senior energy markets analyst, pjm|voltus|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Energy Markets Analyst, PJM",
    "org": "Voltus",
    "location": "US Only"
   },
   "senior ios engineer, foundations|raya|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior iOS Engineer, Foundations",
    "org": "Raya",
    "location": "US Only"
   },
   "sales engineer|ethena|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Sales Engineer",
    "org": "Ethena",
    "location": "US Only"
   },
   "senior director, client service (fit)|bounteous|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Director, Client Service (FIT)",
    "org": "Bounteous",
    "location": "US Only"
   },
   "android developer|airalo|uk only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Android Developer",
    "org": "Airalo",
    "location": "UK Only"
   },
   "senior accountant|ethena|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Accountant",
    "org": "Ethena",
    "location": "US Only"
   },
   "senior engineering manager - agentic products|spotify|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Engineering Manager - Agentic Products",
    "org": "Spotify",
    "location": "US Only"
   },
   "director of software engineering|warner music group|canada only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Director of Software Engineering",
    "org": "Warner Music Group",
    "location": "Canada Only"
   },
   "partner solution architect, partner center of excellence|agiloft|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Partner Solution Architect, Partner Center of Excellence",
    "org": "agiloft",
    "location": "US Only"
   },
   "head of professional services, nice|ttec digital|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Head of Professional Services, NICE",
    "org": "TTEC Digital",
    "location": "US Only"
   },
   "developer advocate - network apis|aduna|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Developer Advocate - Network APIs",
    "org": "aduna",
    "location": "US Only"
   },
   "enterprise account executive - western us|agiloft|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Enterprise Account Executive - Western US",
    "org": "agiloft",
    "location": "US Only"
   },
   "sales director - quality|veeva systems|uk only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Sales Director - Quality",
    "org": "Veeva Systems",
    "location": "UK Only"
   },
   "partner director, federal|netomi|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Partner Director, Federal",
    "org": "Netomi",
    "location": "US Only"
   },
   "enterprise account executive - new york|zimperium|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Enterprise Account Executive - New York",
    "org": "zimperium",
    "location": "US Only"
   },
   "paid media manager (remote)|silverback strategies|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Paid Media Manager (Remote)",
    "org": "Silverback Strategies",
    "location": "US Only"
   },
   "account executive - chicago|saviynt|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Executive - Chicago",
    "org": "Saviynt",
    "location": "US Only"
   },
   "brazilian subject matter expert in fandoms (music, pop, disney & political memes)|welo data|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)",
    "org": "Welo Data",
    "location": "US Only"
   },
   "brazilian subject matter expert in games, puzzles & play|welo data|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
    "org": "Welo Data",
    "location": "US Only"
   },
   "brazilian subject matter expert in home & garden|welo data|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Brazilian Subject Matter Expert in Home & Garden",
    "org": "Welo Data",
    "location": "US Only"
   },
   "sales engineer, us east|secure code warrior|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Sales Engineer, US East",
    "org": "Secure Code Warrior",
    "location": "US Only"
   },
   "manager, technical support|coupa|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Manager, Technical Support",
    "org": "Coupa",
    "location": "US Only"
   },
   "consultant - people science|veeva systems|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Consultant - People Science",
    "org": "Veeva Systems",
    "location": "US Only"
   },
   "strategic account executive - nyc|saviynt|us only": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Strategic Account Executive - NYC",
    "org": "Saviynt",
    "location": "US Only"
   },
   "partner sales manager - emea central (eastern europe)|snowflake|europe": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
    "org": "Snowflake",
    "location": "Europe"
   },
   "district manager, majors financial services|snowflake|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "District Manager, Majors Financial Services",
    "org": "Snowflake",
    "location": "US Only"
   },
   "msp account executive - dach|rubrik job board|europe": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "MSP Account Executive - DACH",
    "org": "Rubrik Job Board",
    "location": "Europe"
   },
   "account manager - uk/i|elevenlabs|uk only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Manager - UK/I",
    "org": "ElevenLabs",
    "location": "UK Only"
   },
   "account executive, japan|socket|asia": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Executive, Japan",
    "org": "Socket",
    "location": "Asia"
   },
   "director, demand generation|clickup|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Director, Demand Generation",
    "org": "ClickUp",
    "location": "US Only"
   },
   "senior service delivery manager|vultr|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Service Delivery Manager",
    "org": "Vultr",
    "location": "US Only"
   },
   "service delivery manager|vultr|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Service Delivery Manager",
    "org": "Vultr",
    "location": "US Only"
   },
   "customer success manager|outmarket ai|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Customer Success Manager",
    "org": "Outmarket AI",
    "location": "US Only"
   },
   "support operations lead|zip|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Support Operations Lead",
    "org": "Zip",
    "location": "US Only"
   },
   "senior frontend engineer|lastpass|europe": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Frontend Engineer",
    "org": "LastPass",
    "location": "Europe"
   },
   "customer service representative|vultr|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Customer Service Representative",
    "org": "Vultr",
    "location": "US Only"
   },
   "content engineer, developer documentation|livekit|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Content Engineer, Developer Documentation",
    "org": "LiveKit",
    "location": "US Only"
   },
   "enterprise sales engineer - germany|datadog|europe": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Enterprise Sales Engineer - Germany",
    "org": "Datadog",
    "location": "Europe"
   },
   "staff compliance engineer|livekit|us only": {
    "first_seen": "2026-11-27T19:56:35+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Staff Compliance Engineer",
    "org": "LiveKit",
    "location": "US Only"
   },
   "manager, dc commercial diligence|vultr|us only": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Manager, DC Commercial Diligence",
    "org": "Vultr",
    "location": "US Only"
   },
   "senior forward deployed engineer (united states)|coder technologies inc.|us only": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Forward Deployed Engineer (United States)",
    "org": "Coder Technologies Inc.",
    "location": "US Only"
   },
   "associate, external resource management|snowflake|us only": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Associate, External Resource Management",
    "org": "Snowflake",
    "location": "US Only"
   },
   "senior account executive (us west)|coder technologies inc.|us only": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Account Executive (US West)",
    "org": "Coder Technologies Inc.",
    "location": "US Only"
   },
   "social media & community manager|the global talent co.|africa": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Social Media & Community Manager",
    "org": "The Global Talent Co.",
    "location": "Africa"
   },
   "vp of brand and communications|oscilar|us only": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "VP of Brand and Communications",
    "org": "Oscilar",
    "location": "US Only"
@@ -3150,323 +3155,330 @@
   },
   "senior software developer|loopio inc.|toronto": {
    "first_seen": "2026-11-28T02:40:27+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Software Developer",
    "org": "Loopio Inc.",
    "location": "Toronto"
   },
   "demo specialist i|highlevel|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Demo Specialist I",
    "org": "HighLevel",
    "location": "US Only"
   },
   "account manager ii|highlevel|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Manager II",
    "org": "HighLevel",
    "location": "US Only"
   },
   "area sales representative|intuitive|canada only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Area Sales Representative",
    "org": "Intuitive",
    "location": "Canada Only"
   },
   "strategic account manager - louisiana and mississippi|abbvie|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Strategic Account Manager - Louisiana and Mississippi",
    "org": "AbbVie",
    "location": "US Only"
   },
   "diagnostic specialist - appalachia|eversana|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Diagnostic Specialist - Appalachia",
    "org": "EVERSANA",
    "location": "US Only"
   },
   "social systems lead auditor - north uk|sgs|uk only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Social Systems Lead Auditor - North UK",
    "org": "SGS",
    "location": "UK Only"
   },
   "senior marketing manager|sibylline ltd|uk only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Marketing Manager",
    "org": "Sibylline Ltd",
    "location": "UK Only"
   },
   "director, sales - retail merchandising analytics|nielseniq|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Director, Sales - Retail Merchandising Analytics",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "client manager, retail collaboration|nielseniq|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Client Manager, Retail Collaboration",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "senior microsoft dynamics 365 consultant|version 1|uk only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Microsoft Dynamics 365 Consultant",
    "org": "Version 1",
    "location": "UK Only"
   },
   "account manager, financial services team|nielseniq|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Manager, Financial Services Team",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "bilingual spanish customer support specialist|experian|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Bilingual Spanish Customer Support Specialist",
    "org": "Experian",
    "location": "US Only"
   },
   "customer success manager|wiser solutions|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Customer Success Manager",
    "org": "Wiser Solutions",
    "location": "US Only"
   },
   "bilingual french support representative - streaming services|sutherland|canada only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Bilingual French Support Representative - Streaming Services",
    "org": "Sutherland",
    "location": "Canada Only"
   },
   "subsidiary general ledger accountant|vultr|us only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Subsidiary General Ledger Accountant",
    "org": "Vultr",
    "location": "US Only"
   },
   "founding engineer|3y health|canada only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Founding Engineer",
    "org": "3Y Health",
    "location": "Canada Only"
   },
   "senior software engineer|3y health|canada only": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Software Engineer",
    "org": "3Y Health",
    "location": "Canada Only"
   },
   "software engineer - backend|sardine|asia": {
    "first_seen": "2026-11-28T11:43:54+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Software Engineer - Backend",
    "org": "Sardine",
    "location": "Asia"
   },
   "senior data engineer|lemon.io|remote": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Data Engineer",
    "org": "Lemon.io",
    "location": "remote"
   },
   "senior data engineer - real estate - brazil|truelogic software|latin america": {
    "first_seen": "2026-11-29T01:15:03+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Data Engineer - Real Estate - Brazil",
    "org": "Truelogic Software",
    "location": "Latin America"
   },
   "lead product manager, financial institutions|trm labs|us only": {
    "first_seen": "2026-11-29T01:15:03+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Lead Product Manager, Financial Institutions",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "senior product manager, offers & loyalty partnerships|hopper|canada only": {
    "first_seen": "2026-11-29T01:15:03+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Product Manager, Offers & Loyalty Partnerships",
    "org": "Hopper",
    "location": "Canada Only"
   },
   "threat intelligence analyst, crypto (transnational crime organizations)|trm labs|us only": {
    "first_seen": "2026-11-29T01:15:03+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "data scientist, enterprise analytics|gitlab|uk only": {
    "first_seen": "2026-11-29T01:15:03+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Data Scientist, Enterprise Analytics",
    "org": "GitLab",
    "location": "UK Only"
   },
   "appointment setter|convertros|remote": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Appointment Setter",
    "org": "Convertros",
    "location": "remote"
   },
   "senior account manager \u00e2\u0080\u0093 environmental analytical services|sgs|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Account Manager \u00e2\u0080\u0093 Environmental Analytical Services",
    "org": "SGS",
    "location": "US Only"
   },
   "clinical account executive, oncology - charlotte, nc|abbvie|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Clinical Account Executive, Oncology - Charlotte, NC",
    "org": "AbbVie",
    "location": "US Only"
   },
   "specialty representative - virology hcv - (greater seattle, tacoma, wa, alaska)|abbvie|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
    "org": "AbbVie",
    "location": "US Only"
   },
   "account manager|veremark|uk only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Account Manager",
    "org": "Veremark",
    "location": "UK Only"
   },
   "clinical sales representative|intuitive|uk only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Clinical Sales Representative",
    "org": "Intuitive",
    "location": "UK Only"
   },
   "endoluminal sales representative|intuitive|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Endoluminal Sales Representative",
    "org": "Intuitive",
    "location": "US Only"
   },
   "clinical account executive, oncology - new jersey|abbvie|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Clinical Account Executive, Oncology - New Jersey",
    "org": "AbbVie",
    "location": "US Only"
   },
   "principal ai translation architect 200 languages rust|travoom|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Principal AI translation architect 200 languages Rust",
    "org": "Travoom",
    "location": "US Only"
   },
   "virtual sales representative - dermatology - remote|eversana|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Virtual Sales Representative - Dermatology - Remote",
    "org": "EVERSANA",
    "location": "US Only"
   },
   "pricing & monetization strategist / manager|the nielsen company|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Pricing & Monetization Strategist / Manager",
    "org": "The Nielsen Company",
    "location": "US Only"
   },
   "commercial business development manager - syringes|gerresheimer|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Commercial Business Development Manager - Syringes",
    "org": "Gerresheimer",
    "location": "US Only"
   },
   "senior research director, customer success|nielseniq|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Research Director, Customer Success",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "senior solution engineer|snowflake|uk only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Solution Engineer",
    "org": "Snowflake",
    "location": "UK Only"
   },
   "commercial counsel - germany|elevenlabs|europe": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Commercial Counsel - Germany",
    "org": "ElevenLabs",
    "location": "Europe"
   },
   "talent operations specialist|trm labs|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Talent Operations Specialist",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "senior product manager, custody|paxos|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Product Manager, Custody",
    "org": "Paxos",
    "location": "US Only"
   },
   "logistics analyst|vultr|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Logistics Analyst",
    "org": "Vultr",
    "location": "US Only"
   },
   "senior software engineer, cloud networking|vultr|us only": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Software Engineer, Cloud Networking",
    "org": "Vultr",
    "location": "US Only"
   },
   "senior full-stack engineer (react/node) (backend-focused) - real estate - brazil/remote|truelogic software|latin america": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
    "org": "Truelogic Software",
    "location": "Latin America"
   },
   "senior data engineer - real estate|truelogic software|latin america": {
    "first_seen": "2026-11-29T08:51:15+00:00",
-   "last_seen": "2026-11-29T17:50:34+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
    "title": "Senior Data Engineer - Real Estate",
+   "org": "Truelogic Software",
+   "location": "Latin America"
+  },
+  "senior full-stack engineer (python/react) - advertising|truelogic software|latin america": {
+   "first_seen": "2026-11-30T00:13:58+00:00",
+   "last_seen": "2026-11-30T00:13:58+00:00",
+   "title": "Senior Full-stack Engineer (Python/React) - Advertising",
    "org": "Truelogic Software",
    "location": "Latin America"
   }
