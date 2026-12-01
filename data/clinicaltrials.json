@@ -3,9 +3,9 @@
  "name": "ClinicalTrials.gov \u2014 freshly updated studies",
  "category": "government",
  "source": "https://clinicaltrials.gov",
- "collected_at": "2026-11-30T22:34:07+00:00",
+ "collected_at": "2026-12-01T11:50:29+00:00",
  "jobs_on_board": 100,
- "new_this_run": 95,
+ "new_this_run": 0,
  "total_tracked": 1077,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": "ACTIVE_NOT_RECRUITING",
    "detail": "clinical trial \u00b7 NCT04120493",
    "url": "https://clinicaltrials.gov/study/NCT04120493",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Effects of Hemiplegic Shoulder Pain on Upper Extremity Motor Function, Trunk Control, Fear of Falling, Mobility and Indepence in Activities of Daily Living in Patients With Stroke",
@@ -22,7 +22,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT07559006",
    "url": "https://clinicaltrials.gov/study/NCT07559006",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "FARAPULSE Workflow Assessment Registry",
@@ -30,7 +30,7 @@
    "location": "ACTIVE_NOT_RECRUITING",
    "detail": "clinical trial \u00b7 NCT06656884",
    "url": "https://clinicaltrials.gov/study/NCT06656884",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Firefighter Collaborative Research Project",
@@ -38,7 +38,7 @@
    "location": "COMPLETED",
    "detail": "clinical trial \u00b7 NCT05869747",
    "url": "https://clinicaltrials.gov/study/NCT05869747",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Study of Lung Proteins in Patients With Pneumonia",
@@ -46,7 +46,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT00077909",
    "url": "https://clinicaltrials.gov/study/NCT00077909",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Comparing the Extent to Which Maridebart Cafraglutide is Made Available in the Body of Participants Living With Overweight or Obesity After Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA)",
@@ -54,7 +54,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT07908316",
    "url": "https://clinicaltrials.gov/study/NCT07908316",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Evaluation of a Cardiac Coherence Session to Reducing Patients' Anxiety During a MRI Examination",
@@ -62,7 +62,7 @@
    "location": "COMPLETED",
    "detail": "clinical trial \u00b7 NCT05893121",
    "url": "https://clinicaltrials.gov/study/NCT05893121",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Cognitive Functional Therapy Versus Exercises for Chronic Shoulder Pain",
@@ -70,7 +70,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT06854809",
    "url": "https://clinicaltrials.gov/study/NCT06854809",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Investigate the Efficacy and Tolerability of Retinoid Based Products in Women With Moderate Overall Photodamage",
@@ -78,7 +78,7 @@
    "location": "COMPLETED",
    "detail": "clinical trial \u00b7 NCT07956416",
    "url": "https://clinicaltrials.gov/study/NCT07956416",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Natural History, Management, and Genetics of the Hyperimmunoglobulin E Recurrent Infection Syndrome (HIES)",
@@ -86,7 +86,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT00006150",
    "url": "https://clinicaltrials.gov/study/NCT00006150",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Efficacy of Corrective Rubber Insoles in Healthcare Professionals With Foot Overpronation",
@@ -94,7 +94,7 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT07000838",
    "url": "https://clinicaltrials.gov/study/NCT07000838",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Mechanical Resistance Curves of the NTLC75 Linear Stapler During Barcelona Ileotransverse Anastomosis",
@@ -102,15 +102,10 @@
    "location": "RECRUITING",
    "detail": "clinical trial \u00b7 NCT07834385",
    "url": "https://clinicaltrials.gov/study/NCT07834385",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T10:17:52+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-11-15T10:22:51+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-11-30T22:34:07+00:00",
    "jobs": 100,
    "new": 95
+  },
+  {
+   "at": "2026-12-01T11:50:29+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -997,7 +997,7 @@
   },
   "[trial of device that is not approved or cleared by the u.s. fda]|[redacted]|withheld": {
    "first_seen": "2026-11-15T10:13:53+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "[Trial of device that is not approved or cleared by the U.S. FDA]",
    "org": "[Redacted]",
    "location": "WITHHELD"
@@ -1228,7 +1228,7 @@
   },
   "epcoritamab as consolidative therapy for waldenstr(sqrroot)(delta)m macroglobulinemia (wm) treated with a bruton tyrosin|national heart, lung, and blood institute (nhlbi)|not_yet_recruiting": {
    "first_seen": "2026-11-16T20:29:27+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
    "org": "National Heart, Lung, and Blood Institute (NHLBI)",
    "location": "NOT_YET_RECRUITING"
@@ -4168,7 +4168,7 @@
   },
   "genetic analysis of the chiari i malformation|national institute of neurological disorders and stroke (ninds)|completed": {
    "first_seen": "2026-11-20T20:17:32+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Genetic Analysis of the Chiari I Malformation",
    "org": "National Institute of Neurological Disorders and Stroke (NINDS)",
    "location": "COMPLETED"
@@ -7164,7 +7164,7 @@
   },
   "effects of urolithin a supplementation on glucose metabolism in healthy adults 55 >= years old: a randomized triple-mask|national institute on aging (nia)|recruiting": {
    "first_seen": "2026-11-27T19:56:39+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effects of Urolithin A Supplementation on Glucose Metabolism in Healthy Adults 55 >= Years Old: A Randomized Triple-Masked Controlled Clinical Trial",
    "org": "National Institute on Aging (NIA)",
    "location": "RECRUITING"
@@ -7199,7 +7199,7 @@
   },
   "clinical genetics branch eligibility screening survey|national cancer institute (nci)|not_yet_recruiting": {
    "first_seen": "2026-11-27T19:56:39+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Clinical Genetics Branch Eligibility Screening Survey",
    "org": "National Cancer Institute (NCI)",
    "location": "NOT_YET_RECRUITING"
@@ -7234,665 +7234,665 @@
   },
   "safety and proof-of-concept (poc) study with amt-130 in adults with early manifest huntington's disease|uniqure biopharma b.v.|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Safety and Proof-of-Concept (POC) Study With AMT-130 in Adults With Early Manifest Huntington's Disease",
    "org": "UniQure Biopharma B.V.",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "effects of hemiplegic shoulder pain on upper extremity motor function, trunk control, fear of falling, mobility and inde|kutahya health sciences university|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effects of Hemiplegic Shoulder Pain on Upper Extremity Motor Function, Trunk Control, Fear of Falling, Mobility and Indepence in Activities of Daily Living in Patients With Stroke",
    "org": "Kutahya Health Sciences University",
    "location": "RECRUITING"
   },
   "farapulse workflow assessment registry|boston scientific corporation|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "FARAPULSE Workflow Assessment Registry",
    "org": "Boston Scientific Corporation",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "firefighter collaborative research project|university of arizona|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Firefighter Collaborative Research Project",
    "org": "University of Arizona",
    "location": "COMPLETED"
   },
   "study of lung proteins in patients with pneumonia|national institutes of health clinical center (cc)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Study of Lung Proteins in Patients With Pneumonia",
    "org": "National Institutes of Health Clinical Center (CC)",
    "location": "RECRUITING"
   },
   "comparing the extent to which maridebart cafraglutide is made available in the body of participants living with overweig|amgen|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Comparing the Extent to Which Maridebart Cafraglutide is Made Available in the Body of Participants Living With Overweight or Obesity After Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA)",
    "org": "Amgen",
    "location": "RECRUITING"
   },
   "evaluation of a cardiac coherence session to reducing patients' anxiety during a mri examination|university hospital, toulouse|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Evaluation of a Cardiac Coherence Session to Reducing Patients' Anxiety During a MRI Examination",
    "org": "University Hospital, Toulouse",
    "location": "COMPLETED"
   },
   "cognitive functional therapy versus exercises for chronic shoulder pain|universidade federal de sao carlos|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Cognitive Functional Therapy Versus Exercises for Chronic Shoulder Pain",
    "org": "Universidade Federal de Sao Carlos",
    "location": "RECRUITING"
   },
   "investigate the efficacy and tolerability of retinoid based products in women with moderate overall photodamage|revision skincare|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Investigate the Efficacy and Tolerability of Retinoid Based Products in Women With Moderate Overall Photodamage",
    "org": "Revision Skincare",
    "location": "COMPLETED"
   },
   "natural history, management, and genetics of the hyperimmunoglobulin e recurrent infection syndrome (hies)|national institute of allergy and infectious diseases (niaid)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Natural History, Management, and Genetics of the Hyperimmunoglobulin E Recurrent Infection Syndrome (HIES)",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "RECRUITING"
   },
   "efficacy of corrective rubber insoles in healthcare professionals with foot overpronation|university of milan|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Efficacy of Corrective Rubber Insoles in Healthcare Professionals With Foot Overpronation",
    "org": "University of Milan",
    "location": "RECRUITING"
   },
   "mechanical resistance curves of the ntlc75 linear stapler during barcelona ileotransverse anastomosis|university hospital of split|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Mechanical Resistance Curves of the NTLC75 Linear Stapler During Barcelona Ileotransverse Anastomosis",
    "org": "University Hospital of Split",
    "location": "RECRUITING"
   },
   "transvaginal ultrasonography as a screening method for ovarian cancer|john r van nagell|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Transvaginal Ultrasonography as a Screening Method for Ovarian Cancer",
    "org": "John R van Nagell",
    "location": "RECRUITING"
   },
   "pathogenesis of glomerulosclerosis|national institute of diabetes and digestive and kidney diseases (niddk)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Pathogenesis of Glomerulosclerosis",
    "org": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
    "location": "COMPLETED"
   },
   "the efficacy of remimazolam on incidence of hypoxia during sedated transvaginal oocyte retrieval|diansan su|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "The Efficacy of Remimazolam on Incidence of Hypoxia During Sedated Transvaginal Oocyte Retrieval",
    "org": "Diansan Su",
    "location": "COMPLETED"
   },
   "a study to evaluate the safety, tolerability, pharmacokinetics, and pharmacodynamics of single doses of sal0139 tablets |shenzhen salubris pharmaceuticals co., ltd.|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single Doses of SAL0139 Tablets in Healthy Participants",
    "org": "Shenzhen Salubris Pharmaceuticals Co., Ltd.",
    "location": "COMPLETED"
   },
   "long-term follow up local registry study of kymriah in south korea|novartis pharmaceuticals|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Long-term Follow up Local Registry Study of Kymriah in South Korea",
    "org": "Novartis Pharmaceuticals",
    "location": "RECRUITING"
   },
   "sleep harmonization via bundled team-based interventions in the icu|university of california, san diego|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Sleep Harmonization Via Bundled Team-Based Interventions in the ICU",
    "org": "University of California, San Diego",
    "location": "NOT_YET_RECRUITING"
   },
   "dna methylation and vascular function|university of illinois chicago|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "DNA Methylation and Vascular Function",
    "org": "University of Illinois Chicago",
    "location": "RECRUITING"
   },
   "d-mannose for the reduction of cystine formation in patients with cystinuria|university of california, san francisco|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "D-Mannose for the Reduction of Cystine Formation in Patients With Cystinuria",
    "org": "University of California, San Francisco",
    "location": "NOT_YET_RECRUITING"
   },
   "multimodal machine learning for predicting reduced participation in elite youth football|palacky university|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Multimodal Machine Learning for Predicting Reduced Participation in Elite Youth Football",
    "org": "Palacky University",
    "location": "NOT_YET_RECRUITING"
   },
   "clinical study evaluating the anticancer effect of pentoxiphylline in patients with metastatic colorectal cancer|tanta university|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Clinical Study Evaluating the Anticancer Effect of Pentoxiphylline in Patients With Metastatic Colorectal Cancer",
    "org": "Tanta University",
    "location": "COMPLETED"
   },
   "evaluation of novel waveforms delivered using the farapulse\u2122 pfa system|boston scientific corporation|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Evaluation of Novel Waveforms Delivered Using the FARAPULSE\u2122 PFA System",
    "org": "Boston Scientific Corporation",
    "location": "RECRUITING"
   },
   "prepare the mind: can coaching in goal-directed behaviour increase the success of cognitive rehabilitation in people wit|universiteit leiden|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Prepare the Mind: Can Coaching in Goal-directed Behaviour Increase the Success of Cognitive Rehabilitation in People With MS?",
    "org": "Universiteit Leiden",
    "location": "RECRUITING"
   },
   "clinical study to evaluate cannabidiol liver enzyme elevations and drug interactions|food and drug administration (fda)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Clinical Study to Evaluate Cannabidiol Liver Enzyme Elevations and Drug Interactions",
    "org": "Food and Drug Administration (FDA)",
    "location": "COMPLETED"
   },
   "radiofrequency therapy for chronic neck pain.|umm al-qura university|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Radiofrequency Therapy for Chronic Neck Pain.",
    "org": "Umm Al-Qura University",
    "location": "COMPLETED"
   },
   "tubeless noses versus laparoscopic radical resection for rectosigmoid cancers|sixth affiliated hospital, sun yat-sen university|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Tubeless NOSES Versus Laparoscopic Radical Resection for Rectosigmoid Cancers",
    "org": "Sixth Affiliated Hospital, Sun Yat-sen University",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a study to assess the safety and efficacy of two combinations of isocitrate dehydrogenase (idh) mutant targeted therapie|celgene|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study to Assess the Safety and Efficacy of Two Combinations of Isocitrate Dehydrogenase (IDH) Mutant Targeted Therapies Plus Azacitidine in Participants With Newly Diagnosed Acute Myeloid Leukemia (AML) Harboring IDH Mutations Who Are Not",
    "org": "Celgene",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "saruparib (azd5305) plus camizestrant or plus endocrine therapy, compared with cdk4/6 inhibitor plus endocrine therapy o|astrazeneca|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced B",
    "org": "AstraZeneca",
    "location": "RECRUITING"
   },
   "dietary behavior intervention in african americans at risk for cardiovascular disease|national institutes of health clinical center (cc)|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Dietary Behavior Intervention in African Americans at Risk for Cardiovascular Disease",
    "org": "National Institutes of Health Clinical Center (CC)",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "pain assessment in patients with idiopathic rapid eye movement (rem) sleep behaviour disorder|university hospital, toulouse|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Pain Assessment in Patients With Idiopathic Rapid Eye Movement (REM) Sleep Behaviour Disorder",
    "org": "University Hospital, Toulouse",
    "location": "RECRUITING"
   },
   "low (-4) vs physiologic (-8) pressure digital continuous suction after lung resection|seoul national university hospital|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Low (-4) vs Physiologic (-8) Pressure Digital Continuous Suction After Lung Resection",
    "org": "Seoul National University Hospital",
    "location": "COMPLETED"
   },
   "comprehensive omics analysis of pediatric and adult solid tumors and establishment of a repository for related biologica|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "administration of anti-cd19-chimeric-antigen-receptor-transduced t cells from the original transplant donor to patients |national cancer institute (nci)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Administration of Anti-CD19-chimeric-antigen-receptor-transduced T Cells From the Original Transplant Donor to Patients With Recurrent or Persistent B-cell Malignancies After Allogeneic Stem Cell Transplantation",
    "org": "National Cancer Institute (NCI)",
    "location": "COMPLETED"
   },
   "effects of capoeira on the physical and psychological performance of adults|universidade federal do vale do s\u00e3o francisco|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effects of Capoeira on the Physical and Psychological Performance of Adults",
    "org": "Universidade Federal do vale do S\u00e3o Francisco",
    "location": "COMPLETED"
   },
   "primus 001: a study looking at two different chemotherapy regimens in patients with metastatic pancreatic cancer|judith dixon-hughes|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "PRIMUS 001: A Study Looking at Two Different Chemotherapy Regimens in Patients With Metastatic Pancreatic Cancer",
    "org": "Judith Dixon-Hughes",
    "location": "COMPLETED"
   },
   "the role of vitamin k on knee osteoarthritis outcomes|boston university|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "The Role of Vitamin K on Knee Osteoarthritis Outcomes",
    "org": "Boston University",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "connect for cancer prevention study (connect)|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Connect for Cancer Prevention Study (Connect)",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "easi-kidney\u2122 (the studies of heart & kidney protection with bi 690517 in combination with empagliflozin)|boehringer ingelheim|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "EASi-KIDNEY\u2122 (The Studies of Heart & Kidney Protection With BI 690517 in Combination With Empagliflozin)",
    "org": "Boehringer Ingelheim",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "growth hormone administration and the human immune system|national institute on aging (nia)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Growth Hormone Administration and the Human Immune System",
    "org": "National Institute on Aging (NIA)",
    "location": "COMPLETED"
   },
   "prospective measurement of normal venous sinus pressures|wake forest university health sciences|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Prospective Measurement of Normal Venous Sinus Pressures",
    "org": "Wake Forest University Health Sciences",
    "location": "RECRUITING"
   },
   "diagnosis and history study of patients with different neurological conditions|national institute of neurological disorders and stroke (ninds)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Diagnosis and History Study of Patients With Different Neurological Conditions",
    "org": "National Institute of Neurological Disorders and Stroke (NINDS)",
    "location": "COMPLETED"
   },
   "bronchiectasis - chronic disease management platform|union hospital, tongji medical college, huazhong university of science and technology|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Bronchiectasis - Chronic Disease Management Platform",
    "org": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
    "location": "NOT_YET_RECRUITING"
   },
   "a study of danning tablet in patients with polypoid lesions of gallbladder|eastern hepatobiliary surgery hospital|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study of Danning Tablet in Patients With Polypoid Lesions of Gallbladder",
    "org": "Eastern Hepatobiliary Surgery Hospital",
    "location": "COMPLETED"
   },
   "testing the addition of iberdomide to therapy in people with neuroblastoma that has come back, not responded to treatmen|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Testing the Addition of Iberdomide to Therapy in People With Neuroblastoma That Has Come Back, Not Responded to Treatment, or Gotten Worse",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "substudy 01i: a study of investigational agents in participants with previously treated stage iv squamous non-small cell|merck sharp & dohme llc|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Substudy 01I: A Study of Investigational Agents in Participants With Previously Treated Stage IV Squamous Non-small Cell Lung Cancer (NSCLC) (MK-3475-01I/KEYMAKER-U01I)",
    "org": "Merck Sharp & Dohme LLC",
    "location": "RECRUITING"
   },
   "role of neural and hormonal regulation factors on insulin secretion after gastric bypass surgery|the university of texas health science center at san antonio|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Role of Neural and Hormonal Regulation Factors on Insulin Secretion After Gastric Bypass Surgery",
    "org": "The University of Texas Health Science Center at San Antonio",
    "location": "RECRUITING"
   },
   "mitris china post market clinical follow-up (pmcf) study|edwards lifesciences|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "MITRIS China Post Market Clinical Follow-up (PMCF) Study",
    "org": "Edwards Lifesciences",
    "location": "RECRUITING"
   },
   "effect of plant-based diets on liver biomarkers, cardiometabolic health, and exposure to environmental contaminants and |miguel l\u00f3pez moreno|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effect of Plant-based Diets on Liver Biomarkers, Cardiometabolic Health, and Exposure to Environmental Contaminants and Endocrine Disruptors in Patients With Metabolic Liver Disease.",
    "org": "Miguel L\u00f3pez Moreno",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "electrical vestibular system stimulation (vss) as a treatment for ptsd|neurovalens ltd.|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Electrical Vestibular System Stimulation (VSS) as a Treatment for PTSD",
    "org": "Neurovalens Ltd.",
    "location": "COMPLETED"
   },
   "offset mechanisms in evaluation of lumbar medial branch blocks|university of pittsburgh|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Offset Mechanisms in Evaluation of Lumbar Medial Branch Blocks",
    "org": "University of Pittsburgh",
    "location": "RECRUITING"
   },
   "effect of an educational intervention on cpr knowledge and skills in schoolchildren|universidad nacional de colombia|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effect of an Educational Intervention on CPR Knowledge and Skills in Schoolchildren",
    "org": "Universidad Nacional de Colombia",
    "location": "COMPLETED"
   },
   "p-wave duration and local potential as predictors of af recurrence following pulmonary vein isolation|cathvision aps|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "P-wave Duration and Local Potential as Predictors of AF Recurrence Following Pulmonary Vein Isolation",
    "org": "CathVision ApS",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "external validation of prediction algorithm using non-invasive monitoring device for intraoperative hypotension|samsung medical center|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "External Validation of Prediction Algorithm Using Non-invasive Monitoring Device for Intraoperative Hypotension",
    "org": "Samsung Medical Center",
    "location": "COMPLETED"
   },
   "study of the intracerebral electrophysiological signature in the epileptic patient|university hospital, toulouse|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Study of the Intracerebral Electrophysiological Signature in the Epileptic Patient",
    "org": "University Hospital, Toulouse",
    "location": "NOT_YET_RECRUITING"
   },
   "substudy 06c: a study of investigational agents with pembrolizumab (mk-3475) and chemotherapy in participants with first|merck sharp & dohme llc|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Substudy 06C: A Study of Investigational Agents With Pembrolizumab (MK-3475) and Chemotherapy in Participants With First-Line Locally Advanced Unresectable/Metastatic Gastroesophageal Adenocarcinoma (MK-3475-06C/KEYMAKER-U06)",
    "org": "Merck Sharp & Dohme LLC",
    "location": "RECRUITING"
   },
   "coq10 and vitamin e for off-target radiation toxicity|university of nebraska|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "COQ10 and Vitamin E for Off-Target Radiation Toxicity",
    "org": "University of Nebraska",
    "location": "NOT_YET_RECRUITING"
   },
   "co-development and validation of colonic symptom pictograms for young people|university of auckland, new zealand|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Co-Development and Validation of Colonic Symptom Pictograms for Young People",
    "org": "University of Auckland, New Zealand",
    "location": "RECRUITING"
   },
   "non-inferiority study of frexalimab subcutaneous administration compared to intravenous administration in adult particip|sanofi|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
    "org": "Sanofi",
    "location": "RECRUITING"
   },
   "interventions for clinical high risk youth in tunisia|university of california, los angeles|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Interventions for Clinical High Risk Youth in Tunisia",
    "org": "University of California, Los Angeles",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a study of eb06 versus placebo in adults with moderate to severe non-segmental vitiligo|edesa biotech inc.|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study of EB06 Versus Placebo in Adults With Moderate to Severe Non-segmental Vitiligo",
    "org": "Edesa Biotech Inc.",
    "location": "RECRUITING"
   },
   "the airtivity\u2122 study: a study to find out whether bi 1291583 helps people with bronchiectasis|boehringer ingelheim|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "The AIRTIVITY\u2122 Study: A Study to Find Out Whether BI 1291583 Helps People With Bronchiectasis",
    "org": "Boehringer Ingelheim",
    "location": "RECRUITING"
   },
   "immune regulation in patients with common variable immunodeficiency and related inborn errors of immunity (iei)|national institute of allergy and infectious diseases (niaid)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Immune Regulation in Patients With Common Variable Immunodeficiency and Related Inborn Errors of Immunity (IEI)",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "RECRUITING"
   },
   "structured inpatient physiotherapy in high-risk coronary artery bypass grafting patients|bezmialem vakif university|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Structured Inpatient Physiotherapy in High-Risk Coronary Artery Bypass Grafting Patients",
    "org": "Bezmialem Vakif University",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "effects of saccharomyces boulardii cncm i-745 on antibiotic-associated perturbation in children treated for acute respir|eskisehir osmangazi university|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effects of Saccharomyces Boulardii CNCM I-745 on Antibiotic-Associated Perturbation in Children Treated for Acute Respiratory Infections (RESTORE Study)",
    "org": "Eskisehir Osmangazi University",
    "location": "COMPLETED"
   },
   "evaluating a wireless nirs device in the neonatal intensive care unit|mcgill university health centre/research institute of the mcgill university health centre|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Evaluating a Wireless NIRS Device in the Neonatal Intensive Care Unit",
    "org": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
    "location": "RECRUITING"
   },
   "analgesia-first sedation in trauma patients|memorialcare health system|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Analgesia-First Sedation in Trauma Patients",
    "org": "MemorialCare Health System",
    "location": "RECRUITING"
   },
   "a study evaluating the real world experience of participants treated with briumvi\u00ae (ublituximab-xiiy) for relapsing mult|tg therapeutics, inc.|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI\u00ae (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)",
    "org": "TG Therapeutics, Inc.",
    "location": "RECRUITING"
   },
   "a phase 3 study to evaluate the efficacy and safety of samelisant in patients with narcolepsy (awake)|suven life sciences limited|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Phase 3 Study to Evaluate the Efficacy and Safety of Samelisant in Patients With Narcolepsy (AWAKE)",
    "org": "Suven Life Sciences Limited",
    "location": "RECRUITING"
   },
   "clinical, laboratory, and epidemiologic characterization of individuals and families at high risk of cancer|national cancer institute (nci)|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Cancer",
    "org": "National Cancer Institute (NCI)",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "comparative efficacy of subcutaneous versus intravenous esketamine for treatment-resistant depression|federal university of s\u00e3o paulo|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Comparative Efficacy of Subcutaneous Versus Intravenous Esketamine for Treatment-Resistant Depression",
    "org": "Federal University of S\u00e3o Paulo",
    "location": "NOT_YET_RECRUITING"
   },
   "bcc-one-stop-study|university hospital augsburg|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "BCC-One-Stop-Study",
    "org": "University Hospital Augsburg",
    "location": "RECRUITING"
   },
   "home-based exercise in older women with postmenopausal osteoporosis|eskisehir osmangazi university|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Home-Based Exercise in Older Women With Postmenopausal Osteoporosis",
    "org": "Eskisehir Osmangazi University",
    "location": "COMPLETED"
   },
   "periarticular injection versus adductor canal block for analgesia after total knee arthroplasty|yeni klinika|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Periarticular Injection Versus Adductor Canal Block for Analgesia After Total Knee Arthroplasty",
    "org": "Yeni Klinika",
    "location": "COMPLETED"
   },
   "training program for primary care dentists in minimally invasive pediatric oral care in egypt|alexandria university|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Training Program for Primary Care Dentists in Minimally Invasive Pediatric Oral Care in Egypt",
    "org": "Alexandria University",
    "location": "NOT_YET_RECRUITING"
   },
   "monitoring of the safety and the performance of the endoscopic cap electrode (ece50)|med-el elektromedizinische ger\u00e4te gmbh|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Monitoring of the Safety and the Performance of the Endoscopic Cap Electrode (ECE50)",
    "org": "MED-EL Elektromedizinische Ger\u00e4te GmbH",
    "location": "COMPLETED"
   },
   "motivations, obstacles and opportunities for using a health application to encourage physical activity in people with ch|university hospital, clermont-ferrand|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Motivations, Obstacles and Opportunities for Using a Health Application to Encourage Physical Activity in People With Chronic Low Back Pain",
    "org": "University Hospital, Clermont-Ferrand",
    "location": "COMPLETED"
   },
   "epi-genetic modulators of fear extinction in alcohol dependence|national institute on alcohol abuse and alcoholism (niaaa)|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Epi-Genetic Modulators of Fear Extinction in Alcohol Dependence",
    "org": "National Institute on Alcohol Abuse and Alcoholism (NIAAA)",
    "location": "COMPLETED"
   },
   "implementation of cab+rpv la for people with hiv in non-metropolitan areas|university of nebraska|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "IMplementation of CAB+RPV LA for People With HIV in Non-Metropolitan Areas",
    "org": "University of Nebraska",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "concordance and acceptability of self-screening compared to screening carried out by a health professional for hpv, a ri|centre hospitalier universitaire de la r\u00e9union|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Concordance and Acceptability of Self-screening Compared to Screening Carried Out by a Health Professional for HPV, a Risk Factor for Anal Cancer, by Swab in People Living With HIV. A Randomized Controlled Crossover Study",
    "org": "Centre Hospitalier Universitaire de la R\u00e9union",
    "location": "RECRUITING"
   },
   "contrast-enhanced ultrasound evaluation of indeterminate ovarian lesions: prospective multicenter study|thomas jefferson university|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Contrast-enhanced Ultrasound Evaluation of Indeterminate Ovarian Lesions: Prospective Multicenter Study",
    "org": "Thomas Jefferson University",
    "location": "RECRUITING"
   },
   "part b- g1x-cgd (lentiviral vector transduced cd34+ cells) in patients with x-linked chronic granulomatous disease|national institute of allergy and infectious diseases (niaid)|enrolling_by_invitation": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Part B- G1X-CGD (Lentiviral Vector Transduced CD34+ Cells) in Patients With X-Linked Chronic Granulomatous Disease",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "ENROLLING_BY_INVITATION"
   },
   "a study of ifinatamab deruxtecan in pediatric participants with relapsed or refractory solid tumors (mk-9999-01d/lightbe|merck sharp & dohme llc|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study of Ifinatamab Deruxtecan in Pediatric Participants With Relapsed or Refractory Solid Tumors (MK-9999-01D/LIGHTBEAM-U01)",
    "org": "Merck Sharp & Dohme LLC",
    "location": "RECRUITING"
   },
   "effect of dual task training on functional performance in children with hemiplegia|cairo university|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Effect of Dual Task Training on Functional Performance in Children With Hemiplegia",
    "org": "Cairo University",
    "location": "RECRUITING"
   },
   "chemotherapy and immunotherapy in extensive-stage small-cell lung cancer with thoracic radiotherapy|trans tasman radiation oncology group|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Chemotherapy and Immunotherapy in Extensive-Stage Small-Cell Lung Cancer With Thoracic Radiotherapy",
    "org": "Trans Tasman Radiation Oncology Group",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "submerged split-thickness skin graft for keratinized tissue deficiency after mandibular defect implant rehabilitation|air force military medical university, china|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Submerged Split-Thickness Skin Graft for Keratinized Tissue Deficiency After Mandibular Defect Implant Rehabilitation",
    "org": "Air Force Military Medical University, China",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "natural history of thyroid function disorders|national institute of diabetes and digestive and kidney diseases (niddk)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Natural History of Thyroid Function Disorders",
    "org": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
    "location": "RECRUITING"
   },
   "tranexamic acid to decrease heavy menstrual bleeding in individuals anticoagulated for venous thromboembolism pilot stud|university health network, toronto|not_yet_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "TRanEXamic Acid to Decrease Heavy Menstrual Bleeding in Individuals Anticoagulated for Venous Thromboembolism Pilot Study",
    "org": "University Health Network, Toronto",
    "location": "NOT_YET_RECRUITING"
   },
   "post-op analgesia of nail unit procedures|university of miami|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Post-op Analgesia of Nail Unit Procedures",
    "org": "University of Miami",
    "location": "RECRUITING"
   },
   "transfer of microorganisms between green areas and humans|universiteit antwerpen|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Transfer of Microorganisms Between Green Areas and Humans",
    "org": "Universiteit Antwerpen",
    "location": "RECRUITING"
   },
   "a study to learn how avacincaptad pegol (izervay\u2122) is used in clinical practice in people who have geographic atrophy|astellas pharma global development, inc.|active_not_recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Study to Learn How Avacincaptad Pegol (Izervay\u2122) is Used in Clinical Practice in People Who Have Geographic Atrophy",
    "org": "Astellas Pharma Global Development, Inc.",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "placebo-controlled trial of urolithin a supplementation in men with prostate cancer undergoing radical prostatectomy, ur|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Placebo-Controlled Trial of Urolithin A Supplementation in Men With Prostate Cancer Undergoing Radical Prostatectomy, URO-PRO Trial",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "genetic counseling patient preference intervention versus conventional genetic counseling for women at elevated risk for|ohio state university comprehensive cancer center|completed": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "Genetic Counseling Patient Preference Intervention Versus Conventional Genetic Counseling for Women at Elevated Risk for Breast Cancer",
    "org": "Ohio State University Comprehensive Cancer Center",
    "location": "COMPLETED"
   },
   "a phase iii study to assess the effect of fdc laroprovstat/rosuvastatin compared with laroprovstat, rosuvastatin and pla|astrazeneca|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Phase III Study to Assess the Effect of FDC Laroprovstat/Rosuvastatin Compared With Laroprovstat, Rosuvastatin and Placebo on LDL-C in LLT-na\u00efve Patients.",
    "org": "AstraZeneca",
    "location": "RECRUITING"
   },
   "a novel approach to achilles tendinopathy rehabilitation: exoskeletons for load management|spaulding rehabilitation hospital|recruiting": {
    "first_seen": "2026-11-30T22:34:07+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-01T11:50:29+00:00",
    "title": "A Novel Approach to Achilles Tendinopathy Rehabilitation: Exoskeletons for Load Management",
    "org": "Spaulding Rehabilitation Hospital",
    "location": "RECRUITING"
