@@ -3,18 +3,34 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-01T11:50:25+00:00",
+ "collected_at": "2026-12-02T10:52:38+00:00",
  "jobs_on_board": 25,
- "new_this_run": 3,
- "total_tracked": 83,
+ "new_this_run": 2,
+ "total_tracked": 85,
  "jobs": [
+  {
+   "title": "Data Engineer II, Credit Reporting",
+   "org": "Sezzle",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Data Engineer, Credit Reporting",
+   "org": "Sezzle",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+   "new_this_run": true
+  },
   {
    "title": "Adjunct Instructor - Multiple Disciplines",
    "org": "University of the People",
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Assistant Editor",
@@ -22,15 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
-   "new_this_run": true
-  },
-  {
-   "title": "Part-Time Data Entry Specialist",
-   "org": "APADCode",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Data Platform Architect",
@@ -62,14 +70,6 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
-   "new_this_run": false
-  },
-  {
-   "title": "Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
-   "org": "Terac",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
    "new_this_run": false
   },
   {
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T10:22:47+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-11-15T12:05:28+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-01T11:50:25+00:00",
    "jobs": 25,
    "new": 3
+  },
+  {
+   "at": "2026-12-02T10:52:38+00:00",
+   "jobs": 25,
+   "new": 2
   }
  ],
  "jobs_seen": {
@@ -759,35 +759,35 @@
   },
   "quality and reliability engineer|custom mechanical solutions|": {
    "first_seen": "2026-11-21T09:54:43+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Quality and Reliability Engineer",
    "org": "Custom Mechanical Solutions",
    "location": null
   },
   "full time: software engineer position - react and rest|yooli|": {
    "first_seen": "2026-11-21T09:54:43+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "FULL TIME: Software Engineer Position - React and Rest",
    "org": "Yooli",
    "location": null
   },
   "senior software engineer|welcomehome software|": {
    "first_seen": "2026-11-21T09:54:43+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Software Engineer",
    "org": "WelcomeHome Software",
    "location": null
   },
   "senior independent ai engineer / architect|a.team|": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Independent AI Engineer / Architect",
    "org": "A.Team",
    "location": null
   },
   "senior independent software developer ($90-$170/hr)|a.team|": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Independent Software Developer ($90-$170/hr)",
    "org": "A.Team",
    "location": null
@@ -801,77 +801,77 @@
   },
   "screenwriter - reelshort (contractor)|crazy maple studio|": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Screenwriter - ReelShort (Contractor)",
    "org": "Crazy Maple Studio",
    "location": null
   },
   "senior software engineer|drfirst com inc|": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Software Engineer",
    "org": "DRFIRST COM INC",
    "location": null
   },
   "senior full-stack web developer (.net/c#/mongodb/angular/redux) \u2013 ai-first, with gdpr experience|secure privacy|": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) \u2013 AI-First, with GDPR Experience",
    "org": "Secure Privacy",
    "location": null
   },
   "ml inference engineer \u2013 terminal-bench task designer|toptal|": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "ML Inference Engineer \u2013 Terminal-Bench Task Designer",
    "org": "Toptal",
    "location": null
   },
   "cryptography specialist for ai lab|toptal|": {
    "first_seen": "2026-11-24T00:50:41+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Cryptography Specialist for AI lab",
    "org": "Toptal",
    "location": null
   },
   "senior applied ai engineer, document intelligence|vertican|": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Applied AI Engineer, Document Intelligence",
    "org": "Vertican",
    "location": null
   },
   "senior web application security engineer|epam systems|": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Web Application Security Engineer",
    "org": "EPAM Systems",
    "location": null
   },
   "software engineer interviewer|karat|": {
    "first_seen": "2026-11-26T08:16:48+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Software Engineer Interviewer",
    "org": "Karat",
    "location": null
   },
   "web applications programmer ii (sitecore development required)|golden 1 credit union|": {
    "first_seen": "2026-11-26T08:16:48+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Web Applications Programmer II (Sitecore Development Required)",
    "org": "Golden 1 Credit Union",
    "location": null
   },
   "full-stack engineer|opentrain ai|": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Full-Stack Engineer",
    "org": "OpenTrain AI",
    "location": null
   },
   "cloud systems administrator|oneimaging|": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Cloud Systems Administrator",
    "org": "OneImaging",
    "location": null
@@ -885,49 +885,49 @@
   },
   "support engineer, paygo|exa|": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Support Engineer, PAYGO",
    "org": "Exa",
    "location": null
   },
   "senior magento developer|lemon.io|": {
    "first_seen": "2026-11-29T08:51:16+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Senior Magento Developer",
    "org": "Lemon.io",
    "location": null
   },
   "cad scripting expert|toptal|": {
    "first_seen": "2026-11-29T08:51:16+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "CAD scripting Expert",
    "org": "Toptal",
    "location": null
   },
   "data platform architect|proarch|": {
    "first_seen": "2026-11-30T08:35:07+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Data Platform Architect",
    "org": "ProArch",
    "location": null
   },
   "business system analyst|proarch|": {
    "first_seen": "2026-11-30T08:35:07+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Business System Analyst",
    "org": "ProArch",
    "location": null
   },
   "adjunct instructor - multiple disciplines|university of the people|": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Adjunct Instructor - Multiple Disciplines",
    "org": "University of the People",
    "location": null
   },
   "assistant editor|changing lives productions llc|": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Assistant Editor",
    "org": "Changing Lives Productions LLC",
    "location": null
@@ -937,6 +937,20 @@
    "last_seen": "2026-12-01T11:50:25+00:00",
    "title": "Part-Time Data Entry Specialist",
    "org": "APADCode",
+   "location": null
+  },
+  "data engineer ii, credit reporting|sezzle|": {
+   "first_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
+   "title": "Data Engineer II, Credit Reporting",
+   "org": "Sezzle",
+   "location": null
+  },
+  "senior data engineer, credit reporting|sezzle|": {
+   "first_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2026-12-02T10:52:38+00:00",
+   "title": "Senior Data Engineer, Credit Reporting",
+   "org": "Sezzle",
    "location": null
   }
  }

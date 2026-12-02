@@ -3,58 +3,45 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-01T11:50:28+00:00",
- "jobs_on_board": 5,
- "new_this_run": 1,
- "total_tracked": 28,
+ "collected_at": "2026-12-02T10:52:40+00:00",
+ "jobs_on_board": 4,
+ "new_this_run": 3,
+ "total_tracked": 31,
  "jobs": [
-  {
-   "title": "Bebemos Inc. raised (Form D)",
-   "org": "Bebemos Inc.",
-   "location": "Encinitas, CA",
-   "detail": "SEC Form D \u00b7 filed 2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/2166927/000216692726000001/0002166927-26-000001-index.htm",
-   "new_this_run": false
-  },
   {
    "title": "Seek Laboratories, Inc. raised (Form D)",
    "org": "Seek Laboratories, Inc.",
    "location": "Salt Lake City, UT",
    "detail": "SEC Form D \u00b7 filed 2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1983869/000198386926000002/0001983869-26-000002-index.htm",
+   "new_this_run": false
+  },
+  {
+   "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
+   "org": "Conexeu Sciences Inc. (CNXU)",
+   "location": "Reno, NV",
+   "detail": "SEC Form D \u00b7 filed 2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2066836/000206075526000071/0002060755-26-000071-index.htm",
    "new_this_run": true
   },
   {
-   "title": "Rain City Capital, LLC raised (Form D)",
-   "org": "Rain City Capital, LLC",
-   "location": "Kirkland, WA",
-   "detail": "SEC Form D \u00b7 filed 2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1512803/000151280326000001/0001512803-26-000001-index.htm",
-   "new_this_run": false
+   "title": "Military Metals Corp. (MILIF) raised (Form D)",
+   "org": "Military Metals Corp. (MILIF)",
+   "location": "Vancouver, A1",
+   "detail": "SEC Form D \u00b7 filed 2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1866460/000206075526000072/0002060755-26-000072-index.htm",
+   "new_this_run": true
   },
   {
-   "title": "American Atomics Inc. raised (Form D)",
-   "org": "American Atomics Inc.",
-   "location": "Vancouver",
-   "detail": "SEC Form D \u00b7 filed 2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/2080687/000206075526000070/0002060755-26-000070-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "Vimy Pharmaceuticals Corp. raised (Form D)",
-   "org": "Vimy Pharmaceuticals Corp.",
-   "location": "Toronto",
-   "detail": "SEC Form D \u00b7 filed 2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/2159202/000149315226054043/0001493152-26-054043-index.htm",
-   "new_this_run": false
+   "title": "K2 Aerospace-Defense Investment Fund LLC raised (Form D)",
+   "org": "K2 Aerospace-Defense Investment Fund LLC",
+   "location": "Hauppauge, NY",
+   "detail": "SEC Form D \u00b7 filed 2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2163137/000216313726000001/0002163137-26-000001-index.htm",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T10:22:50+00:00",
-   "jobs": 11,
-   "new": 0
-  },
   {
    "at": "2026-11-15T12:05:32+00:00",
    "jobs": 11,
@@ -299,6 +286,11 @@
    "at": "2026-12-01T11:50:28+00:00",
    "jobs": 5,
    "new": 1
+  },
+  {
+   "at": "2026-12-02T10:52:40+00:00",
+   "jobs": 4,
+   "new": 3
   }
  ],
  "jobs_seen": {
@@ -493,10 +485,31 @@
   },
   "seek laboratories, inc. raised (form d)|seek laboratories, inc.|salt lake city, ut": {
    "first_seen": "2026-12-01T11:50:28+00:00",
-   "last_seen": "2026-12-01T11:50:28+00:00",
+   "last_seen": "2026-12-02T10:52:40+00:00",
    "title": "Seek Laboratories, Inc. raised (Form D)",
    "org": "Seek Laboratories, Inc.",
    "location": "Salt Lake City, UT"
+  },
+  "conexeu sciences inc. (cnxu) raised (form d)|conexeu sciences inc. (cnxu)|reno, nv": {
+   "first_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-02T10:52:40+00:00",
+   "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
+   "org": "Conexeu Sciences Inc. (CNXU)",
+   "location": "Reno, NV"
+  },
+  "military metals corp. (milif) raised (form d)|military metals corp. (milif)|vancouver, a1": {
+   "first_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-02T10:52:40+00:00",
+   "title": "Military Metals Corp. (MILIF) raised (Form D)",
+   "org": "Military Metals Corp. (MILIF)",
+   "location": "Vancouver, A1"
+  },
+  "k2 aerospace-defense investment fund llc raised (form d)|k2 aerospace-defense investment fund llc|hauppauge, ny": {
+   "first_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-02T10:52:40+00:00",
+   "title": "K2 Aerospace-Defense Investment Fund LLC raised (Form D)",
+   "org": "K2 Aerospace-Defense Investment Fund LLC",
+   "location": "Hauppauge, NY"
   }
  }
 }

@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T11:50:31+00:00",
+ "generated_at": "2026-12-02T10:52:43+00:00",
  "feeds": [
   {
    "id": "clinicaltrials",
    "name": "ClinicalTrials.gov \u2014 freshly updated studies",
    "category": "government",
    "source": "https://clinicaltrials.gov",
-   "collected_at": "2026-12-01T11:50:29+00:00",
+   "collected_at": "2026-12-02T10:52:41+00:00",
    "jobs_on_board": 100,
-   "new_this_run": 0,
-   "total_tracked": 1077,
+   "new_this_run": 93,
+   "total_tracked": 1170,
    "runs": 50
   },
   {
@@ -17,10 +17,10 @@
    "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
    "category": "funding",
    "source": "https://efts.sec.gov/LATEST/search-index",
-   "collected_at": "2026-12-01T11:50:28+00:00",
-   "jobs_on_board": 5,
-   "new_this_run": 1,
-   "total_tracked": 28,
+   "collected_at": "2026-12-02T10:52:40+00:00",
+   "jobs_on_board": 4,
+   "new_this_run": 3,
+   "total_tracked": 31,
    "runs": 50
   },
   {
@@ -28,10 +28,10 @@
    "name": "Federal Register \u2014 newest federal documents",
    "category": "government",
    "source": "https://www.federalregister.gov",
-   "collected_at": "2026-12-01T11:50:31+00:00",
+   "collected_at": "2026-12-02T10:52:43+00:00",
    "jobs_on_board": 100,
-   "new_this_run": 30,
-   "total_tracked": 814,
+   "new_this_run": 55,
+   "total_tracked": 869,
    "runs": 50
   },
   {
@@ -39,10 +39,10 @@
    "name": "Hiring tracker \u2014 Anthropic \u00b7 Stripe \u00b7 Databricks",
    "category": "hiring-signal",
    "source": "https://boards.greenhouse.io",
-   "collected_at": "2026-12-01T11:50:26+00:00",
-   "jobs_on_board": 2276,
-   "new_this_run": 13,
-   "total_tracked": 2732,
+   "collected_at": "2026-12-02T10:52:39+00:00",
+   "jobs_on_board": 2283,
+   "new_this_run": 52,
+   "total_tracked": 2784,
    "runs": 50
   },
   {
@@ -50,10 +50,10 @@
    "name": "Himalayas \u2014 remote jobs",
    "category": "jobs",
    "source": "https://himalayas.app/jobs/api",
-   "collected_at": "2026-12-01T11:50:25+00:00",
+   "collected_at": "2026-12-02T10:52:38+00:00",
    "jobs_on_board": 20,
    "new_this_run": 20,
-   "total_tracked": 995,
+   "total_tracked": 1015,
    "runs": 50
   },
   {
@@ -61,10 +61,10 @@
    "name": "Hacker News \u2014 Who is hiring? (companies recruiting now)",
    "category": "hiring-signal",
    "source": "https://news.ycombinator.com",
-   "collected_at": "2026-12-01T11:50:27+00:00",
-   "jobs_on_board": 124,
-   "new_this_run": 0,
-   "total_tracked": 143,
+   "collected_at": "2026-12-02T10:52:39+00:00",
+   "jobs_on_board": 95,
+   "new_this_run": 87,
+   "total_tracked": 230,
    "runs": 50
   },
   {
@@ -72,9 +72,9 @@
    "name": "Host Healthcare \u2014 travel healthcare jobs",
    "category": "jobs",
    "source": "https://www.hosthealthcare.com/jobs/",
-   "collected_at": "2026-12-01T11:50:24+00:00",
+   "collected_at": "2026-12-02T10:52:36+00:00",
    "jobs_on_board": 15,
-   "new_this_run": 1,
+   "new_this_run": 0,
    "total_tracked": 24,
    "runs": 50
   },
@@ -83,10 +83,10 @@
    "name": "Jobicy \u2014 remote jobs",
    "category": "jobs",
    "source": "https://jobicy.com/api/v2/remote-jobs",
-   "collected_at": "2026-12-01T11:50:25+00:00",
+   "collected_at": "2026-12-02T10:52:38+00:00",
    "jobs_on_board": 50,
    "new_this_run": 50,
-   "total_tracked": 1723,
+   "total_tracked": 1773,
    "runs": 50
   },
   {
@@ -94,7 +94,7 @@
    "name": "openFDA \u2014 newest device clearances (510k)",
    "category": "government",
    "source": "https://open.fda.gov/apis/device/510k/",
-   "collected_at": "2026-12-01T11:50:30+00:00",
+   "collected_at": "2026-12-02T10:52:42+00:00",
    "jobs_on_board": 100,
    "new_this_run": 0,
    "total_tracked": 149,
@@ -105,7 +105,7 @@
    "name": "openFDA \u2014 newest recalls & enforcement actions",
    "category": "government",
    "source": "https://open.fda.gov/apis/food/enforcement/",
-   "collected_at": "2026-12-01T11:50:31+00:00",
+   "collected_at": "2026-12-02T10:52:42+00:00",
    "jobs_on_board": 100,
    "new_this_run": 0,
    "total_tracked": 145,
@@ -116,10 +116,10 @@
    "name": "RemoteOK \u2014 remote tech jobs",
    "category": "jobs",
    "source": "https://remoteok.com/api",
-   "collected_at": "2026-12-01T11:50:24+00:00",
+   "collected_at": "2026-12-02T10:52:37+00:00",
    "jobs_on_board": 100,
-   "new_this_run": 11,
-   "total_tracked": 473,
+   "new_this_run": 17,
+   "total_tracked": 490,
    "runs": 50
   },
   {
@@ -127,7 +127,7 @@
    "name": "Remotive \u2014 remote jobs",
    "category": "jobs",
    "source": "https://remotive.com/api/remote-jobs",
-   "collected_at": "2026-12-01T11:50:24+00:00",
+   "collected_at": "2026-12-02T10:52:37+00:00",
    "jobs_on_board": 16,
    "new_this_run": 0,
    "total_tracked": 20,
@@ -138,21 +138,21 @@
    "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
    "category": "funding",
    "source": "https://www.usaspending.gov",
-   "collected_at": "2026-12-01T11:50:29+00:00",
-   "jobs_on_board": 10,
-   "new_this_run": 4,
-   "total_tracked": 959,
-   "runs": 47
+   "collected_at": "2026-12-02T10:52:40+00:00",
+   "jobs_on_board": 100,
+   "new_this_run": 87,
+   "total_tracked": 1046,
+   "runs": 48
   },
   {
    "id": "weworkremotely",
    "name": "We Work Remotely \u2014 programming jobs",
    "category": "jobs",
    "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-   "collected_at": "2026-12-01T11:50:25+00:00",
+   "collected_at": "2026-12-02T10:52:38+00:00",
    "jobs_on_board": 25,
-   "new_this_run": 3,
-   "total_tracked": 83,
+   "new_this_run": 2,
+   "total_tracked": 85,
    "runs": 50
   },
   {
@@ -160,10 +160,10 @@
    "name": "Working Nomads \u2014 remote jobs",
    "category": "jobs",
    "source": "https://www.workingnomads.com/api/exposed_jobs/",
-   "collected_at": "2026-12-01T11:50:25+00:00",
-   "jobs_on_board": 36,
-   "new_this_run": 0,
-   "total_tracked": 41,
+   "collected_at": "2026-12-02T10:52:38+00:00",
+   "jobs_on_board": 38,
+   "new_this_run": 2,
+   "total_tracked": 43,
    "runs": 50
   }
  ]
