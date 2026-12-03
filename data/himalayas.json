@@ -3,102 +3,102 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-02T10:52:38+00:00",
+ "collected_at": "2026-12-03T13:24:13+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1015,
+ "total_tracked": 1035,
  "jobs": [
   {
-   "title": "Director of Paid Media",
-   "org": "True North Agency",
-   "location": "United States",
+   "title": "Consultor SAP MM S\u00eanior (AMS | S/4HANA)",
+   "org": "Verus Brasil",
+   "location": "remote",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior AI Software Developer & Engineer (US Citizen)",
-   "org": "Powerhouse Institute Inc",
-   "location": "United States",
-   "detail": "$155,000\u2013$175,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Art Learning Engineer",
-   "org": "Valenture Institute",
-   "location": "South Africa",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive",
-   "org": "Raydar",
-   "location": "United States",
-   "detail": "$93,000\u2013$118,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Docente Posgrado: Programa Especializado en Excel con IA para la Gesti\u00f3n de Dato",
-   "org": "Universidad Privada del Norte",
-   "location": "Peru",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Strategic Learning Advisor Sr. Associate- Location Flexible",
-   "org": "RSM",
-   "location": "United States",
-   "detail": "$77,700\u2013$128,200/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "[ Job - 32881 ] Data Developer Jr, Brazil",
-   "org": "CI&T",
+   "title": "Consultor SAP MM S\u00eanior (70432 | 220000-1)",
+   "org": "EVT",
    "location": "Brazil",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Android Police - News Writer",
+   "org": "Valnet Tech Sites",
+   "location": "Canada, United States",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "International Key Account Manager (m/w/d)",
+   "org": "Doonails",
+   "location": "Germany",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "B2B SDR (Outbound)",
-   "org": "Humans of Remote Work",
-   "location": "Pakistan",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "CFO - Professional Services",
-   "org": "All In One Accounting",
+   "title": "Government Expert, Federal & State (Remote, U.S.)",
+   "org": "micro1",
    "location": "United States",
-   "detail": "$140,000\u2013$165,000/a",
+   "detail": "$60\u2013$100/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Account Executive",
-   "org": "CATALIS",
+   "title": "Oncologist",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$40\u2013$150/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Obstetrics and Gynecology (OB/GYN) Physician",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$80\u2013$120/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Transactional Attorney",
+   "org": "micro1",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$75\u2013$90/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Infusion Collections Manager",
-   "org": "Soleo Health",
+   "title": "Federal Procurement Specialist",
+   "org": "micro1",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$60\u2013$80/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Collections Specialist",
-   "org": "AssetWorks",
+   "title": "Inpatient Coder",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Anthropology Quality Assurance Lead (QAL)",
+   "org": "SME Careers",
+   "location": "United States",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Manager, Marketing Communications",
+   "org": "Drips",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T12:05:29+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-15T17:10:38+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-02T10:52:38+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-03T13:24:13+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -7461,6 +7461,146 @@
    "last_seen": "2026-12-02T10:52:38+00:00",
    "title": "Splunk Security Engineer - REMOTE",
    "org": "Binary Defense",
+   "location": "United States"
+  },
+  "consultor sap mm s\u00eanior (ams | s/4hana)|verus brasil|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Consultor SAP MM S\u00eanior (AMS | S/4HANA)",
+   "org": "Verus Brasil",
+   "location": "remote"
+  },
+  "consultor sap mm s\u00eanior (70432 | 220000-1)|evt|brazil": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Consultor SAP MM S\u00eanior (70432 | 220000-1)",
+   "org": "EVT",
+   "location": "Brazil"
+  },
+  "android police - news writer|valnet tech sites|canada, united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Android Police - News Writer",
+   "org": "Valnet Tech Sites",
+   "location": "Canada, United States"
+  },
+  "international key account manager (m/w/d)|doonails|germany": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "International Key Account Manager (m/w/d)",
+   "org": "Doonails",
+   "location": "Germany"
+  },
+  "government expert, federal & state (remote, u.s.)|micro1|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Government Expert, Federal & State (Remote, U.S.)",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "oncologist|micro1|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Oncologist",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "obstetrics and gynecology (ob/gyn) physician|micro1|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Obstetrics and Gynecology (OB/GYN) Physician",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "transactional attorney|micro1|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Transactional Attorney",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "federal procurement specialist|micro1|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Federal Procurement Specialist",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "inpatient coder|micro1|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Inpatient Coder",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "anthropology quality assurance lead (qal)|sme careers|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Anthropology Quality Assurance Lead (QAL)",
+   "org": "SME Careers",
+   "location": "United States"
+  },
+  "senior manager, marketing communications|drips|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Senior Manager, Marketing Communications",
+   "org": "Drips",
+   "location": "United States"
+  },
+  "d\u00e9veloppeur / ing\u00e9nieur ia g\u00e9n\u00e9rative \u2013 agents ia|xideral|canada": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "D\u00e9veloppeur / Ing\u00e9nieur IA g\u00e9n\u00e9rative \u2013 Agents IA",
+   "org": "Xideral",
+   "location": "Canada"
+  },
+  "python developer (ecuador)|anyone ai|ecuador": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Python Developer (Ecuador)",
+   "org": "Anyone AI",
+   "location": "Ecuador"
+  },
+  "product designer senior | freelance | remoto|trinca|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Product Designer Senior | Freelance | Remoto",
+   "org": "Trinca",
+   "location": "remote"
+  },
+  "product compliance manager|healthequity|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Product Compliance Manager",
+   "org": "HealthEquity",
+   "location": "United States"
+  },
+  "physics subject matter expert - ai content specialist|alignerr|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Physics Subject Matter Expert - AI Content Specialist",
+   "org": "Alignerr",
+   "location": "remote"
+  },
+  "analyste contrat - back office commercial|coface|remote": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Analyste contrat - Back Office Commercial",
+   "org": "Coface",
+   "location": "remote"
+  },
+  "turkish team lead|sme careers|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Turkish Team Lead",
+   "org": "SME Careers",
+   "location": "United States"
+  },
+  "case manager mtf|mtf biologics|united states": {
+   "first_seen": "2026-12-03T13:24:13+00:00",
+   "last_seen": "2026-12-03T13:24:13+00:00",
+   "title": "Case Manager MTF",
+   "org": "MTF Biologics",
    "location": "United States"
   }
  }

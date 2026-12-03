@@ -3,10 +3,10 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-02T10:52:40+00:00",
- "jobs_on_board": 4,
- "new_this_run": 3,
- "total_tracked": 31,
+ "collected_at": "2026-12-03T13:24:16+00:00",
+ "jobs_on_board": 8,
+ "new_this_run": 4,
+ "total_tracked": 35,
  "jobs": [
   {
    "title": "Seek Laboratories, Inc. raised (Form D)",
@@ -17,12 +17,28 @@
    "new_this_run": false
   },
   {
+   "title": "ASR V QP, LLC raised (Form D)",
+   "org": "ASR V QP, LLC",
+   "location": "Atlanta, GA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2160433/000216043326000001/0002160433-26-000001-index.htm",
+   "new_this_run": true
+  },
+  {
+   "title": "ASR V Investor Holdings, LLC raised (Form D)",
+   "org": "ASR V Investor Holdings, LLC",
+   "location": "Atlanta, GA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2160432/000216043226000001/0002160432-26-000001-index.htm",
+   "new_this_run": true
+  },
+  {
    "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
    "org": "Conexeu Sciences Inc. (CNXU)",
    "location": "Reno, NV",
    "detail": "SEC Form D \u00b7 filed 2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/2066836/000206075526000071/0002060755-26-000071-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Military Metals Corp. (MILIF) raised (Form D)",
@@ -30,6 +46,22 @@
    "location": "Vancouver, A1",
    "detail": "SEC Form D \u00b7 filed 2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1866460/000206075526000072/0002060755-26-000072-index.htm",
+   "new_this_run": false
+  },
+  {
+   "title": "ROCKET DOCTOR AI INC. raised (Form D)",
+   "org": "ROCKET DOCTOR AI INC.",
+   "location": "Vancouver",
+   "detail": "SEC Form D \u00b7 filed 2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997846/000206075526000073/0002060755-26-000073-index.htm",
+   "new_this_run": true
+  },
+  {
+   "title": "Capiton Fund VII GmbH & Co. KG raised (Form D)",
+   "org": "Capiton Fund VII GmbH & Co. KG",
+   "location": "Berlin",
+   "detail": "SEC Form D \u00b7 filed 2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2159981/000215998126000001/0002159981-26-000001-index.htm",
    "new_this_run": true
   },
   {
@@ -38,15 +70,10 @@
    "location": "Hauppauge, NY",
    "detail": "SEC Form D \u00b7 filed 2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/2163137/000216313726000001/0002163137-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T12:05:32+00:00",
-   "jobs": 11,
-   "new": 0
-  },
   {
    "at": "2026-11-15T17:10:42+00:00",
    "jobs": 11,
@@ -291,6 +318,11 @@
    "at": "2026-12-02T10:52:40+00:00",
    "jobs": 4,
    "new": 3
+  },
+  {
+   "at": "2026-12-03T13:24:16+00:00",
+   "jobs": 8,
+   "new": 4
   }
  ],
  "jobs_seen": {
@@ -485,31 +517,59 @@
   },
   "seek laboratories, inc. raised (form d)|seek laboratories, inc.|salt lake city, ut": {
    "first_seen": "2026-12-01T11:50:28+00:00",
-   "last_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
    "title": "Seek Laboratories, Inc. raised (Form D)",
    "org": "Seek Laboratories, Inc.",
    "location": "Salt Lake City, UT"
   },
   "conexeu sciences inc. (cnxu) raised (form d)|conexeu sciences inc. (cnxu)|reno, nv": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
    "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
    "org": "Conexeu Sciences Inc. (CNXU)",
    "location": "Reno, NV"
   },
   "military metals corp. (milif) raised (form d)|military metals corp. (milif)|vancouver, a1": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
    "title": "Military Metals Corp. (MILIF) raised (Form D)",
    "org": "Military Metals Corp. (MILIF)",
    "location": "Vancouver, A1"
   },
   "k2 aerospace-defense investment fund llc raised (form d)|k2 aerospace-defense investment fund llc|hauppauge, ny": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
    "title": "K2 Aerospace-Defense Investment Fund LLC raised (Form D)",
    "org": "K2 Aerospace-Defense Investment Fund LLC",
    "location": "Hauppauge, NY"
+  },
+  "asr v qp, llc raised (form d)|asr v qp, llc|atlanta, ga": {
+   "first_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
+   "title": "ASR V QP, LLC raised (Form D)",
+   "org": "ASR V QP, LLC",
+   "location": "Atlanta, GA"
+  },
+  "asr v investor holdings, llc raised (form d)|asr v investor holdings, llc|atlanta, ga": {
+   "first_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
+   "title": "ASR V Investor Holdings, LLC raised (Form D)",
+   "org": "ASR V Investor Holdings, LLC",
+   "location": "Atlanta, GA"
+  },
+  "rocket doctor ai inc. raised (form d)|rocket doctor ai inc.|vancouver": {
+   "first_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
+   "title": "ROCKET DOCTOR AI INC. raised (Form D)",
+   "org": "ROCKET DOCTOR AI INC.",
+   "location": "Vancouver"
+  },
+  "capiton fund vii gmbh & co. kg raised (form d)|capiton fund vii gmbh & co. kg|berlin": {
+   "first_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-03T13:24:16+00:00",
+   "title": "Capiton Fund VII GmbH & Co. KG raised (Form D)",
+   "org": "Capiton Fund VII GmbH & Co. KG",
+   "location": "Berlin"
   }
  }
 }
