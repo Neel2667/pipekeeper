@@ -3,10 +3,10 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-03T13:24:16+00:00",
+ "collected_at": "2026-12-04T08:36:50+00:00",
  "jobs_on_board": 100,
- "new_this_run": 45,
- "total_tracked": 1091,
+ "new_this_run": 41,
+ "total_tracked": 1132,
  "jobs": [
   {
    "title": "DESIGN-BID-BUILD CONSTRUCTION SERVICES FOR THE ATHENS COMPOUND MAJOR REHAB IN GREECE.IGF::OT::IGF",
@@ -14,22 +14,22 @@
    "location": null,
    "detail": "$239,642,770 \u00b7 Department of State \u00b7 start 2017-09-29",
    "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA17C0314_1900_-NONE-_-NONE-",
-   "new_this_run": true
-  },
-  {
-   "title": "IGF::OT::IGF ASSET MANAGEMENT",
-   "org": "DUFF & PHELPS INVESTMENT MANAGEMENT CO",
-   "location": null,
-   "detail": "$19,449,041 \u00b7 Pension Benefit Guaranty Corporation \u00b7 start 2016-07-27",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_PBGC01CT160037_1665_-NONE-_-NONE-",
    "new_this_run": false
   },
   {
-   "title": "IGF::CT::IGF THIS \"TASK ORDER\" HAS BEEN CREATED IN THE CONTRACT MANAGEMENT MODULE (CMM) SYSTEM FOR FUNDING PURPOSES ONLY AND IS NOT AN ACTUAL TASK ORDER WITH A STATEMENT OF WORK AND OTHER TASK ORDER REQUIREMENTS. THIS \"TASK ORDER\" HAS BEEN ",
-   "org": "AMENTUM TECHNOLOGY, INC.",
+   "title": "CONSTRUCTION OF NEW EMBASSY COMPOUND IN PORT MORESBY, PAPUA NEW GUINEA. IGF::OT::IGF",
+   "org": "FRAMACO INTERNATIONAL INC.",
    "location": null,
-   "detail": "$120,728,564 \u00b7 National Aeronautics and Space Administration \u00b7 start 2017-01-26",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNL17AA43T_8000_NNL13AA14C_8000",
+   "detail": "$128,830,300 \u00b7 Department of State \u00b7 start 2015-09-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA15C0268_1900_-NONE-_-NONE-",
+   "new_this_run": true
+  },
+  {
+   "title": "EXTRAVEHICULAR SPACE OPERATIONS CONTRACT (ESOC)",
+   "org": "HAMILTON SUNDSTRAND SPACE SYSTEMS INTERNATIONAL, INC.",
+   "location": null,
+   "detail": "$1,511,043,583 \u00b7 National Aeronautics and Space Administration \u00b7 start 2010-10-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_NNJ10TB01C_8000_-NONE-_-NONE-",
    "new_this_run": false
   },
   {
@@ -38,23 +38,15 @@
    "location": null,
    "detail": "$15,578,682,243 \u00b7 National Aeronautics and Space Administration \u00b7 start 2006-09-06",
    "url": "https://www.usaspending.gov/award/CONT_AWD_NNJ06TA25C_8000_-NONE-_-NONE-",
+   "new_this_run": false
+  },
+  {
+   "title": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE OMPS PROTOFLIGHT MODEL AND SUPPORT.",
+   "org": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+   "location": null,
+   "detail": "$485,892,043 \u00b7 National Aeronautics and Space Administration \u00b7 start 2010-09-10",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG10XA01C_8000_-NONE-_-NONE-",
    "new_this_run": true
-  },
-  {
-   "title": "THE CONTRACTOR SHALL PROVIDE ALL PERSONNEL, FACILITIES, EQUIPMENT, MATERIAL, AND SERVICES NECESSARY TO DESIGN, DEVELOP, MANUFACTURE, INTEGRATE, TEST, AND DELIVER THE HARDWARE, DOCUMENTATION, AND SERVICES SPECIFIED HEREIN. THE CONTRACTOR SHA",
-   "org": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-   "location": null,
-   "detail": "$584,439,489 \u00b7 National Aeronautics and Space Administration \u00b7 start 2011-09-13",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG11XA04C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "SOLAR ORBITER MEASUREMENT INVESTIGATION \"HEAVY ION SENSOR\". THE CONTRACTOR SHALL BE DIRECTLY RESPONSIBLE FOR THE CONDUCT OF ALL PHASES AND ASPECTS OF THE HEAVY ION SENSOR TIME OF FLIGHT (HIS-TOF) SOLID STATE DETECTOR INCLUDING: 1) LIFE-CYCL",
-   "org": "SOUTHWEST RESEARCH INSTITUTE",
-   "location": null,
-   "detail": "$54,576,386 \u00b7 National Aeronautics and Space Administration \u00b7 start 2009-12-22",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG10EK25C_8000_-NONE-_-NONE-",
-   "new_this_run": false
   },
   {
    "title": "INTERFACE REGION IMAGING SPECTROGRAPH (IRIS). THE CONTRACTOR SHALL REFINE AND EVOLVE THE CONTRACTOR'S COST ESTIMATE FOR PHASES B-F FOR THE INTERFACE REGION IMAGING SPECTROGRAPH (IRIS) MISSION SUBMITTED IN RESPONSE TO NASA ANNOUNCEMENT OF OP",
@@ -62,7 +54,7 @@
    "location": null,
    "detail": "$194,918,286 \u00b7 National Aeronautics and Space Administration \u00b7 start 2009-10-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_NNG09FA40C_8000_-NONE-_-NONE-",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "TAS::80 0120::TAS THIS CONTRACT IS FOR THE TASKS NECESSARY TO DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, EVALUATE AND SUPPORT LAUNCH OF THE EUVS XRS IRRADIANCE SENSORS (EXIS), SUPPLY AND MAINTAIN THE INSTRUMENT GROUND SUPPORT EQU",
@@ -70,23 +62,23 @@
    "location": null,
    "detail": "$105,305,132 \u00b7 National Aeronautics and Space Administration \u00b7 start 2007-08-23",
    "url": "https://www.usaspending.gov/award/CONT_AWD_NNG07HW00C_8000_-NONE-_-NONE-",
+   "new_this_run": false
+  },
+  {
+   "title": "TAS::80 0122::TAS SPACE ENVIRONMENT IN-SITU (SEISS) INSTRUMENTS FOR WEATHER SATELLITES",
+   "org": "ASSURANCE TECHNOLOGY CORP",
+   "location": null,
+   "detail": "$133,471,390 \u00b7 National Aeronautics and Space Administration \u00b7 start 2006-08-24",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG06HX01C_8000_-NONE-_-NONE-",
+   "new_this_run": false
+  },
+  {
+   "title": "ENERGY SAVINGS PERFORMANCE CONTRACT (HEADQUARTERS BUILDING)",
+   "org": "HONEYWELL INC",
+   "location": null,
+   "detail": "$109,790,439 \u00b7 Department of Housing and Urban Development \u00b7 start 2009-12-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
    "new_this_run": true
-  },
-  {
-   "title": "TAS::80 0122::TAS DEVELOPMENT, MANUFACTURING AND SUPPORT TO WEATHER OBSERVING INSTRUMENT",
-   "org": "L3HARRIS TECHNOLOGIES, INC.",
-   "location": null,
-   "detail": "$1,036,701,804 \u00b7 National Aeronautics and Space Administration \u00b7 start 2004-09-15",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG04HZ07C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "THE PRIMARY ACTIVITIES COVERED BY THIS EFFORT SPAN THE MAJOR PHASES OF THE MISSION BEGINNING WITH FORMULATION THROUGH DEVELOPMENT AND TESTING, AND ENDING ONE YEAR AFTER LAUNCH WITH THE INITIATION OF THE JAMES WEBB SPACE TELESCOPE (JWST) SCI",
-   "org": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
-   "location": null,
-   "detail": "$1,616,643,261 \u00b7 National Aeronautics and Space Administration \u00b7 start 2003-10-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NAS503127_8000_-NONE-_-NONE-",
-   "new_this_run": false
   },
   {
    "title": "IGF::CT::IGF THE PURPOSE OF THIS DELIVERY ORDER IS FOR THE INSTALLATION AND DEINSTALLATION OF SCREENING EQUIPMENT FOR GEORGE BUSH INTERCONTINENTAL AIRPORT TO RAYTHEON TECHNICAL SERVICES COMPANY.",
@@ -94,7 +86,7 @@
    "location": null,
    "detail": "$1,251,625 \u00b7 Department of Homeland Security \u00b7 start 2016-01-22",
    "url": "https://www.usaspending.gov/award/CONT_AWD_HSTS0416JCT4008_7013_HSTS0415DCT4059_7013",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "HSTS02-12-D-TTC221, TASK ORDER #06 FOR AGILE DEVELOPMENT SERVICES IGF::OT::IGFE",
@@ -102,7 +94,15 @@
    "location": null,
    "detail": "$22,967,949 \u00b7 Department of Homeland Security \u00b7 start 2016-10-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_HSTS0216JOIA261_7013_HSTS0212DTTC221_7013",
-   "new_this_run": true
+   "new_this_run": false
+  },
+  {
+   "title": "IGF::CL,CT::IGF LEADERSHIP TRAINING TASK ORDER",
+   "org": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+   "location": null,
+   "detail": "$1,804,765 \u00b7 Department of Homeland Security \u00b7 start 2016-09-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HSTS0116JTWE023_7013_HSTS0715DTWE204_7013",
+   "new_this_run": false
   }
  ],
  "runs": [
@@ -350,6 +350,11 @@
    "at": "2026-12-03T13:24:16+00:00",
    "jobs": 100,
    "new": 45
+  },
+  {
+   "at": "2026-12-04T08:36:50+00:00",
+   "jobs": 100,
+   "new": 41
   }
  ],
  "jobs_seen": {
@@ -1580,7 +1585,7 @@
   },
   "extravehicular space operations contract (esoc)|hamilton sundstrand space systems international, inc.|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-26T18:59:51+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "EXTRAVEHICULAR SPACE OPERATIONS CONTRACT (ESOC)",
    "org": "HAMILTON SUNDSTRAND SPACE SYSTEMS INTERNATIONAL, INC.",
    "location": null
@@ -1629,14 +1634,14 @@
   },
   "pppo citizens advisory board (cab) site specific advisory boards (ssab) support|edward holmes, inc.|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "PPPO CITIZENS ADVISORY BOARD (CAB) SITE SPECIFIC ADVISORY BOARDS (SSAB) SUPPORT",
    "org": "EDWARD HOLMES, INC.",
    "location": null
   },
   "award of a blanket purchase agreement (bpa) order under policy, strategy, and governance support services (psgss) 2.0 fo|autonomic integra llc|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-19T21:33:39+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "AWARD OF A BLANKET PURCHASE AGREEMENT (BPA) ORDER UNDER POLICY, STRATEGY, AND GOVERNANCE SUPPORT SERVICES (PSGSS) 2.0 FOR ENTERPRISE RECORDS MANAGEMENT.",
    "org": "AUTONOMIC INTEGRA LLC",
    "location": null
@@ -2945,7 +2950,7 @@
   },
   "tas::80 0122::tas space environment in-situ (seiss) instruments for weather satellites|assurance technology corp|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-11-21T23:15:25+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TAS::80 0122::TAS SPACE ENVIRONMENT IN-SITU (SEISS) INSTRUMENTS FOR WEATHER SATELLITES",
    "org": "ASSURANCE TECHNOLOGY CORP",
    "location": null
@@ -3078,7 +3083,7 @@
   },
   "the purpose of this requisition is as follows: 1. establish an initial delivery order for microsoft products and service|minburn technology group, llc|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE PURPOSE OF THIS REQUISITION IS AS FOLLOWS: 1. ESTABLISH AN INITIAL DELIVERY ORDER FOR MICROSOFT PRODUCTS AND SERVICES ISSUED UNDER THE STRATEGIC MARKETPLACE NO. 89303024AIM000021. 2. PROVIDE FUNDING IN THE AMOUNT OF $10,122,290.10 TO CL",
    "org": "MINBURN TECHNOLOGY GROUP, LLC",
    "location": null
@@ -3127,7 +3132,7 @@
   },
   "the doe requires data services to support hq based operations and field site organizations (primarily continental united|at&t enterprises, llc|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE DOE REQUIRES DATA SERVICES TO SUPPORT HQ BASED OPERATIONS AND FIELD SITE ORGANIZATIONS (PRIMARILY CONTINENTAL UNITED STATES (CONUS) WITH A LIMITED NUMBER OF OUTSIDE CONUS (OCONUS) LOCATIONS (HAWAII, ENGLAND, AND JAPAN). THIS INCLUDES BU",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
@@ -3141,7 +3146,7 @@
   },
   "site operations support services 5 (sos5) for the national energy technology laboratory sba requirement number un1702402|waseyabek federal services, l.l.c.|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-11-21T23:15:25+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SITE OPERATIONS SUPPORT SERVICES 5 (SOS5) FOR THE NATIONAL ENERGY TECHNOLOGY LABORATORY SBA REQUIREMENT NUMBER UN1702402831I",
    "org": "WASEYABEK FEDERAL SERVICES, L.L.C.",
    "location": null
@@ -3302,7 +3307,7 @@
   },
   "ssc delivery order (do) for gaseous helium (ghe)|messer llc|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SSC DELIVERY ORDER (DO) FOR GASEOUS HELIUM (GHE)",
    "org": "MESSER LLC",
    "location": null
@@ -4065,14 +4070,14 @@
   },
   "ssc delivery order (do) for gaseous helium (ghe)|air products and chemicals, inc|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-11-23T12:38:22+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SSC DELIVERY ORDER (DO) FOR GASEOUS HELIUM (GHE)",
    "org": "AIR PRODUCTS AND CHEMICALS, INC",
    "location": null
   },
   "stennis space center (ssc) protective services|chenega global protection, llc|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-11-23T12:38:22+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "STENNIS SPACE CENTER (SSC) PROTECTIVE SERVICES",
    "org": "CHENEGA GLOBAL PROTECTION, LLC",
    "location": null
@@ -5479,7 +5484,7 @@
   },
   "management and operating contract for the operation of the princeton plasma physics laboratory (pppl)|the trustees of princeton university|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "MANAGEMENT AND OPERATING CONTRACT FOR THE OPERATION OF THE PRINCETON PLASMA PHYSICS LABORATORY (PPPL)",
    "org": "THE TRUSTEES OF PRINCETON UNIVERSITY",
    "location": null
@@ -5584,7 +5589,7 @@
   },
   "tep iii order to provide technical support to the nnsa.|technomics inc|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-11-27T19:56:38+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TEP III ORDER TO PROVIDE TECHNICAL SUPPORT TO THE NNSA.",
    "org": "TECHNOMICS INC",
    "location": null
@@ -5612,7 +5617,7 @@
   },
   "moody's analytics subscription services|moody's analytics, inc.|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-11-27T19:56:38+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "MOODY'S ANALYTICS SUBSCRIPTION SERVICES",
    "org": "MOODY'S ANALYTICS, INC.",
    "location": null
@@ -6158,7 +6163,7 @@
   },
   "the nnsa ocio is in need of it operations to include: service operations and management services, patch management, host|accenture federal services llc|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE NNSA OCIO IS IN NEED OF IT OPERATIONS TO INCLUDE: SERVICE OPERATIONS AND MANAGEMENT SERVICES, PATCH MANAGEMENT, HOSTING AND CLOUD SERVICES, CYBERSECURITY SUPPORT SERVICES, UNIFIED COMMUNICATIONS AND MESSAGING SERVICES (UCMS) AND SOFTWAR",
    "org": "ACCENTURE FEDERAL SERVICES LLC",
    "location": null
@@ -7677,308 +7682,308 @@
   },
   "design-bid-build construction services for the athens compound major rehab in greece.igf::ot::igf|caddell construction co. (de), llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "DESIGN-BID-BUILD CONSTRUCTION SERVICES FOR THE ATHENS COMPOUND MAJOR REHAB IN GREECE.IGF::OT::IGF",
    "org": "CADDELL CONSTRUCTION CO. (DE), LLC",
    "location": null
   },
   "tas::80 0124::tas design, development, test&evaluation of project orion|lockheed martin corp|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
    "org": "LOCKHEED MARTIN CORP",
    "location": null
   },
   "interface region imaging spectrograph (iris). the contractor shall refine and evolve the contractor's cost estimate for |lockheed martin corporation|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "INTERFACE REGION IMAGING SPECTROGRAPH (IRIS). THE CONTRACTOR SHALL REFINE AND EVOLVE THE CONTRACTOR'S COST ESTIMATE FOR PHASES B-F FOR THE INTERFACE REGION IMAGING SPECTROGRAPH (IRIS) MISSION SUBMITTED IN RESPONSE TO NASA ANNOUNCEMENT OF OP",
    "org": "LOCKHEED MARTIN CORPORATION",
    "location": null
   },
   "tas::80 0120::tas this contract is for the tasks necessary to design, analyze, develop, fabricate, integrate, test, eval|the regents of the university of colorado|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TAS::80 0120::TAS THIS CONTRACT IS FOR THE TASKS NECESSARY TO DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, EVALUATE AND SUPPORT LAUNCH OF THE EUVS XRS IRRADIANCE SENSORS (EXIS), SUPPLY AND MAINTAIN THE INSTRUMENT GROUND SUPPORT EQU",
    "org": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
    "location": null
   },
   "igf::ct::igf the purpose of this delivery order is for the installation and deinstallation of screening equipment for ge|v2x aerospace llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "IGF::CT::IGF THE PURPOSE OF THIS DELIVERY ORDER IS FOR THE INSTALLATION AND DEINSTALLATION OF SCREENING EQUIPMENT FOR GEORGE BUSH INTERCONTINENTAL AIRPORT TO RAYTHEON TECHNICAL SERVICES COMPANY.",
    "org": "V2X AEROSPACE LLC",
    "location": null
   },
   "hsts02-12-d-ttc221, task order #06 for agile development services igf::ot::igfe|accenture federal services llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "HSTS02-12-D-TTC221, TASK ORDER #06 FOR AGILE DEVELOPMENT SERVICES IGF::OT::IGFE",
    "org": "ACCENTURE FEDERAL SERVICES LLC",
    "location": null
   },
   "igf::cl,ct::igf leadership training task order|northrop grumman systems corporation|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "IGF::CL,CT::IGF LEADERSHIP TRAINING TASK ORDER",
    "org": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
    "location": null
   },
   "time history of events&macroscale interactions during substorms (themis) mission phase a effort the contractor shall pro|regents of the university of california, the|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TIME HISTORY OF EVENTS&MACROSCALE INTERACTIONS DURING SUBSTORMS (THEMIS) MISSION PHASE A EFFORT THE CONTRACTOR SHALL PROVIDE A CONCEPT STUDY FOR THE THEMIS MISSION IN ORDER TO PROVIDE NASA WITH MORE DEFINITIVE INFORMATION REGARDING THE COST",
    "org": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
    "location": null
   },
   "tritium producing burnable absorber rod (tpbar) fabrication|westinghouse government services llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TRITIUM PRODUCING BURNABLE ABSORBER ROD (TPBAR) FABRICATION",
    "org": "WESTINGHOUSE GOVERNMENT SERVICES LLC",
    "location": null
   },
   "information systems security support services call order. all terms in gs-35f-290aa/91990023a0002 apply to this bpa.|valiant solutions, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "INFORMATION SYSTEMS SECURITY SUPPORT SERVICES CALL ORDER. ALL TERMS IN GS-35F-290AA/91990023A0002 APPLY TO THIS BPA.",
    "org": "VALIANT SOLUTIONS, LLC",
    "location": null
   },
   "migrant student immigrant exchange (msix) help desk|sanametrix inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "MIGRANT STUDENT IMMIGRANT EXCHANGE (MSIX) HELP DESK",
    "org": "SANAMETRIX INC",
    "location": null
   },
   "gsa eis managed network services, mtips, wan circuits, telecommunications, multimedia and wireless connectivity througho|at&t enterprises, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "GSA EIS MANAGED NETWORK SERVICES, MTIPS, WAN CIRCUITS, TELECOMMUNICATIONS, MULTIMEDIA AND WIRELESS CONNECTIVITY THROUGHOUT THE PIVOT INFRASTRUCTURE TO FACILITATE ALL PIVOT IT SERVICES",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
   },
   "the purpose of the contract is to conduct an implementation and impact evaluation of the promise neighborhoods and full-|mathematica inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE PURPOSE OF THE CONTRACT IS TO CONDUCT AN IMPLEMENTATION AND IMPACT EVALUATION OF THE PROMISE NEIGHBORHOODS AND FULL-SERVICE COMMUNITY SCHOOLS PROGRAMS.",
    "org": "MATHEMATICA INC.",
    "location": null
   },
   "application layer modernization (alm) support services - call order 2|international business machines corporation|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "APPLICATION LAYER MODERNIZATION (ALM) SUPPORT SERVICES - CALL ORDER 2",
    "org": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
    "location": null
   },
   "contractor to provide eeoicpa operational and administrative business support in accordance with the statement of work.|katmai integrated solutions, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "CONTRACTOR TO PROVIDE EEOICPA OPERATIONAL AND ADMINISTRATIVE BUSINESS SUPPORT IN ACCORDANCE WITH THE STATEMENT OF WORK.",
    "org": "KATMAI INTEGRATED SOLUTIONS, LLC",
    "location": null
   },
   "transuranic greater than class c waste storage - this task order provides interim storage, monitoring, and management of|waste control specialists llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TRANSURANIC GREATER THAN CLASS C WASTE STORAGE - THIS TASK ORDER PROVIDES INTERIM STORAGE, MONITORING, AND MANAGEMENT OF UP TO SEVENTY FOUR (74) SHIPPING CONTAINERS OF DOE TRU/GTCC WASTE AT THE CONTRACTOR'S FACILITY IN ANDREWS, TEXAS. THIS ",
    "org": "WASTE CONTROL SPECIALISTS LLC",
    "location": null
   },
   "task order for deactivation, decommissioning, and removal of the ion beam facility located at los alamos national labora|aptim federal services, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TASK ORDER FOR DEACTIVATION, DECOMMISSIONING, AND REMOVAL OF THE ION BEAM FACILITY LOCATED AT LOS ALAMOS NATIONAL LABORATORY IN LOS ALAMOS, NEW MEXICO.",
    "org": "APTIM FEDERAL SERVICES, LLC",
    "location": null
   },
   "blanket purchase agreement (bpa) order issued under policy, strategy, and governance support services (psgss) 2.0 bpa # |autonomic integra llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "BLANKET PURCHASE AGREEMENT (BPA) ORDER ISSUED UNDER POLICY, STRATEGY, AND GOVERNANCE SUPPORT SERVICES (PSGSS) 2.0 BPA # 89303025AIM000022 ESTABLISHED UNDER GENERAL SERVICES ADMINISTRATION (GSA) MULTIPLE AWARD SCHEDULE (MAS) CONTRACT 47QTCA2",
    "org": "AUTONOMIC INTEGRA LLC",
    "location": null
   },
   "privacy management and compliance support blanket purchase agreement (bpa) order for the office of the chief information|autonomic integra llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "PRIVACY MANAGEMENT AND COMPLIANCE SUPPORT BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR THE OFFICE OF THE CHIEF INFORMATION OFFICER (OCIO) PRIVACY MANAGEMENT AND COMPLIANCE OFFICE (IM-42)",
    "org": "AUTONOMIC INTEGRA LLC",
    "location": null
   },
   "requisition 21ma000914 was issued to create a bulk task order under idiq 89303020dma000012 to perform sprinkler and fire|emcor government services, inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "REQUISITION 21MA000914 WAS ISSUED TO CREATE A BULK TASK ORDER UNDER IDIQ 89303020DMA000012 TO PERFORM SPRINKLER AND FIRE ALARM INSTALLATIONS FOR SPACE ALTERATIONS AND LIMITED FACILITIES PROJECTS. THE PERIOD OF PERFORMANCE IS 07/20/21 TO 02/",
    "org": "EMCOR GOVERNMENT SERVICES, INC",
    "location": null
   },
   "the doe requires voice services to support hq based operations and field site organizations (primarily continental unite|verizon business network services llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE DOE REQUIRES VOICE SERVICES TO SUPPORT HQ BASED OPERATIONS AND FIELD SITE ORGANIZATIONS (PRIMARILY CONTINENTAL UNITED STATES (CONUS) WITH A LIMITED NUMBER OF OUTSIDE CONUS (OCONUS) LOCATIONS (HAWAII, ENGLAND, AND JAPAN). THIS INCLUDES B",
    "org": "VERIZON BUSINESS NETWORK SERVICES LLC",
    "location": null
   },
   "the strategic petroleum reserve is issuing an order for microsoft licensing under department of energy strategic marketp|minburn technology group, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE STRATEGIC PETROLEUM RESERVE IS ISSUING AN ORDER FOR MICROSOFT LICENSING UNDER DEPARTMENT OF ENERGY STRATEGIC MARKETPLACE NO. 89303024AIM000021 UNDER NASA SEWP NNG15SD34B FOR A PERIOD UP TO 5 YEARS. THE ORDER CONSISTS OF A 1-YEAR BASE PE",
    "org": "MINBURN TECHNOLOGY GROUP, LLC",
    "location": null
   },
   "mission execution support services|kbc energy solutions llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "MISSION EXECUTION SUPPORT SERVICES",
    "org": "KBC ENERGY SOLUTIONS LLC",
    "location": null
   },
   "technical and analytical support for nnsa's office of program analysis and evaluation (pa&e), na-ba-40 - doe/nnsa teps i|technomics inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TECHNICAL AND ANALYTICAL SUPPORT FOR NNSA'S OFFICE OF PROGRAM ANALYSIS AND EVALUATION (PA&E), NA-BA-40 - DOE/NNSA TEPS III BPA GS-00F-003DA (E-TESA)",
    "org": "TECHNOMICS INC",
    "location": null
   },
   "doe/nnsa teps iii bpa gs-00f-003da (e-tesa)|strategy consulting team, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "DOE/NNSA TEPS III BPA GS-00F-003DA (E-TESA)",
    "org": "STRATEGY CONSULTING TEAM, LLC",
    "location": null
   },
   "the office of strategic planning and analysis (na-183) conducts strategic planning and resource advocacy to sustain and |vector resource inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE OFFICE OF STRATEGIC PLANNING AND ANALYSIS (NA-183) CONDUCTS STRATEGIC PLANNING AND RESOURCE ADVOCACY TO SUSTAIN AND MODERNIZE A SAFE, SECURE, AND EFFECTIVE STOCKPILE FOR THE UNITED STATES NUCLEAR DETERRENT ON BEHALF OF THE OFFICE OF DEF",
    "org": "VECTOR RESOURCE INC",
    "location": null
   },
   "technical support services for national environmental policy act (nepa) compliance associated with site-wide document de|tetra tech, inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "TECHNICAL SUPPORT SERVICES FOR NATIONAL ENVIRONMENTAL POLICY ACT (NEPA) COMPLIANCE ASSOCIATED WITH SITE-WIDE DOCUMENT DEVELOPMENT FOR DEPARTMENT OF ENERGY/NATIONAL NUCLEAR SECURITY ADMINISTRATIONS OFFICE OF ENVIRONMENT, SAFETY, AND HEALTH.",
    "org": "TETRA TECH, INC.",
    "location": null
   },
   "department of energy, national nuclear security administration office of counterterrorism and counterproliferation vault|mele associates inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION OFFICE OF COUNTERTERRORISM AND COUNTERPROLIFERATION VAULT ACTIVITIES AND TECHNICAL SUPPORT SERVICES",
    "org": "MELE ASSOCIATES INC",
    "location": null
   },
   "builder infrastructure management - cost data support for na-914|the gordian group, inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "BUILDER INFRASTRUCTURE MANAGEMENT - COST DATA SUPPORT FOR NA-914",
    "org": "THE GORDIAN GROUP, INC.",
    "location": null
   },
   "financial, administrative, technical, contract property, and programmatic support services for the doe/nnsa office of gl|bric perikin jv, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "FINANCIAL, ADMINISTRATIVE, TECHNICAL, CONTRACT PROPERTY, AND PROGRAMMATIC SUPPORT SERVICES FOR THE DOE/NNSA OFFICE OF GLOBAL MATERIAL SECURITY (NA-21)",
    "org": "BRIC PERIKIN JV, LLC",
    "location": null
   },
   "the y-12 acquisition and project management office (apmo), na-93, provides contract management and contract oversight fo|parsons government services inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THE Y-12 ACQUISITION AND PROJECT MANAGEMENT OFFICE (APMO), NA-93, PROVIDES CONTRACT MANAGEMENT AND CONTRACT OVERSIGHT FOR ONGOING CAPITAL PROJECTS AND MAJOR ITEMS OF EQUIPMENT AT THE Y-12 SITE IN OAK RIDGE, TENNESSEE. THE APMO ORGANIZATION ",
    "org": "PARSONS GOVERNMENT SERVICES INC.",
    "location": null
   },
   "security services|montech inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SECURITY SERVICES",
    "org": "MONTECH INC",
    "location": null
   },
   "this task order for security guard services at the jimmy carter presidential library and museum is hereby issued with a |alliance detective & security service, inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THIS TASK ORDER FOR SECURITY GUARD SERVICES AT THE JIMMY CARTER PRESIDENTIAL LIBRARY AND MUSEUM IS HEREBY ISSUED WITH A PERIOD OF PERFORMANCE OF SEPTEMBER 1, 2024 THROUGH AUGUST 31, 2025 PLUS FOUR (4) OPTION YEARS.",
    "org": "ALLIANCE DETECTIVE & SECURITY SERVICE, INC.",
    "location": null
   },
   "grunley cm/db idiq|grunley construction co., inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "GRUNLEY CM/DB IDIQ",
    "org": "GRUNLEY CONSTRUCTION CO., INC.",
    "location": null
   },
   "microstrategy software licenses and software license support services|impres technology solutions, inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "MICROSTRATEGY SOFTWARE LICENSES AND SOFTWARE LICENSE SUPPORT SERVICES",
    "org": "IMPRES TECHNOLOGY SOLUTIONS, INC",
    "location": null
   },
   "executive procurement and administrative support services|workpro llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "EXECUTIVE PROCUREMENT AND ADMINISTRATIVE SUPPORT SERVICES",
    "org": "WORKPRO LLC",
    "location": null
   },
   "reports|ernst & young llp|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "REPORTS",
    "org": "ERNST & YOUNG LLP",
    "location": null
   },
   "nikon voxls 20 c 225 x-ray system purchase|nikon metrology, llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "NIKON VOXLS 20 C 225 X-RAY SYSTEM PURCHASE",
    "org": "NIKON METROLOGY, LLC",
    "location": null
   },
   "this is an award for the netapp fas50 mid-range 2u system.|fcn, inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "THIS IS AN AWARD FOR THE NETAPP FAS50 MID-RANGE 2U SYSTEM.",
    "org": "FCN, INC.",
    "location": null
   },
   "amazon web service|amazon web services, inc.|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "AMAZON WEB SERVICE",
    "org": "AMAZON WEB SERVICES, INC.",
    "location": null
   },
   "80nssc26c0124 - mainstream engineering corporation|mainstream engineering corp|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "80NSSC26C0124 - MAINSTREAM ENGINEERING CORPORATION",
    "org": "MAINSTREAM ENGINEERING CORP",
    "location": null
   },
   "sbir phase ii photonically sensorized robotic subsurface sampling system|intelligent fiber optic systems corporation|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SBIR PHASE II PHOTONICALLY SENSORIZED ROBOTIC SUBSURFACE SAMPLING SYSTEM",
    "org": "INTELLIGENT FIBER OPTIC SYSTEMS CORPORATION",
    "location": null
   },
   "sbir phase ii|truweather solutions, inc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "SBIR PHASE II",
    "org": "TRUWEATHER SOLUTIONS, INC",
    "location": null
   },
   "phase iii - cryocooler control electronics (cce) demonstration phase|creare llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-03T13:24:16+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
    "title": "PHASE III - CRYOCOOLER CONTROL ELECTRONICS (CCE) DEMONSTRATION PHASE",
    "org": "CREARE LLC",
    "location": null
@@ -7988,6 +7993,293 @@
    "last_seen": "2026-12-03T13:24:16+00:00",
    "title": "SBIR PHASE III - ROSETTA - SOFTWARE AND MODEL DEPLOYMENT, DEVELOPMENT AND V&V SUPPORT",
    "org": "QUALTECH SYSTEMS, INC.",
+   "location": null
+  },
+  "construction of new embassy compound in port moresby, papua new guinea. igf::ot::igf|framaco international inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "CONSTRUCTION OF NEW EMBASSY COMPOUND IN PORT MORESBY, PAPUA NEW GUINEA. IGF::OT::IGF",
+   "org": "FRAMACO INTERNATIONAL INC.",
+   "location": null
+  },
+  "engineering services and development leading to the delivery of the omps protoflight model and support.|bae systems space & mission systems inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE OMPS PROTOFLIGHT MODEL AND SUPPORT.",
+   "org": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+   "location": null
+  },
+  "energy savings performance contract (headquarters building)|honeywell inc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "ENERGY SAVINGS PERFORMANCE CONTRACT (HEADQUARTERS BUILDING)",
+   "org": "HONEYWELL INC",
+   "location": null
+  },
+  "igf::ot::igf the ipeds contract is the departments core postsecondary education data collection program. the ipeds is co|research triangle institute|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "IGF::OT::IGF THE IPEDS CONTRACT IS THE DEPARTMENTS CORE POSTSECONDARY EDUCATION DATA COLLECTION PROGRAM. THE IPEDS IS COMPRISED OF INSTITUTION-LEVEL DATA USED TO DESCRIBE TRENDS IN POSTSECONDARY EDUCATION AT THE INSTITUTION, STATE, AND NATI",
+   "org": "RESEARCH TRIANGLE INSTITUTE",
+   "location": null
+  },
+  "terminal flight data manager igf::ot::igf|leidos, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF",
+   "org": "LEIDOS, INC.",
+   "location": null
+  },
+  "igf::ot::igf competitive -greece - group 1 - design, integration, construction, communications and engineering (dicce) s|ses-tech global solutions|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "IGF::OT::IGF COMPETITIVE -GREECE - GROUP 1 - DESIGN, INTEGRATION, CONSTRUCTION, COMMUNICATIONS AND ENGINEERING (DICCE) SERVICES TO INSTALL RADIATION PORTAL MONITORS AND ASSOCIATED COMMUNICATIONS SYSTEMS",
+   "org": "SES-TECH GLOBAL SOLUTIONS",
+   "location": null
+  },
+  "tas::89 0309::tas cambodia - labor and travel for engineering site survey, initial drawings, long lead item purchase for|ses-tech global solutions|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "TAS::89 0309::TAS CAMBODIA - LABOR AND TRAVEL FOR ENGINEERING SITE SURVEY, INITIAL DRAWINGS, LONG LEAD ITEM PURCHASE FOR NNSA, SECOND LINE OF DEFENSE PROGRAM, OFFICE OF INTERNATIONAL MATERIAL PROTECTION & COOPERATION - NA-25.",
+   "org": "SES-TECH GLOBAL SOLUTIONS",
+   "location": null
+  },
+  "kazakhstan for na-25|ses-tech global solutions|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "KAZAKHSTAN FOR NA-25",
+   "org": "SES-TECH GLOBAL SOLUTIONS",
+   "location": null
+  },
+  "igf::ot::igf|accenture federal services llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "IGF::OT::IGF",
+   "org": "ACCENTURE FEDERAL SERVICES LLC",
+   "location": null
+  },
+  "electronic monitoring services to include installations, removal, maintenance, retrieval and courtroom testimony.|sentinel offender services, llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "ELECTRONIC MONITORING SERVICES TO INCLUDE INSTALLATIONS, REMOVAL, MAINTENANCE, RETRIEVAL AND COURTROOM TESTIMONY.",
+   "org": "SENTINEL OFFENDER SERVICES, LLC",
+   "location": null
+  },
+  "this award is for the national assessment of educational progress support and service center.|westat, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THIS AWARD IS FOR THE NATIONAL ASSESSMENT OF EDUCATIONAL PROGRESS SUPPORT AND SERVICE CENTER.",
+   "org": "WESTAT, INC.",
+   "location": null
+  },
+  "contractor shall provide outcome-focused digital services support to accelerate the modernization of fsas mission-critic|bixal solutions incorporated|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "CONTRACTOR SHALL PROVIDE OUTCOME-FOCUSED DIGITAL SERVICES SUPPORT TO ACCELERATE THE MODERNIZATION OF FSAS MISSION-CRITICAL SYSTEMS AND SERVICES IN ALIGNMENT WITH OUR OBJECTIVES.",
+   "org": "BIXAL SOLUTIONS INCORPORATED",
+   "location": null
+  },
+  "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|central research inc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT.",
+   "org": "CENTRAL RESEARCH INC",
+   "location": null
+  },
+  "the purpose of this task order is to provide imaging/image data capturing (idc), printing, and fulfillment capabilities |maximus federal services, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE IMAGING/IMAGE DATA CAPTURING (IDC), PRINTING, AND FULFILLMENT CAPABILITIES IN SUPPORT OF THE NEXT GEN BPO PROCESSING SUPPORT SERVICES SOLUTION (PSSS).",
+   "org": "MAXIMUS FEDERAL SERVICES, INC.",
+   "location": null
+  },
+  "security guard services for tulsa hq|cherokee nation integrated health, l.l.c.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SECURITY GUARD SERVICES FOR TULSA HQ",
+   "org": "CHEROKEE NATION INTEGRATED HEALTH, L.L.C.",
+   "location": null
+  },
+  "fy22 administrative support services|miracorp inc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "FY22 ADMINISTRATIVE SUPPORT SERVICES",
+   "org": "MIRACORP INC",
+   "location": null
+  },
+  "environmental management consolidated business center support services task order for administrative and business suppor|tekpro support services, llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "ENVIRONMENTAL MANAGEMENT CONSOLIDATED BUSINESS CENTER SUPPORT SERVICES TASK ORDER FOR ADMINISTRATIVE AND BUSINESS SUPPORT SERVICES",
+   "org": "TEKPRO SUPPORT SERVICES, LLC",
+   "location": null
+  },
+  "department of energy (doe) office of environmental management (em) - administrative support services|bluepath labs llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "DEPARTMENT OF ENERGY (DOE) OFFICE OF ENVIRONMENTAL MANAGEMENT (EM) - ADMINISTRATIVE SUPPORT SERVICES",
+   "org": "BLUEPATH LABS LLC",
+   "location": null
+  },
+  "new call order under maximus federal services inc bpa 89303024aet000003 for general operations and maintenance support|maximus federal services, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "NEW CALL ORDER UNDER MAXIMUS FEDERAL SERVICES INC BPA 89303024AET000003 FOR GENERAL OPERATIONS AND MAINTENANCE SUPPORT",
+   "org": "MAXIMUS FEDERAL SERVICES, INC.",
+   "location": null
+  },
+  "software & support services|everfox llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SOFTWARE & SUPPORT SERVICES",
+   "org": "EVERFOX LLC",
+   "location": null
+  },
+  "call order for infinity application services under the maximus federal services, inc bpa 89303024aet00003.|maximus federal services, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "CALL ORDER FOR INFINITY APPLICATION SERVICES UNDER THE MAXIMUS FEDERAL SERVICES, INC BPA 89303024AET00003.",
+   "org": "MAXIMUS FEDERAL SERVICES, INC.",
+   "location": null
+  },
+  "the u.s. energy information administration (eia), office of resource and technology management (ortm) organizational sup|global miracle solutions llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THE U.S. ENERGY INFORMATION ADMINISTRATION (EIA), OFFICE OF RESOURCE AND TECHNOLOGY MANAGEMENT (ORTM) ORGANIZATIONAL SUPPORT SERVICES VENDOR: GLOBAL MIRACLE SOLUTIONS LLC GSA OASIS CONTRACT# 47QRAD20D1047 DUNS: 116764509",
+   "org": "GLOBAL MIRACLE SOLUTIONS LLC",
+   "location": null
+  },
+  "the contractor will provide the office of clean coal and carbon management and the doe office of policy with analytical |onlocation, inc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THE CONTRACTOR WILL PROVIDE THE OFFICE OF CLEAN COAL AND CARBON MANAGEMENT AND THE DOE OFFICE OF POLICY WITH ANALYTICAL SUPPORT, INCLUDING ANALYSIS TO SUPPORT RESEARCH, DEVELOPMENT, AND DEMONSTRATION (RD&D) GOALS, AND ANALYSIS TO INFORM SOU",
+   "org": "ONLOCATION, INC",
+   "location": null
+  },
+  "this call provides incremental funding for non-it cysoc support|booz allen hamilton inc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THIS CALL PROVIDES INCREMENTAL FUNDING FOR NON-IT CYSOC SUPPORT",
+   "org": "BOOZ ALLEN HAMILTON INC",
+   "location": null
+  },
+  "the nnsa requires deep insights into its production enterprise to better understand opportunities to increase efficiency|systems planning and analysis, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "THE NNSA REQUIRES DEEP INSIGHTS INTO ITS PRODUCTION ENTERPRISE TO BETTER UNDERSTAND OPPORTUNITIES TO INCREASE EFFICIENCY AND OUTPUT. TO ADDRESS THE ADMINISTRATIONS INTEREST IN UNDERSTANDING OPPORTUNITIES FOR INCREASED PRODUCTION THROUGHPUT",
+   "org": "SYSTEMS PLANNING AND ANALYSIS, INC.",
+   "location": null
+  },
+  "project management & technical analysis na-23 hq support for base period, new bridge contract. effective date: march 16,|longenecker & associates, llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "PROJECT MANAGEMENT & TECHNICAL ANALYSIS NA-23 HQ SUPPORT FOR BASE PERIOD, NEW BRIDGE CONTRACT. EFFECTIVE DATE: MARCH 16, 2026.",
+   "org": "LONGENECKER & ASSOCIATES, LLC",
+   "location": null
+  },
+  "system engineering and integration (se&i) support and independent technical and programmatic analysis for the offices of|the aerospace corporation|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SYSTEM ENGINEERING AND INTEGRATION (SE&I) SUPPORT AND INDEPENDENT TECHNICAL AND PROGRAMMATIC ANALYSIS FOR THE OFFICES OF DEFENSE NUCLEAR NONPROLIFERATION AND DEFENSE PROGRAMS",
+   "org": "THE AEROSPACE CORPORATION",
+   "location": null
+  },
+  "national nuclear security administration's (doe/nnsa) office of management and budget (na-mb) and office of external aff|harkcon, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "NATIONAL NUCLEAR SECURITY ADMINISTRATION'S (DOE/NNSA) OFFICE OF MANAGEMENT AND BUDGET (NA-MB) AND OFFICE OF EXTERNAL AFFAIRS (NA-EA) OPERATIONAL/PROGRAM MANAGEMENT BUSINESS SUPPORT SERVICES",
+   "org": "HARKCON, INC.",
+   "location": null
+  },
+  "database development and support services for doe/nnsa's office of nuclear incident response (na-84)|intuitive information systems technologies llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "DATABASE DEVELOPMENT AND SUPPORT SERVICES FOR DOE/NNSA'S OFFICE OF NUCLEAR INCIDENT RESPONSE (NA-84)",
+   "org": "INTUITIVE INFORMATION SYSTEMS TECHNOLOGIES LLC",
+   "location": null
+  },
+  "new contract - hud's central accounting and program system (hudcaps) operation & maintenance.|caci nss, llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "NEW CONTRACT - HUD'S CENTRAL ACCOUNTING AND PROGRAM SYSTEM (HUDCAPS) OPERATION & MAINTENANCE.",
+   "org": "CACI NSS, LLC",
+   "location": null
+  },
+  "contract service support to manage day to day operations and recovery of the irvington public housing authority which is|ibs management and consultancy services llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "CONTRACT SERVICE SUPPORT TO MANAGE DAY TO DAY OPERATIONS AND RECOVERY OF THE IRVINGTON PUBLIC HOUSING AUTHORITY WHICH IS TROUBLED IN SUBSTANTIAL DEFAULT AND UNDER HUD POSSESSION.",
+   "org": "IBS MANAGEMENT AND CONSULTANCY SERVICES LLC",
+   "location": null
+  },
+  "financial statement audit|kpmg llp|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "FINANCIAL STATEMENT AUDIT",
+   "org": "KPMG LLP",
+   "location": null
+  },
+  "sbir phase ii - pyfoil81: rotorcraft design tool airfoil table generator|m4 engineering, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SBIR PHASE II - PYFOIL81: ROTORCRAFT DESIGN TOOL AIRFOIL TABLE GENERATOR",
+   "org": "M4 ENGINEERING, INC.",
+   "location": null
+  },
+  "sbir phase ii soil cohesion effects on cratering and transport of regolith due to plume-surface interaction|cfd research corporation|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SBIR PHASE II SOIL COHESION EFFECTS ON CRATERING AND TRANSPORT OF REGOLITH DUE TO PLUME-SURFACE INTERACTION",
+   "org": "CFD RESEARCH CORPORATION",
+   "location": null
+  },
+  "sbir phase ii - cooling lasers for optical clocks in space (clocs)|vescent technologies inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SBIR PHASE II - COOLING LASERS FOR OPTICAL CLOCKS IN SPACE (CLOCS)",
+   "org": "VESCENT TECHNOLOGIES INC.",
+   "location": null
+  },
+  "phase ii sbir - simultaneous velocimetry, thermometry, and chemical species measurements for high- enthalpy flows|spectral energies llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "PHASE II SBIR - SIMULTANEOUS VELOCIMETRY, THERMOMETRY, AND CHEMICAL SPECIES MEASUREMENTS FOR HIGH- ENTHALPY FLOWS",
+   "org": "SPECTRAL ENERGIES LLC",
+   "location": null
+  },
+  "sbir phase ii focused libs for elements in water identification (flew.id)|impossible sensing llc|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SBIR PHASE II FOCUSED LIBS FOR ELEMENTS IN WATER IDENTIFICATION (FLEW.ID)",
+   "org": "IMPOSSIBLE SENSING LLC",
+   "location": null
+  },
+  "compact commercial navigation doppler lidar with photonic-integrated-circuit upgrades|psionic, inc.|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "COMPACT COMMERCIAL NAVIGATION DOPPLER LIDAR WITH PHOTONIC-INTEGRATED-CIRCUIT UPGRADES",
+   "org": "PSIONIC, INC.",
+   "location": null
+  },
+  "skyfall (54-233220)this task plan documents at high-level the effort to develop skyfall, a low-cost mars technology demo|california institute of technology|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "SKYFALL (54-233220)THIS TASK PLAN DOCUMENTS AT HIGH-LEVEL THE EFFORT TO DEVELOP SKYFALL, A LOW-COST MARS TECHNOLOGY DEMONSTRATION MISSION THAT WILL DELIVER THREE (3) HELICOPTERS TO THE ARCADIA PLANITIA REGION OF MARS.",
+   "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+   "location": null
+  },
+  "advancing data compression techniques and capabilities (81-210328)|california institute of technology|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "ADVANCING DATA COMPRESSION TECHNIQUES AND CAPABILITIES (81-210328)",
+   "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+   "location": null
+  },
+  "nasa science activation (18-109204)|california institute of technology|": {
+   "first_seen": "2026-12-04T08:36:50+00:00",
+   "last_seen": "2026-12-04T08:36:50+00:00",
+   "title": "NASA SCIENCE ACTIVATION (18-109204)",
+   "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   }
  }
