@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-05T00:57:28+00:00",
+ "collected_at": "2026-12-05T09:03:44+00:00",
  "jobs_on_board": 50,
- "new_this_run": 30,
- "total_tracked": 1951,
+ "new_this_run": 48,
+ "total_tracked": 1999,
  "jobs": [
   {
-   "title": "Security Lead (Remote - Germany)",
-   "org": "EverAI",
-   "location": "Germany",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167484-security-lead-remote-germany",
-   "new_this_run": true
-  },
-  {
-   "title": "Freelance Senior Campaign Manager, Luxury Jewellery (UK)",
-   "org": "Kyra",
-   "location": "UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167483-freelance-senior-campaign-manager-luxury-jewellery-uk",
-   "new_this_run": true
-  },
-  {
-   "title": "OTC Institutional Sales",
-   "org": "BTSE",
-   "location": "APAC, Europe, UAE",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167482-otc-institutional-sales",
-   "new_this_run": true
-  },
-  {
-   "title": "Security Lead (Remote - Poland)",
-   "org": "EverAI",
-   "location": "Poland",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167481-security-lead-remote-poland",
-   "new_this_run": true
-  },
-  {
-   "title": "Freelance Senior Campaign Manager Fintech (UK/Europe)",
-   "org": "Kyra",
-   "location": "France, Germany, Netherlands, UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167480-freelance-senior-campaign-manager-fintech-uk-europe",
-   "new_this_run": true
-  },
-  {
-   "title": "Marketing Partnership Manager",
-   "org": "BTSE",
-   "location": "APAC",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167479-marketing-partnership-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Security Lead (Remote - Lithuania)",
-   "org": "EverAI",
-   "location": "Lithuania",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167478-security-lead-remote-lithuania-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Freelance Campaign Manager H&M Fashion & Retail (Brazil)",
-   "org": "Kyra",
+   "title": "Brazilian Subject Matter Expert in Home & Garden",
+   "org": "Welo Global",
    "location": "Brazil",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167477-freelance-campaign-manager-h-m-fashion-retail-brazil",
-   "new_this_run": true
-  },
-  {
-   "title": "Listing Business Development Manager",
-   "org": "BTSE",
-   "location": "APAC, Europe",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/167476-listing-business-development-manager",
-   "new_this_run": true
+   "url": "https://jobicy.com/jobs/164568-brazilian-subject-matter-expert-in-home-garden",
+   "new_this_run": false
   },
   {
-   "title": "Security Lead (Remote - Greece)",
-   "org": "EverAI",
-   "location": "Greece",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167475-security-lead-remote-greece-2",
-   "new_this_run": true
+   "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
+   "org": "Welo Global",
+   "location": "Brazil",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/164567-brazilian-subject-matter-expert-in-games-puzzles-play",
+   "new_this_run": false
   },
   {
-   "title": "Talent Acquisition Partner \u00b7 Remote-First Scale-up \u00b7 Permanent",
-   "org": "Kyra",
-   "location": "Europe",
+   "title": "Senior Software Engineer (Java)",
+   "org": "Binance",
+   "location": "Singapore",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167474-talent-acquisition-partner-remote-first-scale-up-permanent",
+   "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
    "new_this_run": true
   },
   {
-   "title": "Security Lead (Remote - Romania)",
-   "org": "EverAI",
-   "location": "Romania",
+   "title": "AI Trainers Network - Swahili",
+   "org": "Welo Global",
+   "location": "Anywhere",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
+   "new_this_run": true
+  },
+  {
+   "title": "AI Trainers Network - Somali",
+   "org": "Welo Global",
+   "location": "Anywhere",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
+   "new_this_run": true
+  },
+  {
+   "title": "AI Trainers Network - Romanian",
+   "org": "Welo Global",
+   "location": "Anywhere",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian",
+   "new_this_run": true
+  },
+  {
+   "title": "AI Trainers Network - Irish",
+   "org": "Welo Global",
+   "location": "Anywhere",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
+   "new_this_run": true
+  },
+  {
+   "title": "Federal Enterprise Solution Architect",
+   "org": "Collibra",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167473-security-lead-remote-romania-2",
+   "url": "https://jobicy.com/jobs/159018-federal-enterprise-solution-architect",
+   "new_this_run": true
+  },
+  {
+   "title": "Business Development Representative (Queen's University)",
+   "org": "PolicyMe",
+   "location": "Canada",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/159014-business-development-representative-queens-university",
+   "new_this_run": true
+  },
+  {
+   "title": "Commercial Counsel",
+   "org": "Collibra",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/159012-commercial-counsel-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Head of MarTech & Growth",
+   "org": "Banyan Software",
+   "location": "Germany",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/159011-head-of-martech-growth",
+   "new_this_run": true
+  },
+  {
+   "title": "Field Service Technician",
+   "org": "Gatik AI",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/159007-field-service-technician",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-16T05:55:21+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-11-16T09:42:19+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-05T00:57:28+00:00",
    "jobs": 50,
    "new": 30
+  },
+  {
+   "at": "2026-12-05T09:03:44+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -9614,14 +9614,14 @@
   },
   "brazilian subject matter expert in home & garden|welo global|brazil": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
    "title": "Brazilian Subject Matter Expert in Home & Garden",
    "org": "Welo Global",
    "location": "Brazil"
   },
   "brazilian subject matter expert in games, puzzles & play|welo global|brazil": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
    "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
    "org": "Welo Global",
    "location": "Brazil"
@@ -14014,6 +14014,342 @@
    "title": "Bilingual Sales Development Representative - Latin America (Remote Contractor)",
    "org": "Metro Vein Centers",
    "location": "LATAM"
+  },
+  "senior software engineer (java)|binance|singapore": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Software Engineer (Java)",
+   "org": "Binance",
+   "location": "Singapore"
+  },
+  "ai trainers network - swahili|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "AI Trainers Network - Swahili",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "ai trainers network - somali|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "AI Trainers Network - Somali",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "ai trainers network - romanian|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "AI Trainers Network - Romanian",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "ai trainers network - irish|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "AI Trainers Network - Irish",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "federal enterprise solution architect|collibra|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Federal Enterprise Solution Architect",
+   "org": "Collibra",
+   "location": "USA"
+  },
+  "business development representative (queen's university)|policyme|canada": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Business Development Representative (Queen's University)",
+   "org": "PolicyMe",
+   "location": "Canada"
+  },
+  "commercial counsel|collibra|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Commercial Counsel",
+   "org": "Collibra",
+   "location": "USA"
+  },
+  "head of martech & growth|banyan software|germany": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Head of MarTech & Growth",
+   "org": "Banyan Software",
+   "location": "Germany"
+  },
+  "field service technician|gatik ai|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Field Service Technician",
+   "org": "Gatik AI",
+   "location": "USA"
+  },
+  "hydrus - session director - spanish (argentina) - v2|welo global|argentina": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Hydrus - Session Director - Spanish (Argentina) - V2",
+   "org": "Welo Global",
+   "location": "Argentina"
+  },
+  "global head of cloud alliances|canonical|emea, latam, canada, usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Global Head of Cloud Alliances",
+   "org": "Canonical",
+   "location": "EMEA, LATAM, Canada, USA"
+  },
+  "senior financial analyst (clinical solutions)|precision medicine group|brazil, canada, mexico": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Financial Analyst (Clinical Solutions)",
+   "org": "Precision Medicine Group",
+   "location": "Brazil, Canada, Mexico"
+  },
+  "tech lead|enumerate|latam": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Tech Lead",
+   "org": "Enumerate",
+   "location": "LATAM"
+  },
+  "senior product designer|netbox labs|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Product Designer",
+   "org": "NetBox Labs",
+   "location": "USA"
+  },
+  "maintenance planner|gatik ai|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Maintenance Planner",
+   "org": "Gatik AI",
+   "location": "USA"
+  },
+  "staff software engineer, tools & systems|mozilla|spain": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Staff Software Engineer, Tools & Systems",
+   "org": "Mozilla",
+   "location": "Spain"
+  },
+  "partner manager, nordics & benelux|chainguard|denmark, netherlands, norway, sweden": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Partner Manager, Nordics & Benelux",
+   "org": "Chainguard",
+   "location": "Denmark, Netherlands, Norway, Sweden"
+  },
+  "site contracts and budget manager|precision medicine group|hungary, poland, romania, serbia, slovakia": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Site Contracts and Budget Manager",
+   "org": "Precision Medicine Group",
+   "location": "Hungary, Poland, Romania, Serbia, Slovakia"
+  },
+  "staff software engineer, firefox enterprise|mozilla|germany": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Staff Software Engineer, Firefox Enterprise",
+   "org": "Mozilla",
+   "location": "Germany"
+  },
+  "english to maltese review lead for ui, marketing & product content|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "senior talent acquisition operations specialist (contract)|binance|hong kong": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Talent Acquisition Operations Specialist (Contract)",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "senior card product manager|binance|hong kong, singapore": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Card Product Manager",
+   "org": "Binance",
+   "location": "Hong Kong, Singapore"
+  },
+  "hydrus - session director - portuguese (br) - v2|welo global|brazil": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Hydrus - Session Director - Portuguese (BR) - V2",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "financial analyst|canonical|latam, canada, usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Financial Analyst",
+   "org": "Canonical",
+   "location": "LATAM, Canada, USA"
+  },
+  "cloud operations engineer|varicent|mexico": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Cloud Operations Engineer",
+   "org": "Varicent",
+   "location": "Mexico"
+  },
+  "senior marketing manager - japan (contract)|mozilla|japan": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Marketing Manager - Japan (Contract)",
+   "org": "Mozilla",
+   "location": "Japan"
+  },
+  "senior clinical research associate (argentina)|precision medicine group|argentina": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Clinical Research Associate (Argentina)",
+   "org": "Precision Medicine Group",
+   "location": "Argentina"
+  },
+  "senior clinical data manager|precision medicine group|mexico": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Clinical Data Manager",
+   "org": "Precision Medicine Group",
+   "location": "Mexico"
+  },
+  "project support specialist ii (latam)|precision medicine group|latam": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Project Support Specialist II (LATAM)",
+   "org": "Precision Medicine Group",
+   "location": "LATAM"
+  },
+  "mid-market account executive, americas|customer.io|latam, canada, usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Mid-Market Account Executive, Americas",
+   "org": "Customer.io",
+   "location": "LATAM, Canada, USA"
+  },
+  "business solutions partner - enterprise ai|6sense|costa rica": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Business Solutions Partner - Enterprise AI",
+   "org": "6sense",
+   "location": "Costa Rica"
+  },
+  "english to lao review lead for ui, marketing & product content|welo global|anywhere": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "English to Lao Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Anywhere"
+  },
+  "english to korean linguist for patent|welo global|canada, china, japan, south korea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "English to Korean linguist for Patent",
+   "org": "Welo Global",
+   "location": "Canada, China, Japan, South Korea"
+  },
+  "rwa growth specialist|binance|hong kong": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "RWA Growth Specialist",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "chinese translator|welo global|china": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Chinese Translator",
+   "org": "Welo Global",
+   "location": "China"
+  },
+  "direct tax lead|elevenlabs|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Direct Tax Lead",
+   "org": "Elevenlabs",
+   "location": "USA"
+  },
+  "product manager - ubuntu|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Product Manager - Ubuntu",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "product manager - security|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Product Manager - Security",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "product manager - data|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Product Manager - Data",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "senior software engineer, backend|flex|brazil": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Software Engineer, Backend",
+   "org": "Flex",
+   "location": "Brazil"
+  },
+  "finance systems lead|elevenlabs|belgium, france, poland, uk": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Finance Systems Lead",
+   "org": "Elevenlabs",
+   "location": "Belgium, France, Poland, UK"
+  },
+  "python software engineer - ubuntu hardware certification team|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Python Software Engineer - Ubuntu Hardware Certification Team",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "equity administrator|elevenlabs|europe, usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Equity Administrator",
+   "org": "Elevenlabs",
+   "location": "Europe, USA"
+  },
+  "python software engineer, commercial systems|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Python Software Engineer, Commercial Systems",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "product marketing lead|canonical|emea": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Product Marketing Lead",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "senior accountant|elevenlabs|poland": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Senior Accountant",
+   "org": "Elevenlabs",
+   "location": "Poland"
+  },
+  "director, sales & operations planning|hims &#038; hers|usa": {
+   "first_seen": "2026-12-05T09:03:44+00:00",
+   "last_seen": "2026-12-05T09:03:44+00:00",
+   "title": "Director, Sales & Operations Planning",
+   "org": "hims &#038; hers",
+   "location": "USA"
   }
  }
 }

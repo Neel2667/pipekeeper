@@ -3,114 +3,109 @@
  "name": "RemoteOK \u2014 remote tech jobs",
  "category": "jobs",
  "source": "https://remoteok.com/api",
- "collected_at": "2026-12-05T00:57:27+00:00",
+ "collected_at": "2026-12-05T09:03:30+00:00",
  "jobs_on_board": 99,
- "new_this_run": 6,
- "total_tracked": 593,
+ "new_this_run": 20,
+ "total_tracked": 613,
  "jobs": [
   {
-   "title": "Master Class - Business Consultant - Life Sciences Consulting",
-   "org": "Veeva Systems",
-   "location": "US Only",
-   "detail": "other",
-   "url": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Backend Engineer, Core Engagement",
-   "org": "Raya",
+   "title": "Device Fingerprint - Researcher",
+   "org": "Sardine",
    "location": "US Only",
    "detail": "programming",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+   "url": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560",
    "new_this_run": true
   },
   {
-   "title": "Infrastructure Engineer",
-   "org": "Maximum Technologies, Inc.",
-   "location": "Toronto",
-   "detail": "redis, grafana, sys admin",
-   "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+   "org": "Docker",
+   "location": "US Only",
+   "detail": "programming",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
    "new_this_run": true
   },
   {
-   "title": "Technical Consultant Business Central Mid Market",
-   "org": "Ramp",
-   "location": "remote",
-   "detail": "$151,000\u2013$231,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Consultant S 4HANA Enterprise",
-   "org": "Ramp",
-   "location": "remote",
-   "detail": "$217,000\u2013$220,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Outbound Operations & Growth Development",
-   "org": "Foodsmart",
-   "location": "US Only",
-   "detail": "$120,000\u2013$145,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Civil/Structural Forensic Engineer",
-   "org": "J.S. Held LLC",
-   "location": "US Only",
-   "detail": "sales",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-   "new_this_run": false
-  },
-  {
-   "title": "Technical Project Manager, Commercial Integrations",
-   "org": "QIMA",
-   "location": "UK Only",
-   "detail": "marketing",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
-   "new_this_run": false
-  },
-  {
-   "title": "Underground Transmission Engineer - U.S. Remote",
-   "org": "AECOM",
-   "location": "US Only",
-   "detail": "$101,481\u2013$140,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
-   "new_this_run": false
-  },
-  {
-   "title": "Applied Scientist",
-   "org": "ONE",
-   "location": "US Only",
-   "detail": "$210,000\u2013$260,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
-   "new_this_run": false
-  },
-  {
-   "title": "Product Partnerships Manager",
-   "org": "ONE",
-   "location": "US Only",
-   "detail": "$160,000\u2013$180,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
-   "new_this_run": false
-  },
-  {
-   "title": "Commercial Account Executive - France",
+   "title": "Public Sector Account Executive",
    "org": "ClickHouse",
-   "location": "Europe",
+   "location": "US Only",
+   "detail": "$300,000\u2013$340,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
+   "new_this_run": true
+  },
+  {
+   "title": "Software Engineer, Developer Relations",
+   "org": "Vultr",
+   "location": "Asia",
+   "detail": "marketing",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Account Executive",
+   "org": "Socket",
+   "location": "US Only",
+   "detail": "$300,000\u2013$300,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555",
+   "new_this_run": true
+  },
+  {
+   "title": "Commercial Account Executive",
+   "org": "Socket",
+   "location": "US Only",
    "detail": "sales",
-   "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511",
-   "new_this_run": false
+   "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554",
+   "new_this_run": true
+  },
+  {
+   "title": "Business Development Representative",
+   "org": "Oscilar",
+   "location": "Latin America",
+   "detail": "$49,000\u2013$64,500",
+   "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
+   "new_this_run": true
+  },
+  {
+   "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+   "org": "Hopper",
+   "location": "Canada Only",
+   "detail": "$120,000\u2013$170,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
+   "new_this_run": true
+  },
+  {
+   "title": "Cloud Alliances Director",
+   "org": "Docker",
+   "location": "US Only",
+   "detail": "$188,300\u2013$269,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
+   "new_this_run": true
+  },
+  {
+   "title": "Strategic Account Executive - ANZ",
+   "org": "ClickHouse",
+   "location": "Oceania",
+   "detail": "sales",
+   "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Engineer, Mobile",
+   "org": "Healthie",
+   "location": "Worldwide",
+   "detail": "programming",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+   "new_this_run": true
+  },
+  {
+   "title": "Engineering Manager, Reddit Perspectives",
+   "org": "Reddit",
+   "location": "US Only",
+   "detail": "programming",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-16T05:55:20+00:00",
-   "jobs": 97,
-   "new": 0
-  },
   {
    "at": "2026-11-16T09:42:18+00:00",
    "jobs": 97,
@@ -355,6 +350,11 @@
    "at": "2026-12-05T00:57:27+00:00",
    "jobs": 99,
    "new": 6
+  },
+  {
+   "at": "2026-12-05T09:03:30+00:00",
+   "jobs": 99,
+   "new": 20
   }
  ],
  "jobs_seen": {
@@ -3790,56 +3790,56 @@
   },
   "senior project manager, it|alimentiv|canada only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Project Manager, IT",
    "org": "Alimentiv",
    "location": "Canada Only"
   },
   "senior machine learning engineer, personalization|spotify|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Machine Learning Engineer, Personalization",
    "org": "Spotify",
    "location": "US Only"
   },
   "security engineer - incident management|spotify|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Security Engineer - Incident Management",
    "org": "Spotify",
    "location": "US Only"
   },
   "future opportunities \u00e2\u0080\u0093 design, engineering, product strategy & delivery|txi digital|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Future Opportunities \u00e2\u0080\u0093 Design, Engineering, Product Strategy & Delivery",
    "org": "TXI Digital",
    "location": "US Only"
   },
   "associate society marketing manager|penumbra|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Associate Society Marketing Manager",
    "org": "Penumbra",
    "location": "US Only"
   },
   "sr. partnerships development representative|lyra health|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Sr. Partnerships Development Representative",
    "org": "Lyra Health",
    "location": "US Only"
   },
   "retail & e-commerce coordinator|crossfit|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Retail & E-Commerce Coordinator",
    "org": "CrossFit",
    "location": "US Only"
   },
   "growth manager, marketing & sales|silverback strategies|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Growth Manager, Marketing & Sales",
    "org": "Silverback Strategies",
    "location": "US Only"
@@ -3853,84 +3853,84 @@
   },
   "version2.ai business development representative|givzey|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Version2.ai Business Development Representative",
    "org": "Givzey",
    "location": "US Only"
   },
   "senior full stack software engineer \u00e2\u0080\u0093 java & gcp|ontrac solutions|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Full Stack Software Engineer \u00e2\u0080\u0093 Java & GCP",
    "org": "Ontrac Solutions",
    "location": "US Only"
   },
   "middle/senior smm manager (scriptwriter)|genesis|europe": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Middle/Senior SMM Manager (Scriptwriter)",
    "org": "Genesis",
    "location": "Europe"
   },
   "sales representative|veta virtual|worldwide": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Sales Representative",
    "org": "Veta Virtual",
    "location": "Worldwide"
   },
   "regional marketing communications manager \u00e2\u0080\u0093 gcc|pulse id|africa": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
    "org": "Pulse iD",
    "location": "Africa"
   },
   "account executive|euler|worldwide": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Account Executive",
    "org": "EULER",
    "location": "Worldwide"
   },
   "paid media strategist: google & li|properexpression|worldwide": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Paid Media Strategist: Google & LI",
    "org": "ProperExpression",
    "location": "Worldwide"
   },
   "proposal pricing analyst (remote opportunity)|vetsez|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Proposal Pricing Analyst (Remote Opportunity)",
    "org": "VetsEZ",
    "location": "US Only"
   },
   "senior customer success manager, health plans|urrly|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Customer Success Manager, Health Plans",
    "org": "Urrly",
    "location": "US Only"
   },
   "customer success manager, financial institutions|trm labs|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Customer Success Manager, Financial Institutions",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "customer experience specialist|trm labs|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Customer Experience Specialist",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "technical support engineer|nooks|us only": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Support Engineer",
    "org": "Nooks",
    "location": "US Only"
@@ -3944,7 +3944,7 @@
   },
   "cyber support analyst|spirit omega inc.|remote": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Cyber Support Analyst",
    "org": "Spirit Omega Inc.",
    "location": "remote"
@@ -4084,42 +4084,42 @@
   },
   "engagement manager - amer|clickhouse|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Engagement Manager - AMER",
    "org": "ClickHouse",
    "location": "US Only"
   },
   "strategic compensation & total rewards analyst|tailscale|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Strategic Compensation & Total Rewards Analyst",
    "org": "Tailscale",
    "location": "US Only"
   },
   "senior strategic events manager|abnormal|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Strategic Events Manager",
    "org": "Abnormal",
    "location": "US Only"
   },
   "software development engineer 3|twilio|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Software Development Engineer 3",
    "org": "Twilio",
    "location": "US Only"
   },
   "senior mainframe systems programmer - network|ensono|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Mainframe Systems Programmer - Network",
    "org": "Ensono",
    "location": "US Only"
   },
   "ai marketer|sermo|remote": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "AI Marketer",
    "org": "Sermo",
    "location": "remote"
@@ -4133,98 +4133,98 @@
   },
   "staff software engineer|freenome|worldwide": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Staff Software Engineer",
    "org": "Freenome",
    "location": "Worldwide"
   },
   "smb account executive | france | remote|grafana labs|europe": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "SMB Account Executive | France | Remote",
    "org": "Grafana Labs",
    "location": "Europe"
   },
   "senior commercial account executive, acquisition | ca | remote|grafana labs|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
    "org": "Grafana Labs",
    "location": "US Only"
   },
   "sales development representative, middle east market|abnormal|uk only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Sales Development Representative, Middle East Market",
    "org": "Abnormal",
    "location": "UK Only"
   },
   "technical senior manager|coalfire|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Senior Manager",
    "org": "Coalfire",
    "location": "US Only"
   },
   "director, total rewards & people|azul|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Director, Total Rewards & People",
    "org": "Azul",
    "location": "US Only"
   },
   "transformation and change management consultant|crosslake technologies|uk only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Transformation and Change Management Consultant",
    "org": "Crosslake Technologies",
    "location": "UK Only"
   },
   "planning manager|spreetail|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Planning Manager",
    "org": "Spreetail",
    "location": "US Only"
   },
   "director, data strategy|bounteous|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Director, Data Strategy",
    "org": "Bounteous",
    "location": "US Only"
   },
   "sr. accountant|included health|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Sr. Accountant",
    "org": "Included Health",
    "location": "US Only"
   },
   "senior ios engineer, core engagement|raya|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior iOS Engineer, Core Engagement",
    "org": "Raya",
    "location": "US Only"
   },
   "account executive - 1114|lightcast|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Account Executive - 1114",
    "org": "Lightcast",
    "location": "US Only"
   },
   "senior sales engineer - bay area|saviynt|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Sales Engineer - Bay Area",
    "org": "Saviynt",
    "location": "US Only"
   },
   "senior sales engineer - san francisco, bay area|saviynt|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Sales Engineer - San Francisco, Bay Area",
    "org": "Saviynt",
    "location": "US Only"
@@ -4238,168 +4238,168 @@
   },
   "senior vice president, client success & implementation|peoplegrove|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Vice President, Client Success & Implementation",
    "org": "PeopleGrove",
    "location": "US Only"
   },
   "freelance av qc technician|wordbank|remote": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Freelance AV QC Technician",
    "org": "Wordbank",
    "location": "remote"
   },
   "growth marketing manager|livekit|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Growth Marketing Manager",
    "org": "LiveKit",
    "location": "US Only"
   },
   "enterprise account executive - japan|elevenlabs|asia": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Enterprise Account Executive - Japan",
    "org": "ElevenLabs",
    "location": "Asia"
   },
   "manager, enterprise sales - germany|zip|europe": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Manager, Enterprise Sales - Germany",
    "org": "Zip",
    "location": "Europe"
   },
   "engagement manager - emea|clickhouse|uk only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Engagement Manager - EMEA",
    "org": "ClickHouse",
    "location": "UK Only"
   },
   "engagement manager - apj|clickhouse|asia": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Engagement Manager - APJ",
    "org": "ClickHouse",
    "location": "Asia"
   },
   "customer success manager, israel|trm labs|emea": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Customer Success Manager, Israel",
    "org": "TRM Labs",
    "location": "EMEA"
   },
   "commercial solutions architect - france|clickhouse|europe": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Commercial Solutions Architect - France",
    "org": "ClickHouse",
    "location": "Europe"
   },
   "senior product marketing manager|\u00e5\u008cura|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Product Marketing Manager",
    "org": "\u00c5\u008cURA",
    "location": "US Only"
   },
   "marketing insights analyst, growth marketing|coinbase|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Marketing Insights Analyst, Growth Marketing",
    "org": "Coinbase",
    "location": "US Only"
   },
   "account executive, healthcare (belux)|everpure|europe": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Account Executive, Healthcare (BeLux)",
    "org": "Everpure",
    "location": "Europe"
   },
   "senior account based marketing manager|gitlab|uk only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Account Based Marketing Manager",
    "org": "GitLab",
    "location": "UK Only"
   },
   "staff technical account manager|twilio|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Staff Technical Account Manager",
    "org": "Twilio",
    "location": "US Only"
   },
   "technical account manager|twilio|latin america": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Account Manager",
    "org": "Twilio",
    "location": "Latin America"
   },
   "customer success engineer, northeast|cribl|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Customer Success Engineer, Northeast",
    "org": "Cribl",
    "location": "US Only"
   },
   "technical account manager 3|twilio|latin america": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Account Manager 3",
    "org": "Twilio",
    "location": "Latin America"
   },
   "senior customer success manager|pantheon systems, inc|north america": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Customer Success Manager",
    "org": "Pantheon Systems, Inc",
    "location": "North America"
   },
   "senior revenue operations manager - customer success|pantheon systems, inc|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Revenue Operations Manager - Customer Success",
    "org": "Pantheon Systems, Inc",
    "location": "US Only"
   },
   "sr. manager, affiliate operations|crossfit|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Sr. Manager, Affiliate Operations",
    "org": "CrossFit",
    "location": "US Only"
   },
   "technical account manager|firemon|us only": {
    "first_seen": "2026-12-04T08:36:47+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Account Manager",
    "org": "FireMon",
    "location": "US Only"
   },
   "senior civil/structural forensic engineer|j.s. held llc|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Civil/Structural Forensic Engineer",
    "org": "J.S. Held LLC",
    "location": "US Only"
   },
   "technical project manager, commercial integrations|qima|uk only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Project Manager, Commercial Integrations",
    "org": "QIMA",
    "location": "UK Only"
   },
   "underground transmission engineer - u.s. remote|aecom|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Underground Transmission Engineer - U.S. Remote",
    "org": "AECOM",
    "location": "US Only"
@@ -4413,100 +4413,240 @@
   },
   "applied scientist|one|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Applied Scientist",
    "org": "ONE",
    "location": "US Only"
   },
   "product partnerships manager|one|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Product Partnerships Manager",
    "org": "ONE",
    "location": "US Only"
   },
   "commercial account executive - france|clickhouse|europe": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Commercial Account Executive - France",
    "org": "ClickHouse",
    "location": "Europe"
   },
   "marketing manager, startup and ecosystem|clickhouse|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Marketing Manager, Startup and Ecosystem",
    "org": "ClickHouse",
    "location": "US Only"
   },
   "capture manager, us law enforcement|trm labs|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Capture Manager, US Law Enforcement",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "head of integrated marketing|one|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Head of Integrated Marketing",
    "org": "ONE",
    "location": "US Only"
   },
   "strategic account executive (central)|oscilar|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Strategic Account Executive (Central)",
    "org": "Oscilar",
    "location": "US Only"
   },
   "partnerships operations associate|trm labs|us only": {
    "first_seen": "2026-12-04T17:57:34+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Partnerships Operations Associate",
    "org": "TRM Labs",
    "location": "US Only"
   },
   "master class - business consultant - life sciences consulting|veeva systems|us only": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Master Class - Business Consultant - Life Sciences Consulting",
    "org": "Veeva Systems",
    "location": "US Only"
   },
   "senior backend engineer, core engagement|raya|us only": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Senior Backend Engineer, Core Engagement",
    "org": "Raya",
    "location": "US Only"
   },
   "infrastructure engineer|maximum technologies, inc.|toronto": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Infrastructure Engineer",
    "org": "Maximum Technologies, Inc.",
    "location": "Toronto"
   },
   "technical consultant business central mid market|ramp|remote": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Consultant Business Central Mid Market",
    "org": "Ramp",
    "location": "remote"
   },
   "technical consultant s 4hana enterprise|ramp|remote": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Technical Consultant S 4HANA Enterprise",
    "org": "Ramp",
    "location": "remote"
   },
   "director, outbound operations & growth development|foodsmart|us only": {
    "first_seen": "2026-12-05T00:57:27+00:00",
-   "last_seen": "2026-12-05T00:57:27+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
    "title": "Director, Outbound Operations & Growth Development",
    "org": "Foodsmart",
+   "location": "US Only"
+  },
+  "device fingerprint - researcher|sardine|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Device Fingerprint - Researcher",
+   "org": "Sardine",
+   "location": "US Only"
+  },
+  "principal software engineer, runtime (seattle preferred)|docker|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+   "org": "Docker",
+   "location": "US Only"
+  },
+  "public sector account executive|clickhouse|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Public Sector Account Executive",
+   "org": "ClickHouse",
+   "location": "US Only"
+  },
+  "software engineer, developer relations|vultr|asia": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Software Engineer, Developer Relations",
+   "org": "Vultr",
+   "location": "Asia"
+  },
+  "enterprise account executive|socket|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Socket",
+   "location": "US Only"
+  },
+  "commercial account executive|socket|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Commercial Account Executive",
+   "org": "Socket",
+   "location": "US Only"
+  },
+  "business development representative|oscilar|latin america": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Business Development Representative",
+   "org": "Oscilar",
+   "location": "Latin America"
+  },
+  "gestionnaire de comptes techniques principal(e) - approvisionnement voyage// senior technical account manager - travel s|hopper|canada only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+   "org": "Hopper",
+   "location": "Canada Only"
+  },
+  "cloud alliances director|docker|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Cloud Alliances Director",
+   "org": "Docker",
+   "location": "US Only"
+  },
+  "strategic account executive - anz|clickhouse|oceania": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Strategic Account Executive - ANZ",
+   "org": "ClickHouse",
+   "location": "Oceania"
+  },
+  "staff engineer, mobile|healthie|worldwide": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Staff Engineer, Mobile",
+   "org": "Healthie",
+   "location": "Worldwide"
+  },
+  "engineering manager, reddit perspectives|reddit|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Engineering Manager, Reddit Perspectives",
+   "org": "Reddit",
+   "location": "US Only"
+  },
+  "senior data scientist, platform|coinbase|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Senior Data Scientist, Platform",
+   "org": "Coinbase",
+   "location": "US Only"
+  },
+  "sr devops engineer|beyondtrust|canada only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Sr DevOps Engineer",
+   "org": "BeyondTrust",
+   "location": "Canada Only"
+  },
+  "member & provider care specialist|oscar health|worldwide": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Member & Provider Care Specialist",
+   "org": "Oscar Health",
+   "location": "Worldwide"
+  },
+  "senior analyst, sales strategy & operations - rubrikx|rubrik job board|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+   "org": "Rubrik Job Board",
+   "location": "US Only"
+  },
+  "senior enterprise account executive ii|salsify|uk only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Senior Enterprise Account Executive II",
+   "org": "Salsify",
+   "location": "UK Only"
+  },
+  "commercial account executive, named - east|gitlab|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Commercial Account Executive, Named - East",
+   "org": "GitLab",
+   "location": "US Only"
+  },
+  "sr. manager, strategic program and project management|coalfire|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Sr. Manager, Strategic Program and Project Management",
+   "org": "Coalfire",
+   "location": "US Only"
+  },
+  "mango live - english language coach - contract (part-time)|mango languages|us only": {
+   "first_seen": "2026-12-05T09:03:30+00:00",
+   "last_seen": "2026-12-05T09:03:30+00:00",
+   "title": "Mango Live - English Language Coach - Contract (Part-time)",
+   "org": "Mango Languages",
    "location": "US Only"
   }
  }
