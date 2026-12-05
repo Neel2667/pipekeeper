@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-05T09:03:45+00:00",
+ "collected_at": "2026-12-05T17:58:25+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1114,
+ "total_tracked": 1134,
  "jobs": [
   {
-   "title": "Ejecutivos de ventas cruzadas trabajo remoto",
-   "org": "Siigo",
-   "location": "Colombia",
+   "title": "AI Product Manager - H/F",
+   "org": "Devoteam",
+   "location": "France",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Remote Healthcare Sales & Intake Representative (Home Care)",
-   "org": "The Hello Team",
-   "location": "United States",
+   "title": "Chief Innovation Officer (CInO)",
+   "org": "TheHiveCareers",
+   "location": "Virgin Islands, British",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Copywriter",
-   "org": "Connect For People",
-   "location": "Brazil",
+   "title": "Executive Assistant to a Real Estate Investor - Business Support",
+   "org": "FreedUp",
+   "location": "Philippines",
+   "detail": "$1,000\u2013$1,700/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior IT manager & governance consultant",
+   "org": "Eraneos",
+   "location": "Spain",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior FullStack Engineer (VictoriaMetrics Cloud, Remote)",
+   "org": "Victoria Metrics Inc",
+   "location": "Poland",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Head of Marketing - Remote",
-   "org": "Solvo Global",
-   "location": "Argentina, Brazil, Colombia, Guatemala, Honduras, Mexico, Peru",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Cloud Systems Administrator",
-   "org": "Peraton",
+   "title": "Associate Attorney - Commercial Litigation (3-5+)",
+   "org": "O'Hagan Meyer",
    "location": "United States",
-   "detail": "$80,000\u2013$128,000/a",
+   "detail": "$140,000\u2013$185,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Chemical Engineering Process Modeller",
-   "org": "Basetwo",
-   "location": "Canada",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Node.js Developer (Netherlands)",
-   "org": "Flosum",
-   "location": "Netherlands",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Secondary ELA Tutor",
-   "org": "Tutored by Teachers",
+   "title": "Sr. Software Engineer",
+   "org": "Agile Defense",
    "location": "United States",
-   "detail": "$28\u2013$35/h",
+   "detail": "$120,000\u2013$130,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Fullstack developer / PHP / Symfony",
-   "org": "Solvo Global",
-   "location": "Colombia",
+   "title": "Server Specialist",
+   "org": "TheHiveCareers",
+   "location": "Grenada",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Pharmacists",
-   "org": "Handshake",
+   "title": "Health & Wellness - Didactic Nursing Faculty (part-time/remote)",
+   "org": "Covista",
    "location": "United States",
    "detail": "Part Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Service Training Operations Specialist",
-   "org": "Lifelancer",
+   "title": "Creatives/Performers/Artisans/Culinary/Experiential/Artists - Freelance Bookings",
+   "org": "Culture Vitale",
+   "location": "Albania, American Samoa, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Fiji, Finland, Fra",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. DevOps Engineer (GCP)",
+   "org": "Intermedia Intelligent Communications",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Ing civil bilingue",
-   "org": "Solvo Global",
-   "location": "Colombia",
-   "detail": "$2,600,000\u2013$2,700,000/m",
+   "title": "Junior Salesforce Administrator",
+   "org": "BerryDunn",
+   "location": "United States",
+   "detail": "$65,000\u2013$75,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-16T09:42:20+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-16T20:29:24+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-05T09:03:45+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-05T17:58:25+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -8155,6 +8155,146 @@
    "title": "Events Manager, EMEA & APAC",
    "org": "Tufin",
    "location": "United Kingdom"
+  },
+  "ai product manager - h/f|devoteam|france": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "AI Product Manager - H/F",
+   "org": "Devoteam",
+   "location": "France"
+  },
+  "chief innovation officer (cino)|thehivecareers|virgin islands, british": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Chief Innovation Officer (CInO)",
+   "org": "TheHiveCareers",
+   "location": "Virgin Islands, British"
+  },
+  "executive assistant to a real estate investor - business support|freedup|philippines": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Executive Assistant to a Real Estate Investor - Business Support",
+   "org": "FreedUp",
+   "location": "Philippines"
+  },
+  "senior it manager & governance consultant|eraneos|spain": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Senior IT manager & governance consultant",
+   "org": "Eraneos",
+   "location": "Spain"
+  },
+  "senior fullstack engineer (victoriametrics cloud, remote)|victoria metrics inc|poland": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Senior FullStack Engineer (VictoriaMetrics Cloud, Remote)",
+   "org": "Victoria Metrics Inc",
+   "location": "Poland"
+  },
+  "associate attorney - commercial litigation (3-5+)|o'hagan meyer|united states": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Associate Attorney - Commercial Litigation (3-5+)",
+   "org": "O'Hagan Meyer",
+   "location": "United States"
+  },
+  "sr. software engineer|agile defense|united states": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Sr. Software Engineer",
+   "org": "Agile Defense",
+   "location": "United States"
+  },
+  "server specialist|thehivecareers|grenada": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Server Specialist",
+   "org": "TheHiveCareers",
+   "location": "Grenada"
+  },
+  "health & wellness - didactic nursing faculty (part-time/remote)|covista|united states": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Health & Wellness - Didactic Nursing Faculty (part-time/remote)",
+   "org": "Covista",
+   "location": "United States"
+  },
+  "creatives/performers/artisans/culinary/experiential/artists - freelance bookings|culture vitale|albania, american samoa, andorra, australia, austria, belarus, belgium, bosnia and herzegovina, bulgaria, christmas isla": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Creatives/Performers/Artisans/Culinary/Experiential/Artists - Freelance Bookings",
+   "org": "Culture Vitale",
+   "location": "Albania, American Samoa, Andorra, Australia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Fiji, Finland, Fra"
+  },
+  "sr. devops engineer (gcp)|intermedia intelligent communications|united states": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Sr. DevOps Engineer (GCP)",
+   "org": "Intermedia Intelligent Communications",
+   "location": "United States"
+  },
+  "junior salesforce administrator|berrydunn|united states": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Junior Salesforce Administrator",
+   "org": "BerryDunn",
+   "location": "United States"
+  },
+  "key-account-manager (m/w/d) in vollzeit|immo-marketer|germany": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Key-Account-Manager (m/w/d) in Vollzeit",
+   "org": "Immo-Marketer",
+   "location": "Germany"
+  },
+  "chief product officer (cpo)|thehivecareers|barbados": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Chief Product Officer (CPO)",
+   "org": "TheHiveCareers",
+   "location": "Barbados"
+  },
+  "executive vice president (evp) finance \u2013 insurance & investments|thehivecareers|guyana": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Executive Vice President (EVP) Finance \u2013 Insurance & Investments",
+   "org": "TheHiveCareers",
+   "location": "Guyana"
+  },
+  "freiberufliche lehrkraft (m/w/d) f\u00fcr vertretung im professional agile leadership|karriere tutor gmbh|germany": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Freiberufliche Lehrkraft (m/w/d) f\u00fcr Vertretung im Professional Agile Leadership",
+   "org": "karriere tutor GmbH",
+   "location": "Germany"
+  },
+  "customer technical manager:in (all genders) - it-infrastruktur & support|teccle group gmbh|germany": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Customer Technical Manager:in (all genders) - IT-Infrastruktur & Support",
+   "org": "teccle group GmbH",
+   "location": "Germany"
+  },
+  "cloudera platform operations engineer | agile lab|welyk|italy": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Cloudera Platform Operations Engineer | Agile Lab",
+   "org": "Welyk",
+   "location": "Italy"
+  },
+  "profissional fullstack (.net/blazor) s\u00eanior - remoto|luby's|brazil": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Profissional Fullstack (.NET/Blazor) S\u00eanior - Remoto",
+   "org": "Luby's",
+   "location": "Brazil"
+  },
+  "finance & strategy|medvidi|poland": {
+   "first_seen": "2026-12-05T17:58:25+00:00",
+   "last_seen": "2026-12-05T17:58:25+00:00",
+   "title": "Finance & Strategy",
+   "org": "MEDvidi",
+   "location": "Poland"
   }
  }
 }

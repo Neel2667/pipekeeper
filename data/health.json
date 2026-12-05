@@ -400,9 +400,15 @@
    "feeds": 15,
    "ok": 15,
    "failed": []
+  },
+  {
+   "at": "2026-12-05T17:58:29+00:00",
+   "feeds": 15,
+   "ok": 15,
+   "failed": []
   }
  ],
- "last_run": "2026-12-05T09:03:54+00:00",
+ "last_run": "2026-12-05T17:58:29+00:00",
  "last_status": {
   "hosthealthcare": true,
   "remoteok": true,
