@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-06T00:03:28+00:00",
+ "collected_at": "2026-12-06T07:31:25+00:00",
  "jobs_on_board": 50,
- "new_this_run": 10,
- "total_tracked": 2059,
+ "new_this_run": 50,
+ "total_tracked": 2109,
  "jobs": [
   {
-   "title": "Information Security Engineer",
-   "org": "Zscaler",
-   "location": "Costa Rica",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167590-information-security-engineer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Applied AI Researcher (Agentic Search)",
-   "org": "Nebius",
+   "title": "English to Serbian Linguist for Life Sciences",
+   "org": "Welo Global",
    "location": "Europe",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences",
+   "new_this_run": true
+  },
+  {
+   "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, N",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+   "url": "https://jobicy.com/jobs/167676-english-to-bosnian-review-lead-for-ui-marketing-product-content",
    "new_this_run": true
   },
   {
-   "title": "Software Engineer in Hardware Infrastructure Observability",
-   "org": "Nebius",
-   "location": "Europe",
+   "title": "Senior Rust Engineer",
+   "org": "Polygon Labs",
+   "location": "APAC, EMEA, LATAM, Canada, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+   "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
    "new_this_run": true
   },
   {
-   "title": "Senior GTM Recruiter (6-month FTC)",
-   "org": "Talentful",
-   "location": "UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc",
+   "title": "AI Platform Engineer",
+   "org": "Polygon Labs",
+   "location": "EMEA, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
    "new_this_run": true
   },
   {
-   "title": "Senior Rust Developer",
-   "org": "Workato",
+   "title": "Sales Engineer - DACH",
+   "org": "Doppel",
    "location": "Germany",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+   "url": "https://jobicy.com/jobs/167673-sales-engineer-dach",
    "new_this_run": true
   },
   {
-   "title": "Senior Backend Software Engineer (Build Ecosystem team)",
-   "org": "Nebius",
-   "location": "Europe",
+   "title": "BD Director, Payments (Mexico & Central America)",
+   "org": "Polygon Labs",
+   "location": "LATAM",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior QA Engineer - LATAM",
+   "org": "Lifted",
+   "location": "LATAM",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
+   "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
    "new_this_run": true
   },
   {
-   "title": "Technical Support Engineer",
-   "org": "Tenable",
-   "location": "South Korea",
+   "title": "Sales Development Representative, Japan",
+   "org": "Cresta",
+   "location": "Japan",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167669-sales-development-representative-japan-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Learning Solutions Partner",
+   "org": "Skillsoft",
+   "location": "France",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Platform Engineer",
+   "org": "Polygon Labs",
+   "location": "EMEA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
+   "url": "https://jobicy.com/jobs/167667-platform-engineer-5",
    "new_this_run": true
   },
   {
-   "title": "Product Marketing Manager - GraphAware Solutions",
-   "org": "Neo4j",
-   "location": "Czechia, Spain, UK",
+   "title": "HEDIS Quality Programs, Principal",
+   "org": "Waymark",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions",
+   "url": "https://jobicy.com/jobs/167666-hedis-quality-programs-principal",
    "new_this_run": true
   },
   {
-   "title": "Senior ICT Technician",
-   "org": "Nabu Casa",
-   "location": "Europe",
+   "title": "Inpatient Audit Specialist- PRN",
+   "org": "Datavant",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167578-senior-ict-technician",
+   "url": "https://jobicy.com/jobs/167664-inpatient-audit-specialist-prn",
    "new_this_run": true
-  },
-  {
-   "title": "Senior Technical Recruiter (6-month FTC)",
-   "org": "Talentful",
-   "location": "UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc",
-   "new_this_run": true
-  },
-  {
-   "title": "Director of IT",
-   "org": "Nex",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167569-director-of-it",
-   "new_this_run": false
-  },
-  {
-   "title": "B2B Account Executive!",
-   "org": "Distro",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167568-b2b-account-executive",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T03:53:06+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-11-17T13:26:09+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-06T00:03:28+00:00",
    "jobs": 50,
    "new": 10
+  },
+  {
+   "at": "2026-12-06T07:31:25+00:00",
+   "jobs": 50,
+   "new": 50
   }
  ],
  "jobs_seen": {
@@ -14770,6 +14770,356 @@
    "title": "Senior Technical Recruiter (6-month FTC)",
    "org": "Talentful",
    "location": "UK"
+  },
+  "english to serbian linguist for life sciences|welo global|europe": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "English to Serbian Linguist for Life Sciences",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "english to bosnian review lead for ui, marketing & product content|welo global|argentina, australia, austria, belgium, brazil, bulgaria, canada, china, costa rica, croatia, czechia, denmark, finland,": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, N"
+  },
+  "senior rust engineer|polygon labs|apac, emea, latam, canada, usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Rust Engineer",
+   "org": "Polygon Labs",
+   "location": "APAC, EMEA, LATAM, Canada, USA"
+  },
+  "ai platform engineer|polygon labs|emea, usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "AI Platform Engineer",
+   "org": "Polygon Labs",
+   "location": "EMEA, USA"
+  },
+  "sales engineer - dach|doppel|germany": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Sales Engineer - DACH",
+   "org": "Doppel",
+   "location": "Germany"
+  },
+  "bd director, payments (mexico & central america)|polygon labs|latam": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "BD Director, Payments (Mexico & Central America)",
+   "org": "Polygon Labs",
+   "location": "LATAM"
+  },
+  "senior qa engineer - latam|lifted|latam": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior QA Engineer - LATAM",
+   "org": "Lifted",
+   "location": "LATAM"
+  },
+  "sales development representative, japan|cresta|japan": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Sales Development Representative, Japan",
+   "org": "Cresta",
+   "location": "Japan"
+  },
+  "senior learning solutions partner|skillsoft|france": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Learning Solutions Partner",
+   "org": "Skillsoft",
+   "location": "France"
+  },
+  "platform engineer|polygon labs|emea": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Platform Engineer",
+   "org": "Polygon Labs",
+   "location": "EMEA"
+  },
+  "hedis quality programs, principal|waymark|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "HEDIS Quality Programs, Principal",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "inpatient audit specialist- prn|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Inpatient Audit Specialist- PRN",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "contract sourcer (gtm)|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Contract Sourcer (GTM)",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "director of operations - california|waymark|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Director of Operations - California",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "full-time remote math teacher|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Full-Time Remote Math Teacher",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "inpatient audit specialist|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Inpatient Audit Specialist",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "(contract) recruiter|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "(Contract) Recruiter",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "elementary school math teacher|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Elementary School Math Teacher",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "health information specialist i - remote (north carolina)|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Health Information Specialist I - Remote (North Carolina)",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "security compliance lead|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Security Compliance Lead",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "early childhood math teacher|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Early Childhood Math Teacher",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "health information specialist i|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Health Information Specialist I",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "(contract) gtm recruiter|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "(Contract) GTM Recruiter",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "1-on-1 middle school math tutor (remote in us, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "1-on-1 Middle School Math Tutor (Remote in US, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "senior software engineer - javascript- ad tech experience required (remote- us only)|freestar|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)",
+   "org": "Freestar",
+   "location": "USA"
+  },
+  "cpc processor i customer support|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "CPC Processor I Customer Support",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "senior security analyst, security risk management|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Security Analyst, Security Risk Management",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "1-on-1 math tutor for grades 1-4 (us remote, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "1-on-1 Math Tutor for Grades 1-4 (US Remote, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "coding consultant outpatient - prn|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Coding Consultant Outpatient - PRN",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "senior product recruiter|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Product Recruiter",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "1 on 1 math competition tutor (remote in us, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "1 on 1 Math Competition Tutor (Remote in US, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "freelance senior ios developer|beyond sports|hungary": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Freelance Senior iOS Developer",
+   "org": "Beyond Sports",
+   "location": "Hungary"
+  },
+  "client success manager, payer retrieval|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Client Success Manager, Payer Retrieval",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "technical sourcer|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Technical Sourcer",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "ambulatory care clinical pharmacy manager - california|waymark|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Ambulatory Care Clinical Pharmacy Manager - California",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "1 on 1 high school math tutor (remote in us, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "1 on 1 High School Math Tutor (Remote in US, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "senior freelance product designer|beyond sports|uk": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Freelance Product Designer",
+   "org": "Beyond Sports",
+   "location": "UK"
+  },
+  "associate publisher support manager (emea or latam only)|freestar|emea, latam": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
+   "org": "Freestar",
+   "location": "EMEA, LATAM"
+  },
+  "client partner, real-world evidence|datavant|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Client Partner, Real-World Evidence",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "technical sourcer - data science/machine learning|plaid|usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Technical Sourcer - Data Science/Machine Learning",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "staff software engineer|fluxon|argentina": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Staff Software Engineer",
+   "org": "Fluxon",
+   "location": "Argentina"
+  },
+  "tech lead|amplemarket|emea, latam, canada, usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Tech Lead",
+   "org": "Amplemarket",
+   "location": "EMEA, LATAM, Canada, USA"
+  },
+  "principal engineer, privacy|anthropic|uk, usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Principal Engineer, Privacy",
+   "org": "Anthropic",
+   "location": "UK, USA"
+  },
+  "otc sales development representative|btse|apac, europe, uae": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "OTC Sales Development Representative",
+   "org": "BTSE",
+   "location": "APAC, Europe, UAE"
+  },
+  "technical recruiter|trading 212|bulgaria, poland, spain": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Technical Recruiter",
+   "org": "Trading 212",
+   "location": "Bulgaria, Poland, Spain"
+  },
+  "senior technical project manager|fluxon|poland": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Technical Project Manager",
+   "org": "Fluxon",
+   "location": "Poland"
+  },
+  "senior customer success manager|amplemarket|europe, usa": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Customer Success Manager",
+   "org": "Amplemarket",
+   "location": "Europe, USA"
+  },
+  "community engagement manager, data centres (australia)|anthropic|australia": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Community Engagement Manager, Data Centres (Australia)",
+   "org": "Anthropic",
+   "location": "Australia"
+  },
+  "senior frontend engineer|trading 212|bulgaria, germany, poland, romania, spain, uk": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Frontend Engineer",
+   "org": "Trading 212",
+   "location": "Bulgaria, Germany, Poland, Romania, Spain, UK"
+  },
+  "senior software engineer|fluxon|poland": {
+   "first_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-06T07:31:25+00:00",
+   "title": "Senior Software Engineer",
+   "org": "Fluxon",
+   "location": "Poland"
   }
  }
 }
