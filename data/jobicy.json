@@ -3,18 +3,98 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-06T17:08:08+00:00",
+ "collected_at": "2026-12-06T23:21:56+00:00",
  "jobs_on_board": 50,
- "new_this_run": 50,
- "total_tracked": 2159,
+ "new_this_run": 10,
+ "total_tracked": 2169,
  "jobs": [
+  {
+   "title": "Solutions Architect",
+   "org": "SolarWinds",
+   "location": "Belgium",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
+   "new_this_run": true
+  },
+  {
+   "title": "Site Reliability Engineer (Forward Deployed)",
+   "org": "Teleport",
+   "location": "UK, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Account Manager -Federal Government Sales Australia",
+   "org": "SolarWinds",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Support Engineer (L1/Frontline Support), APAC",
+   "org": "Databento",
+   "location": "China, Hong Kong, Japan, Malaysia, Singapore, South Korea",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Manager, Value Creation (Europe)",
+   "org": "Valdera",
+   "location": "Europe",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Backend Engineer",
+   "org": "Teleport",
+   "location": "UK, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+   "new_this_run": true
+  },
+  {
+   "title": "Federal Government Sales Account Manager -Canberra",
+   "org": "SolarWinds",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra",
+   "new_this_run": true
+  },
+  {
+   "title": "Financial Data Sales Associate, APAC",
+   "org": "Databento",
+   "location": "China, Hong Kong, Japan, Malaysia, Singapore, South Korea",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac",
+   "new_this_run": true
+  },
+  {
+   "title": "Partner Executive",
+   "org": "Rithum",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167774-partner-executive",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success Manager (Europe)",
+   "org": "Valdera",
+   "location": "Europe",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
+   "new_this_run": true
+  },
   {
    "title": "System Engineer (Compute Node)",
    "org": "Nebius",
    "location": "Europe",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Acumatica Solutions Consultant",
@@ -22,95 +102,10 @@
    "location": "Australia",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/167766-acumatica-solutions-consultant",
-   "new_this_run": true
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "org": "FieldAI",
-   "location": "Japan, South Korea",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Marketing Manager",
-   "org": "Appfire",
-   "location": "Spain",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167763-senior-product-marketing-manager-10",
-   "new_this_run": true
-  },
-  {
-   "title": "Business Development Executive (Southland)",
-   "org": "Halter",
-   "location": "New Zealand",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167762-business-development-executive-southland",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Customer Success Manager with German",
-   "org": "Appfire",
-   "location": "Poland",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Manager (Western Victoria)",
-   "org": "Halter",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167760-account-manager-western-victoria",
-   "new_this_run": true
-  },
-  {
-   "title": "Deal Desk Analyst",
-   "org": "Appfire",
-   "location": "Spain",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167759-deal-desk-analyst-7",
-   "new_this_run": true
-  },
-  {
-   "title": "Territory Manager (Naracoorte, beef)",
-   "org": "Halter",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167758-territory-manager-naracoorte-beef",
-   "new_this_run": true
-  },
-  {
-   "title": "Project Manager",
-   "org": "Alimentiv",
-   "location": "Argentina, Brazil, Mexico",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167757-project-manager-9",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Mobile Software Engineer - Android & iOS",
-   "org": "Cresta",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Director, Analytical Sciences",
-   "org": "Mineralys Therapeutics",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167754-senior-director-analytical-sciences",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T22:24:01+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-18T04:20:21+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-06T17:08:08+00:00",
    "jobs": 50,
    "new": 50
+  },
+  {
+   "at": "2026-12-06T23:21:56+00:00",
+   "jobs": 50,
+   "new": 10
   }
  ],
  "jobs_seen": {
@@ -15123,280 +15123,280 @@
   },
   "system engineer (compute node)|nebius|europe": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "System Engineer (Compute Node)",
    "org": "Nebius",
    "location": "Europe"
   },
   "acumatica solutions consultant|pine services group|australia": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Acumatica Solutions Consultant",
    "org": "Pine Services Group",
    "location": "Australia"
   },
   "forward deployed engineer|fieldai|japan, south korea": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Forward Deployed Engineer",
    "org": "FieldAI",
    "location": "Japan, South Korea"
   },
   "senior product marketing manager|appfire|spain": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Product Marketing Manager",
    "org": "Appfire",
    "location": "Spain"
   },
   "business development executive (southland)|halter|new zealand": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Business Development Executive (Southland)",
    "org": "Halter",
    "location": "New Zealand"
   },
   "senior customer success manager with german|appfire|poland": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Customer Success Manager with German",
    "org": "Appfire",
    "location": "Poland"
   },
   "account manager (western victoria)|halter|australia": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Account Manager (Western Victoria)",
    "org": "Halter",
    "location": "Australia"
   },
   "deal desk analyst|appfire|spain": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Deal Desk Analyst",
    "org": "Appfire",
    "location": "Spain"
   },
   "territory manager (naracoorte, beef)|halter|australia": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Territory Manager (Naracoorte, beef)",
    "org": "Halter",
    "location": "Australia"
   },
   "project manager|alimentiv|argentina, brazil, mexico": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Project Manager",
    "org": "Alimentiv",
    "location": "Argentina, Brazil, Mexico"
   },
   "senior mobile software engineer - android & ios|cresta|canada, usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Mobile Software Engineer - Android & iOS",
    "org": "Cresta",
    "location": "Canada, USA"
   },
   "senior director, analytical sciences|mineralys therapeutics|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Director, Analytical Sciences",
    "org": "Mineralys Therapeutics",
    "location": "USA"
   },
   "speech-language pathologist (100% remote)|expressable|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Speech-Language Pathologist (100% Remote)",
    "org": "Expressable",
    "location": "USA"
   },
   "senior machine learning engineer|cresta|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Machine Learning Engineer",
    "org": "Cresta",
    "location": "USA"
   },
   "regional sales director - upstate ny|mineralys therapeutics|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Regional Sales Director - Upstate NY",
    "org": "Mineralys Therapeutics",
    "location": "USA"
   },
   "sales development representative - virginia|expressable|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Sales Development Representative - Virginia",
    "org": "Expressable",
    "location": "USA"
   },
   "senior infrastructure engineer/sre|cresta|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Infrastructure Engineer/SRE",
    "org": "Cresta",
    "location": "USA"
   },
   "director, patient marketing|mineralys therapeutics|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Director, Patient Marketing",
    "org": "Mineralys Therapeutics",
    "location": "USA"
   },
   "director of paid media|expressable|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Director of Paid Media",
    "org": "Expressable",
    "location": "USA"
   },
   "senior full stack engineer - conversation intelligence|cresta|canada, usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Full Stack Engineer - Conversation Intelligence",
    "org": "Cresta",
    "location": "Canada, USA"
   },
   "data analyst ii|motive|apac": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Data Analyst II",
    "org": "Motive",
    "location": "APAC"
   },
   "aml & financial crime manager|trading 212|portugal": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "AML & Financial Crime Manager",
    "org": "Trading 212",
    "location": "Portugal"
   },
   "head of demand generation & abm|inato|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Head of Demand Generation & ABM",
    "org": "Inato",
    "location": "USA"
   },
   "marketing engineer (ai agents)|cresta|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Marketing Engineer (AI Agents)",
    "org": "Cresta",
    "location": "USA"
   },
   "enterprise account executive, networks|motive|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Enterprise Account Executive, Networks",
    "org": "Motive",
    "location": "USA"
   },
   "senior product manager|trading 212|bulgaria, germany, ireland, poland, portugal, spain, uk": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Product Manager",
    "org": "Trading 212",
    "location": "Bulgaria, Germany, Ireland, Poland, Portugal, Spain, UK"
   },
   "sales director - site partnerships|inato|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Sales Director - Site Partnerships",
    "org": "Inato",
    "location": "USA"
   },
   "applied data scientist|cresta|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Applied Data Scientist",
    "org": "Cresta",
    "location": "USA"
   },
   "senior quality assurance engineer|trading 212|poland, romania, spain": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Senior Quality Assurance Engineer",
    "org": "Trading 212",
    "location": "Poland, Romania, Spain"
   },
   "content developer|centralreach|usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Content Developer",
    "org": "CentralReach",
    "location": "USA"
   },
   "founding head of brand|melotech|germany, uk, usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Founding Head of Brand",
    "org": "Melotech",
    "location": "Germany, UK, USA"
   },
   "customer support engineer, tier 1 (windows) - brazil|jumpcloud|brazil": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
    "org": "JumpCloud",
    "location": "Brazil"
   },
   "legal engineer (transactional or in-house)|harvey|germany": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Legal Engineer (Transactional or In-house)",
    "org": "Harvey",
    "location": "Germany"
   },
   "payment partnerships manager / associate director|btse|singapore": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Payment Partnerships Manager / Associate Director",
    "org": "BTSE",
    "location": "Singapore"
   },
   "growth manager|melotech|germany, uk, usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Growth Manager",
    "org": "Melotech",
    "location": "Germany, UK, USA"
   },
   "customer support engineer, tier 1 (macos and mdm) - mexico|jumpcloud|mexico": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
    "org": "JumpCloud",
    "location": "Mexico"
   },
   "mid-market customer success manager (latam - spanish speaking)|harvey|mexico": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
    "org": "Harvey",
    "location": "Mexico"
   },
   "product engineer|melotech|germany, uk, usa": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Product Engineer",
    "org": "Melotech",
    "location": "Germany, UK, USA"
   },
   "chief of staff, office of the cto - mexico|jumpcloud|mexico": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Chief of Staff, Office of the CTO - Mexico",
    "org": "JumpCloud",
    "location": "Mexico"
   },
   "legal engineer|harvey|sweden": {
    "first_seen": "2026-12-06T17:08:08+00:00",
-   "last_seen": "2026-12-06T17:08:08+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
    "title": "Legal Engineer",
    "org": "Harvey",
    "location": "Sweden"
@@ -15469,6 +15469,76 @@
    "last_seen": "2026-12-06T17:08:08+00:00",
    "title": "Senior AI & ML Engineer - AML Search Quality",
    "org": "SEON",
+   "location": "Europe"
+  },
+  "solutions architect|solarwinds|belgium": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Solutions Architect",
+   "org": "SolarWinds",
+   "location": "Belgium"
+  },
+  "site reliability engineer (forward deployed)|teleport|uk, usa": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Site Reliability Engineer (Forward Deployed)",
+   "org": "Teleport",
+   "location": "UK, USA"
+  },
+  "senior account manager -federal government sales australia|solarwinds|australia": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Senior Account Manager -Federal Government Sales Australia",
+   "org": "SolarWinds",
+   "location": "Australia"
+  },
+  "technical support engineer (l1/frontline support), apac|databento|china, hong kong, japan, malaysia, singapore, south korea": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Technical Support Engineer (L1/Frontline Support), APAC",
+   "org": "Databento",
+   "location": "China, Hong Kong, Japan, Malaysia, Singapore, South Korea"
+  },
+  "senior manager, value creation (europe)|valdera|europe": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Senior Manager, Value Creation (Europe)",
+   "org": "Valdera",
+   "location": "Europe"
+  },
+  "senior backend engineer|teleport|uk, usa": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Senior Backend Engineer",
+   "org": "Teleport",
+   "location": "UK, USA"
+  },
+  "federal government sales account manager -canberra|solarwinds|australia": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Federal Government Sales Account Manager -Canberra",
+   "org": "SolarWinds",
+   "location": "Australia"
+  },
+  "financial data sales associate, apac|databento|china, hong kong, japan, malaysia, singapore, south korea": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Financial Data Sales Associate, APAC",
+   "org": "Databento",
+   "location": "China, Hong Kong, Japan, Malaysia, Singapore, South Korea"
+  },
+  "partner executive|rithum|uk": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Partner Executive",
+   "org": "Rithum",
+   "location": "UK"
+  },
+  "customer success manager (europe)|valdera|europe": {
+   "first_seen": "2026-12-06T23:21:56+00:00",
+   "last_seen": "2026-12-06T23:21:56+00:00",
+   "title": "Customer Success Manager (Europe)",
+   "org": "Valdera",
    "location": "Europe"
   }
  }
