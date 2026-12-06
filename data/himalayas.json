@@ -3,102 +3,102 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-06T07:31:25+00:00",
+ "collected_at": "2026-12-06T17:08:09+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1174,
+ "total_tracked": 1194,
  "jobs": [
   {
-   "title": "Senior Business Development Manager for B1",
-   "org": "TalentIn",
-   "location": "Cyprus, Gibraltar, Isle of Man, Latvia, Malta, Poland, Portugal",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Chief Revenue Officer (CRO) & Co-founder - AI for Small Law Firms",
-   "org": "FutureSight",
+   "title": "Senior Systems Engineer (MBSE / DoD Modernization)",
+   "org": "NikSoft Systems Corp.",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Data Consultant (all genders)",
-   "org": "Dein Einstieg bei der ]init[ AG",
-   "location": "Germany",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Security Engineer",
-   "org": "SkySlope",
+   "title": "Commercial Enablement Manager",
+   "org": "Rightway",
    "location": "United States",
-   "detail": "$160,000\u2013$180,000/a",
+   "detail": "$90,000\u2013$130,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-   "org": "GitLab",
-   "location": "Canada",
+   "title": "Full Stack (Python & React) Developer",
+   "org": "Hivex",
+   "location": "remote",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "APPSEC/DevSecOps | Mid",
-   "org": "Compass UOL",
-   "location": "Brazil",
+   "title": "Regulatory FSP Director CMC Lead - Remote based in the US",
+   "org": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior IT Enterprise Architect",
-   "org": "Dexcom",
-   "location": "Spain",
-   "detail": "$77,265\u2013$99,990/a",
+   "title": "Staff Product Designer, Graphics & Motion",
+   "org": "HighLevel",
+   "location": "Spain, United Kingdom, United States",
+   "detail": "$190,000\u2013$240,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Consultor\u00eda para la elaboraci\u00f3n de un white paper sobre inclusi\u00f3n financiera y e",
-   "org": "Trickle Up",
-   "location": "Mexico",
+   "title": "Junior BI Analyst (Finance Data)",
+   "org": "Oddin",
+   "location": "Czechia",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Full Stack Developer | Java + Angular | Remoto",
-   "org": "knowmad mood",
-   "location": "Spain",
-   "detail": "$33,000\u2013$40,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Software Engineer (Monitor Team)",
-   "org": "Sysdig",
-   "location": "Serbia, Spain",
+   "title": "Senior Laravel Developer + React - Latin America, Remote",
+   "org": "Bluelight Consulting",
+   "location": "Guatemala",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Facilitators/Performers - Culture/Wellness/Artisanal/Creativity/Coaching (Freela",
-   "org": "Culture Vitale",
-   "location": "Australia, Estonia, France, Singapore, United States",
-   "detail": "Contractor",
+   "title": "Owned Brand Manager Strategic Sourcing & New Verticals",
+   "org": "Thrive Market",
+   "location": "United States",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Business Development Manager",
-   "org": "FedWriters",
+   "title": "Senior Manager, Field Analytics & Insights",
+   "org": "Autodesk",
+   "location": "United States",
+   "detail": "$121,000\u2013$216,590/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Talent Acquisition Coordinator (New Grad - February 2027 Start Date)",
+   "org": "College Board",
+   "location": "United States",
+   "detail": "$44,000\u2013$70,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Benefits Administration Services Associate II",
+   "org": "Conduent",
+   "location": "United States",
+   "detail": "$32,760\u2013$40,950/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Tax Manager - Estate, Gift & Trust Tax",
+   "org": "MBE CPAs",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T13:26:09+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-17T22:24:01+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-06T07:31:25+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-06T17:08:09+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -8575,6 +8575,146 @@
    "title": "Business Consultant - Life Sciences Quality",
    "org": "Veeva Systems",
    "location": "France"
+  },
+  "senior systems engineer (mbse / dod modernization)|niksoft systems corp.|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Senior Systems Engineer (MBSE / DoD Modernization)",
+   "org": "NikSoft Systems Corp.",
+   "location": "United States"
+  },
+  "commercial enablement manager|rightway|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Commercial Enablement Manager",
+   "org": "Rightway",
+   "location": "United States"
+  },
+  "full stack (python & react) developer|hivex|remote": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Full Stack (Python & React) Developer",
+   "org": "Hivex",
+   "location": "remote"
+  },
+  "regulatory fsp director cmc lead - remote based in the us|200510503z thermo fisher scientific pte. ltd.|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Regulatory FSP Director CMC Lead - Remote based in the US",
+   "org": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "location": "United States"
+  },
+  "staff product designer, graphics & motion|highlevel|spain, united kingdom, united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Staff Product Designer, Graphics & Motion",
+   "org": "HighLevel",
+   "location": "Spain, United Kingdom, United States"
+  },
+  "junior bi analyst (finance data)|oddin|czechia": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Junior BI Analyst (Finance Data)",
+   "org": "Oddin",
+   "location": "Czechia"
+  },
+  "senior laravel developer + react - latin america, remote|bluelight consulting|guatemala": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Senior Laravel Developer + React - Latin America, Remote",
+   "org": "Bluelight Consulting",
+   "location": "Guatemala"
+  },
+  "owned brand manager strategic sourcing & new verticals|thrive market|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Owned Brand Manager Strategic Sourcing & New Verticals",
+   "org": "Thrive Market",
+   "location": "United States"
+  },
+  "senior manager, field analytics & insights|autodesk|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Senior Manager, Field Analytics & Insights",
+   "org": "Autodesk",
+   "location": "United States"
+  },
+  "talent acquisition coordinator (new grad - february 2027 start date)|college board|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Talent Acquisition Coordinator (New Grad - February 2027 Start Date)",
+   "org": "College Board",
+   "location": "United States"
+  },
+  "benefits administration services associate ii|conduent|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Benefits Administration Services Associate II",
+   "org": "Conduent",
+   "location": "United States"
+  },
+  "tax manager - estate, gift & trust tax|mbe cpas|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Tax Manager - Estate, Gift & Trust Tax",
+   "org": "MBE CPAs",
+   "location": "United States"
+  },
+  "telecaller - odia (eaze)|lokal|india": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Telecaller - Odia (Eaze)",
+   "org": "Lokal",
+   "location": "India"
+  },
+  "remoto home offirce asesor de atencion al cliente con o sin experiencia / horari|atento|peru": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Remoto Home offirce Asesor de atencion al cliente Con o sin Experiencia / Horari",
+   "org": "Atento",
+   "location": "Peru"
+  },
+  "financial crime operations manager, anti-money laundering|monzo|united kingdom": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Financial Crime Operations Manager, Anti-Money Laundering",
+   "org": "Monzo",
+   "location": "United Kingdom"
+  },
+  "senior character concept artist (6 months ftc/freelance) , lively|keywords studios plc|united kingdom": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Senior Character Concept Artist (6 Months FTC/Freelance) , Lively",
+   "org": "Keywords Studios Plc",
+   "location": "United Kingdom"
+  },
+  "ophthalmology ar and billing specialist|trajectory rcs, llc|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Ophthalmology AR and Billing Specialist",
+   "org": "Trajectory RCS, LLC",
+   "location": "United States"
+  },
+  "manager, fraud performance management (us digital payments)|td|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Manager, Fraud Performance Management (US Digital Payments)",
+   "org": "TD",
+   "location": "United States"
+  },
+  "ai search strategist|terra|united states": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "AI Search Strategist",
+   "org": "Terra",
+   "location": "United States"
+  },
+  "medical billing specialist - ob/gyn | accounts receivable & denial management|winning assistants|philippines": {
+   "first_seen": "2026-12-06T17:08:09+00:00",
+   "last_seen": "2026-12-06T17:08:09+00:00",
+   "title": "Medical Billing Specialist - OB/GYN | Accounts Receivable & Denial Management",
+   "org": "Winning Assistants",
+   "location": "Philippines"
   }
  }
 }

@@ -3,7 +3,7 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-06T07:31:29+00:00",
+ "collected_at": "2026-12-06T17:08:10+00:00",
  "jobs_on_board": 17,
  "new_this_run": 0,
  "total_tracked": 43,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T13:26:11+00:00",
-   "jobs": 11,
-   "new": 0
-  },
   {
    "at": "2026-11-17T22:24:02+00:00",
    "jobs": 12,
@@ -355,6 +350,11 @@
    "at": "2026-12-06T07:31:29+00:00",
    "jobs": 17,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T17:08:10+00:00",
+   "jobs": 17,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -549,112 +549,112 @@
   },
   "seek laboratories, inc. raised (form d)|seek laboratories, inc.|salt lake city, ut": {
    "first_seen": "2026-12-01T11:50:28+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Seek Laboratories, Inc. raised (Form D)",
    "org": "Seek Laboratories, Inc.",
    "location": "Salt Lake City, UT"
   },
   "conexeu sciences inc. (cnxu) raised (form d)|conexeu sciences inc. (cnxu)|reno, nv": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
    "org": "Conexeu Sciences Inc. (CNXU)",
    "location": "Reno, NV"
   },
   "military metals corp. (milif) raised (form d)|military metals corp. (milif)|vancouver, a1": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Military Metals Corp. (MILIF) raised (Form D)",
    "org": "Military Metals Corp. (MILIF)",
    "location": "Vancouver, A1"
   },
   "k2 aerospace-defense investment fund llc raised (form d)|k2 aerospace-defense investment fund llc|hauppauge, ny": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "K2 Aerospace-Defense Investment Fund LLC raised (Form D)",
    "org": "K2 Aerospace-Defense Investment Fund LLC",
    "location": "Hauppauge, NY"
   },
   "asr v qp, llc raised (form d)|asr v qp, llc|atlanta, ga": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "ASR V QP, LLC raised (Form D)",
    "org": "ASR V QP, LLC",
    "location": "Atlanta, GA"
   },
   "asr v investor holdings, llc raised (form d)|asr v investor holdings, llc|atlanta, ga": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "ASR V Investor Holdings, LLC raised (Form D)",
    "org": "ASR V Investor Holdings, LLC",
    "location": "Atlanta, GA"
   },
   "rocket doctor ai inc. raised (form d)|rocket doctor ai inc.|vancouver": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "ROCKET DOCTOR AI INC. raised (Form D)",
    "org": "ROCKET DOCTOR AI INC.",
    "location": "Vancouver"
   },
   "capiton fund vii gmbh & co. kg raised (form d)|capiton fund vii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Capiton Fund VII GmbH & Co. KG raised (Form D)",
    "org": "Capiton Fund VII GmbH & Co. KG",
    "location": "Berlin"
   },
   "kihana, inc. raised (form d)|kihana, inc.|san mateo, ca": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Kihana, Inc. raised (Form D)",
    "org": "Kihana, Inc.",
    "location": "San Mateo, CA"
   },
   "mscp fund i-a, lp raised (form d)|mscp fund i-a, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "MSCP FUND I-A, LP raised (Form D)",
    "org": "MSCP FUND I-A, LP",
    "location": "Chicago, IL"
   },
   "mscp fund i, lp raised (form d)|mscp fund i, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "MSCP FUND I, LP raised (Form D)",
    "org": "MSCP FUND I, LP",
    "location": "Chicago, IL"
   },
   "project a ventures iiia gmbh & co. kg raised (form d)|project a ventures iiia gmbh & co. kg|berlin": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "Project A Ventures IIIa GmbH & Co. KG raised (Form D)",
    "org": "Project A Ventures IIIa GmbH & Co. KG",
    "location": "Berlin"
   },
   "ram tax lien fund iii lp raised (form d)|ram tax lien fund iii lp|moorpark, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "RAM Tax Lien Fund III LP raised (Form D)",
    "org": "RAM Tax Lien Fund III LP",
    "location": "Moorpark, CA"
   },
   "nanoclear technologies, inc. raised (form d)|nanoclear technologies, inc.|pasadena, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "NanoClear Technologies, Inc. raised (Form D)",
    "org": "NanoClear Technologies, Inc.",
    "location": "Pasadena, CA"
   },
   "sambanova systems, inc. raised (form d)|sambanova systems, inc.|palo alto, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "SambaNova Systems, Inc. raised (Form D)",
    "org": "SambaNova Systems, Inc.",
    "location": "Palo Alto, CA"
   },
   "peopleone health, inc. raised (form d)|peopleone health, inc.|oakmont, pa": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-06T07:31:29+00:00",
+   "last_seen": "2026-12-06T17:08:10+00:00",
    "title": "PeopleOne Health, Inc. raised (Form D)",
    "org": "PeopleOne Health, Inc.",
    "location": "Oakmont, PA"
