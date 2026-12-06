@@ -3,18 +3,98 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-05T17:58:24+00:00",
+ "collected_at": "2026-12-06T00:03:28+00:00",
  "jobs_on_board": 50,
- "new_this_run": 50,
- "total_tracked": 2049,
+ "new_this_run": 10,
+ "total_tracked": 2059,
  "jobs": [
+  {
+   "title": "Information Security Engineer",
+   "org": "Zscaler",
+   "location": "Costa Rica",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167590-information-security-engineer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Applied AI Researcher (Agentic Search)",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Software Engineer in Hardware Infrastructure Observability",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior GTM Recruiter (6-month FTC)",
+   "org": "Talentful",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Rust Developer",
+   "org": "Workato",
+   "location": "Germany",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Backend Software Engineer (Build Ecosystem team)",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Support Engineer",
+   "org": "Tenable",
+   "location": "South Korea",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Marketing Manager - GraphAware Solutions",
+   "org": "Neo4j",
+   "location": "Czechia, Spain, UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior ICT Technician",
+   "org": "Nabu Casa",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167578-senior-ict-technician",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Technical Recruiter (6-month FTC)",
+   "org": "Talentful",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc",
+   "new_this_run": true
+  },
   {
    "title": "Director of IT",
    "org": "Nex",
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/167569-director-of-it",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "B2B Account Executive!",
@@ -22,95 +102,10 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/167568-b2b-account-executive",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Advanced Analytics",
-   "org": "CookUnity",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167567-director-advanced-analytics",
-   "new_this_run": true
-  },
-  {
-   "title": "Associate Director, Claims Compliance",
-   "org": "Oscar",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167566-associate-director-claims-compliance",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Commercial Account Manager",
-   "org": "Salesloft",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167564-senior-commercial-account-manager-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Associate Affiliate / Live Creator Manager (12-month contract)",
-   "org": "Nex",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167563-associate-affiliate-live-creator-manager-12-month-contract",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Manager - Rigid Packaging Distribution (Territory-Based Outside Sales)",
-   "org": "Distro",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167562-account-manager-rigid-packaging-distribution-territory-based-outside-sales",
-   "new_this_run": true
-  },
-  {
-   "title": "Control Tower Lead",
-   "org": "CookUnity",
-   "location": "Argentina",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167561-control-tower-lead",
-   "new_this_run": true
-  },
-  {
-   "title": "AI Solutions Engineer",
-   "org": "Superside",
-   "location": "Canada",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167559-ai-solutions-engineer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager",
-   "org": "Salesloft",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167557-customer-success-manager-73",
-   "new_this_run": true
-  },
-  {
-   "title": "Azure Data Engineer",
-   "org": "Lingaro",
-   "location": "Mexico",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/167556-azure-data-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Azure Data Architect",
-   "org": "Lingaro",
-   "location": "Poland",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167555-azure-data-architect",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-16T20:29:23+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-17T03:53:06+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-05T17:58:24+00:00",
    "jobs": 50,
    "new": 50
+  },
+  {
+   "at": "2026-12-06T00:03:28+00:00",
+   "jobs": 50,
+   "new": 10
   }
  ],
  "jobs_seen": {
@@ -14353,280 +14353,280 @@
   },
   "director of it|nex|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Director of IT",
    "org": "Nex",
    "location": "USA"
   },
   "b2b account executive!|distro|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "B2B Account Executive!",
    "org": "Distro",
    "location": "USA"
   },
   "director, advanced analytics|cookunity|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Director, Advanced Analytics",
    "org": "CookUnity",
    "location": "USA"
   },
   "associate director, claims compliance|oscar|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Associate Director, Claims Compliance",
    "org": "Oscar",
    "location": "USA"
   },
   "senior commercial account manager|salesloft|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Senior Commercial Account Manager",
    "org": "Salesloft",
    "location": "USA"
   },
   "associate affiliate / live creator manager (12-month contract)|nex|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Associate Affiliate / Live Creator Manager (12-month contract)",
    "org": "Nex",
    "location": "USA"
   },
   "account manager - rigid packaging distribution (territory-based outside sales)|distro|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Account Manager - Rigid Packaging Distribution (Territory-Based Outside Sales)",
    "org": "Distro",
    "location": "USA"
   },
   "control tower lead|cookunity|argentina": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Control Tower Lead",
    "org": "CookUnity",
    "location": "Argentina"
   },
   "ai solutions engineer|superside|canada": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "AI Solutions Engineer",
    "org": "Superside",
    "location": "Canada"
   },
   "customer success manager|salesloft|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Customer Success Manager",
    "org": "Salesloft",
    "location": "USA"
   },
   "azure data engineer|lingaro|mexico": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Azure Data Engineer",
    "org": "Lingaro",
    "location": "Mexico"
   },
   "azure data architect|lingaro|poland": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Azure Data Architect",
    "org": "Lingaro",
    "location": "Poland"
   },
   "ai/ml engineer - freelancer|lingaro|poland": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "AI/ML Engineer - freelancer",
    "org": "Lingaro",
    "location": "Poland"
   },
   "ai devops engineer|lingaro|poland": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "AI DevOps Engineer",
    "org": "Lingaro",
    "location": "Poland"
   },
   "account director dubai|lingaro|uae": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Account Director Dubai",
    "org": "Lingaro",
    "location": "UAE"
   },
   "senior account executive, growth - australia|temporal technologies|australia": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Senior Account Executive, Growth - Australia",
    "org": "Temporal Technologies",
    "location": "Australia"
   },
   "sales director, cemea|temporal technologies|germany": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Sales Director, CEMEA",
    "org": "Temporal Technologies",
    "location": "Germany"
   },
   "full stack ai engineer|enumerate|latam": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Full Stack AI Engineer",
    "org": "Enumerate",
    "location": "LATAM"
   },
   "learning & development manager (clinical solutions)|precision medicine group|mexico": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Learning & Development Manager (Clinical Solutions)",
    "org": "Precision Medicine Group",
    "location": "Mexico"
   },
   "senior recruiter, apj|temporal technologies|singapore": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Senior Recruiter, APJ",
    "org": "Temporal Technologies",
    "location": "Singapore"
   },
   "senior financial analyst, fp&a|grant street group|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Senior Financial Analyst, FP&A",
    "org": "Grant Street Group",
    "location": "USA"
   },
   "field flex agent - 1099 independent contractor - florida (orlando, tampa, miami, jacksonville, fort myers)|mainstay labs inc.|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Field Flex Agent - 1099 Independent Contractor - Florida (Orlando, Tampa, Miami, Jacksonville, Fort Myers)",
    "org": "Mainstay Labs Inc.",
    "location": "USA"
   },
   "board certified behavior analyst (bcba) - relocation|above and beyond therapy|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Board Certified Behavior Analyst (BCBA) - Relocation",
    "org": "Above and Beyond Therapy",
    "location": "USA"
   },
   "relationship manager - florida|grant street group|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Relationship Manager - Florida",
    "org": "Grant Street Group",
    "location": "USA"
   },
   "real estate agent|mainstay labs inc.|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Real Estate Agent",
    "org": "Mainstay Labs Inc.",
    "location": "USA"
   },
   "technical industry development manager \u2013 cooling|phoenix contact|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Technical Industry Development Manager \u2013 Cooling",
    "org": "Phoenix Contact",
    "location": "USA"
   },
   "board certified behavior analyst (bcba)|above and beyond therapy|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Board Certified Behavior Analyst (BCBA)",
    "org": "Above and Beyond Therapy",
    "location": "USA"
   },
   "commercial counsel|grant street group|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Commercial Counsel",
    "org": "Grant Street Group",
    "location": "USA"
   },
   "senior manager, data center technology & architecture programs|phoenix contact|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Senior Manager, Data Center Technology & Architecture Programs",
    "org": "Phoenix Contact",
    "location": "USA"
   },
   "board certified behavior analyst (bcba|above and beyond therapy|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Board Certified Behavior Analyst (BCBA",
    "org": "Above and Beyond Therapy",
    "location": "USA"
   },
   "operations specialist|amplemarket|portugal": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Operations Specialist",
    "org": "Amplemarket",
    "location": "Portugal"
   },
   "enterprise account executive, clinics (northeast region)|kontakt.io|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Enterprise Account Executive, Clinics (Northeast region)",
    "org": "Kontakt.io",
    "location": "USA"
   },
   "head of partnerships|amplemarket|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Head of Partnerships",
    "org": "Amplemarket",
    "location": "USA"
   },
   "enterprise account executive, clinics (midwest region)|kontakt.io|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Enterprise Account Executive, Clinics (Midwest region)",
    "org": "Kontakt.io",
    "location": "USA"
   },
   "it operations analyst|upguard|australia": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "IT Operations Analyst",
    "org": "UpGuard",
    "location": "Australia"
   },
   "principal product manager, assisted living & memory care|inspiren|canada, usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Principal Product Manager, Assisted Living & Memory Care",
    "org": "Inspiren",
    "location": "Canada, USA"
   },
   "growth marketing manager|amplemarket|europe, usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Growth Marketing Manager",
    "org": "Amplemarket",
    "location": "Europe, USA"
   },
   "enterprise account executive, clinics (west coast region)|kontakt.io|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Enterprise Account Executive, Clinics (West Coast region)",
    "org": "Kontakt.io",
    "location": "USA"
   },
   "clinical success director|inspiren|usa": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Clinical Success Director",
    "org": "Inspiren",
    "location": "USA"
   },
   "fullstack software engineer|amplemarket|emea, latam": {
    "first_seen": "2026-12-05T17:58:24+00:00",
-   "last_seen": "2026-12-05T17:58:24+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
    "title": "Fullstack Software Engineer",
    "org": "Amplemarket",
    "location": "EMEA, LATAM"
@@ -14700,6 +14700,76 @@
    "title": "Customer Solutions Architect",
    "org": "KlearNow.AI",
    "location": "USA"
+  },
+  "information security engineer|zscaler|costa rica": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Information Security Engineer",
+   "org": "Zscaler",
+   "location": "Costa Rica"
+  },
+  "staff applied ai researcher (agentic search)|nebius|europe": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Staff Applied AI Researcher (Agentic Search)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "software engineer in hardware infrastructure observability|nebius|europe": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Software Engineer in Hardware Infrastructure Observability",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior gtm recruiter (6-month ftc)|talentful|uk": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Senior GTM Recruiter (6-month FTC)",
+   "org": "Talentful",
+   "location": "UK"
+  },
+  "senior rust developer|workato|germany": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Senior Rust Developer",
+   "org": "Workato",
+   "location": "Germany"
+  },
+  "senior backend software engineer (build ecosystem team)|nebius|europe": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Senior Backend Software Engineer (Build Ecosystem team)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "technical support engineer|tenable|south korea": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Technical Support Engineer",
+   "org": "Tenable",
+   "location": "South Korea"
+  },
+  "product marketing manager - graphaware solutions|neo4j|czechia, spain, uk": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Product Marketing Manager - GraphAware Solutions",
+   "org": "Neo4j",
+   "location": "Czechia, Spain, UK"
+  },
+  "senior ict technician|nabu casa|europe": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Senior ICT Technician",
+   "org": "Nabu Casa",
+   "location": "Europe"
+  },
+  "senior technical recruiter (6-month ftc)|talentful|uk": {
+   "first_seen": "2026-12-06T00:03:28+00:00",
+   "last_seen": "2026-12-06T00:03:28+00:00",
+   "title": "Senior Technical Recruiter (6-month FTC)",
+   "org": "Talentful",
+   "location": "UK"
   }
  }
 }
