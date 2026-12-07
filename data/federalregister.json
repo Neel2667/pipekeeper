@@ -3,7 +3,7 @@
  "name": "Federal Register \u2014 newest federal documents",
  "category": "government",
  "source": "https://www.federalregister.gov",
- "collected_at": "2026-12-06T23:22:00+00:00",
+ "collected_at": "2026-12-07T08:08:49+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 1075,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T04:20:24+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-11-18T13:57:54+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-06T23:22:00+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-07T08:08:49+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -500,7 +500,7 @@
   },
   "combined notice of filings|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Combined Notice of Filings",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -514,7 +514,7 @@
   },
   "combined notice of filings #1|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Combined Notice of Filings #1",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -724,7 +724,7 @@
   },
   "new postal products|postal regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "New Postal Products",
    "org": "Postal Regulatory Commission",
    "location": null
@@ -780,7 +780,7 @@
   },
   "change in bank control notices; acquisitions of shares of a bank or bank holding company|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
    "org": "Federal Reserve System",
    "location": null
@@ -829,7 +829,7 @@
   },
   "sunshine act meetings|nuclear regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Sunshine Act Meetings",
    "org": "Nuclear Regulatory Commission",
    "location": null
@@ -1158,7 +1158,7 @@
   },
   "information collection being reviewed by the federal communications commission|federal communications commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Information Collection Being Reviewed by the Federal Communications Commission",
    "org": "Federal Communications Commission",
    "location": null
@@ -1228,7 +1228,7 @@
   },
   "center for scientific review; notice of closed meetings|health and human services department, national institutes of health|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Center for Scientific Review; Notice of Closed Meetings",
    "org": "Health and Human Services Department, National Institutes of Health",
    "location": null
@@ -1445,7 +1445,7 @@
   },
   "self-regulatory organizations; the nasdaq stock market llc; notice of filing and immediate effectiveness of proposed rul|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule General 8 Regarding Fees for Interfirm Cabinet Connectivity",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -1473,7 +1473,7 @@
   },
   "self-regulatory organizations; new york stock exchange llc; notice of filing and immediate effectiveness of proposed rul|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend its Price List",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2187,7 +2187,7 @@
   },
   "agency information collection activities; submission to the office of management and budget (omb) for review and approva|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Type-Approval Requirements for Vessel Monitoring Systems (VMS)",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
@@ -2208,7 +2208,7 @@
   },
   "self-regulatory organizations; nyse arca, inc.; notice of filing and immediate effectiveness of proposed rule change to |securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Its Rules its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2229,7 +2229,7 @@
   },
   "self-regulatory organizations; cboe exchange, inc.; notice of filing and immediate effectiveness of a proposed rule chan|securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fees Schedule",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2243,7 +2243,7 @@
   },
   "self-regulatory organizations; nyse american llc; notice of filing and immediate effectiveness of a proposed rule change|securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the NYSE American Options Fee Schedule To Lower Certain Initiating Participant Rebates in Customer Best Execut",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -3055,7 +3055,7 @@
   },
   "airworthiness directives; airbus sas airplanes|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Airworthiness Directives; Airbus SAS Airplanes",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -3279,14 +3279,14 @@
   },
   "self-regulatory organizations; investors exchange llc; notice of filing and immediate effectiveness of proposed rule cha|securities and exchange commission|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.270 Clearly Erroneous Executions",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; memx llc; notice of filing and immediate effectiveness of a proposed rule change to amend|securities and exchange commission|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -3979,7 +3979,7 @@
   },
   "records schedules; availability and request for comments|national archives and records administration|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Records Schedules; Availability and Request for Comments",
    "org": "National Archives and Records Administration",
    "location": null
@@ -5288,7 +5288,7 @@
   },
   "self-regulatory organizations; texas stock exchange llc; notice of filing and immediate effectiveness of proposed rule c|securities and exchange commission|": {
    "first_seen": "2026-11-26T08:16:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend TXSE Rule 11.021 Concerning the Resumption of Trading Following a Level 3 Market-Wide Circuit Breaker Hal",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -5477,7 +5477,7 @@
   },
   "self-regulatory organizations; nyse texas, inc.; notice of filing and immediate effectiveness of proposed rule change to|securities and exchange commission|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -5687,7 +5687,7 @@
   },
   "information collection being reviewed by the federal communications commission under delegated authority|federal communications commission|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
    "org": "Federal Communications Commission",
    "location": null
@@ -7437,448 +7437,448 @@
   },
   "technical amendment to list of user fee airports: adding waterbury-oxford airport and removing two airports|homeland security department, u.s. customs and border protection|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
    "org": "Homeland Security Department, U.S. Customs and Border Protection",
    "location": null
   },
   "cost of living adjustment to royalty rates for webcaster statutory license|library of congress, copyright royalty board|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
    "org": "Library of Congress, Copyright Royalty Board",
    "location": null
   },
   "notice of proposals to engage in or to acquire companies engaged in permissible nonbanking activities|federal reserve system|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities",
    "org": "Federal Reserve System",
    "location": null
   },
   "presidential declaration of a major disaster for public assistance only for the state of kansas|small business administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Kansas",
    "org": "Small Business Administration",
    "location": null
   },
   "presidential declaration of a major disaster for public assistance only for the state of washington|small business administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Washington",
    "org": "Small Business Administration",
    "location": null
   },
   "agency information collection activities; submission to the office of management and budget for review and approval; req|transportation department, national highway traffic safety administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests",
    "org": "Transportation Department, National Highway Traffic Safety Administration",
    "location": null
   },
   "endangered and threatened wildlife and plants; initiation of 5-year reviews of seven northeastern species|interior department, fish and wildlife service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species",
    "org": "Interior Department, Fish and Wildlife Service",
    "location": null
   },
   "notice of public meeting of the west virginia advisory committee to the u.s. commission on civil rights|civil rights commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Notice of Public Meeting of the West Virginia Advisory Committee to the U.S. Commission on Civil Rights",
    "org": "Civil Rights Commission",
    "location": null
   },
   "agency information collection activity: description of materials|veterans affairs department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activity: Description of Materials",
    "org": "Veterans Affairs Department",
    "location": null
   },
   "ffp missouri 2, llc; notice of request for extension of time to commence and complete construction accepted for filing, |energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "restricted area: fort mcnair|defense department, engineers corps|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Restricted Area: Fort McNair",
    "org": "Defense Department, Engineers Corps",
    "location": null
   },
   "additional reconsideration standards of performance for new, reconstructed, and modified sources and emissions guideline|environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "becoming a labor arbitrator refresher course|federal mediation and conciliation service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Becoming A Labor Arbitrator Refresher Course",
    "org": "Federal Mediation and Conciliation Service",
    "location": null
   },
   "nordwind airlines, leningradskaya str., building 25, office 27.28, khimki city, 141402, russia; order renewing temporary|commerce department, industry and security bureau|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
    "org": "Commerce Department, Industry and Security Bureau",
    "location": null
   },
   "truck bed covers from china; determination|international trade commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Truck Bed Covers From China; Determination",
    "org": "International Trade Commission",
    "location": null
   },
   "coastal migratory pelagic resources in the gulf of america and atlantic region; framework amendment 14|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "horse protection|agriculture department, animal and plant health inspection service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Horse Protection",
    "org": "Agriculture Department, Animal and Plant Health Inspection Service",
    "location": null
   },
   "disciplinary appeals board panel|veterans affairs department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Disciplinary Appeals Board Panel",
    "org": "Veterans Affairs Department",
    "location": null
   },
   "the shyft group, inc., formerly spartan motors usa, inc., denial of petition for decision of inconsequential noncomplian|transportation department, national highway traffic safety administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "The Shyft Group, Inc., Formerly Spartan Motors USA, Inc., Denial of Petition for Decision of Inconsequential Noncompliance",
    "org": "Transportation Department, National Highway Traffic Safety Administration",
    "location": null
   },
   "update to notification of travel authorization validity period changes under the visa waiver program|homeland security department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
    "org": "Homeland Security Department",
    "location": null
   },
   "agency information collection activities; extension; medical records privacy act release form|homeland security department, u.s. customs and border protection|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Extension; Medical Records Privacy Act Release Form",
    "org": "Homeland Security Department, U.S. Customs and Border Protection",
    "location": null
   },
   "agency information collection activities; extension; application to pay off or discharge an alien crewman (cbp form i-40|homeland security department, u.s. customs and border protection|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Extension; Application To Pay Off or Discharge an Alien Crewman (CBP Form I-408)",
    "org": "Homeland Security Department, U.S. Customs and Border Protection",
    "location": null
   },
   "agency information collection activities: proposed collection; comment request|health and human services department, centers for medicare & medicaid services|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
    "org": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
    "location": null
   },
   "providing submissions in electronic format-postmarketing safety reports (revised); draft guidance for industry; availabi|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "department of the air force scientific advisory board; notice of federal advisory committee meeting|defense department, air force department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Department of the Air Force Scientific Advisory Board; Notice of Federal Advisory Committee Meeting",
    "org": "Defense Department, Air Force Department",
    "location": null
   },
   "agency information collection activities; proposed collection; comments requested; revising a previously approved collec|justice department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Proposed Collection; Comments Requested; Revising a Previously Approved Collection; Title: Drug Activity Questionnaire-ATF Form 8620.12",
    "org": "Justice Department",
    "location": null
   },
   "marine mammals; file no. 29879|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Marine Mammals; File No. 29879",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "compliance policy for registration and product listing for owners and operators of domestic tobacco product establishmen|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "notice of appointments of individuals to serve as members of performance review boards|national labor relations board|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Notice of Appointments of Individuals To Serve as Members of Performance Review Boards",
    "org": "National Labor Relations Board",
    "location": null
   },
   "agency information collection activities; renewal of an approved information collection: inspection, repair and maintena|transportation department, federal motor carrier safety administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Inspection, Repair and Maintenance",
    "org": "Transportation Department, Federal Motor Carrier Safety Administration",
    "location": null
   },
   "nhtsa workshop on aftermarket modifications and adas performance; change of meeting location|transportation department, national highway traffic safety administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "NHTSA Workshop on Aftermarket Modifications and ADAS Performance; Change of Meeting Location",
    "org": "Transportation Department, National Highway Traffic Safety Administration",
    "location": null
   },
   "60-day notice of proposed information collection: ds-5544, \u201creport visa fraud\u201d form|state department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "60-Day Notice of Proposed Information Collection: DS-5544, \u201cReport Visa Fraud\u201d Form",
    "org": "State Department",
    "location": null
   },
   "establishment of the conneaut creek viticultural area|treasury department, alcohol and tobacco tax and trade bureau|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Establishment of the Conneaut Creek Viticultural Area",
    "org": "Treasury Department, Alcohol and Tobacco Tax and Trade Bureau",
    "location": null
   },
   "renaming of the mendocino ridge viticultural area|treasury department, alcohol and tobacco tax and trade bureau|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Renaming of the Mendocino Ridge Viticultural Area",
    "org": "Treasury Department, Alcohol and Tobacco Tax and Trade Bureau",
    "location": null
   },
   "bureau of political-military affairs, directorate of defense trade controls: notifications to the congress of proposed c|state department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Bureau of Political-Military Affairs, Directorate of Defense Trade Controls: Notifications to the Congress of Proposed Commercial Export Licenses",
    "org": "State Department",
    "location": null
   },
   "safety zone; downed aircraft, san juan harbor; san juan, pr|homeland security department, coast guard|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "record of decision; upper maple river watershed plan environmental impact statement, north dakota|agriculture department, natural resources conservation service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Record of Decision; Upper Maple River Watershed Plan Environmental Impact Statement, North Dakota",
    "org": "Agriculture Department, Natural Resources Conservation Service",
    "location": null
   },
   "2026 quarterly listings; third quarter; safety zones, security zones, and special local regulations|homeland security department, coast guard|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "establishment of class e airspace over lexington, va|transportation department, federal aviation administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Establishment of Class E Airspace Over Lexington, VA",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
   },
   "kentucky; approval of state plans for designated facilities and pollutants; control of emissions from existing municipal|environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "change in rates and classifications of general applicability for competitive products|postal service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Change in Rates and Classifications of General Applicability for Competitive Products",
    "org": "Postal Service",
    "location": null
   },
   "donald nchamukong: final debarment order|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Donald Nchamukong: Final Debarment Order",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "certain existing chemicals; request to submit unpublished health and safety data under the toxic substances control act |environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "agency information collection activities; proposed information collection request; comment request; public water system |environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Public Water System Supervision Program (Renewal)",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "60 day notice of request for extension of a currently approved information collection: advance of loan funds and budgeta|agriculture department, rural utilities service|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "60 Day Notice of Request for Extension of a Currently Approved Information Collection: Advance of Loan Funds and Budgetary Control and Other Related Burdens, OMB Control No.: 0572-0015",
    "org": "Agriculture Department, Rural Utilities Service",
    "location": null
   },
   "certain balloon dilation devices, systems, and components thereof; notice of a final determination finding a violation o|international trade commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of Investigation",
    "org": "International Trade Commission",
    "location": null
   },
   "oil country tubular goods from austria, taiwan, and united arab emirates; scheduling of the final phase of countervailin|international trade commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Oil Country Tubular Goods From Austria, Taiwan, and United Arab Emirates; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
    "org": "International Trade Commission",
    "location": null
   },
   "agency information collection activities; proposed information collection request; comment request; on-highway motorcycl|environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; On-Highway Motorcycle Certification and Compliance Program (Renewal)",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "credit watch termination initiative; terminations of direct endorsement (de) approval|housing and urban development department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval",
    "org": "Housing and Urban Development Department",
    "location": null
   },
   "agency information collection activities; submission for omb review; comment request; extension: rule 498|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Rule 498",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; nasdaq ise, llc; notice of filing and immediate effectiveness of a proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Decrease the Exchange's Options Regulatory Fee (ORF)",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "notice of clarifications to the harmonized tariff schedule of the united states for duties imposed by presidential procl|commerce department, industry and security bureau|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
    "org": "Commerce Department, Industry and Security Bureau",
    "location": null
   },
   "self-regulatory organizations; nyse american llc; notice of filing and immediate effectiveness of proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18E Trading Halts",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; texas stock exchange llc; notice of designation of longer period for commission action on|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Exchange Rule 13.003 Related ",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; kalshiex llc; notice of filing and immediate effectiveness of a proposed rule change rela|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; KalshiEX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change Relating to Listing Standards for Security Futures Products",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; cboe bzx exchange, inc.; notice of filing and immediate effectiveness of proposed rule ch|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend BZX Rule 11.18 To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty-Seventh ",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; cboe edgx exchange, inc.; notice of filing and immediate effectiveness of proposed rule c|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Adopt New EDGX Rule 11.16(c) To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations: long-term stock exchange, inc.; notice of filing of proposed rule change to adopt a volun|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Sy",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "advisory committee on the medical uses of isotopes: call for nominations|nuclear regulatory commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Advisory Committee on the Medical Uses of Isotopes: Call for Nominations",
    "org": "Nuclear Regulatory Commission",
    "location": null
   },
   "notice of adoption of the categorical exclusions under section 109 of the national environmental policy act|denali commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Notice of Adoption of the Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
    "org": "Denali Commission",
    "location": null
   },
   "agency information collection activities; proposed information collection request; comment request; environmental educat|environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Environmental Education Local Grants Progress Report Form",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "30-day notice of proposed information collection: department of state acquisition regulation (dosar)|state department|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "30-Day Notice of Proposed Information Collection: Department of State Acquisition Regulation (DOSAR)",
    "org": "State Department",
    "location": null
   },
   "presidential declaration of a major disaster for public assistance only for the state of ohio|small business administration|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Ohio",
    "org": "Small Business Administration",
    "location": null
   },
   "senior executive service performance review board; membership|environmental protection agency|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-06T23:22:00+00:00",
+   "last_seen": "2026-12-07T08:08:49+00:00",
    "title": "Senior Executive Service Performance Review Board; Membership",
    "org": "Environmental Protection Agency",
    "location": null

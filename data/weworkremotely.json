@@ -3,9 +3,9 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-06T23:21:55+00:00",
+ "collected_at": "2026-12-07T08:08:45+00:00",
  "jobs_on_board": 25,
- "new_this_run": 2,
+ "new_this_run": 0,
  "total_tracked": 99,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "Back-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Code Reviewer - C++/C# (LATAM)",
@@ -22,7 +22,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Code Reviewer - Golang",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T04:20:20+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-11-18T13:57:47+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-06T23:21:55+00:00",
    "jobs": 25,
    "new": 2
+  },
+  {
+   "at": "2026-12-07T08:08:45+00:00",
+   "jobs": 25,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -514,7 +514,7 @@
   },
   "head of technology|sanctuary computer|": {
    "first_seen": "2026-11-15T10:13:27+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Head of Technology",
    "org": "Sanctuary Computer",
    "location": null
@@ -871,7 +871,7 @@
   },
   "cloud systems administrator|oneimaging|": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Cloud Systems Administrator",
    "org": "OneImaging",
    "location": null
@@ -885,49 +885,49 @@
   },
   "support engineer, paygo|exa|": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Support Engineer, PAYGO",
    "org": "Exa",
    "location": null
   },
   "senior magento developer|lemon.io|": {
    "first_seen": "2026-11-29T08:51:16+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Senior Magento Developer",
    "org": "Lemon.io",
    "location": null
   },
   "cad scripting expert|toptal|": {
    "first_seen": "2026-11-29T08:51:16+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "CAD scripting Expert",
    "org": "Toptal",
    "location": null
   },
   "data platform architect|proarch|": {
    "first_seen": "2026-11-30T08:35:07+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Data Platform Architect",
    "org": "ProArch",
    "location": null
   },
   "business system analyst|proarch|": {
    "first_seen": "2026-11-30T08:35:07+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Business System Analyst",
    "org": "ProArch",
    "location": null
   },
   "adjunct instructor - multiple disciplines|university of the people|": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Adjunct Instructor - Multiple Disciplines",
    "org": "University of the People",
    "location": null
   },
   "assistant editor|changing lives productions llc|": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Assistant Editor",
    "org": "Changing Lives Productions LLC",
    "location": null
@@ -941,112 +941,112 @@
   },
   "data engineer ii, credit reporting|sezzle|": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Data Engineer II, Credit Reporting",
    "org": "Sezzle",
    "location": null
   },
   "senior data engineer, credit reporting|sezzle|": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Senior Data Engineer, Credit Reporting",
    "org": "Sezzle",
    "location": null
   },
   "ai-assisted story writer (1099 contract)|crazy maple studio|": {
    "first_seen": "2026-12-03T13:24:13+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "AI-Assisted Story Writer (1099 Contract)",
    "org": "Crazy Maple Studio",
    "location": null
   },
   "databricks qa engineer|v4c.ai|": {
    "first_seen": "2026-12-03T13:24:13+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Databricks QA Engineer",
    "org": "V4C.ai",
    "location": null
   },
   "staff software engineer, ecosystem|boulevard|": {
    "first_seen": "2026-12-03T13:24:13+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Staff Software Engineer, Ecosystem",
    "org": "Boulevard",
    "location": null
   },
   "newsletter team co-lead|wevote|": {
    "first_seen": "2026-12-04T08:36:48+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Newsletter Team Co-Lead",
    "org": "WeVote",
    "location": null
   },
   "financial controller 1|wevote|": {
    "first_seen": "2026-12-04T08:36:48+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Financial Controller 1",
    "org": "WeVote",
    "location": null
   },
   "director, solutions engineering|rhondos inc|": {
    "first_seen": "2026-12-04T08:36:48+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Director, Solutions Engineering",
    "org": "RHONDOS Inc",
    "location": null
   },
   "managing editor (volunteer)|wevote|": {
    "first_seen": "2026-12-04T17:57:49+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Managing Editor (Volunteer)",
    "org": "WeVote",
    "location": null
   },
   "1 on 1 elementary math tutor (remote in us)|think academy us|": {
    "first_seen": "2026-12-05T00:57:28+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "1 on 1 Elementary Math Tutor (Remote in US)",
    "org": "Think Academy US",
    "location": null
   },
   "senior data engineers|movement labs|": {
    "first_seen": "2026-12-05T17:58:23+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Senior Data Engineers",
    "org": "Movement Labs",
    "location": null
   },
   "senior software engineer, verticals (ai native)|life360|": {
    "first_seen": "2026-12-05T17:58:23+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Senior Software Engineer, Verticals (AI Native)",
    "org": "Life360",
    "location": null
   },
   "code reviewer - golang|careerflow.ai|": {
    "first_seen": "2026-12-06T00:03:27+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Code Reviewer - Golang",
    "org": "Careerflow.ai",
    "location": null
   },
   "director of content strategy|wevote|": {
    "first_seen": "2026-12-06T00:03:27+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Director of Content Strategy",
    "org": "WeVote",
    "location": null
   },
   "ai creative engineer (social media)|elvoro|": {
    "first_seen": "2026-12-06T23:21:55+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "AI Creative Engineer (Social Media)",
    "org": "Elvoro",
    "location": null
   },
   "code reviewer - c++/c# (latam)|careerflow.ai|": {
    "first_seen": "2026-12-06T23:21:55+00:00",
-   "last_seen": "2026-12-06T23:21:55+00:00",
+   "last_seen": "2026-12-07T08:08:45+00:00",
    "title": "Code Reviewer - C++/C# (LATAM)",
    "org": "Careerflow.ai",
    "location": null
