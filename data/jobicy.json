@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-08T07:42:23+00:00",
+ "collected_at": "2026-12-08T20:26:16+00:00",
  "jobs_on_board": 50,
- "new_this_run": 48,
- "total_tracked": 2315,
+ "new_this_run": 49,
+ "total_tracked": 2364,
  "jobs": [
   {
-   "title": "(Senior) Product Manager - Member Management (m/f/d)",
-   "org": "Pliant",
-   "location": "Europe",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive - CFO Solutions",
-   "org": "Drivetrain",
-   "location": "Europe",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167992-account-executive-cfo-solutions",
-   "new_this_run": true
-  },
-  {
-   "title": "APAC Regional Lead, Stablecoin Solutions",
-   "org": "Anchorage Digital",
-   "location": "Singapore",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167991-apac-regional-lead-stablecoin-solutions",
-   "new_this_run": true
-  },
-  {
-   "title": "Regional Marketing Manager, LATAM",
-   "org": "Amplitude",
-   "location": "Brazil",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167990-regional-marketing-manager-latam",
-   "new_this_run": true
-  },
-  {
-   "title": "Strategic Account Executive, Singapore",
-   "org": "Fieldguide",
-   "location": "Singapore",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167989-strategic-account-executive-singapore-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Institution Growth & Business Management Manager",
-   "org": "OKX",
-   "location": "APAC",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167988-institution-growth-business-management-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Solution Engineer - Atlassian Ecosystem (German Speaker)",
-   "org": "Appfire",
-   "location": "Spain",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167987-senior-solution-engineer-atlassian-ecosystem-german-speaker",
-   "new_this_run": true
-  },
-  {
-   "title": "Partner Engineer",
-   "org": "Contentstack",
-   "location": "EMEA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Payments & Fraud Operations Specialist (m/f/d)",
-   "org": "Pliant",
-   "location": "Germany",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167985-payments-fraud-operations-specialist-m-f-d",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Revenue Ops",
-   "org": "Alan",
-   "location": "Belgium, France, Spain",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/167983-senior-revenue-ops-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Manager, Financial Services",
-   "org": "Skimmer",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167982-senior-product-manager-financial-services",
-   "new_this_run": true
-  },
-  {
-   "title": "Producer Commission Analyst",
-   "org": "Signers National",
+   "title": "Regional Sales Manager",
+   "org": "Numa",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/167981-producer-commission-analyst",
+   "url": "https://jobicy.com/jobs/168100-regional-sales-manager-5",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Director, NAM Channels Sales",
+   "org": "ChargePoint",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168099-senior-director-nam-channels-sales",
+   "new_this_run": true
+  },
+  {
+   "title": "Freight Agent | Remote | Entrepreneurial Opportunity!",
+   "org": "Distro",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168098-freight-agent-remote-entrepreneurial-opportunity",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Account Executive, Public Charging",
+   "org": "ChargePoint",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168096-senior-account-executive-public-charging",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Manager",
+   "org": "Numa",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168094-product-manager-19",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Account Executive - Northern California",
+   "org": "ChargePoint",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168093-senior-account-executive-northern-california",
+   "new_this_run": true
+  },
+  {
+   "title": "Metro Field Engineer",
+   "org": "ChargePoint",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168090-metro-field-engineer",
+   "new_this_run": true
+  },
+  {
+   "title": "Client Service Manager",
+   "org": "Stanley Consultants",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168089-client-service-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "QA Analyst",
+   "org": "PolicyMe",
+   "location": "Canada",
+   "detail": "Entry-Level, Junior",
+   "url": "https://jobicy.com/jobs/168088-qa-analyst",
+   "new_this_run": true
+  },
+  {
+   "title": "Freelance Question Reviewers (Anesthesia )",
+   "org": "AMBOSS",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168085-freelance-question-reviewers-anesthesia",
+   "new_this_run": true
+  },
+  {
+   "title": "LPN / LVN - Remote Nurse (FT)",
+   "org": "Flagler Health",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168084-lpn-lvn-remote-nurse-ft",
+   "new_this_run": true
+  },
+  {
+   "title": "GTM Enablement Program Manager",
+   "org": "1mind",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168083-gtm-enablement-program-manager",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T03:27:10+00:00",
-   "jobs": 50,
-   "new": 15
-  },
   {
    "at": "2026-11-19T13:05:35+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-08T07:42:23+00:00",
    "jobs": 50,
    "new": 48
+  },
+  {
+   "at": "2026-12-08T20:26:16+00:00",
+   "jobs": 50,
+   "new": 49
   }
  ],
  "jobs_seen": {
@@ -2845,7 +2845,7 @@
   },
   "client revenue manager|beyond|usa": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-11-19T03:27:10+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
    "title": "Client Revenue Manager",
    "org": "Beyond",
    "location": "USA"
@@ -16562,6 +16562,349 @@
    "title": "UX Designer - Developer experience",
    "org": "Canonical",
    "location": "EMEA"
+  },
+  "regional sales manager|numa|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Regional Sales Manager",
+   "org": "Numa",
+   "location": "USA"
+  },
+  "senior director, nam channels sales|chargepoint|canada": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Director, NAM Channels Sales",
+   "org": "ChargePoint",
+   "location": "Canada"
+  },
+  "freight agent | remote | entrepreneurial opportunity!|distro|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Freight Agent | Remote | Entrepreneurial Opportunity!",
+   "org": "Distro",
+   "location": "USA"
+  },
+  "senior account executive, public charging|chargepoint|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Account Executive, Public Charging",
+   "org": "ChargePoint",
+   "location": "USA"
+  },
+  "product manager|numa|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Product Manager",
+   "org": "Numa",
+   "location": "USA"
+  },
+  "senior account executive - northern california|chargepoint|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Account Executive - Northern California",
+   "org": "ChargePoint",
+   "location": "USA"
+  },
+  "metro field engineer|chargepoint|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Metro Field Engineer",
+   "org": "ChargePoint",
+   "location": "USA"
+  },
+  "client service manager|stanley consultants|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Client Service Manager",
+   "org": "Stanley Consultants",
+   "location": "USA"
+  },
+  "qa analyst|policyme|canada": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "QA Analyst",
+   "org": "PolicyMe",
+   "location": "Canada"
+  },
+  "freelance question reviewers (anesthesia )|amboss|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Freelance Question Reviewers (Anesthesia )",
+   "org": "AMBOSS",
+   "location": "USA"
+  },
+  "lpn / lvn - remote nurse (ft)|flagler health|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "LPN / LVN - Remote Nurse (FT)",
+   "org": "Flagler Health",
+   "location": "USA"
+  },
+  "gtm enablement program manager|1mind|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "GTM Enablement Program Manager",
+   "org": "1mind",
+   "location": "USA"
+  },
+  "senior accountant, corporate accounting|liftoff|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Accountant, Corporate Accounting",
+   "org": "Liftoff",
+   "location": "USA"
+  },
+  "business manager, valuations and forecasting|mission lane|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Business Manager, Valuations and Forecasting",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "enterprise business development manager|angi|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Enterprise Business Development Manager",
+   "org": "ANGI",
+   "location": "USA"
+  },
+  "medical assistant (\u201ccare counselor\u201d)|flagler health|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Medical Assistant (\u201cCare Counselor\u201d)",
+   "org": "Flagler Health",
+   "location": "USA"
+  },
+  "manager, financial reporting|liftoff|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Manager, Financial Reporting",
+   "org": "Liftoff",
+   "location": "USA"
+  },
+  "associate general counsel, corporate|mission lane|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Associate General Counsel, Corporate",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "enterprise account executive|angi|usa": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "ANGI",
+   "location": "USA"
+  },
+  "sales administrator|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Sales Administrator",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "ai engineer \u2014 ffg ai fellowship (part-time, founding cohort)|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "AI Engineer \u2014 FFG AI Fellowship (Part-Time, Founding Cohort)",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "meta ads specialist (part-time to full-time)|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Meta Ads Specialist (Part-Time to Full-Time)",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "ai native website developer & designer|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "AI Native Website Developer & Designer",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "vp, product|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "VP, Product",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "senior seo & geo strategist (subject matter expert)|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior SEO & GEO Strategist (Subject Matter Expert)",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "senior salesforce administrator (service cloud)|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Salesforce Administrator (Service Cloud)",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "product designer|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Product Designer",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "senior data analyst|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Data Analyst",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "ai-enabled copywriter (in-house)|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "AI-Enabled Copywriter (In-House)",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "people systems specialist (12 month, ftc)|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "People Systems Specialist (12 Month, FTC)",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "sales director/ customer executive - south east asia|parallel wireless|malaysia": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Sales Director/ Customer Executive - South East Asia",
+   "org": "Parallel Wireless",
+   "location": "Malaysia"
+  },
+  "graphic designer (in-house)|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Graphic Designer (In-House)",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "director, data engineering|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Director, Data Engineering",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "director, solution sales engineering, pacific region (new zealand)|parallel wireless|new zealand": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Director, Solution Sales Engineering, Pacific region (New Zealand)",
+   "org": "Parallel Wireless",
+   "location": "New Zealand"
+  },
+  "qa automation & devops specialist|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "QA Automation & DevOps Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "data analyst|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Data Analyst",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "director, solution sales engineering, asia region (singapore)|parallel wireless|singapore": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Director, Solution Sales Engineering, Asia region (Singapore)",
+   "org": "Parallel Wireless",
+   "location": "Singapore"
+  },
+  "head of product - growth *eu/uk remote*(m/f/d)|pliant|europe": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
+   "org": "Pliant",
+   "location": "Europe"
+  },
+  "video editor|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Video Editor",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "customer experience manager (renewals)|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Customer Experience Manager (Renewals)",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "director, solution sales engineering, asia region (philippines)|parallel wireless|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Director, Solution Sales Engineering, Asia region (Philippines)",
+   "org": "Parallel Wireless",
+   "location": "Philippines"
+  },
+  "payment program manager \u2013 card issuing (m/f/d)|pliant|germany": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Payment Program Manager \u2013 Card Issuing (m/f/d)",
+   "org": "Pliant",
+   "location": "Germany"
+  },
+  "community & events specialist|foundry for good|philippines": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Community & Events Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "enterprise kyb manager|airtm|argentina": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Enterprise KYB Manager",
+   "org": "Airtm",
+   "location": "Argentina"
+  },
+  "customer experience manager (education adoption & engagement)|everway|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Customer Experience Manager (Education Adoption & Engagement)",
+   "org": "Everway",
+   "location": "UK"
+  },
+  "director, solution sales engineering, asia region (malaysia)|parallel wireless|malaysia": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Director, Solution Sales Engineering, Asia region (Malaysia)",
+   "org": "Parallel Wireless",
+   "location": "Malaysia"
+  },
+  "staff site reliability engineer, finops|sumo logic|costa rica": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Staff Site Reliability Engineer, FinOps",
+   "org": "Sumo Logic",
+   "location": "Costa Rica"
+  },
+  "engineering manager - platform core *eu/uk remote* (m/f/d)|pliant|europe": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
+   "org": "Pliant",
+   "location": "Europe"
+  },
+  "senior enterprise account executive ii|salsify|uk": {
+   "first_seen": "2026-12-08T20:26:16+00:00",
+   "last_seen": "2026-12-08T20:26:16+00:00",
+   "title": "Senior Enterprise Account Executive II",
+   "org": "Salsify",
+   "location": "UK"
   }
  }
 }
