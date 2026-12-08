@@ -3,9 +3,9 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-07T21:53:04+00:00",
+ "collected_at": "2026-12-08T07:42:25+00:00",
  "jobs_on_board": 21,
- "new_this_run": 3,
+ "new_this_run": 0,
  "total_tracked": 46,
  "jobs": [
   {
@@ -30,7 +30,7 @@
    "location": "Boulder, CO",
    "detail": "SEC Form D \u00b7 filed 2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/1965109/000196510926000001/0001965109-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Seek Laboratories, Inc. raised (Form D)",
@@ -78,7 +78,7 @@
    "location": "Cairo, GA",
    "detail": "SEC Form D \u00b7 filed 2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/2168829/000216882926000001/0002168829-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "MSCP FUND I, LP raised (Form D)",
@@ -102,15 +102,10 @@
    "location": "Gandhinagar",
    "detail": "SEC Form D \u00b7 filed 2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/2167888/000216788826000001/0002167888-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T21:56:26+00:00",
-   "jobs": 8,
-   "new": 1
-  },
   {
    "at": "2026-11-19T03:27:12+00:00",
    "jobs": 8,
@@ -355,6 +350,11 @@
    "at": "2026-12-07T21:53:04+00:00",
    "jobs": 21,
    "new": 3
+  },
+  {
+   "at": "2026-12-08T07:42:25+00:00",
+   "jobs": 21,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -479,7 +479,7 @@
   },
   "peachtree credit fund iv, lp raised (form d)|peachtree credit fund iv, lp|atlanta, ga": {
    "first_seen": "2026-11-19T21:33:38+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Peachtree Credit Fund IV, LP raised (Form D)",
    "org": "Peachtree Credit Fund IV, LP",
    "location": "Atlanta, GA"
@@ -549,133 +549,133 @@
   },
   "seek laboratories, inc. raised (form d)|seek laboratories, inc.|salt lake city, ut": {
    "first_seen": "2026-12-01T11:50:28+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Seek Laboratories, Inc. raised (Form D)",
    "org": "Seek Laboratories, Inc.",
    "location": "Salt Lake City, UT"
   },
   "conexeu sciences inc. (cnxu) raised (form d)|conexeu sciences inc. (cnxu)|reno, nv": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
    "org": "Conexeu Sciences Inc. (CNXU)",
    "location": "Reno, NV"
   },
   "military metals corp. (milif) raised (form d)|military metals corp. (milif)|vancouver, a1": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Military Metals Corp. (MILIF) raised (Form D)",
    "org": "Military Metals Corp. (MILIF)",
    "location": "Vancouver, A1"
   },
   "k2 aerospace-defense investment fund llc raised (form d)|k2 aerospace-defense investment fund llc|hauppauge, ny": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "K2 Aerospace-Defense Investment Fund LLC raised (Form D)",
    "org": "K2 Aerospace-Defense Investment Fund LLC",
    "location": "Hauppauge, NY"
   },
   "asr v qp, llc raised (form d)|asr v qp, llc|atlanta, ga": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "ASR V QP, LLC raised (Form D)",
    "org": "ASR V QP, LLC",
    "location": "Atlanta, GA"
   },
   "asr v investor holdings, llc raised (form d)|asr v investor holdings, llc|atlanta, ga": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "ASR V Investor Holdings, LLC raised (Form D)",
    "org": "ASR V Investor Holdings, LLC",
    "location": "Atlanta, GA"
   },
   "rocket doctor ai inc. raised (form d)|rocket doctor ai inc.|vancouver": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "ROCKET DOCTOR AI INC. raised (Form D)",
    "org": "ROCKET DOCTOR AI INC.",
    "location": "Vancouver"
   },
   "capiton fund vii gmbh & co. kg raised (form d)|capiton fund vii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Capiton Fund VII GmbH & Co. KG raised (Form D)",
    "org": "Capiton Fund VII GmbH & Co. KG",
    "location": "Berlin"
   },
   "kihana, inc. raised (form d)|kihana, inc.|san mateo, ca": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Kihana, Inc. raised (Form D)",
    "org": "Kihana, Inc.",
    "location": "San Mateo, CA"
   },
   "mscp fund i-a, lp raised (form d)|mscp fund i-a, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "MSCP FUND I-A, LP raised (Form D)",
    "org": "MSCP FUND I-A, LP",
    "location": "Chicago, IL"
   },
   "mscp fund i, lp raised (form d)|mscp fund i, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "MSCP FUND I, LP raised (Form D)",
    "org": "MSCP FUND I, LP",
    "location": "Chicago, IL"
   },
   "project a ventures iiia gmbh & co. kg raised (form d)|project a ventures iiia gmbh & co. kg|berlin": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Project A Ventures IIIa GmbH & Co. KG raised (Form D)",
    "org": "Project A Ventures IIIa GmbH & Co. KG",
    "location": "Berlin"
   },
   "ram tax lien fund iii lp raised (form d)|ram tax lien fund iii lp|moorpark, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "RAM Tax Lien Fund III LP raised (Form D)",
    "org": "RAM Tax Lien Fund III LP",
    "location": "Moorpark, CA"
   },
   "nanoclear technologies, inc. raised (form d)|nanoclear technologies, inc.|pasadena, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "NanoClear Technologies, Inc. raised (Form D)",
    "org": "NanoClear Technologies, Inc.",
    "location": "Pasadena, CA"
   },
   "sambanova systems, inc. raised (form d)|sambanova systems, inc.|palo alto, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "SambaNova Systems, Inc. raised (Form D)",
    "org": "SambaNova Systems, Inc.",
    "location": "Palo Alto, CA"
   },
   "peopleone health, inc. raised (form d)|peopleone health, inc.|oakmont, pa": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "PeopleOne Health, Inc. raised (Form D)",
    "org": "PeopleOne Health, Inc.",
    "location": "Oakmont, PA"
   },
   "vitrivax, inc. raised (form d)|vitrivax, inc.|boulder, co": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "VitriVax, Inc. raised (Form D)",
    "org": "VitriVax, Inc.",
    "location": "Boulder, CO"
   },
   "ethan jackson investments fund i, lp raised (form d)|ethan jackson investments fund i, lp|cairo, ga": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "Ethan Jackson Investments Fund I, LP raised (Form D)",
    "org": "Ethan Jackson Investments Fund I, LP",
    "location": "Cairo, GA"
   },
   "beeglobal india gift feeder i raised (form d)|beeglobal india gift feeder i|gandhinagar": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-07T21:53:04+00:00",
+   "last_seen": "2026-12-08T07:42:25+00:00",
    "title": "BeeGlobal India GIFT Feeder I raised (Form D)",
    "org": "BeeGlobal India GIFT Feeder I",
    "location": "Gandhinagar"

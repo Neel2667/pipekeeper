@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-07T21:53:01+00:00",
+ "collected_at": "2026-12-08T07:42:23+00:00",
  "jobs_on_board": 50,
- "new_this_run": 50,
- "total_tracked": 2267,
+ "new_this_run": 48,
+ "total_tracked": 2315,
  "jobs": [
   {
-   "title": "Senior Associate General Counsel, Commercial",
-   "org": "Kaseya",
-   "location": "USA",
+   "title": "(Senior) Product Manager - Member Management (m/f/d)",
+   "org": "Pliant",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive - CFO Solutions",
+   "org": "Drivetrain",
+   "location": "Europe",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167962-senior-associate-general-counsel-commercial",
+   "url": "https://jobicy.com/jobs/167992-account-executive-cfo-solutions",
    "new_this_run": true
   },
   {
-   "title": "Field Flex Agent - 1099 Independent Contractor",
-   "org": "Mainstay Labs Inc.",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
+   "title": "APAC Regional Lead, Stablecoin Solutions",
+   "org": "Anchorage Digital",
+   "location": "Singapore",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167991-apac-regional-lead-stablecoin-solutions",
    "new_this_run": true
   },
   {
-   "title": "Cloud Database Administrator",
-   "org": "Quest Analytics",
-   "location": "USA",
+   "title": "Regional Marketing Manager, LATAM",
+   "org": "Amplitude",
+   "location": "Brazil",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167960-cloud-database-administrator",
+   "url": "https://jobicy.com/jobs/167990-regional-marketing-manager-latam",
    "new_this_run": true
   },
   {
-   "title": "Strategic Account Executive (Chicago/MidWest)",
-   "org": "Deepgram",
-   "location": "USA",
+   "title": "Strategic Account Executive, Singapore",
+   "org": "Fieldguide",
+   "location": "Singapore",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167959-strategic-account-executive-chicago-midwest",
+   "url": "https://jobicy.com/jobs/167989-strategic-account-executive-singapore-3",
    "new_this_run": true
   },
   {
-   "title": "Director of Revenue Operations",
-   "org": "Smartling",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
+   "title": "Institution Growth & Business Management Manager",
+   "org": "OKX",
+   "location": "APAC",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167988-institution-growth-business-management-manager",
    "new_this_run": true
   },
   {
-   "title": "Senior Sales Development Representative - US (4 Day Week + Remote)",
-   "org": "Laminar Projects",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote",
-   "new_this_run": true
-  },
-  {
-   "title": "Revenue Operations Manager",
-   "org": "Influ2",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Intermediate Graphic Designer",
-   "org": "Kaseya",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Account Director, New Business (API/CPaaS)-Tech/Digital Native/Gaming",
-   "org": "Vonage",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Sales Engineer",
-   "org": "Forma.ai",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167953-senior-sales-engineer-12",
-   "new_this_run": true
-  },
-  {
-   "title": "Trust Global Partnership Manager, UK",
-   "org": "Concentric",
-   "location": "UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/167949-trust-global-partnership-manager-uk",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Account Executive - Iberia",
-   "org": "Pigment",
+   "title": "Senior Solution Engineer - Atlassian Ecosystem (German Speaker)",
+   "org": "Appfire",
    "location": "Spain",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/167948-enterprise-account-executive-iberia-3",
+   "url": "https://jobicy.com/jobs/167987-senior-solution-engineer-atlassian-ecosystem-german-speaker",
+   "new_this_run": true
+  },
+  {
+   "title": "Partner Engineer",
+   "org": "Contentstack",
+   "location": "EMEA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Payments & Fraud Operations Specialist (m/f/d)",
+   "org": "Pliant",
+   "location": "Germany",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167985-payments-fraud-operations-specialist-m-f-d",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Revenue Ops",
+   "org": "Alan",
+   "location": "Belgium, France, Spain",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/167983-senior-revenue-ops-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager, Financial Services",
+   "org": "Skimmer",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/167982-senior-product-manager-financial-services",
+   "new_this_run": true
+  },
+  {
+   "title": "Producer Commission Analyst",
+   "org": "Signers National",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/167981-producer-commission-analyst",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T21:56:23+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-19T03:27:10+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-07T21:53:01+00:00",
    "jobs": 50,
    "new": 50
+  },
+  {
+   "at": "2026-12-08T07:42:23+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -1599,7 +1599,7 @@
   },
   "director, emea sales operations|temporal technologies|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
    "title": "Director, EMEA Sales Operations",
    "org": "Temporal Technologies",
    "location": "UK"
@@ -10566,7 +10566,7 @@
   },
   "developer advocate|elevenlabs|europe, usa": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
    "title": "Developer Advocate",
    "org": "Elevenlabs",
    "location": "Europe, USA"
@@ -16226,6 +16226,342 @@
    "title": "Financial Operations: Senior Collections Specialist",
    "org": "Loadsmart",
    "location": "Brazil"
+  },
+  "(senior) product manager - member management (m/f/d)|pliant|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "(Senior) Product Manager - Member Management (m/f/d)",
+   "org": "Pliant",
+   "location": "Europe"
+  },
+  "account executive - cfo solutions|drivetrain|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Account Executive - CFO Solutions",
+   "org": "Drivetrain",
+   "location": "Europe"
+  },
+  "apac regional lead, stablecoin solutions|anchorage digital|singapore": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "APAC Regional Lead, Stablecoin Solutions",
+   "org": "Anchorage Digital",
+   "location": "Singapore"
+  },
+  "regional marketing manager, latam|amplitude|brazil": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Regional Marketing Manager, LATAM",
+   "org": "Amplitude",
+   "location": "Brazil"
+  },
+  "strategic account executive, singapore|fieldguide|singapore": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Strategic Account Executive, Singapore",
+   "org": "Fieldguide",
+   "location": "Singapore"
+  },
+  "institution growth & business management manager|okx|apac": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Institution Growth & Business Management Manager",
+   "org": "OKX",
+   "location": "APAC"
+  },
+  "senior solution engineer - atlassian ecosystem (german speaker)|appfire|spain": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Senior Solution Engineer - Atlassian Ecosystem (German Speaker)",
+   "org": "Appfire",
+   "location": "Spain"
+  },
+  "partner engineer|contentstack|emea": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Partner Engineer",
+   "org": "Contentstack",
+   "location": "EMEA"
+  },
+  "payments & fraud operations specialist (m/f/d)|pliant|germany": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Payments & Fraud Operations Specialist (m/f/d)",
+   "org": "Pliant",
+   "location": "Germany"
+  },
+  "senior revenue ops|alan|belgium, france, spain": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Senior Revenue Ops",
+   "org": "Alan",
+   "location": "Belgium, France, Spain"
+  },
+  "senior product manager, financial services|skimmer|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Senior Product Manager, Financial Services",
+   "org": "Skimmer",
+   "location": "USA"
+  },
+  "producer commission analyst|signers national|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Producer Commission Analyst",
+   "org": "Signers National",
+   "location": "USA"
+  },
+  "senior technical project manager|obsidian systems|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Senior Technical Project Manager",
+   "org": "Obsidian Systems",
+   "location": "USA"
+  },
+  "mro interior sales manager|western aircraft|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "MRO Interior Sales Manager",
+   "org": "Western Aircraft",
+   "location": "USA"
+  },
+  "vp, sales & strategic partnerships|strala|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "VP, Sales & Strategic Partnerships",
+   "org": "Strala",
+   "location": "USA"
+  },
+  "hr operations & recruiting specialist part time|fs studio|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "HR Operations & Recruiting Specialist Part Time",
+   "org": "FS Studio",
+   "location": "USA"
+  },
+  "account executive|civis analytics|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Account Executive",
+   "org": "Civis Analytics",
+   "location": "USA"
+  },
+  "talent agent - us|dulcedo management|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Talent Agent - US",
+   "org": "Dulcedo Management",
+   "location": "USA"
+  },
+  "customer support representative|skimmer|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Customer Support Representative",
+   "org": "Skimmer",
+   "location": "USA"
+  },
+  "insurance processor|signers national|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Insurance Processor",
+   "org": "Signers National",
+   "location": "USA"
+  },
+  "manager, smb regional sales|gitlab|france, germany, spain, uk": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Manager, SMB Regional Sales",
+   "org": "GitLab",
+   "location": "France, Germany, Spain, UK"
+  },
+  "full stack engineer - music|spotify|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Full Stack Engineer - Music",
+   "org": "Spotify",
+   "location": "USA"
+  },
+  "staff software engineer (journeys)|headway.co|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Staff Software Engineer (Journeys)",
+   "org": "Headway.co",
+   "location": "USA"
+  },
+  "1-on-1 math tutor (u.s. online)|think academy us|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "1-on-1 Math Tutor (U.S. Online)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "staff product manager|ashby|canada, usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Staff Product Manager",
+   "org": "Ashby",
+   "location": "Canada, USA"
+  },
+  "senior customer success manager|netbox labs|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Senior Customer Success Manager",
+   "org": "NetBox Labs",
+   "location": "USA"
+  },
+  "staff software engineer - experimentation|headway.co|usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Staff Software Engineer - Experimentation",
+   "org": "Headway.co",
+   "location": "USA"
+  },
+  "entry-level ai data rater - swedish (poland)|welo global|poland": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Entry-Level AI Data Rater - Swedish (Poland)",
+   "org": "Welo Global",
+   "location": "Poland"
+  },
+  "entry-level ai data rater - swedish (latvia)|welo global|latvia": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Entry-Level AI Data Rater - Swedish (Latvia)",
+   "org": "Welo Global",
+   "location": "Latvia"
+  },
+  "freelance sign language interpreter applications|welo global|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Sign Language interpreter applications",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "freelance patent linguists | english into slovenian- biology|welo global|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Slovenian- Biology",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "freelance patent linguists | english into slovenian - biology|welo global|slovenia": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Slovenian - Biology",
+   "org": "Welo Global",
+   "location": "Slovenia"
+  },
+  "freelance patent linguists | english into serbian cyrillic- biology|welo global|serbia": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Serbian Cyrillic- Biology",
+   "org": "Welo Global",
+   "location": "Serbia"
+  },
+  "freelance patent linguists | english into romanian - biology|welo global|romania": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Romanian - Biology",
+   "org": "Welo Global",
+   "location": "Romania"
+  },
+  "freelance patent linguists | english into estonian - biology|welo global|estonia": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Estonian - Biology",
+   "org": "Welo Global",
+   "location": "Estonia"
+  },
+  "freelance patent linguists | english into czech-biology|welo global|czechia": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance Patent Linguists | English into Czech-Biology",
+   "org": "Welo Global",
+   "location": "Czechia"
+  },
+  "freelance interpreter applications|welo global|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Freelance interpreter applications",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "entry-level ai data rater - swedish (sweden)|welo global|sweden": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Entry-Level AI Data Rater - Swedish (Sweden)",
+   "org": "Welo Global",
+   "location": "Sweden"
+  },
+  "hebrew multimedia content reviewer (part time)|welo global|spain": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Hebrew Multimedia Content Reviewer (Part time)",
+   "org": "Welo Global",
+   "location": "Spain"
+  },
+  "german translator|welo global|france, germany, greece, ireland, italy, romania, spain, uk": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "German Translator",
+   "org": "Welo Global",
+   "location": "France, Germany, Greece, Ireland, Italy, Romania, Spain, UK"
+  },
+  "german music localization specialist|welo global|germany, usa": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "German Music Localization Specialist",
+   "org": "Welo Global",
+   "location": "Germany, USA"
+  },
+  "german advertising reviewer|welo global|spain": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "German Advertising Reviewer",
+   "org": "Welo Global",
+   "location": "Spain"
+  },
+  "english to greek linguist for patent|welo global|greece": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "English to Greek Linguist for Patent",
+   "org": "Welo Global",
+   "location": "Greece"
+  },
+  "english to german linguist for life sciences|welo global|europe": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "English to German Linguist for Life Sciences",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "web developer|canonical|emea": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Web Developer",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "visual designer|canonical|emea": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "Visual Designer",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "ux designer - infrastructure|canonical|emea": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "UX Designer - Infrastructure",
+   "org": "Canonical",
+   "location": "EMEA"
+  },
+  "ux designer - developer experience|canonical|emea": {
+   "first_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-08T07:42:23+00:00",
+   "title": "UX Designer - Developer experience",
+   "org": "Canonical",
+   "location": "EMEA"
   }
  }
 }
