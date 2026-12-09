@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-08T20:26:17+00:00",
+ "collected_at": "2026-12-09T05:44:48+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1294,
+ "total_tracked": 1314,
  "jobs": [
   {
-   "title": "Business Automation and QA Engineer",
-   "org": "Nayax",
-   "location": "Israel",
+   "title": "Life and Annuity Insurance Sales Agent",
+   "org": "Taubman Financial Management",
+   "location": "United States",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sr Technical Clinical Project Manager",
+   "org": "Dexcom",
+   "location": "United States",
+   "detail": "$105,800\u2013$176,300/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Vendedor (Brumadinho/MG - Home office)",
+   "org": "Grupo Constancy",
+   "location": "Brazil",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Manager, Revenue Operations Scaled Services, Enablement and Support - Salesforce",
-   "org": "Walmart - Internal",
-   "location": "United States",
-   "detail": "$96,000\u2013$186,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Program Manager",
-   "org": "Systems Integration",
+   "title": "Sales Opportunities",
+   "org": "Visiting Media",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Oportunidad laboral R.E.M.O.T.O /Atenci\u00f3n al Cliente / Turno ma\u00f1ana - Pago 15nal",
-   "org": "MDY",
-   "location": "Peru",
-   "detail": "Full Time",
+   "title": "Corporate English Trainer",
+   "org": "goFLUENT",
+   "location": "Egypt, Jordan",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Divisional Artificial Intelligence Engineer III",
-   "org": "Alliant Insurance Services, Inc.",
+   "title": "Interim; Head of IT",
+   "org": "Connection",
    "location": "United States",
-   "detail": "$170,000\u2013$200,000/a",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Executive Operations Associate",
-   "org": "Magic",
+   "title": "Administrative Assistant",
+   "org": "NirYu",
    "location": "Philippines",
-   "detail": "$8\u2013$8/h",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Product Design Engineer",
-   "org": "Avalara",
+   "title": "Manager - Change Management, Outsourced Services",
+   "org": "EisnerAmper",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Digital Twin Solutions Consultant",
+   "title": "Desarrollador Front End",
+   "org": "Optaris",
+   "location": "Argentina",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "GitLab CI/CD Engineer",
+   "org": "IMAGINEEER LLC",
+   "location": "United States",
+   "detail": "$125,000\u2013$135,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Designer (AI & Consumer Experiences)",
+   "org": "Salve.Inno Consulting",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior VDC Engineer, Civil",
    "org": "VIATechnik Inc.",
    "location": "United States",
-   "detail": "$91,000\u2013$130,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Record Videos at Home for AI - $70 One-Time Task",
-   "org": "Mindrift",
-   "location": "United Kingdom",
-   "detail": "Temporary",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Business Development Manager \u2013 Greece (Real Estate Tech)",
-   "org": "Casafari",
-   "location": "Greece",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Consultor/a SAP PM jr (S4H )",
-   "org": "Grupo Digital",
-   "location": "Spain",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Healthcare Informatics - College Lesson Editor (Contract)",
-   "org": "Study.com",
-   "location": "India",
-   "detail": "Contractor",
+   "detail": "$85,000\u2013$95,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T13:05:36+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-19T21:33:35+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-08T20:26:17+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-09T05:44:48+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -9415,6 +9415,146 @@
    "title": "Salesforce Solutions Architect (Financial Services Cloud)- Mexico",
    "org": "DX Foundation, LLC",
    "location": "Mexico"
+  },
+  "life and annuity insurance sales agent|taubman financial management|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Life and Annuity Insurance Sales Agent",
+   "org": "Taubman Financial Management",
+   "location": "United States"
+  },
+  "sr technical clinical project manager|dexcom|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Sr Technical Clinical Project Manager",
+   "org": "Dexcom",
+   "location": "United States"
+  },
+  "vendedor (brumadinho/mg - home office)|grupo constancy|brazil": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Vendedor (Brumadinho/MG - Home office)",
+   "org": "Grupo Constancy",
+   "location": "Brazil"
+  },
+  "sales opportunities|visiting media|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Sales Opportunities",
+   "org": "Visiting Media",
+   "location": "United States"
+  },
+  "corporate english trainer|gofluent|egypt, jordan": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Corporate English Trainer",
+   "org": "goFLUENT",
+   "location": "Egypt, Jordan"
+  },
+  "interim; head of it|connection|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Interim; Head of IT",
+   "org": "Connection",
+   "location": "United States"
+  },
+  "administrative assistant|niryu|philippines": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Administrative Assistant",
+   "org": "NirYu",
+   "location": "Philippines"
+  },
+  "manager - change management, outsourced services|eisneramper|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Manager - Change Management, Outsourced Services",
+   "org": "EisnerAmper",
+   "location": "United States"
+  },
+  "desarrollador front end|optaris|argentina": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Desarrollador Front End",
+   "org": "Optaris",
+   "location": "Argentina"
+  },
+  "gitlab ci/cd engineer|imagineeer llc|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "GitLab CI/CD Engineer",
+   "org": "IMAGINEEER LLC",
+   "location": "United States"
+  },
+  "senior product designer (ai & consumer experiences)|salve.inno consulting|albania, andorra, austria, belarus, belgium, bosnia and herzegovina, bulgaria, croatia, cyprus, czechia, denmark, estoni": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Senior Product Designer (AI & Consumer Experiences)",
+   "org": "Salve.Inno Consulting",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland"
+  },
+  "senior vdc engineer, civil|viatechnik inc.|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Senior VDC Engineer, Civil",
+   "org": "VIATechnik Inc.",
+   "location": "United States"
+  },
+  "f\u00fchrungskraft / quereinsteiger|bucherinvest gmbh|switzerland": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "F\u00fchrungskraft / Quereinsteiger",
+   "org": "BucherInvest GmbH",
+   "location": "Switzerland"
+  },
+  "seam ai engineer|shell|poland": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "SEAm AI Engineer",
+   "org": "Shell",
+   "location": "Poland"
+  },
+  "senior growth manager, demand|liftoff llc|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Senior Growth Manager, Demand",
+   "org": "Liftoff LLC",
+   "location": "United States"
+  },
+  "analista de revops s\u00eanior (crm)|#vemprasaipos|brazil": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Analista de RevOps S\u00eanior (CRM)",
+   "org": "#VemPraSaipos",
+   "location": "Brazil"
+  },
+  "cloud data engineer|boyle sports|ireland, united kingdom": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Cloud Data Engineer",
+   "org": "BOYLE Sports",
+   "location": "Ireland, United Kingdom"
+  },
+  "conversion optimization specialist (cro, shopify + replo) | dtc performance mark|atomic hr|brazil, canada, chile, colombia, costa rica, ecuador, el salvador, honduras, panama, united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Conversion Optimization Specialist (CRO, Shopify + Replo) | DTC Performance Mark",
+   "org": "Atomic HR",
+   "location": "Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Honduras, Panama, United States"
+  },
+  "clinical support specialist am shift with 4on/4off rotation|intellatriage|united states": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Clinical Support Specialist AM shift with 4on/4off rotation",
+   "org": "IntellaTriage",
+   "location": "United States"
+  },
+  "sales executive (us market)|crystalia glass|north macedonia": {
+   "first_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T05:44:48+00:00",
+   "title": "Sales Executive (US Market)",
+   "org": "Crystalia Glass",
+   "location": "North Macedonia"
   }
  }
 }
