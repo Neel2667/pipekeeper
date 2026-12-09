@@ -3,8 +3,8 @@
  "name": "Remotive \u2014 remote jobs",
  "category": "jobs",
  "source": "https://remotive.com/api/remote-jobs",
- "collected_at": "2026-12-09T05:44:48+00:00",
- "jobs_on_board": 15,
+ "collected_at": "2026-12-09T20:56:48+00:00",
+ "jobs_on_board": 13,
  "new_this_run": 0,
  "total_tracked": 20,
  "jobs": [
@@ -81,14 +81,6 @@
    "new_this_run": false
   },
   {
-   "title": "Content Creator - YouTube",
-   "org": "Metics Media",
-   "location": "USA, Canada",
-   "detail": "$85k - $155k",
-   "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-   "new_this_run": false
-  },
-  {
    "title": "Remote Office Assistant",
    "org": "Coalition Technologies",
    "location": "Worldwide",
@@ -103,14 +95,17 @@
    "detail": "Data and Analytics",
    "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
    "new_this_run": false
+  },
+  {
+   "title": "Customer Service Representative",
+   "org": "ShyftOff",
+   "location": "USA",
+   "detail": "$14 - $20/hour",
+   "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T21:33:34+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-11-20T03:14:15+00:00",
    "jobs": 15,
@@ -355,33 +350,38 @@
    "at": "2026-12-09T05:44:48+00:00",
    "jobs": 15,
    "new": 0
+  },
+  {
+   "at": "2026-12-09T20:56:48+00:00",
+   "jobs": 13,
+   "new": 0
   }
  ],
  "jobs_seen": {
   "remote office assistant|coalition technologies|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Remote Office Assistant",
    "org": "Coalition Technologies",
    "location": "Worldwide"
   },
   "senior data engineer|lemon.io|latam, europe, usa, canada, apac": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Senior Data Engineer",
    "org": "Lemon.io",
    "location": "LATAM, Europe, USA, Canada, APAC"
   },
   "customer service representative|shyftoff|usa": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Customer Service Representative",
    "org": "ShyftOff",
    "location": "USA"
   },
   "senior react full-stack developer|lemon.io|latam, europe, usa, canada, apac": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Senior React Full-stack Developer",
    "org": "Lemon.io",
    "location": "LATAM, Europe, USA, Canada, APAC"
@@ -395,42 +395,42 @@
   },
   "tier iii service desk engineer|unio digital|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Tier III Service Desk Engineer",
    "org": "Unio Digital",
    "location": "Worldwide"
   },
   "us remote patient care advocate (customer service)|vxi global solutions|usa": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "US Remote Patient Care Advocate (Customer Service)",
    "org": "VXI Global Solutions",
    "location": "USA"
   },
   "freelance writer|iapwe|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Freelance Writer",
    "org": "IAPWE",
    "location": "Worldwide"
   },
   "content reviewer - united states|telus digital|usa": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Content Reviewer - United States",
    "org": "TELUS Digital",
    "location": "USA"
   },
   "freelance copywriter|coalition technologies|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Freelance Copywriter",
    "org": "Coalition Technologies",
    "location": "Worldwide"
   },
   "full-stack developer|fluence international, inc.|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Full-Stack Developer",
    "org": "Fluence International, Inc.",
    "location": "Worldwide"
@@ -465,7 +465,7 @@
   },
   "tech lead full-stack rails engineer|mitre media|usa, canada, usa timezones": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Tech Lead Full-Stack Rails Engineer",
    "org": "Mitre Media",
    "location": "USA, Canada, USA timezones"
@@ -486,14 +486,14 @@
   },
   "wordpress theme & plugin developer|steward web development|americas, latam, canada, usa timezones": {
    "first_seen": "2026-11-25T23:36:49+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "WordPress Theme & Plugin Developer",
    "org": "Steward Web Development",
    "location": "Americas, LATAM, Canada, USA timezones"
   },
   "produktspezialist:in (german-speaking)|creative force|europe, emea, germany, european timezones": {
    "first_seen": "2026-11-27T10:51:50+00:00",
-   "last_seen": "2026-12-09T05:44:48+00:00",
+   "last_seen": "2026-12-09T20:56:48+00:00",
    "title": "Produktspezialist:in (German-speaking)",
    "org": "Creative Force",
    "location": "Europe, EMEA, Germany, European timezones"

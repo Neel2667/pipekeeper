@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-09T05:44:48+00:00",
+ "collected_at": "2026-12-09T20:56:49+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1314,
+ "total_tracked": 1334,
  "jobs": [
   {
-   "title": "Life and Annuity Insurance Sales Agent",
-   "org": "Taubman Financial Management",
+   "title": "Reporter, Axios Tallahassee",
+   "org": "Axios",
    "location": "United States",
-   "detail": "Contractor",
+   "detail": "$75,000\u2013$110,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sr Technical Clinical Project Manager",
-   "org": "Dexcom",
+   "title": "Commercial Lines Underwriting Supervisor",
+   "org": "Vermont Mutual",
    "location": "United States",
-   "detail": "$105,800\u2013$176,300/a",
+   "detail": "$100,000\u2013$125,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Vendedor (Brumadinho/MG - Home office)",
-   "org": "Grupo Constancy",
+   "title": "Corporate Law Department Client Engagement VP",
+   "org": "Harbor",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Venha fazer parte da Lightfarm Studios (Artistas)",
+   "org": "Lightfarm Studios",
    "location": "Brazil",
-   "detail": "Full Time",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales Opportunities",
-   "org": "Visiting Media",
+   "title": "Content Creator and Operations Manager",
+   "org": "HoYoverse",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Corporate English Trainer",
-   "org": "goFLUENT",
-   "location": "Egypt, Jordan",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Interim; Head of IT",
-   "org": "Connection",
+   "title": "Senior Field Sales Executive (Remote, US)",
+   "org": "Stepan Company",
    "location": "United States",
-   "detail": "Contractor",
+   "detail": "$106,000\u2013$167,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Administrative Assistant",
-   "org": "NirYu",
+   "title": "GTM Engineer",
+   "org": "Tailscale",
+   "location": "United Kingdom",
+   "detail": "$112,970\u2013$141,410/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Member of Technical Staff, Vulnerability Researcher",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$240,000\u2013$400,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Service Specialist",
+   "org": "Livom",
+   "location": "Germany",
+   "detail": "$2,400\u2013$3,200/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Project Assistant",
+   "org": "The Business Year",
    "location": "Philippines",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Manager - Change Management, Outsourced Services",
-   "org": "EisnerAmper",
-   "location": "United States",
+   "title": "Executive Presentation Strategy Expert (Business & Technical)",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$110\u2013$240/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Designer",
+   "org": "micro1",
+   "location": "remote",
    "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Desarrollador Front End",
-   "org": "Optaris",
-   "location": "Argentina",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "GitLab CI/CD Engineer",
-   "org": "IMAGINEEER LLC",
-   "location": "United States",
-   "detail": "$125,000\u2013$135,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Designer (AI & Consumer Experiences)",
-   "org": "Salve.Inno Consulting",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior VDC Engineer, Civil",
-   "org": "VIATechnik Inc.",
-   "location": "United States",
-   "detail": "$85,000\u2013$95,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T21:33:35+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-20T03:14:16+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-09T05:44:48+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-09T20:56:49+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -9555,6 +9555,146 @@
    "title": "Sales Executive (US Market)",
    "org": "Crystalia Glass",
    "location": "North Macedonia"
+  },
+  "reporter, axios tallahassee|axios|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Reporter, Axios Tallahassee",
+   "org": "Axios",
+   "location": "United States"
+  },
+  "commercial lines underwriting supervisor|vermont mutual|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Commercial Lines Underwriting Supervisor",
+   "org": "Vermont Mutual",
+   "location": "United States"
+  },
+  "corporate law department client engagement vp|harbor|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Corporate Law Department Client Engagement VP",
+   "org": "Harbor",
+   "location": "United States"
+  },
+  "venha fazer parte da lightfarm studios (artistas)|lightfarm studios|brazil": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Venha fazer parte da Lightfarm Studios (Artistas)",
+   "org": "Lightfarm Studios",
+   "location": "Brazil"
+  },
+  "content creator and operations manager|hoyoverse|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Content Creator and Operations Manager",
+   "org": "HoYoverse",
+   "location": "United States"
+  },
+  "senior field sales executive (remote, us)|stepan company|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Field Sales Executive (Remote, US)",
+   "org": "Stepan Company",
+   "location": "United States"
+  },
+  "gtm engineer|tailscale|united kingdom": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "GTM Engineer",
+   "org": "Tailscale",
+   "location": "United Kingdom"
+  },
+  "member of technical staff, vulnerability researcher|micro1|remote": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Member of Technical Staff, Vulnerability Researcher",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "customer service specialist|livom|germany": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Customer Service Specialist",
+   "org": "Livom",
+   "location": "Germany"
+  },
+  "project assistant|the business year|philippines": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Project Assistant",
+   "org": "The Business Year",
+   "location": "Philippines"
+  },
+  "executive presentation strategy expert (business & technical)|micro1|remote": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Executive Presentation Strategy Expert (Business & Technical)",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "senior designer|micro1|remote": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Designer",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "trabajo en casa / atencion al cliente - turno ma\u00f1ana o tarde / tu escoges|mdy|peru": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Trabajo en casa / Atencion al cliente - Turno ma\u00f1ana o Tarde / Tu escoges",
+   "org": "MDY",
+   "location": "Peru"
+  },
+  "emerse senior sales coach|emerse sales us inc|canada": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Emerse Senior Sales Coach",
+   "org": "EMERSE SALES US INC",
+   "location": "Canada"
+  },
+  "senior accountant|valsoft corporation|canada": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Accountant",
+   "org": "Valsoft Corporation",
+   "location": "Canada"
+  },
+  "senior cloud engineer|imagineeer llc|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Cloud Engineer",
+   "org": "IMAGINEEER LLC",
+   "location": "United States"
+  },
+  "nonprofit executive & development assistant|assist world|philippines, south africa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Nonprofit Executive & Development Assistant",
+   "org": "Assist World",
+   "location": "Philippines, South Africa"
+  },
+  "sales development representative|betterrx|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Sales Development Representative",
+   "org": "BetterRX",
+   "location": "United States"
+  },
+  "ai senior forward deployed engineer|tebra|united states": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "AI Senior Forward Deployed Engineer",
+   "org": "Tebra",
+   "location": "United States"
+  },
+  "informatica idmc integration developer (india based)|infoverity|india": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Informatica IDMC Integration Developer (India based)",
+   "org": "Infoverity",
+   "location": "India"
   }
  }
 }

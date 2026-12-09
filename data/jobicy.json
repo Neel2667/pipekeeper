@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-09T05:44:48+00:00",
+ "collected_at": "2026-12-09T20:56:49+00:00",
  "jobs_on_board": 50,
- "new_this_run": 20,
- "total_tracked": 2384,
+ "new_this_run": 50,
+ "total_tracked": 2434,
  "jobs": [
   {
-   "title": "Azure Data Engineer with Databricks",
-   "org": "Lingaro",
-   "location": "Poland",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168126-azure-data-engineer-with-databricks",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Database Administrator (PostgreSQL)",
-   "org": "BTSE",
-   "location": "Hong Kong, Malaysia, Singapore",
+   "title": "Senior Field Application Scientist",
+   "org": "Ultima Genomics",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168125-senior-database-administrator-postgresql",
+   "url": "https://jobicy.com/jobs/168236-senior-field-application-scientist",
    "new_this_run": true
   },
   {
-   "title": "Senior GenAI Engineer - AI Backbone Community",
-   "org": "Pigment",
-   "location": "France",
+   "title": "Principal UX Designer",
+   "org": "Scopely",
+   "location": "Canada, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168124-senior-genai-engineer-ai-backbone-community",
+   "url": "https://jobicy.com/jobs/168235-principal-ux-designer-2",
    "new_this_run": true
   },
   {
-   "title": "Azure Data Engineer - freelance",
-   "org": "Lingaro",
-   "location": "Poland",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168123-azure-data-engineer-freelance",
+   "title": "Senior Full-Cycle Recruiter",
+   "org": "Coco Robotics",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168234-senior-full-cycle-recruiter",
    "new_this_run": true
   },
   {
-   "title": "Principal QA Engineer/ QA Manager",
-   "org": "BTSE",
-   "location": "Hong Kong, Malaysia",
+   "title": "Senior Counsel, Commercial & Government Contracts",
+   "org": "Rigetti Computing",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager",
+   "url": "https://jobicy.com/jobs/168233-senior-counsel-commercial-government-contracts",
    "new_this_run": true
   },
   {
-   "title": "Senior GenAI Engineer",
-   "org": "Pigment",
-   "location": "France",
+   "title": "Graphics Engineer - NBA 2K",
+   "org": "2K",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168120-senior-genai-engineer",
+   "url": "https://jobicy.com/jobs/168232-graphics-engineer-nba-2k-2",
    "new_this_run": true
   },
   {
-   "title": "Senior Backend Software Engineer (UK)",
-   "org": "Pigment",
-   "location": "UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168118-senior-backend-software-engineer-uk",
-   "new_this_run": true
-  },
-  {
-   "title": "EPM Consultant - DACH",
-   "org": "Pigment",
-   "location": "Germany",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168116-epm-consultant-dach",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Account Executive - Nordics",
-   "org": "Pigment",
-   "location": "Sweden",
+   "title": "VP Strategic Partners & Alliances",
+   "org": "Redgate",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168115-enterprise-account-executive-nordics-3",
+   "url": "https://jobicy.com/jobs/168231-vp-strategic-partners-alliances",
    "new_this_run": true
   },
   {
-   "title": "Principal Support Operations Analyst",
-   "org": "Paddle",
-   "location": "UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168114-principal-support-operations-analyst",
+   "title": "Technical Consultant | Enterprise",
+   "org": "Ramp",
+   "location": "Canada, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168230-technical-consultant-enterprise",
    "new_this_run": true
   },
   {
-   "title": "Arrouya - Product Engineer",
-   "org": "Silver.dev",
-   "location": "Argentina",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168113-arrouya-product-engineer",
+   "title": "IT Support Specialist",
+   "org": "Carrot",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168228-it-support-specialist-4",
    "new_this_run": true
   },
   {
-   "title": "Wonderful - GTM (Monterrey, MX)",
-   "org": "Silver.dev",
-   "location": "Mexico",
+   "title": "Sales Manager, Genomic Tools & Applications, NorCal",
+   "org": "Ultima Genomics",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168227-sales-manager-genomic-tools-applications-norcal",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead UI Designer",
+   "org": "Scopely",
+   "location": "Canada, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168112-wonderful-gtm-monterrey-mx",
+   "url": "https://jobicy.com/jobs/168226-lead-ui-designer",
+   "new_this_run": true
+  },
+  {
+   "title": "VIP Account Manager, Pennsylvania (Casino)",
+   "org": "FanDuel",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168225-vip-account-manager-pennsylvania-casino",
+   "new_this_run": true
+  },
+  {
+   "title": "Client Success Lead",
+   "org": "livingHR",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168224-client-success-lead",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T21:33:35+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-20T03:14:16+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-09T05:44:48+00:00",
    "jobs": 50,
    "new": 20
+  },
+  {
+   "at": "2026-12-09T20:56:49+00:00",
+   "jobs": 50,
+   "new": 50
   }
  ],
  "jobs_seen": {
@@ -17045,6 +17045,356 @@
    "title": "Siena - Fullstack Engineer",
    "org": "Silver.dev",
    "location": "Argentina"
+  },
+  "senior field application scientist|ultima genomics|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Field Application Scientist",
+   "org": "Ultima Genomics",
+   "location": "USA"
+  },
+  "principal ux designer|scopely|canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Principal UX Designer",
+   "org": "Scopely",
+   "location": "Canada, USA"
+  },
+  "senior full-cycle recruiter|coco robotics|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Full-Cycle Recruiter",
+   "org": "Coco Robotics",
+   "location": "USA"
+  },
+  "senior counsel, commercial & government contracts|rigetti computing|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Counsel, Commercial & Government Contracts",
+   "org": "Rigetti Computing",
+   "location": "USA"
+  },
+  "graphics engineer - nba 2k|2k|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Graphics Engineer - NBA 2K",
+   "org": "2K",
+   "location": "USA"
+  },
+  "vp strategic partners & alliances|redgate|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "VP Strategic Partners & Alliances",
+   "org": "Redgate",
+   "location": "USA"
+  },
+  "technical consultant | enterprise|ramp|canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Technical Consultant | Enterprise",
+   "org": "Ramp",
+   "location": "Canada, USA"
+  },
+  "it support specialist|carrot|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "IT Support Specialist",
+   "org": "Carrot",
+   "location": "USA"
+  },
+  "sales manager, genomic tools & applications, norcal|ultima genomics|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Sales Manager, Genomic Tools & Applications, NorCal",
+   "org": "Ultima Genomics",
+   "location": "USA"
+  },
+  "lead ui designer|scopely|canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Lead UI Designer",
+   "org": "Scopely",
+   "location": "Canada, USA"
+  },
+  "vip account manager, pennsylvania (casino)|fanduel|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "VIP Account Manager, Pennsylvania (Casino)",
+   "org": "FanDuel",
+   "location": "USA"
+  },
+  "client success lead|livinghr|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Client Success Lead",
+   "org": "livingHR",
+   "location": "USA"
+  },
+  "business intelligence manager ii|instacart|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Business Intelligence Manager II",
+   "org": "Instacart",
+   "location": "USA"
+  },
+  "senior backend software engineer|fin|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Backend Software Engineer",
+   "org": "Fin",
+   "location": "USA"
+  },
+  "vip account manager, colorado (sportsbook)|fanduel|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "VIP Account Manager, Colorado (Sportsbook)",
+   "org": "FanDuel",
+   "location": "USA"
+  },
+  "inside account executive|livinghr|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Inside Account Executive",
+   "org": "livingHR",
+   "location": "USA"
+  },
+  "activation sales development representative ii|instacart|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Activation Sales Development Representative II",
+   "org": "Instacart",
+   "location": "USA"
+  },
+  "risk analyst|fin|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Risk Analyst",
+   "org": "Fin",
+   "location": "USA"
+  },
+  "senior staff security engineer|fanduel|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Staff Security Engineer",
+   "org": "FanDuel",
+   "location": "USA"
+  },
+  "lateral legal recruiter|livinghr|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Lateral Legal Recruiter",
+   "org": "livingHR",
+   "location": "USA"
+  },
+  "senior software engineer|doximity|latam, canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Software Engineer",
+   "org": "Doximity",
+   "location": "LATAM, Canada, USA"
+  },
+  "strategic account executive|ceros|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Strategic Account Executive",
+   "org": "Ceros",
+   "location": "USA"
+  },
+  "account executive|highlightta|canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Account Executive",
+   "org": "HighlightTA",
+   "location": "Canada, USA"
+  },
+  "applied ai architect, public sector (state & local government)|anthropic|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Applied AI Architect, Public Sector (State & Local Government)",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "hr business partner, epd|ashby|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "HR Business Partner, EPD",
+   "org": "Ashby",
+   "location": "USA"
+  },
+  "internal auditor|doximity|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Internal Auditor",
+   "org": "Doximity",
+   "location": "USA"
+  },
+  "enterprise account executive|ceros|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Ceros",
+   "location": "USA"
+  },
+  "senior enterprise account executive|highlightta|canada, usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Enterprise Account Executive",
+   "org": "HighlightTA",
+   "location": "Canada, USA"
+  },
+  "applied ai architect, public sector (govtech)|anthropic|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Applied AI Architect, Public Sector (GovTech)",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "lead security engineer|future plc|usa": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Lead Security Engineer",
+   "org": "Future PLC",
+   "location": "USA"
+  },
+  "data scientist (generative ai)|lingaro|poland": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Data Scientist (Generative AI)",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "data scientist|lingaro|poland": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Data Scientist",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "data engineer gcp mexico|lingaro|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Data Engineer GCP Mexico",
+   "org": "Lingaro",
+   "location": "Mexico"
+  },
+  "data architect|lingaro|poland": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Data Architect",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "bi frontend developer|lingaro|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "BI Frontend Developer",
+   "org": "Lingaro",
+   "location": "Mexico"
+  },
+  "backend developer (lead/senior) - fullstack|lingaro|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Backend Developer (Lead/Senior) - Fullstack",
+   "org": "Lingaro",
+   "location": "Mexico"
+  },
+  "azure data engineering tech lead|lingaro|poland": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Azure Data Engineering Tech Lead",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "senior derivatives trader|anchorage digital|latam": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Derivatives Trader",
+   "org": "Anchorage Digital",
+   "location": "LATAM"
+  },
+  "otc trader, apac|anchorage digital|singapore": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "OTC Trader, APAC",
+   "org": "Anchorage Digital",
+   "location": "Singapore"
+  },
+  "sales engineer - singapore|jumpcloud|singapore": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Sales Engineer - Singapore",
+   "org": "JumpCloud",
+   "location": "Singapore"
+  },
+  "otc trader|anchorage digital|singapore": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "OTC Trader",
+   "org": "Anchorage Digital",
+   "location": "Singapore"
+  },
+  "sales enablement manager - mexico|jumpcloud|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Sales Enablement Manager - Mexico",
+   "org": "JumpCloud",
+   "location": "Mexico"
+  },
+  "member of client experience, cxm|anchorage digital|singapore": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Member of Client Experience, CXM",
+   "org": "Anchorage Digital",
+   "location": "Singapore"
+  },
+  "product marketing manager - mexico|jumpcloud|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Product Marketing Manager - Mexico",
+   "org": "JumpCloud",
+   "location": "Mexico"
+  },
+  "vice president, marketing|acceleration partners|uk": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Vice President, Marketing",
+   "org": "Acceleration Partners",
+   "location": "UK"
+  },
+  "derivatives trader|anchorage digital|argentina, brazil, singapore": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Derivatives Trader",
+   "org": "Anchorage Digital",
+   "location": "Argentina, Brazil, Singapore"
+  },
+  "institutional partnership & b2b sales (medical doctor - md) - mexico/latam|amboss|mexico": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Institutional Partnership & B2B Sales (Medical Doctor - MD) - Mexico/Latam",
+   "org": "AMBOSS",
+   "location": "Mexico"
+  },
+  "global sales enablement specialist|docplanner|spain": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Global Sales Enablement Specialist",
+   "org": "Docplanner",
+   "location": "Spain"
+  },
+  "manager, sales engineering - united kingdom|jumpcloud|uk": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Manager, Sales Engineering - United Kingdom",
+   "org": "JumpCloud",
+   "location": "UK"
+  },
+  "senior account executive, enterprise|veeam software|germany": {
+   "first_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2026-12-09T20:56:49+00:00",
+   "title": "Senior Account Executive, Enterprise",
+   "org": "Veeam Software",
+   "location": "Germany"
   }
  }
 }
