@@ -3,9 +3,9 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-09T20:56:52+00:00",
- "jobs_on_board": 20,
- "new_this_run": 1,
+ "collected_at": "2026-12-10T09:36:35+00:00",
+ "jobs_on_board": 16,
+ "new_this_run": 0,
  "total_tracked": 48,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": "Brooklyn, NY",
    "detail": "SEC Form D \u00b7 filed 2026-12-09",
    "url": "https://www.sec.gov/Archives/edgar/data/2098855/000209885526000003/0002098855-26-000003-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RAM Tax Lien Fund III LP raised (Form D)",
@@ -49,27 +49,11 @@
    "new_this_run": false
   },
   {
-   "title": "ASR V QP, LLC raised (Form D)",
-   "org": "ASR V QP, LLC",
-   "location": "Atlanta, GA",
-   "detail": "SEC Form D \u00b7 filed 2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2160433/000216043326000001/0002160433-26-000001-index.htm",
-   "new_this_run": false
-  },
-  {
    "title": "NanoClear Technologies, Inc. raised (Form D)",
    "org": "NanoClear Technologies, Inc.",
    "location": "Pasadena, CA",
    "detail": "SEC Form D \u00b7 filed 2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/2168138/000216813826000002/0002168138-26-000002-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "ASR V Investor Holdings, LLC raised (Form D)",
-   "org": "ASR V Investor Holdings, LLC",
-   "location": "Atlanta, GA",
-   "detail": "SEC Form D \u00b7 filed 2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2160432/000216043226000001/0002160432-26-000001-index.htm",
    "new_this_run": false
   },
   {
@@ -103,14 +87,25 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/2167888/000216788826000001/0002167888-26-000001-index.htm",
    "new_this_run": false
+  },
+  {
+   "title": "USPD Grand Cayman Opportunity Fund LLC raised (Form D)",
+   "org": "USPD Grand Cayman Opportunity Fund LLC",
+   "location": "Fort Worth, TX",
+   "detail": "SEC Form D \u00b7 filed 2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161516/000216151626000002/0002161516-26-000002-index.htm",
+   "new_this_run": false
+  },
+  {
+   "title": "SambaNova Systems, Inc. raised (Form D)",
+   "org": "SambaNova Systems, Inc.",
+   "location": "Palo Alto, CA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1733073/000173307326000002/0001733073-26-000002-index.htm",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T03:14:18+00:00",
-   "jobs": 10,
-   "new": 2
-  },
   {
    "at": "2026-11-20T11:50:17+00:00",
    "jobs": 12,
@@ -355,6 +350,11 @@
    "at": "2026-12-09T20:56:52+00:00",
    "jobs": 20,
    "new": 1
+  },
+  {
+   "at": "2026-12-10T09:36:35+00:00",
+   "jobs": 16,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -444,7 +444,7 @@
   },
   "uspd grand cayman opportunity fund llc raised (form d)|uspd grand cayman opportunity fund llc|fort worth, tx": {
    "first_seen": "2026-11-17T22:24:02+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "USPD Grand Cayman Opportunity Fund LLC raised (Form D)",
    "org": "USPD Grand Cayman Opportunity Fund LLC",
    "location": "Fort Worth, TX"
@@ -479,7 +479,7 @@
   },
   "peachtree credit fund iv, lp raised (form d)|peachtree credit fund iv, lp|atlanta, ga": {
    "first_seen": "2026-11-19T21:33:38+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Peachtree Credit Fund IV, LP raised (Form D)",
    "org": "Peachtree Credit Fund IV, LP",
    "location": "Atlanta, GA"
@@ -598,98 +598,98 @@
   },
   "capiton fund vii gmbh & co. kg raised (form d)|capiton fund vii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Capiton Fund VII GmbH & Co. KG raised (Form D)",
    "org": "Capiton Fund VII GmbH & Co. KG",
    "location": "Berlin"
   },
   "kihana, inc. raised (form d)|kihana, inc.|san mateo, ca": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Kihana, Inc. raised (Form D)",
    "org": "Kihana, Inc.",
    "location": "San Mateo, CA"
   },
   "mscp fund i-a, lp raised (form d)|mscp fund i-a, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "MSCP FUND I-A, LP raised (Form D)",
    "org": "MSCP FUND I-A, LP",
    "location": "Chicago, IL"
   },
   "mscp fund i, lp raised (form d)|mscp fund i, lp|chicago, il": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "MSCP FUND I, LP raised (Form D)",
    "org": "MSCP FUND I, LP",
    "location": "Chicago, IL"
   },
   "project a ventures iiia gmbh & co. kg raised (form d)|project a ventures iiia gmbh & co. kg|berlin": {
    "first_seen": "2026-12-04T08:36:49+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Project A Ventures IIIa GmbH & Co. KG raised (Form D)",
    "org": "Project A Ventures IIIa GmbH & Co. KG",
    "location": "Berlin"
   },
   "ram tax lien fund iii lp raised (form d)|ram tax lien fund iii lp|moorpark, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "RAM Tax Lien Fund III LP raised (Form D)",
    "org": "RAM Tax Lien Fund III LP",
    "location": "Moorpark, CA"
   },
   "nanoclear technologies, inc. raised (form d)|nanoclear technologies, inc.|pasadena, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "NanoClear Technologies, Inc. raised (Form D)",
    "org": "NanoClear Technologies, Inc.",
    "location": "Pasadena, CA"
   },
   "sambanova systems, inc. raised (form d)|sambanova systems, inc.|palo alto, ca": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "SambaNova Systems, Inc. raised (Form D)",
    "org": "SambaNova Systems, Inc.",
    "location": "Palo Alto, CA"
   },
   "peopleone health, inc. raised (form d)|peopleone health, inc.|oakmont, pa": {
    "first_seen": "2026-12-04T17:57:52+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "PeopleOne Health, Inc. raised (Form D)",
    "org": "PeopleOne Health, Inc.",
    "location": "Oakmont, PA"
   },
   "vitrivax, inc. raised (form d)|vitrivax, inc.|boulder, co": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "VitriVax, Inc. raised (Form D)",
    "org": "VitriVax, Inc.",
    "location": "Boulder, CO"
   },
   "ethan jackson investments fund i, lp raised (form d)|ethan jackson investments fund i, lp|cairo, ga": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Ethan Jackson Investments Fund I, LP raised (Form D)",
    "org": "Ethan Jackson Investments Fund I, LP",
    "location": "Cairo, GA"
   },
   "beeglobal india gift feeder i raised (form d)|beeglobal india gift feeder i|gandhinagar": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "BeeGlobal India GIFT Feeder I raised (Form D)",
    "org": "BeeGlobal India GIFT Feeder I",
    "location": "Gandhinagar"
   },
   "aquaerial iii llc raised (form d)|aquaerial iii llc|houston, tx": {
    "first_seen": "2026-12-08T20:26:19+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Aquaerial III LLC raised (Form D)",
    "org": "Aquaerial III LLC",
    "location": "Houston, TX"
   },
   "otonomi, inc. raised (form d)|otonomi, inc.|brooklyn, ny": {
    "first_seen": "2026-12-09T20:56:52+00:00",
-   "last_seen": "2026-12-09T20:56:52+00:00",
+   "last_seen": "2026-12-10T09:36:35+00:00",
    "title": "Otonomi, Inc. raised (Form D)",
    "org": "Otonomi, Inc.",
    "location": "Brooklyn, NY"

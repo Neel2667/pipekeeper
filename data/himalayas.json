@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-09T20:56:49+00:00",
+ "collected_at": "2026-12-10T09:36:33+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1334,
+ "total_tracked": 1354,
  "jobs": [
   {
-   "title": "Reporter, Axios Tallahassee",
-   "org": "Axios",
-   "location": "United States",
-   "detail": "$75,000\u2013$110,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Commercial Lines Underwriting Supervisor",
-   "org": "Vermont Mutual",
-   "location": "United States",
-   "detail": "$100,000\u2013$125,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Corporate Law Department Client Engagement VP",
-   "org": "Harbor",
-   "location": "United States",
+   "title": "Salesforce Administrator",
+   "org": "Dataiku",
+   "location": "France",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Venha fazer parte da Lightfarm Studios (Artistas)",
-   "org": "Lightfarm Studios",
-   "location": "Brazil",
+   "title": "English to German (Switzerland) Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Switzerland",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Content Creator and Operations Manager",
-   "org": "HoYoverse",
+   "title": "Program Manager, ZHL Sales Enablement",
+   "org": "Zillow",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$89,200\u2013$150,100/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Field Sales Executive (Remote, US)",
-   "org": "Stepan Company",
-   "location": "United States",
-   "detail": "$106,000\u2013$167,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "GTM Engineer",
-   "org": "Tailscale",
-   "location": "United Kingdom",
-   "detail": "$112,970\u2013$141,410/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Member of Technical Staff, Vulnerability Researcher",
-   "org": "micro1",
-   "location": "remote",
-   "detail": "$240,000\u2013$400,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Service Specialist",
-   "org": "Livom",
-   "location": "Germany",
-   "detail": "$2,400\u2013$3,200/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Project Assistant",
-   "org": "The Business Year",
+   "title": "Sales Support Specialist",
+   "org": "Activus Capital Partners",
    "location": "Philippines",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Executive Presentation Strategy Expert (Business & Technical)",
-   "org": "micro1",
-   "location": "remote",
-   "detail": "$110\u2013$240/h",
+   "title": "Customer Success Manager",
+   "org": "Colibri Digital",
+   "location": "United Kingdom",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Designer",
-   "org": "micro1",
-   "location": "remote",
+   "title": "US Hemophilia Channel Access & Strategic Accounts Director (Secondment - 6 Month",
+   "org": "Pfizer",
+   "location": "United States",
+   "detail": "Temporary",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Account Development Specialist",
+   "org": "AMBA",
+   "location": "United States",
    "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Associate Brand Manager Neuroscience",
+   "org": "AbbVie",
+   "location": "Italy",
+   "detail": "$44,850\u2013$66,500/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Project Manager",
+   "org": "decide",
+   "location": "Spain",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Pricing & Contracting Enablement",
+   "org": "Otsuka Pharmaceutical",
+   "location": "United States",
+   "detail": "$186,489\u2013$278,875/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Credit Analyst",
+   "org": "Monzo",
+   "location": "United Kingdom",
+   "detail": "$76,500\u2013$108,100/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Consultor/a SAP FI Senior con ingl\u00e9s alto. Remoto",
+   "org": "Experience IT",
+   "location": "Spain",
+   "detail": "$45,000\u2013$50,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T03:14:16+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-20T11:50:15+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-09T20:56:49+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-10T09:36:33+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -9695,6 +9695,146 @@
    "title": "Informatica IDMC Integration Developer (India based)",
    "org": "Infoverity",
    "location": "India"
+  },
+  "salesforce administrator|dataiku|france": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Salesforce Administrator",
+   "org": "Dataiku",
+   "location": "France"
+  },
+  "english to german (switzerland) review lead for ui, marketing & product content|welo global|switzerland": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "English to German (Switzerland) Review Lead for UI, Marketing & Product Content",
+   "org": "Welo Global",
+   "location": "Switzerland"
+  },
+  "program manager, zhl sales enablement|zillow|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Program Manager, ZHL Sales Enablement",
+   "org": "Zillow",
+   "location": "United States"
+  },
+  "sales support specialist|activus capital partners|philippines": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Sales Support Specialist",
+   "org": "Activus Capital Partners",
+   "location": "Philippines"
+  },
+  "customer success manager|colibri digital|united kingdom": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Customer Success Manager",
+   "org": "Colibri Digital",
+   "location": "United Kingdom"
+  },
+  "us hemophilia channel access & strategic accounts director (secondment - 6 month|pfizer|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "US Hemophilia Channel Access & Strategic Accounts Director (Secondment - 6 Month",
+   "org": "Pfizer",
+   "location": "United States"
+  },
+  "account development specialist|amba|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Account Development Specialist",
+   "org": "AMBA",
+   "location": "United States"
+  },
+  "associate brand manager neuroscience|abbvie|italy": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Associate Brand Manager Neuroscience",
+   "org": "AbbVie",
+   "location": "Italy"
+  },
+  "project manager|decide|spain": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Project Manager",
+   "org": "decide",
+   "location": "Spain"
+  },
+  "director, pricing & contracting enablement|otsuka pharmaceutical|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Director, Pricing & Contracting Enablement",
+   "org": "Otsuka Pharmaceutical",
+   "location": "United States"
+  },
+  "senior credit analyst|monzo|united kingdom": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Senior Credit Analyst",
+   "org": "Monzo",
+   "location": "United Kingdom"
+  },
+  "consultor/a sap fi senior con ingl\u00e9s alto. remoto|experience it|spain": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Consultor/a SAP FI Senior con ingl\u00e9s alto. Remoto",
+   "org": "Experience IT",
+   "location": "Spain"
+  },
+  "record pov videos with your phone|mindrift|spain": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Record POV Videos with Your Phone",
+   "org": "Mindrift",
+   "location": "Spain"
+  },
+  "outsystems solution architect con ingl\u00e9s | remoto|i2b tech|chile": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "OutSystems Solution Architect con ingl\u00e9s | Remoto",
+   "org": "I2B Tech",
+   "location": "Chile"
+  },
+  "associate director, biostatistics|jazz pharmaceuticals|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Associate Director, Biostatistics",
+   "org": "Jazz Pharmaceuticals",
+   "location": "United States"
+  },
+  "senior backend developer (golang)|nagarro|romania": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Senior Backend Developer (Golang)",
+   "org": "Nagarro",
+   "location": "Romania"
+  },
+  "privacy counsel|moonpay|austria, belgium, bulgaria, croatia, cyprus, czechia, denmark, estonia, finland, france, germany, greece, hungary, irela": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Privacy Counsel",
+   "org": "MoonPay",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Swed"
+  },
+  "senior director, global medical director, neuro-oncology|jazz pharmaceuticals|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Senior Director, Global Medical Director, Neuro-Oncology",
+   "org": "Jazz Pharmaceuticals",
+   "location": "United States"
+  },
+  "propulsion engineer|airbus us space & defense|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Propulsion Engineer",
+   "org": "Airbus US Space & Defense",
+   "location": "United States"
+  },
+  "director, sales engineering|built technologies|united states": {
+   "first_seen": "2026-12-10T09:36:33+00:00",
+   "last_seen": "2026-12-10T09:36:33+00:00",
+   "title": "Director, Sales Engineering",
+   "org": "Built Technologies",
+   "location": "United States"
   }
  }
 }
