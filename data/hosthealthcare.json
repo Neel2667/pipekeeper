@@ -1,8 +1,8 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-11T03:26:53+00:00",
+ "collected_at": "2026-12-11T20:51:49+00:00",
  "jobs_on_board": 15,
- "new_this_run": 2,
+ "new_this_run": 0,
  "total_tracked": 34,
  "jobs": [
   {
@@ -12,7 +12,7 @@
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "EEG Technologist",
@@ -26,15 +26,6 @@
   {
    "title": "EEG Technologist",
    "location": "Houston, TX",
-   "pay_amount": "6,212.5",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
-  },
-  {
-   "title": "CRNA",
-   "location": "Bigfork, MN",
    "pay_amount": "6,212.5",
    "pay_unit": "week",
    "weeks": 13,
@@ -75,7 +66,7 @@
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - Allied",
@@ -98,15 +89,6 @@
   {
    "title": "RN - CVOR",
    "location": "Minneapolis, MN",
-   "pay_amount": "3,925.1",
-   "pay_unit": "week",
-   "weeks": 8,
-   "kind": "travel",
-   "new_this_run": false
-  },
-  {
-   "title": "RN - CVOR",
-   "location": "Saint Paul, MN",
    "pay_amount": "3,925.1",
    "pay_unit": "week",
    "weeks": 8,
@@ -139,14 +121,27 @@
    "weeks": 13,
    "kind": "travel",
    "new_this_run": false
+  },
+  {
+   "title": "Cath Lab Tech",
+   "location": "Bakersfield, CA",
+   "pay_amount": "3,830.2",
+   "pay_unit": "week",
+   "weeks": 13,
+   "kind": "travel",
+   "new_this_run": false
+  },
+  {
+   "title": "RN - OR-First Assist",
+   "location": "Templeton, CA",
+   "pay_amount": "3,818.0",
+   "pay_unit": "week",
+   "weeks": 13,
+   "kind": "travel",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T20:17:27+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-11-21T02:13:50+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-11T03:26:53+00:00",
    "jobs": 15,
    "new": 2
+  },
+  {
+   "at": "2026-12-11T20:51:49+00:00",
+   "jobs": 15,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -420,7 +420,7 @@
   },
   "director of oncology - executive leadership|santa maria, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "Director of Oncology - Executive Leadership",
    "location": "Santa Maria, CA"
   },
@@ -438,7 +438,7 @@
   },
   "cath lab tech|bakersfield, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "Cath Lab Tech",
    "location": "Bakersfield, CA"
   },
@@ -486,7 +486,7 @@
   },
   "eeg technologist|houston, tx": {
    "first_seen": "2026-11-19T03:27:09+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "EEG Technologist",
    "location": "Houston, TX"
   },
@@ -546,13 +546,13 @@
   },
   "rn - cardiac cath lab|coon rapids, mn": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "RN - Cardiac Cath Lab",
    "location": "Coon Rapids, MN"
   },
   "rn - cvor|minneapolis, mn": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "RN - CVOR",
    "location": "Minneapolis, MN"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -582,19 +582,19 @@
   },
   "rn - or-first assist|templeton, ca": {
    "first_seen": "2026-12-09T20:56:47+00:00",
-   "last_seen": "2026-12-09T20:56:47+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "RN - OR-First Assist",
    "location": "Templeton, CA"
   },
   "eeg technologist|fargo, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "EEG Technologist",
    "location": "Fargo, ND"
   },
   "rn - labor and delivery|williston, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-11T03:26:53+00:00",
+   "last_seen": "2026-12-11T20:51:49+00:00",
    "title": "RN - Labor and Delivery",
    "location": "Williston, ND"
   }
