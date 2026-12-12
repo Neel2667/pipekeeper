@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-11T20:51:51+00:00",
+ "collected_at": "2026-12-12T11:04:50+00:00",
  "jobs_on_board": 50,
  "new_this_run": 50,
- "total_tracked": 2583,
+ "total_tracked": 2633,
  "jobs": [
   {
-   "title": "Senior Software Engineer, Internal Tools & AI Automation",
-   "org": "TRM Labs",
-   "location": "Brazil, Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
-   "new_this_run": true
-  },
-  {
-   "title": "Director of Self Serve",
-   "org": "Paddle",
-   "location": "Canada, Ireland, Netherlands, Portugal, UK, USA",
+   "title": "Senior Implementation Consultant, EMEA",
+   "org": "Fieldguide",
+   "location": "Ireland, UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168526-director-of-self-serve-2",
+   "url": "https://jobicy.com/jobs/168593-senior-implementation-consultant-emea",
    "new_this_run": true
   },
   {
-   "title": "Security Operations Analyst",
-   "org": "Huntress",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168525-security-operations-analyst-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Business Development Representative - Nordics",
-   "org": "Chainguard",
-   "location": "Denmark, Netherlands, Sweden, UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168524-business-development-representative-nordics-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, Public Sector (German Speaking)",
-   "org": "TRM Labs",
-   "location": "EMEA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive- DACH (f/m/d)",
-   "org": "Apaleo",
-   "location": "Germany",
+   "title": "Product Support Representative - DBX Agent Cloud",
+   "org": "Dropbox",
+   "location": "Canada, Mexico, USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168520-account-executive-dach-f-m-d",
+   "url": "https://jobicy.com/jobs/168592-product-support-representative-dbx-agent-cloud",
    "new_this_run": true
   },
   {
-   "title": "Technical Account Manager",
-   "org": "Rithum",
-   "location": "UK",
+   "title": "Solutions Architect",
+   "org": "Databricks",
+   "location": "Denmark",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168591-solutions-architect-7",
+   "new_this_run": true
+  },
+  {
+   "title": "Talent Acquisition Manager GTM",
+   "org": "Pigment",
+   "location": "France",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/168519-technical-account-manager-17",
+   "url": "https://jobicy.com/jobs/168590-talent-acquisition-manager-gtm",
    "new_this_run": true
   },
   {
-   "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
-   "org": "Panopto",
-   "location": "EMEA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Account Executive - Healthcare Payers",
-   "org": "Qualtrics",
-   "location": "USA",
+   "title": "Strategic Account Executive, ANZ",
+   "org": "Fieldguide",
+   "location": "Australia, New Zealand",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168517-enterprise-account-executive-healthcare-payers-2",
+   "url": "https://jobicy.com/jobs/168589-strategic-account-executive-anz",
    "new_this_run": true
   },
   {
-   "title": "Technical Support Engineer",
-   "org": "NETGEAR",
-   "location": "Canada",
+   "title": "FDE & AI Platform Engineering Manager, Corp IT",
+   "org": "Dropbox",
+   "location": "Mexico",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168588-fde-ai-platform-engineering-manager-corp-it",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Event Marketer, Northern Europe",
+   "org": "Bloomreach",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168587-senior-event-marketer-northern-europe",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "org": "Databricks",
+   "location": "Sweden",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168585-lead-solutions-architect-generative-ai-emea-emerging-dnb-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success Systems, Revenue Ops",
+   "org": "TRM Labs",
+   "location": "LATAM, USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/168516-technical-support-engineer-12",
+   "url": "https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops",
    "new_this_run": true
   },
   {
-   "title": "Client Success Manager",
-   "org": "Rithum",
+   "title": "Solution Consultant - Switzerland",
+   "org": "Pigment",
+   "location": "Europe",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168583-solution-consultant-switzerland",
+   "new_this_run": true
+  },
+  {
+   "title": "Forward Deployed Engineer, Applied ML and Data",
+   "org": "Hopper",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168515-client-success-manager-8",
+   "url": "https://jobicy.com/jobs/168582-forward-deployed-engineer-applied-ml-and-data",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive - DoD/DoW",
-   "org": "Qualtrics",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168514-enterprise-account-executive-dod-dow-2",
+   "title": "Staff Demo Engineer",
+   "org": "1Password",
+   "location": "Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168581-staff-demo-engineer",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T02:13:51+00:00",
-   "jobs": 50,
-   "new": 30
-  },
   {
    "at": "2026-11-21T09:54:44+00:00",
    "jobs": 50,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-11T20:51:51+00:00",
+   "jobs": 50,
+   "new": 50
+  },
+  {
+   "at": "2026-12-12T11:04:50+00:00",
    "jobs": 50,
    "new": 50
   }
@@ -18438,6 +18438,356 @@
    "title": "Mid/Senior Backend Engineer (Banking)",
    "org": "Solidgate",
    "location": "Europe"
+  },
+  "senior implementation consultant, emea|fieldguide|ireland, uk": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Implementation Consultant, EMEA",
+   "org": "Fieldguide",
+   "location": "Ireland, UK"
+  },
+  "product support representative - dbx agent cloud|dropbox|canada, mexico, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Product Support Representative - DBX Agent Cloud",
+   "org": "Dropbox",
+   "location": "Canada, Mexico, USA"
+  },
+  "solutions architect|databricks|denmark": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Solutions Architect",
+   "org": "Databricks",
+   "location": "Denmark"
+  },
+  "talent acquisition manager gtm|pigment|france": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Talent Acquisition Manager GTM",
+   "org": "Pigment",
+   "location": "France"
+  },
+  "strategic account executive, anz|fieldguide|australia, new zealand": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Strategic Account Executive, ANZ",
+   "org": "Fieldguide",
+   "location": "Australia, New Zealand"
+  },
+  "fde & ai platform engineering manager, corp it|dropbox|mexico": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "FDE & AI Platform Engineering Manager, Corp IT",
+   "org": "Dropbox",
+   "location": "Mexico"
+  },
+  "senior event marketer, northern europe|bloomreach|europe": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Event Marketer, Northern Europe",
+   "org": "Bloomreach",
+   "location": "Europe"
+  },
+  "lead solutions architect - generative ai (emea emerging dnb)|databricks|sweden": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "org": "Databricks",
+   "location": "Sweden"
+  },
+  "customer success systems, revenue ops|trm labs|latam, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Customer Success Systems, Revenue Ops",
+   "org": "TRM Labs",
+   "location": "LATAM, USA"
+  },
+  "solution consultant - switzerland|pigment|europe": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Solution Consultant - Switzerland",
+   "org": "Pigment",
+   "location": "Europe"
+  },
+  "forward deployed engineer, applied ml and data|hopper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Forward Deployed Engineer, Applied ML and Data",
+   "org": "Hopper",
+   "location": "USA"
+  },
+  "staff demo engineer|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Staff Demo Engineer",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "senior product manager, offers & loyalty partnerships|hopper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+   "org": "Hopper",
+   "location": "USA"
+  },
+  "senior director, global total rewards (14-month contract)|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Director, Global Total Rewards (14-Month Contract)",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "director of engineering, agentic engineering|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Director of Engineering, Agentic Engineering",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "senior qa automation engineer|btse|hong kong, singapore": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior QA Automation Engineer",
+   "org": "BTSE",
+   "location": "Hong Kong, Singapore"
+  },
+  "developer, device trust reliability|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Developer, Device Trust Reliability",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "senior full stack engineer|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Full Stack Engineer",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "engineering manager, subledger|hopper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Engineering Manager, Subledger",
+   "org": "Hopper",
+   "location": "USA"
+  },
+  "senior product manager (b2b product)|btse|hong kong, malaysia": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Product Manager (B2B Product)",
+   "org": "BTSE",
+   "location": "Hong Kong, Malaysia"
+  },
+  "performance marketing manager|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Performance Marketing Manager",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "reinforcement learning engineer|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Reinforcement Learning Engineer",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "senior staff performance marketing manager|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Staff Performance Marketing Manager",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "embedded systems staff engineer|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Embedded Systems Staff Engineer",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "senior product manager|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Product Manager",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "director, business systems|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Director, Business Systems",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "forward deployed ai engineer, travel intelligence|hopper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Forward Deployed AI Engineer, Travel Intelligence",
+   "org": "Hopper",
+   "location": "USA"
+  },
+  "director of agent access|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Director of Agent Access",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "customer support engineer|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Customer Support Engineer",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "sr. product manager, core experience|prosper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Sr. Product Manager, Core Experience",
+   "org": "Prosper",
+   "location": "USA"
+  },
+  "svp performance partnerships (m/f/d)|kayzen|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "SVP Performance Partnerships (m/f/d)",
+   "org": "Kayzen",
+   "location": "USA"
+  },
+  "senior staff cloud platform engineer|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Staff Cloud Platform Engineer",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "mentor, claude corps|codepath|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Mentor, Claude Corps",
+   "org": "CodePath",
+   "location": "USA"
+  },
+  "customer experience manager ii (cem ii) - federal|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Customer Experience Manager II (CEM II) - Federal",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "senior people operations manager (1 year maternity cover)|parity technologies|germany": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior People Operations Manager (1 Year Maternity Cover)",
+   "org": "Parity Technologies",
+   "location": "Germany"
+  },
+  "senior electrical engineer (power generation / gas-to-power)|candid intelligence|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Electrical Engineer (Power Generation / Gas-to-Power)",
+   "org": "Candid Intelligence",
+   "location": "USA"
+  },
+  "sr. manager, application security|prosper|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Sr. Manager, Application Security",
+   "org": "Prosper",
+   "location": "USA"
+  },
+  "senior developer, developer ecosystems|1password|canada, usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Developer, Developer Ecosystems",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "learning architect|codepath|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Learning Architect",
+   "org": "CodePath",
+   "location": "USA"
+  },
+  "application security engineer (part time - friday to monday)|bugcrowd|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Application Security Engineer (Part time - Friday to Monday)",
+   "org": "Bugcrowd",
+   "location": "USA"
+  },
+  "senior talent acquisition partner|acceleration partners|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Talent Acquisition Partner",
+   "org": "Acceleration Partners",
+   "location": "USA"
+  },
+  "licensed telehealth therapist / mental health counselor (alabama)|prosper health|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Licensed Telehealth Therapist / Mental Health Counselor (Alabama)",
+   "org": "Prosper Health",
+   "location": "USA"
+  },
+  "staff psychiatric mental health nurse practitioner (pmhnp) \u2014 remote | telehealth | full-time or part-time | virginia|legion health|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) \u2014 Remote | Telehealth | Full-Time or Part-Time | Virginia",
+   "org": "Legion Health",
+   "location": "USA"
+  },
+  "senior technical product manager (cloud)|focus consulting llc|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Senior Technical Product Manager (Cloud)",
+   "org": "Focus Consulting LLC",
+   "location": "USA"
+  },
+  "mobile phlebotomist|getlabs|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Mobile Phlebotomist",
+   "org": "Getlabs",
+   "location": "USA"
+  },
+  "associate account manager, influencer marketing|acceleration partners|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Associate Account Manager, Influencer Marketing",
+   "org": "Acceleration Partners",
+   "location": "USA"
+  },
+  "collaborating psychiatrist / supervising physician (md or do) \u2014 remote | telehealth | part-time | multiple states|legion health|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Collaborating Psychiatrist / Supervising Physician (MD or DO) \u2014 Remote | Telehealth | Part-Time | Multiple States",
+   "org": "Legion Health",
+   "location": "USA"
+  },
+  "business analyst|focus consulting llc|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Business Analyst",
+   "org": "Focus Consulting LLC",
+   "location": "USA"
+  },
+  "business development manager \u2013 u.s. market (remote, mexico)|palmstreet|mexico": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "Business Development Manager \u2013 U.S. Market (Remote, Mexico)",
+   "org": "Palmstreet",
+   "location": "Mexico"
+  },
+  "(797) economic / regulatory analyst|arlo solutions|usa": {
+   "first_seen": "2026-12-12T11:04:50+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
+   "title": "(797) Economic / Regulatory Analyst",
+   "org": "Arlo Solutions",
+   "location": "USA"
   }
  }
 }

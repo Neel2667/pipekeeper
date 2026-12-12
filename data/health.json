@@ -498,9 +498,15 @@
    "failed": [
     "edgarformd"
    ]
+  },
+  {
+   "at": "2026-12-12T11:04:54+00:00",
+   "feeds": 15,
+   "ok": 15,
+   "failed": []
   }
  ],
- "last_run": "2026-12-11T20:51:56+00:00",
+ "last_run": "2026-12-12T11:04:54+00:00",
  "last_status": {
   "hosthealthcare": true,
   "remoteok": true,
@@ -511,7 +517,7 @@
   "himalayas": true,
   "greenhouse": true,
   "hnhiring": true,
-  "edgarformd": false,
+  "edgarformd": true,
   "usaspending": true,
   "clinicaltrials": true,
   "openfda510k": true,

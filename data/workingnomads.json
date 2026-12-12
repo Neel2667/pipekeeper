@@ -3,7 +3,7 @@
  "name": "Working Nomads \u2014 remote jobs",
  "category": "jobs",
  "source": "https://www.workingnomads.com/api/exposed_jobs/",
- "collected_at": "2026-12-11T20:51:51+00:00",
+ "collected_at": "2026-12-12T11:04:50+00:00",
  "jobs_on_board": 39,
  "new_this_run": 0,
  "total_tracked": 55,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T02:13:51+00:00",
-   "jobs": 35,
-   "new": 0
-  },
   {
    "at": "2026-11-21T09:54:44+00:00",
    "jobs": 35,
@@ -355,19 +350,24 @@
    "at": "2026-12-11T20:51:51+00:00",
    "jobs": 39,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T11:04:50+00:00",
+   "jobs": 39,
+   "new": 0
   }
  ],
  "jobs_seen": {
   "qa testers wanted to jump on an ai assistant project|tester work|switzerland, belgium, luxembourg, sweden, denmark, norway, finland, saudi arabia and israel": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "QA Testers Wanted to Jump on an AI Assistant project",
    "org": "Tester Work",
    "location": "Switzerland, Belgium, Luxembourg, Sweden, Denmark, Norway, Finland, Saudi Arabia and Israel"
   },
   "senior react full-stack developer|lemon.io|europe, latam, apac, the u.s., canada": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior React Full-stack Developer",
    "org": "Lemon.io",
    "location": "Europe, LATAM, APAC, the U.S., Canada"
@@ -395,7 +395,7 @@
   },
   "senior secops engineer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior SecOps Engineer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
@@ -409,21 +409,21 @@
   },
   "senior fullstack developer (react.js / node.js)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Fullstack Developer (React.js / Node.js)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior devops engineer (azure)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior DevOps Engineer (Azure)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior devops engineer (gcp)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior DevOps Engineer (GCP)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
@@ -444,7 +444,7 @@
   },
   "senior ms power bi developer|proxify|cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior MS Power BI Developer",
    "org": "Proxify",
    "location": "CET (+/- 3 hours)"
@@ -458,35 +458,35 @@
   },
   "senior ml engineer (python)|proxify|cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior ML Engineer (Python)",
    "org": "Proxify",
    "location": "CET (+/- 3 hours)"
   },
   "senior microsoft dynamics 365 developer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Microsoft Dynamics 365 Developer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior qa automation engineer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior QA Automation Engineer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior salesforce developer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Salesforce Developer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior sap s/4hana developer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior SAP S/4HANA Developer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
@@ -500,7 +500,7 @@
   },
   "data analyst (no experience required) - japanese and english|peroptyx|japan - remote": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Data Analyst (No Experience Required) - Japanese and English",
    "org": "Peroptyx",
    "location": "Japan - Remote"
@@ -549,7 +549,7 @@
   },
   "looking for online esl teachers - remote- joining rewards of up to usd $100|polly english|north america": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100",
    "org": "Polly English",
    "location": "North America"
@@ -577,168 +577,168 @@
   },
   "quality assurance rater - spanish speakers in spain|telus digital|global": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Quality Assurance Rater - Spanish speakers in Spain",
    "org": "TELUS Digital",
    "location": "Global"
   },
   "quality assurance rater - french speakers in france|telus digital|global": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Quality Assurance Rater - French speakers in France",
    "org": "TELUS Digital",
    "location": "Global"
   },
   "quality assurance rater - german speakers in germany|telus digital|global": {
    "first_seen": "2026-11-15T10:13:32+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Quality Assurance Rater - German speakers in Germany",
    "org": "TELUS Digital",
    "location": "Global"
   },
   "video creator (100% remote)|marker video|usa, canada, ireland and uk only": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Video Creator (100% remote)",
    "org": "Marker Video",
    "location": "USA, Canada, Ireland and UK ONLY"
   },
   "senior data engineer|lemon.io|global": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Data Engineer",
    "org": "Lemon.io",
    "location": "Global"
   },
   "content reviewer - united states|telus digital|usa only": {
    "first_seen": "2026-11-19T13:05:35+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Content Reviewer - United States",
    "org": "TELUS Digital",
    "location": "USA only"
   },
   "case manager (philippines)|sneed & mitchell llp|philippines": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Case Manager (Philippines)",
    "org": "Sneed & Mitchell LLP",
    "location": "Philippines"
   },
   "senior analytics engineer / bi developer (dbt, sql & power bi)|talmatic|europe, latin america, canada": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Analytics Engineer / BI Developer (dbt, SQL & Power BI)",
    "org": "Talmatic",
    "location": "Europe, Latin America, Canada"
   },
   "business development representative (german speaker)|respond.io|global": {
    "first_seen": "2026-11-27T10:51:51+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Business Development Representative (German Speaker)",
    "org": "Respond.io",
    "location": "Global"
   },
   "senior back-end developer|lemon.io|eu, india, singapore, us, canada, mexico, australia, norway, switzerland, iceland, monaco, uk": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Back-end Developer",
    "org": "Lemon.io",
    "location": "EU, India, Singapore, US, Canada, Mexico, Australia, Norway, Switzerland, Iceland, Monaco, UK"
   },
   "personalized internet assessor - german|telus digital|germany": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Personalized Internet Assessor - German",
    "org": "TELUS Digital",
    "location": "Germany"
   },
   "personalized internet assessor - spanish speaker in us|telus digital|usa": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Personalized Internet Assessor - Spanish Speaker in US",
    "org": "TELUS Digital",
    "location": "USA"
   },
   "senior blockchain developer|lemon.io|europe, latam, apac, the u.s., canada": {
    "first_seen": "2026-12-03T13:24:13+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Blockchain Developer",
    "org": "Lemon.io",
    "location": "Europe, LATAM, APAC, the U.S., Canada"
   },
   "data analyst (no experience required) - english and italian|peroptyx|italy": {
    "first_seen": "2026-12-08T20:26:16+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Data Analyst (No Experience Required) - English and Italian",
    "org": "Peroptyx",
    "location": "Italy"
   },
   "ai data analyst (no experience required)|peroptyx|canada": {
    "first_seen": "2026-12-09T20:56:49+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "AI Data Analyst (No Experience Required)",
    "org": "Peroptyx",
    "location": "Canada"
   },
   "senior vue developer|lemon.io|europe, latin america & the caribbean, asia-pacific, the middle east, the u.s., canada, morocco, and south africa": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Vue Developer",
    "org": "lemon.io",
    "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa"
   },
   "senior c++ developer|lemon.io|europe, latin america & the caribbean, asia-pacific, the middle east, the u.s., canada, morocco, and south africa": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior C++ Developer",
    "org": "lemon.io",
    "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa"
   },
   "senior devops engineer|lemon.io|europe, latin america & the caribbean, asia-pacific, the middle east, the u.s., canada, morocco, and south africa": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior DevOps Engineer",
    "org": "lemon.io",
    "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa"
   },
   "personalized internet assessor - spanish speaker in es|telus digital|spain": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Personalized Internet Assessor - Spanish Speaker in ES",
    "org": "TELUS Digital",
    "location": "Spain"
   },
   "senior cybersecurity engineer|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Cybersecurity Engineer",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior backend developer (python)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Backend Developer (Python)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior devsecops engineer (cloud & application security)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior data scientist (analytics & dbt)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Data Scientist (Analytics & dbt)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
   },
   "senior data engineer (pyspark & cloud data platforms)|proxify|time zone: cet (+/- 3 hours)": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-12T11:04:50+00:00",
    "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
    "org": "Proxify",
    "location": "Time zone: CET (+/- 3 hours)"
