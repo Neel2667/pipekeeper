@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-12T11:04:50+00:00",
+ "collected_at": "2026-12-13T02:53:33+00:00",
  "jobs_on_board": 50,
- "new_this_run": 50,
- "total_tracked": 2633,
+ "new_this_run": 47,
+ "total_tracked": 2680,
  "jobs": [
   {
-   "title": "Senior Implementation Consultant, EMEA",
-   "org": "Fieldguide",
-   "location": "Ireland, UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168593-senior-implementation-consultant-emea",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Support Representative - DBX Agent Cloud",
-   "org": "Dropbox",
-   "location": "Canada, Mexico, USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168592-product-support-representative-dbx-agent-cloud",
-   "new_this_run": true
-  },
-  {
-   "title": "Solutions Architect",
-   "org": "Databricks",
-   "location": "Denmark",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168591-solutions-architect-7",
-   "new_this_run": true
-  },
-  {
-   "title": "Talent Acquisition Manager GTM",
-   "org": "Pigment",
-   "location": "France",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168590-talent-acquisition-manager-gtm",
-   "new_this_run": true
-  },
-  {
-   "title": "Strategic Account Executive, ANZ",
-   "org": "Fieldguide",
-   "location": "Australia, New Zealand",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168589-strategic-account-executive-anz",
-   "new_this_run": true
-  },
-  {
-   "title": "FDE & AI Platform Engineering Manager, Corp IT",
-   "org": "Dropbox",
-   "location": "Mexico",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168588-fde-ai-platform-engineering-manager-corp-it",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Event Marketer, Northern Europe",
-   "org": "Bloomreach",
-   "location": "Europe",
+   "title": "Engineering Manager/Network Team Lead",
+   "org": "Nebius",
+   "location": "APAC",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168587-senior-event-marketer-northern-europe",
+   "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
    "new_this_run": true
   },
   {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "org": "Databricks",
-   "location": "Sweden",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168585-lead-solutions-architect-generative-ai-emea-emerging-dnb-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Systems, Revenue Ops",
-   "org": "TRM Labs",
-   "location": "LATAM, USA",
+   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+   "org": "Lemonade",
+   "location": "France, Netherlands",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops",
+   "url": "https://jobicy.com/jobs/168705-claims-experience-advocate-french-market-netherlands-or-france-remote-3",
+   "new_this_run": false
+  },
+  {
+   "title": "Applied Researcher - Quantitative Finance",
+   "org": "Prime Intellect",
+   "location": "UK, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance",
    "new_this_run": true
   },
   {
-   "title": "Solution Consultant - Switzerland",
-   "org": "Pigment",
+   "title": "Data Center Design Lead, EMEA",
+   "org": "Nebius",
    "location": "Europe",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168583-solution-consultant-switzerland",
+   "url": "https://jobicy.com/jobs/168703-data-center-design-lead-emea",
    "new_this_run": true
   },
   {
-   "title": "Forward Deployed Engineer, Applied ML and Data",
-   "org": "Hopper",
+   "title": "Actuary, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168702-actuary-uk-7",
+   "new_this_run": false
+  },
+  {
+   "title": "Applied Researcher - Robotics",
+   "org": "Prime Intellect",
+   "location": "UK, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168701-applied-researcher-robotics",
+   "new_this_run": true
+  },
+  {
+   "title": "Business Development Representative I (m/f/d)",
+   "org": "Wellhub",
+   "location": "Germany",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168700-business-development-representative-i-m-f-d-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Data Center Design Lead, APAC",
+   "org": "Nebius",
+   "location": "APAC",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168698-data-center-design-lead-apac",
+   "new_this_run": true
+  },
+  {
+   "title": "Actuarial Associate, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168697-actuarial-associate-uk-8",
+   "new_this_run": false
+  },
+  {
+   "title": "Applied Researcher - Sovereign AI",
+   "org": "Prime Intellect",
+   "location": "UK, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Analyst, Pricing and Business Analytics",
+   "org": "Hungryroot",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168695-senior-analyst-pricing-and-business-analytics",
+   "new_this_run": true
+  },
+  {
+   "title": "Strategy & Operations Manager, Global Operations & Service",
+   "org": "TripActions",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168582-forward-deployed-engineer-applied-ml-and-data",
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Demo Engineer",
-   "org": "1Password",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168581-staff-demo-engineer",
+   "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T09:54:44+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-21T17:31:40+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-12T11:04:50+00:00",
    "jobs": 50,
    "new": 50
+  },
+  {
+   "at": "2026-12-13T02:53:33+00:00",
+   "jobs": 50,
+   "new": 47
   }
  ],
  "jobs_seen": {
@@ -1424,7 +1424,7 @@
   },
   "actuarial associate, uk|lemonade|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-12-07T08:08:45+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
    "title": "Actuarial Associate, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -5771,7 +5771,7 @@
   },
   "actuary, uk|lemonade|uk": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-12-07T08:08:45+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
    "title": "Actuary, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -18427,7 +18427,7 @@
   },
   "claims experience advocate, french market (netherlands or france remote)|lemonade|france, netherlands": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "org": "Lemonade",
    "location": "France, Netherlands"
@@ -18788,6 +18788,335 @@
    "title": "(797) Economic / Regulatory Analyst",
    "org": "Arlo Solutions",
    "location": "USA"
+  },
+  "engineering manager/network team lead|nebius|apac": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Engineering Manager/Network Team Lead",
+   "org": "Nebius",
+   "location": "APAC"
+  },
+  "applied researcher - quantitative finance|prime intellect|uk, usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Applied Researcher - Quantitative Finance",
+   "org": "Prime Intellect",
+   "location": "UK, USA"
+  },
+  "data center design lead, emea|nebius|europe": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Data Center Design Lead, EMEA",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "applied researcher - robotics|prime intellect|uk, usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Applied Researcher - Robotics",
+   "org": "Prime Intellect",
+   "location": "UK, USA"
+  },
+  "business development representative i (m/f/d)|wellhub|germany": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Business Development Representative I (m/f/d)",
+   "org": "Wellhub",
+   "location": "Germany"
+  },
+  "data center design lead, apac|nebius|apac": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Data Center Design Lead, APAC",
+   "org": "Nebius",
+   "location": "APAC"
+  },
+  "applied researcher - sovereign ai|prime intellect|uk, usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Applied Researcher - Sovereign AI",
+   "org": "Prime Intellect",
+   "location": "UK, USA"
+  },
+  "senior analyst, pricing and business analytics|hungryroot|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Analyst, Pricing and Business Analytics",
+   "org": "Hungryroot",
+   "location": "USA"
+  },
+  "strategy & operations manager, global operations & service|tripactions|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Strategy & Operations Manager, Global Operations & Service",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "sr. solutions architect|contentstack|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Sr. Solutions Architect",
+   "org": "Contentstack",
+   "location": "USA"
+  },
+  "senior customer success engineer|britecore|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Customer Success Engineer",
+   "org": "BriteCore",
+   "location": "USA"
+  },
+  "senior performance marketing manager (part-time)|tripactions|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Performance Marketing Manager (Part-time)",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "sr. partner relationship manager, agencies|contentstack|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Sr. Partner Relationship Manager, Agencies",
+   "org": "Contentstack",
+   "location": "USA"
+  },
+  "program delivery manager|britecore|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Program Delivery Manager",
+   "org": "BriteCore",
+   "location": "USA"
+  },
+  "navan pro consultant|tripactions|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Navan Pro Consultant",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "revenue operations leader, strategy & planning|contentstack|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Revenue Operations Leader, Strategy & Planning",
+   "org": "Contentstack",
+   "location": "USA"
+  },
+  "enterprise account executive|britecore|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "BriteCore",
+   "location": "USA"
+  },
+  "principal engineer, stack|parallel wireless|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Principal Engineer, Stack",
+   "org": "Parallel Wireless",
+   "location": "USA"
+  },
+  "senior manager, subscription analytics|ifit|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Manager, Subscription Analytics",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "director, solution sales engineering, pacific region (png)|parallel wireless|apac": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Director, Solution Sales Engineering, Pacific region (PNG)",
+   "org": "Parallel Wireless",
+   "location": "APAC"
+  },
+  "senior manager, product analytics (growth)|ifit|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Manager, Product Analytics (Growth)",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "director, solution sales engineering, pacific region (fiji)|parallel wireless|apac": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Director, Solution Sales Engineering, Pacific region (Fiji)",
+   "org": "Parallel Wireless",
+   "location": "APAC"
+  },
+  "senior data integration engineer (us, remote)|eleos health|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Data Integration Engineer (US, Remote)",
+   "org": "Eleos Health",
+   "location": "USA"
+  },
+  "principal machine learning engineer|ifit|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Principal Machine Learning Engineer",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "senior manager, continuous improvement|sharkninja|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Manager, Continuous Improvement",
+   "org": "SharkNinja",
+   "location": "USA"
+  },
+  "director, digital analytics, experimentation, & automation|ifit|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Director, Digital Analytics, Experimentation, & Automation",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "marketing specialist - amazon us|sharkninja|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Marketing Specialist - Amazon US",
+   "org": "SharkNinja",
+   "location": "USA"
+  },
+  "account manager|safelease|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Account Manager",
+   "org": "SafeLease",
+   "location": "USA"
+  },
+  "director, engineering|freshpaint|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Director, Engineering",
+   "org": "Freshpaint",
+   "location": "USA"
+  },
+  "senior data engineer|clasp|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Data Engineer",
+   "org": "Clasp",
+   "location": "USA"
+  },
+  "applied scientist|upstart|canada, usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Applied Scientist",
+   "org": "Upstart",
+   "location": "Canada, USA"
+  },
+  "solutions engineer - australia|geotab|australia": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Solutions Engineer - Australia",
+   "org": "Geotab",
+   "location": "Australia"
+  },
+  "clinical quality assurance lead (physician, np, or pa)|lifeforce|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Clinical Quality Assurance Lead (Physician, NP, or PA)",
+   "org": "Lifeforce",
+   "location": "USA"
+  },
+  "business development representative|safelease|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Business Development Representative",
+   "org": "SafeLease",
+   "location": "USA"
+  },
+  "sales engineer|freshpaint|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Sales Engineer",
+   "org": "Freshpaint",
+   "location": "USA"
+  },
+  "senior product manager, foundations|clasp|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Product Manager, Foundations",
+   "org": "Clasp",
+   "location": "USA"
+  },
+  "account executive - heloc|upstart|usa": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Account Executive - HELOC",
+   "org": "Upstart",
+   "location": "USA"
+  },
+  "junior sales representative - dach (f/m/d)|ecosio|austria, croatia, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Junior Sales Representative - DACH (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "director of technology, ad tech|newsweek|argentina": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Director of Technology, Ad Tech",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "full stack developer - java & react (f/m/d)|ecosio|austria, croatia, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Full Stack Developer - Java & React (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "senior manager, customer success|okta|germany": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Manager, Customer Success",
+   "org": "Okta",
+   "location": "Germany"
+  },
+  "regional alliance manager, mexico|okta|mexico": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Regional Alliance Manager, Mexico",
+   "org": "Okta",
+   "location": "Mexico"
+  },
+  "customer success manager i | spain|extrahop|spain": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Customer Success Manager I | Spain",
+   "org": "ExtraHop",
+   "location": "Spain"
+  },
+  "test automation engineer|lingaro|poland": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Test Automation Engineer",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "senior change manager|lingaro|poland": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Change Manager",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "senior business analysis|lingaro|mexico": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior Business Analysis",
+   "org": "Lingaro",
+   "location": "Mexico"
+  },
+  "senior aws data engineer - freelance|lingaro|poland": {
+   "first_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-13T02:53:33+00:00",
+   "title": "Senior AWS Data Engineer - freelance",
+   "org": "Lingaro",
+   "location": "Poland"
   }
  }
 }
