@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-13T02:53:33+00:00",
+ "collected_at": "2026-12-13T17:40:22+00:00",
  "jobs_on_board": 50,
- "new_this_run": 47,
- "total_tracked": 2680,
+ "new_this_run": 48,
+ "total_tracked": 2728,
  "jobs": [
   {
-   "title": "Engineering Manager/Network Team Lead",
-   "org": "Nebius",
-   "location": "APAC",
+   "title": "Field Account Executive | Italian Market (Torino)",
+   "org": "Lexroom",
+   "location": "Italy",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168852-field-account-executive-italian-market-torino",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Client Partner App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
+   "url": "https://jobicy.com/jobs/168851-senior-client-partner-app-dev-apac",
    "new_this_run": true
   },
   {
-   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-   "org": "Lemonade",
-   "location": "France, Netherlands",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168705-claims-experience-advocate-french-market-netherlands-or-france-remote-3",
-   "new_this_run": false
-  },
-  {
-   "title": "Applied Researcher - Quantitative Finance",
-   "org": "Prime Intellect",
-   "location": "UK, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance",
-   "new_this_run": true
-  },
-  {
-   "title": "Data Center Design Lead, EMEA",
-   "org": "Nebius",
-   "location": "Europe",
+   "title": "Field Account Executive | Italian Market (Napoli)",
+   "org": "Lexroom",
+   "location": "Italy",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168703-data-center-design-lead-emea",
+   "url": "https://jobicy.com/jobs/168850-field-account-executive-italian-market-napoli",
    "new_this_run": true
   },
   {
-   "title": "Actuary, UK",
-   "org": "Lemonade",
-   "location": "UK",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168702-actuary-uk-7",
-   "new_this_run": false
-  },
-  {
-   "title": "Applied Researcher - Robotics",
-   "org": "Prime Intellect",
-   "location": "UK, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168701-applied-researcher-robotics",
-   "new_this_run": true
-  },
-  {
-   "title": "Business Development Representative I (m/f/d)",
-   "org": "Wellhub",
-   "location": "Germany",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168700-business-development-representative-i-m-f-d-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Data Center Design Lead, APAC",
-   "org": "Nebius",
-   "location": "APAC",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168698-data-center-design-lead-apac",
-   "new_this_run": true
-  },
-  {
-   "title": "Actuarial Associate, UK",
-   "org": "Lemonade",
-   "location": "UK",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168697-actuarial-associate-uk-8",
-   "new_this_run": false
-  },
-  {
-   "title": "Applied Researcher - Sovereign AI",
-   "org": "Prime Intellect",
-   "location": "UK, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Analyst, Pricing and Business Analytics",
-   "org": "Hungryroot",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168695-senior-analyst-pricing-and-business-analytics",
-   "new_this_run": true
-  },
-  {
-   "title": "Strategy & Operations Manager, Global Operations & Service",
-   "org": "TripActions",
-   "location": "USA",
+   "title": "Senior Client Account Manager App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
+   "url": "https://jobicy.com/jobs/168849-senior-client-account-manager-app-dev-apac",
+   "new_this_run": true
+  },
+  {
+   "title": "Field Account Executive | Italian Market (Firenze)",
+   "org": "Lexroom",
+   "location": "Italy",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168847-field-account-executive-italian-market-firenze",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Account Executive App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168846-senior-account-executive-app-dev-apac",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Backend Engineer, Trusted Agentic Development",
+   "org": "GitLab",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168844-staff-backend-engineer-trusted-agentic-development",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+   "org": "GitLab",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168843-staff-backend-engineer-sf-extensibility-and-ecosystem",
+   "new_this_run": true
+  },
+  {
+   "title": "Solutions Architect - NL",
+   "org": "GitLab",
+   "location": "Netherlands",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168842-solutions-architect-nl",
+   "new_this_run": true
+  },
+  {
+   "title": "Solutions Architect, LATAM",
+   "org": "GitLab",
+   "location": "Brazil",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/168841-solutions-architect-latam",
+   "new_this_run": true
+  },
+  {
+   "title": "Solutions Architect - ISR",
+   "org": "GitLab",
+   "location": "Israel",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/168840-solutions-architect-isr",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+   "org": "GitLab",
+   "location": "UK, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/168839-senior-product-manager-billing-engine-platforms-monetization-2",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T17:31:40+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-21T23:15:21+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-13T02:53:33+00:00",
    "jobs": 50,
    "new": 47
+  },
+  {
+   "at": "2026-12-13T17:40:22+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -6366,7 +6366,7 @@
   },
   "engineering manager, switchboard|gitlab|uk": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
    "title": "Engineering Manager, Switchboard",
    "org": "GitLab",
    "location": "UK"
@@ -16292,7 +16292,7 @@
   },
   "senior revenue ops|alan|belgium, france, spain": {
    "first_seen": "2026-12-08T07:42:23+00:00",
-   "last_seen": "2026-12-08T07:42:23+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
    "title": "Senior Revenue Ops",
    "org": "Alan",
    "location": "Belgium, France, Spain"
@@ -19117,6 +19117,342 @@
    "title": "Senior AWS Data Engineer - freelance",
    "org": "Lingaro",
    "location": "Poland"
+  },
+  "field account executive | italian market (torino)|lexroom|italy": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Field Account Executive | Italian Market (Torino)",
+   "org": "Lexroom",
+   "location": "Italy"
+  },
+  "senior client partner app dev, apac|reddit|singapore": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Client Partner App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore"
+  },
+  "field account executive | italian market (napoli)|lexroom|italy": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Field Account Executive | Italian Market (Napoli)",
+   "org": "Lexroom",
+   "location": "Italy"
+  },
+  "senior client account manager app dev, apac|reddit|singapore": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Client Account Manager App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore"
+  },
+  "field account executive | italian market (firenze)|lexroom|italy": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Field Account Executive | Italian Market (Firenze)",
+   "org": "Lexroom",
+   "location": "Italy"
+  },
+  "senior account executive app dev, apac|reddit|singapore": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Account Executive App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore"
+  },
+  "staff backend engineer, trusted agentic development|gitlab|poland": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Staff Backend Engineer, Trusted Agentic Development",
+   "org": "GitLab",
+   "location": "Poland"
+  },
+  "staff backend engineer, sf extensibility and ecosystem|gitlab|uk": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "solutions architect - nl|gitlab|netherlands": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Solutions Architect - NL",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "solutions architect, latam|gitlab|brazil": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Solutions Architect, LATAM",
+   "org": "GitLab",
+   "location": "Brazil"
+  },
+  "solutions architect - isr|gitlab|israel": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Solutions Architect - ISR",
+   "org": "GitLab",
+   "location": "Israel"
+  },
+  "senior product manager, billing engine & platforms monetization|gitlab|uk, usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+   "org": "GitLab",
+   "location": "UK, USA"
+  },
+  "senior backend engineer, gitlab orbit|gitlab|uk": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Backend Engineer, GitLab Orbit",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "senior backend engineer|gitlab|uk": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Backend Engineer",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "manager, solutions architects latam|gitlab|brazil": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Manager, Solutions Architects LATAM",
+   "org": "GitLab",
+   "location": "Brazil"
+  },
+  "technical support engineer 2|twilio|japan": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Technical Support engineer 2",
+   "org": "Twilio",
+   "location": "Japan"
+  },
+  "intermediate backend engineer|gitlab|poland": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Intermediate Backend Engineer",
+   "org": "GitLab",
+   "location": "Poland"
+  },
+  "senior account executive, fsi|temporal technologies|uk": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Account Executive, FSI",
+   "org": "Temporal Technologies",
+   "location": "UK"
+  },
+  "senior strategic account executive|twilio|japan": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Strategic Account Executive",
+   "org": "Twilio",
+   "location": "Japan"
+  },
+  "senior director of product marketing|veriff|spain, uk, usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Director of Product Marketing",
+   "org": "Veriff",
+   "location": "Spain, UK, USA"
+  },
+  "field marketing manager|alan|france": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Field Marketing Manager",
+   "org": "Alan",
+   "location": "France"
+  },
+  "lead strategic engagement manager, mexico|duolingo|mexico": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Lead Strategic Engagement Manager, Mexico",
+   "org": "Duolingo",
+   "location": "Mexico"
+  },
+  "senior solutions architect, commercial|temporal technologies|uk": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Solutions Architect, Commercial",
+   "org": "Temporal Technologies",
+   "location": "UK"
+  },
+  "manufacturing operations manager- modular data centers|armada|ireland": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Manufacturing Operations Manager- Modular Data Centers",
+   "org": "Armada",
+   "location": "Ireland"
+  },
+  "apac performance marketer|elevenlabs|apac": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "APAC Performance Marketer",
+   "org": "Elevenlabs",
+   "location": "APAC"
+  },
+  "associate account manager|rain|europe": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Associate Account Manager",
+   "org": "Rain",
+   "location": "Europe"
+  },
+  "senior partner development manager|twilio|japan": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Partner Development Manager",
+   "org": "Twilio",
+   "location": "Japan"
+  },
+  "commercial account executive, belux|gitlab|france, netherlands": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Commercial Account Executive, Belux",
+   "org": "GitLab",
+   "location": "France, Netherlands"
+  },
+  "staff devsecops engineer|legion intelligence|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Staff DevSecOps Engineer",
+   "org": "Legion Intelligence",
+   "location": "USA"
+  },
+  "technical program manager - embedded software|encharge ai|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Technical Program Manager - Embedded Software",
+   "org": "EnCharge AI",
+   "location": "USA"
+  },
+  "enterprise account executive|tailscale|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Tailscale",
+   "location": "USA"
+  },
+  "clinical manager (lcsw/lmft)|vynca|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Clinical Manager (LCSW/LMFT)",
+   "org": "Vynca",
+   "location": "USA"
+  },
+  "perception engineer|motional|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Perception Engineer",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "director of data science, credit|mission lane|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Director of Data Science, Credit",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "senior software engineer - machine learning (remote us)|legion intelligence|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior Software Engineer - Machine Learning (Remote US)",
+   "org": "Legion Intelligence",
+   "location": "USA"
+  },
+  "strategic account executive|two six technologies|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Strategic Account Executive",
+   "org": "Two Six Technologies",
+   "location": "USA"
+  },
+  "field marketing manager|reach security|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Field Marketing Manager",
+   "org": "Reach Security",
+   "location": "USA"
+  },
+  "staff physical design engineer|encharge ai|canada, usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Staff Physical Design Engineer",
+   "org": "EnCharge AI",
+   "location": "Canada, USA"
+  },
+  "documentation platform engineer|tailscale|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Documentation Platform Engineer",
+   "org": "Tailscale",
+   "location": "USA"
+  },
+  "clinical manager (rn)|vynca|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Clinical Manager (RN)",
+   "org": "Vynca",
+   "location": "USA"
+  },
+  "director, onboard core software|motional|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Director, Onboard Core Software",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "director, accounting|mission lane|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Director, Accounting",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "senior rust developer / senior software engineer - platform (remote us)|legion intelligence|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Senior RUST Developer / Senior Software Engineer - Platform (Remote US)",
+   "org": "Legion Intelligence",
+   "location": "USA"
+  },
+  "principal solutions engineer|encharge ai|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Principal Solutions Engineer",
+   "org": "EnCharge AI",
+   "location": "USA"
+  },
+  "channel development representative, west|wasabi technologies|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Channel Development Representative, West",
+   "org": "Wasabi Technologies",
+   "location": "USA"
+  },
+  "associate, talent success (chicago - remote)|axiom|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Associate, Talent Success (Chicago - Remote)",
+   "org": "Axiom",
+   "location": "USA"
+  },
+  "director, production engineering|tailscale|canada": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Director, Production Engineering",
+   "org": "Tailscale",
+   "location": "Canada"
+  },
+  "registered nurse, triage|vynca|usa": {
+   "first_seen": "2026-12-13T17:40:22+00:00",
+   "last_seen": "2026-12-13T17:40:22+00:00",
+   "title": "Registered Nurse, Triage",
+   "org": "Vynca",
+   "location": "USA"
   }
  }
 }

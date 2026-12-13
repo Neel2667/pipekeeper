@@ -3,7 +3,7 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-13T02:53:35+00:00",
+ "collected_at": "2026-12-13T17:40:24+00:00",
  "jobs_on_board": 16,
  "new_this_run": 0,
  "total_tracked": 57,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T09:54:46+00:00",
-   "jobs": 11,
-   "new": 0
-  },
   {
    "at": "2026-11-21T17:31:46+00:00",
    "jobs": 11,
@@ -355,6 +350,11 @@
    "at": "2026-12-13T02:53:35+00:00",
    "jobs": 16,
    "new": 0
+  },
+  {
+   "at": "2026-12-13T17:40:24+00:00",
+   "jobs": 16,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -444,7 +444,7 @@
   },
   "uspd grand cayman opportunity fund llc raised (form d)|uspd grand cayman opportunity fund llc|fort worth, tx": {
    "first_seen": "2026-11-17T22:24:02+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "USPD Grand Cayman Opportunity Fund LLC raised (Form D)",
    "org": "USPD Grand Cayman Opportunity Fund LLC",
    "location": "Fort Worth, TX"
@@ -479,7 +479,7 @@
   },
   "peachtree credit fund iv, lp raised (form d)|peachtree credit fund iv, lp|atlanta, ga": {
    "first_seen": "2026-11-19T21:33:38+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "Peachtree Credit Fund IV, LP raised (Form D)",
    "org": "Peachtree Credit Fund IV, LP",
    "location": "Atlanta, GA"
@@ -661,98 +661,98 @@
   },
   "vitrivax, inc. raised (form d)|vitrivax, inc.|boulder, co": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "VitriVax, Inc. raised (Form D)",
    "org": "VitriVax, Inc.",
    "location": "Boulder, CO"
   },
   "ethan jackson investments fund i, lp raised (form d)|ethan jackson investments fund i, lp|cairo, ga": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "Ethan Jackson Investments Fund I, LP raised (Form D)",
    "org": "Ethan Jackson Investments Fund I, LP",
    "location": "Cairo, GA"
   },
   "beeglobal india gift feeder i raised (form d)|beeglobal india gift feeder i|gandhinagar": {
    "first_seen": "2026-12-07T21:53:04+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "BeeGlobal India GIFT Feeder I raised (Form D)",
    "org": "BeeGlobal India GIFT Feeder I",
    "location": "Gandhinagar"
   },
   "aquaerial iii llc raised (form d)|aquaerial iii llc|houston, tx": {
    "first_seen": "2026-12-08T20:26:19+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "Aquaerial III LLC raised (Form D)",
    "org": "Aquaerial III LLC",
    "location": "Houston, TX"
   },
   "otonomi, inc. raised (form d)|otonomi, inc.|brooklyn, ny": {
    "first_seen": "2026-12-09T20:56:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "Otonomi, Inc. raised (Form D)",
    "org": "Otonomi, Inc.",
    "location": "Brooklyn, NY"
   },
   "blacksun private equity inc raised (form d)|blacksun private equity inc|washington, dc": {
    "first_seen": "2026-12-11T03:26:57+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "BLACKSUN PRIVATE EQUITY INC raised (Form D)",
    "org": "BLACKSUN PRIVATE EQUITY INC",
    "location": "Washington, DC"
   },
   "jfl executive investors vii, l.p. raised (form d)|jfl executive investors vii, l.p.|new york, ny": {
    "first_seen": "2026-12-11T03:26:57+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "JFL Executive Investors VII, L.P. raised (Form D)",
    "org": "JFL Executive Investors VII, L.P.",
    "location": "New York, NY"
   },
   "new lantern, inc. raised (form d)|new lantern, inc.|san francisco, ca": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "New Lantern, Inc. raised (Form D)",
    "org": "New Lantern, Inc.",
    "location": "San Francisco, CA"
   },
   "kb port wentworth, dst raised (form d)|kb port wentworth, dst|las vegas, nv": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "KB Port Wentworth, DST raised (Form D)",
    "org": "KB Port Wentworth, DST",
    "location": "Las Vegas, NV"
   },
   "mdp arevi fund i executive-b, l.p. raised (form d)|mdp arevi fund i executive-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "MDP Arevi Fund I Executive-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-B, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-a, l.p. raised (form d)|mdp arevi fund i-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "MDP Arevi Fund I-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-c, l.p. raised (form d)|mdp arevi fund i-c, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "MDP Arevi Fund I-C, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-C, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i executive-a, l.p. raised (form d)|mdp arevi fund i executive-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "MDP Arevi Fund I Executive-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-b, l.p. raised (form d)|mdp arevi fund i-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-13T02:53:35+00:00",
+   "last_seen": "2026-12-13T17:40:24+00:00",
    "title": "MDP Arevi Fund I-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-B, L.P.",
    "location": "Chicago, IL"
