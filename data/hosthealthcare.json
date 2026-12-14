@@ -1,6 +1,6 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-13T17:40:20+00:00",
+ "collected_at": "2026-12-14T07:53:03+00:00",
  "jobs_on_board": 15,
  "new_this_run": 0,
  "total_tracked": 35,
@@ -73,6 +73,15 @@
    "location": "Bakersfield, CA",
    "pay_amount": "4,409.1",
    "pay_unit": "week",
+   "weeks": 13,
+   "kind": "travel",
+   "new_this_run": false
+  },
+  {
+   "title": "Cath Lab Tech",
+   "location": "Bakersfield, CA",
+   "pay_amount": "4,409.1",
+   "pay_unit": "week",
    "weeks": 20,
    "kind": "travel",
    "new_this_run": false
@@ -130,23 +139,9 @@
    "weeks": 13,
    "kind": "travel",
    "new_this_run": false
-  },
-  {
-   "title": "RN - OR-First Assist",
-   "location": "Templeton, CA",
-   "pay_amount": "3,818.0",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T23:15:20+00:00",
-   "jobs": 15,
-   "new": 1
-  },
   {
    "at": "2026-11-22T06:46:23+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-13T17:40:20+00:00",
    "jobs": 15,
    "new": 0
+  },
+  {
+   "at": "2026-12-14T07:53:03+00:00",
+   "jobs": 15,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -420,7 +420,7 @@
   },
   "director of oncology - executive leadership|santa maria, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "Director of Oncology - Executive Leadership",
    "location": "Santa Maria, CA"
   },
@@ -438,7 +438,7 @@
   },
   "cath lab tech|bakersfield, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "Cath Lab Tech",
    "location": "Bakersfield, CA"
   },
@@ -486,7 +486,7 @@
   },
   "eeg technologist|houston, tx": {
    "first_seen": "2026-11-19T03:27:09+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "EEG Technologist",
    "location": "Houston, TX"
   },
@@ -546,7 +546,7 @@
   },
   "rn - cardiac cath lab|coon rapids, mn": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "RN - Cardiac Cath Lab",
    "location": "Coon Rapids, MN"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -588,19 +588,19 @@
   },
   "eeg technologist|fargo, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "EEG Technologist",
    "location": "Fargo, ND"
   },
   "rn - labor and delivery|williston, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "RN - Labor and Delivery",
    "location": "Williston, ND"
   },
   "medical technologist|victoria, tx": {
    "first_seen": "2026-12-12T11:04:49+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-14T07:53:03+00:00",
    "title": "Medical Technologist",
    "location": "Victoria, TX"
   }

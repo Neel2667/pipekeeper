@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-13T17:40:22+00:00",
+ "collected_at": "2026-12-14T07:53:04+00:00",
  "jobs_on_board": 50,
- "new_this_run": 48,
- "total_tracked": 2728,
+ "new_this_run": 50,
+ "total_tracked": 2778,
  "jobs": [
   {
-   "title": "Field Account Executive | Italian Market (Torino)",
-   "org": "Lexroom",
-   "location": "Italy",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/168852-field-account-executive-italian-market-torino",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Client Partner App Dev, APAC",
-   "org": "Reddit",
-   "location": "Singapore",
+   "title": "Head of Risk",
+   "org": "Keyrock",
+   "location": "Belgium, France, Germany, Netherlands, Poland, Portugal, Spain, Switzerland, UK",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168851-senior-client-partner-app-dev-apac",
+   "url": "https://jobicy.com/jobs/162076-head-of-risk",
    "new_this_run": true
   },
   {
-   "title": "Field Account Executive | Italian Market (Napoli)",
-   "org": "Lexroom",
-   "location": "Italy",
+   "title": "Forward Deployed AI Solutions Architect",
+   "org": "Qventus",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168850-field-account-executive-italian-market-napoli",
+   "url": "https://jobicy.com/jobs/162075-forward-deployed-ai-solutions-architect",
    "new_this_run": true
   },
   {
-   "title": "Senior Client Account Manager App Dev, APAC",
-   "org": "Reddit",
-   "location": "Singapore",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168849-senior-client-account-manager-app-dev-apac",
-   "new_this_run": true
-  },
-  {
-   "title": "Field Account Executive | Italian Market (Firenze)",
-   "org": "Lexroom",
-   "location": "Italy",
+   "title": "Senior Mission Success Manager -- Navy Accounts",
+   "org": "Ethos",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168847-field-account-executive-italian-market-firenze",
+   "url": "https://jobicy.com/jobs/162074-senior-mission-success-manager-navy-accounts",
    "new_this_run": true
   },
   {
-   "title": "Senior Account Executive App Dev, APAC",
-   "org": "Reddit",
-   "location": "Singapore",
+   "title": "Technical Oversight - Underwriting",
+   "org": "Pylon",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/162055-technical-oversight-underwriting",
+   "new_this_run": true
+  },
+  {
+   "title": "Marketing and Commercial Specialist (Canada)",
+   "org": "Who Gives A Crap",
+   "location": "Canada",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168846-senior-account-executive-app-dev-apac",
+   "url": "https://jobicy.com/jobs/162054-marketing-and-commercial-specialist-canada",
    "new_this_run": true
   },
   {
-   "title": "Staff Backend Engineer, Trusted Agentic Development",
-   "org": "GitLab",
-   "location": "Poland",
+   "title": "Senior Full Stack .NET Developer",
+   "org": "Orion Innovation",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168844-staff-backend-engineer-trusted-agentic-development",
+   "url": "https://jobicy.com/jobs/162053-senior-full-stack-net-developer",
    "new_this_run": true
   },
   {
-   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-   "org": "GitLab",
-   "location": "UK",
+   "title": "Senior Software Development Engineer in Test",
+   "org": "Varicent",
+   "location": "Canada",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168843-staff-backend-engineer-sf-extensibility-and-ecosystem",
+   "url": "https://jobicy.com/jobs/162052-senior-software-development-engineer-in-test",
    "new_this_run": true
   },
   {
-   "title": "Solutions Architect - NL",
-   "org": "GitLab",
-   "location": "Netherlands",
+   "title": "Compliance Officer / MLRO Switzerland & Liechtenstein",
+   "org": "Keyrock",
+   "location": "Switzerland",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/168842-solutions-architect-nl",
+   "url": "https://jobicy.com/jobs/162071-compliance-officer-mlro-switzerland-liechtenstein",
    "new_this_run": true
   },
   {
-   "title": "Solutions Architect, LATAM",
-   "org": "GitLab",
-   "location": "Brazil",
+   "title": "Director, Implementation Success",
+   "org": "Qventus",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/168841-solutions-architect-latam",
+   "url": "https://jobicy.com/jobs/162070-director-implementation-success",
    "new_this_run": true
   },
   {
-   "title": "Solutions Architect - ISR",
-   "org": "GitLab",
-   "location": "Israel",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/168840-solutions-architect-isr",
+   "title": "Mission Success Manager -- Navy Accounts",
+   "org": "Ethos",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/162069-mission-success-manager-navy-accounts",
    "new_this_run": true
   },
   {
-   "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
-   "org": "GitLab",
-   "location": "UK, USA",
+   "title": "Product Designer",
+   "org": "Gather AI",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/162056-product-designer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Security Engineer, Detection & Response",
+   "org": "ANGI",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/168839-senior-product-manager-billing-engine-platforms-monetization-2",
+   "url": "https://jobicy.com/jobs/161962-senior-security-engineer-detection-response",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T23:15:21+00:00",
-   "jobs": 50,
-   "new": 19
-  },
   {
    "at": "2026-11-22T06:46:25+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-13T17:40:22+00:00",
    "jobs": 50,
    "new": 48
+  },
+  {
+   "at": "2026-12-14T07:53:04+00:00",
+   "jobs": 50,
+   "new": 50
   }
  ],
  "jobs_seen": {
@@ -19453,6 +19453,356 @@
    "title": "Registered Nurse, Triage",
    "org": "Vynca",
    "location": "USA"
+  },
+  "head of risk|keyrock|belgium, france, germany, netherlands, poland, portugal, spain, switzerland, uk": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Head of Risk",
+   "org": "Keyrock",
+   "location": "Belgium, France, Germany, Netherlands, Poland, Portugal, Spain, Switzerland, UK"
+  },
+  "forward deployed ai solutions architect|qventus|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Forward Deployed AI Solutions Architect",
+   "org": "Qventus",
+   "location": "USA"
+  },
+  "senior mission success manager -- navy accounts|ethos|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Mission Success Manager -- Navy Accounts",
+   "org": "Ethos",
+   "location": "USA"
+  },
+  "technical oversight - underwriting|pylon|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Technical Oversight - Underwriting",
+   "org": "Pylon",
+   "location": "USA"
+  },
+  "marketing and commercial specialist (canada)|who gives a crap|canada": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Marketing and Commercial Specialist (Canada)",
+   "org": "Who Gives A Crap",
+   "location": "Canada"
+  },
+  "senior full stack .net developer|orion innovation|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Full Stack .NET Developer",
+   "org": "Orion Innovation",
+   "location": "USA"
+  },
+  "senior software development engineer in test|varicent|canada": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Software Development Engineer in Test",
+   "org": "Varicent",
+   "location": "Canada"
+  },
+  "compliance officer / mlro switzerland & liechtenstein|keyrock|switzerland": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Compliance Officer / MLRO Switzerland & Liechtenstein",
+   "org": "Keyrock",
+   "location": "Switzerland"
+  },
+  "director, implementation success|qventus|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Director, Implementation Success",
+   "org": "Qventus",
+   "location": "USA"
+  },
+  "mission success manager -- navy accounts|ethos|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Mission Success Manager -- Navy Accounts",
+   "org": "Ethos",
+   "location": "USA"
+  },
+  "product designer|gather ai|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Product Designer",
+   "org": "Gather AI",
+   "location": "USA"
+  },
+  "senior security engineer, detection & response|angi|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Security Engineer, Detection & Response",
+   "org": "ANGI",
+   "location": "USA"
+  },
+  "payroll coordinator (6 months ftc)|who gives a crap|philippines": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Payroll Coordinator (6 Months FTC)",
+   "org": "Who Gives A Crap",
+   "location": "Philippines"
+  },
+  "field intelligence analyst (tokyo)|sayari|japan": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Field Intelligence Analyst (Tokyo)",
+   "org": "Sayari",
+   "location": "Japan"
+  },
+  "senior sales associate, api (l3)|coingecko|malaysia": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Sales Associate, API (L3)",
+   "org": "CoinGecko",
+   "location": "Malaysia"
+  },
+  "customer support coach \u2013 integrations|cloudbeds|thailand": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Customer Support Coach \u2013 Integrations",
+   "org": "Cloudbeds",
+   "location": "Thailand"
+  },
+  "senior sales manager, victoria|stackadapt|australia": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Sales Manager, Victoria",
+   "org": "StackAdapt",
+   "location": "Australia"
+  },
+  "strategic account executive|coderpad|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Strategic Account Executive",
+   "org": "CoderPad",
+   "location": "USA"
+  },
+  "lead embedded software verification &validation engineer - 50% travel required|quest defense systems &#038; solutions, inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Lead Embedded Software Verification &Validation Engineer - 50% travel required",
+   "org": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA"
+  },
+  "embedded software engineer - real-time systems|quest defense systems &#038; solutions, inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Embedded Software Engineer - Real-Time Systems",
+   "org": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA"
+  },
+  "embedded software engineer - multicore platforms & avionics networking|quest defense systems &#038; solutions, inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
+   "org": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA"
+  },
+  "embedded software engineer \u2013 flight management system (fms)|quest defense systems &#038; solutions, inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Embedded Software Engineer \u2013 Flight Management System (FMS)",
+   "org": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA"
+  },
+  "frontend software engineer|wayflyer|europe": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Frontend Software Engineer",
+   "org": "Wayflyer",
+   "location": "Europe"
+  },
+  "full stack software engineer|wayflyer|europe": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Full Stack Software Engineer",
+   "org": "Wayflyer",
+   "location": "Europe"
+  },
+  "mid-market account executive, uk & ireland|customer.io|ireland, uk": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Mid-Market Account Executive, UK & Ireland",
+   "org": "Customer.io",
+   "location": "Ireland, UK"
+  },
+  "mid-enterprise account executive, sao paolo|horizon3.ai|brazil": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Mid-Enterprise Account Executive, Sao Paolo",
+   "org": "Horizon3.ai",
+   "location": "Brazil"
+  },
+  "english to portuguese (brazil) linguist for patent|welo global|brazil": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "English to Portuguese (Brazil) Linguist for Patent",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "mid-enterprise account executive, mexico city|horizon3.ai|mexico": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Mid-Enterprise Account Executive, Mexico City",
+   "org": "Horizon3.ai",
+   "location": "Mexico"
+  },
+  "andromeda delta - audio transcription adjudicator v2 - portuguese (brazil)|welo global|brazil": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "senior ibm bpm developer|oowlish technology|brazil": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior IBM BPM Developer",
+   "org": "Oowlish Technology",
+   "location": "Brazil"
+  },
+  "ai scientist (latam)|trm labs|latam": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "AI Scientist (LATAM)",
+   "org": "TRM Labs",
+   "location": "LATAM"
+  },
+  "director, digital pr|wpromote|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Director, Digital PR",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "senior customer success manager, americas|notabene|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Customer Success Manager, Americas",
+   "org": "Notabene",
+   "location": "USA"
+  },
+  "backend software engineer|wayflyer|europe": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Backend Software Engineer",
+   "org": "Wayflyer",
+   "location": "Europe"
+  },
+  "senior sales engineer, france|horizon3.ai|france": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Sales Engineer, France",
+   "org": "Horizon3.ai",
+   "location": "France"
+  },
+  "associate account executive, uk & ireland|customer.io|ireland, uk": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Associate Account Executive, UK & Ireland",
+   "org": "Customer.io",
+   "location": "Ireland, UK"
+  },
+  "application security engineer \u2014 secure mission systems|rackner|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Application Security Engineer \u2014 Secure Mission Systems",
+   "org": "Rackner",
+   "location": "USA"
+  },
+  "senior data engineer, graph analytics|trm labs|canada, usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Data Engineer, Graph Analytics",
+   "org": "TRM Labs",
+   "location": "Canada, USA"
+  },
+  "senior customer success manager|datagrail|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Customer Success Manager",
+   "org": "DataGrail",
+   "location": "USA"
+  },
+  "ai/ml engineer \u2014 generative ai mission systems|rackner|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "AI/ML Engineer \u2014 Generative AI Mission Systems",
+   "org": "Rackner",
+   "location": "USA"
+  },
+  "founding sales engineer|tracebit|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Founding Sales Engineer",
+   "org": "Tracebit",
+   "location": "USA"
+  },
+  "sr. enterprise account executive|firework|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Sr. Enterprise Account Executive",
+   "org": "Firework",
+   "location": "USA"
+  },
+  "forward deployed engineer|kong inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Forward Deployed Engineer",
+   "org": "Kong Inc.",
+   "location": "USA"
+  },
+  "senior director, gtm people business partner|kong inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Senior Director, GTM People Business Partner",
+   "org": "Kong Inc.",
+   "location": "USA"
+  },
+  "junior expansion account executive|nextiva|mexico": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Junior Expansion Account Executive",
+   "org": "Nextiva",
+   "location": "Mexico"
+  },
+  "field implementation manager|greenspark software|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Field Implementation Manager",
+   "org": "GreenSpark Software",
+   "location": "USA"
+  },
+  "enterprise account executive - northeast|kong inc.|usa": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Enterprise Account Executive - Northeast",
+   "org": "Kong Inc.",
+   "location": "USA"
+  },
+  "junior media specialist|luxury presence|philippines": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Junior Media Specialist",
+   "org": "Luxury Presence",
+   "location": "Philippines"
+  },
+  "territory manager (matamata-taup\u014d)|halter|new zealand": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Territory Manager (Matamata-Taup\u014d)",
+   "org": "Halter",
+   "location": "New Zealand"
+  },
+  "staff security engineer (product & cloud)|upguard|australia": {
+   "first_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-14T07:53:04+00:00",
+   "title": "Staff Security Engineer (Product & Cloud)",
+   "org": "UpGuard",
+   "location": "Australia"
   }
  }
 }
