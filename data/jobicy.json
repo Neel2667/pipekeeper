@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-14T07:53:04+00:00",
+ "collected_at": "2026-12-15T05:06:34+00:00",
  "jobs_on_board": 50,
  "new_this_run": 50,
- "total_tracked": 2778,
+ "total_tracked": 2828,
  "jobs": [
   {
-   "title": "Head of Risk",
-   "org": "Keyrock",
-   "location": "Belgium, France, Germany, Netherlands, Poland, Portugal, Spain, Switzerland, UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/162076-head-of-risk",
-   "new_this_run": true
-  },
-  {
-   "title": "Forward Deployed AI Solutions Architect",
-   "org": "Qventus",
+   "title": "Cloud Alliance Manager (Remote: US East Coast)",
+   "org": "Veeam Software",
    "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/162075-forward-deployed-ai-solutions-architect",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Mission Success Manager -- Navy Accounts",
-   "org": "Ethos",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/162074-senior-mission-success-manager-navy-accounts",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Oversight - Underwriting",
-   "org": "Pylon",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/162055-technical-oversight-underwriting",
-   "new_this_run": true
-  },
-  {
-   "title": "Marketing and Commercial Specialist (Canada)",
-   "org": "Who Gives A Crap",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/162054-marketing-and-commercial-specialist-canada",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Full Stack .NET Developer",
-   "org": "Orion Innovation",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/162053-senior-full-stack-net-developer",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Software Development Engineer in Test",
-   "org": "Varicent",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/162052-senior-software-development-engineer-in-test",
-   "new_this_run": true
-  },
-  {
-   "title": "Compliance Officer / MLRO Switzerland & Liechtenstein",
-   "org": "Keyrock",
-   "location": "Switzerland",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/162071-compliance-officer-mlro-switzerland-liechtenstein",
+   "url": "https://jobicy.com/jobs/169066-cloud-alliance-manager-remote-us-east-coast",
    "new_this_run": true
   },
   {
-   "title": "Director, Implementation Success",
-   "org": "Qventus",
+   "title": "Senior Support Engineer I",
+   "org": "Afresh",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/162070-director-implementation-success",
+   "url": "https://jobicy.com/jobs/169065-senior-support-engineer-i",
    "new_this_run": true
   },
   {
-   "title": "Mission Success Manager -- Navy Accounts",
-   "org": "Ethos",
+   "title": "Enterprise Account Executive, Acquisition | New York | Remote",
+   "org": "Grafana Labs",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/162069-mission-success-manager-navy-accounts",
+   "url": "https://jobicy.com/jobs/169064-enterprise-account-executive-acquisition-new-york-remote",
    "new_this_run": true
   },
   {
-   "title": "Product Designer",
-   "org": "Gather AI",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/162056-product-designer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Security Engineer, Detection & Response",
-   "org": "ANGI",
+   "title": "Paid Media Lead, Native & Google Discover",
+   "org": "Launch Potato",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/161962-senior-security-engineer-detection-response",
+   "url": "https://jobicy.com/jobs/169063-paid-media-lead-native-google-discover",
+   "new_this_run": true
+  },
+  {
+   "title": "Alliances Sales Director - GSI",
+   "org": "Veeam Software",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169062-alliances-sales-director-gsi",
+   "new_this_run": true
+  },
+  {
+   "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169060-engineering-manager-grafana-infrastructure-usa-remote",
+   "new_this_run": true
+  },
+  {
+   "title": "Paid Marketing Lead, Search",
+   "org": "Launch Potato",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169059-paid-marketing-lead-search",
+   "new_this_run": true
+  },
+  {
+   "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169057-engineering-manager-grafana-infrastructure-canada-remote",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Affiliate Manager",
+   "org": "Launch Potato",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169056-lead-affiliate-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "VP of People",
+   "org": "Maze",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169055-vp-of-people-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager, Ad Tech",
+   "org": "Newsweek",
+   "location": "Argentina",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169052-senior-product-manager-ad-tech",
+   "new_this_run": true
+  },
+  {
+   "title": "Finance & Billing Support Specialist",
+   "org": "Samsara",
+   "location": "Mexico",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169051-finance-billing-support-specialist",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-22T06:46:25+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-11-22T15:16:55+00:00",
    "jobs": 50,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-14T07:53:04+00:00",
+   "jobs": 50,
+   "new": 50
+  },
+  {
+   "at": "2026-12-15T05:06:34+00:00",
    "jobs": 50,
    "new": 50
   }
@@ -19803,6 +19803,356 @@
    "title": "Staff Security Engineer (Product & Cloud)",
    "org": "UpGuard",
    "location": "Australia"
+  },
+  "cloud alliance manager (remote: us east coast)|veeam software|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Cloud Alliance Manager (Remote: US East Coast)",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "senior support engineer i|afresh|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Support Engineer I",
+   "org": "Afresh",
+   "location": "USA"
+  },
+  "enterprise account executive, acquisition | new york | remote|grafana labs|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Enterprise Account Executive, Acquisition | New York | Remote",
+   "org": "Grafana Labs",
+   "location": "USA"
+  },
+  "paid media lead, native & google discover|launch potato|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Paid Media Lead, Native & Google Discover",
+   "org": "Launch Potato",
+   "location": "USA"
+  },
+  "alliances sales director - gsi|veeam software|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Alliances Sales Director - GSI",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "engineering manager - grafana infrastructure | usa | remote|grafana labs|canada, usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada, USA"
+  },
+  "paid marketing lead, search|launch potato|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Paid Marketing Lead, Search",
+   "org": "Launch Potato",
+   "location": "USA"
+  },
+  "engineering manager - grafana infrastructure | canada | remote|grafana labs|canada, usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada, USA"
+  },
+  "lead affiliate manager|launch potato|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Lead Affiliate Manager",
+   "org": "Launch Potato",
+   "location": "USA"
+  },
+  "vp of people|maze|usa": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "VP of People",
+   "org": "Maze",
+   "location": "USA"
+  },
+  "senior product manager, ad tech|newsweek|argentina": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Product Manager, Ad Tech",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "finance & billing support specialist|samsara|mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Finance & Billing Support Specialist",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "niva - software engineer|silver.dev|argentina, brazil": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Niva - Software Engineer",
+   "org": "Silver.dev",
+   "location": "Argentina, Brazil"
+  },
+  "magazine designer|newsweek|argentina": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Magazine Designer",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "customer success account manager|samsara|mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Customer Success Account Manager",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "frontend software engineer|newsweek|argentina": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Frontend Software Engineer",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "senior project manager - zscaler academy|zscaler|costa rica": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Project Manager - Zscaler Academy",
+   "org": "Zscaler",
+   "location": "Costa Rica"
+  },
+  "accounts payable specialist|samsara|mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Accounts Payable Specialist",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "account manager|spotlight media|brazil, mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Account Manager",
+   "org": "Spotlight Media",
+   "location": "Brazil, Mexico"
+  },
+  "stardex - full stack engineer|silver.dev|argentina": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Stardex - Full Stack Engineer",
+   "org": "Silver.dev",
+   "location": "Argentina"
+  },
+  "wallet operations specialist (latam remote)|binance|argentina, brazil, mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Wallet Operations Specialist (LATAM Remote)",
+   "org": "Binance",
+   "location": "Argentina, Brazil, Mexico"
+  },
+  "techical support engineer|binance|singapore": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Techical Support Engineer",
+   "org": "Binance",
+   "location": "Singapore"
+  },
+  "senior security architect|binance|hong kong, singapore": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Security Architect",
+   "org": "Binance",
+   "location": "Hong Kong, Singapore"
+  },
+  "senior sanctions operations analyst (1 year contract)|binance|australia, hong kong, singapore": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Sanctions Operations Analyst (1 year contract)",
+   "org": "Binance",
+   "location": "Australia, Hong Kong, Singapore"
+  },
+  "senior risk strategist, market manipulation (trading risk)|binance|australia, hong kong, singapore, uae": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Risk Strategist, Market Manipulation (Trading Risk)",
+   "org": "Binance",
+   "location": "Australia, Hong Kong, Singapore, UAE"
+  },
+  "senior product strategy manager|binance|uae, uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Product Strategy Manager",
+   "org": "Binance",
+   "location": "UAE, UK"
+  },
+  "research analyst- equity capital markets|binance|hong kong, malaysia, singapore, uae": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Research Analyst- Equity Capital Markets",
+   "org": "Binance",
+   "location": "Hong Kong, Malaysia, Singapore, UAE"
+  },
+  "security engineer, application security & penetration testing (apac remote)|binance|hong kong, singapore": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Security Engineer, Application Security & Penetration Testing (APAC Remote)",
+   "org": "Binance",
+   "location": "Hong Kong, Singapore"
+  },
+  "macro research analyst|binance|hong kong": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Macro Research Analyst",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "kyb product manager|binance|hong kong, singapore": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "KYB Product Manager",
+   "org": "Binance",
+   "location": "Hong Kong, Singapore"
+  },
+  "product manager - community strategy|binance|hong kong": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Product Manager - Community Strategy",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "mlro - adgm|binance|uae": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "MLRO - ADGM",
+   "org": "Binance",
+   "location": "UAE"
+  },
+  "global product marketing lead|binance|hong kong": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Global Product Marketing Lead",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "general manager, ukraine|binance|ukraine": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "General Manager, Ukraine",
+   "org": "Binance",
+   "location": "Ukraine"
+  },
+  "binance accelerator program - social & content|binance|philippines": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Binance Accelerator Program - Social & Content",
+   "org": "Binance",
+   "location": "Philippines"
+  },
+  "senior financial crime investigators, screening|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Financial Crime Investigators, Screening",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "senior data scientist|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Data Scientist",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "senior credit analyst, flex|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Credit Analyst, Flex",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "senior credit analyst, credit decisioning platform|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Credit Analyst, Credit Decisioning Platform",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "backend (java) engineer - 1 year contract (fully remote)|binance|brazil": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Backend (Java) Engineer - 1 Year Contract (Fully Remote)",
+   "org": "Binance",
+   "location": "Brazil"
+  },
+  "senior revenue forecasting & operations business partner|caylent|brazil": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Senior Revenue Forecasting & Operations Business Partner",
+   "org": "Caylent",
+   "location": "Brazil"
+  },
+  "sourcing analyst|fresh prints|philippines": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Sourcing Analyst",
+   "org": "Fresh Prints",
+   "location": "Philippines"
+  },
+  "process & continuous improvement partner|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Process & Continuous Improvement Partner",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "principal cloud software architect|caylent|mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Principal Cloud Software Architect",
+   "org": "Caylent",
+   "location": "Mexico"
+  },
+  "procurement specialist|fresh prints|latam": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Procurement Specialist",
+   "org": "Fresh Prints",
+   "location": "LATAM"
+  },
+  "compliance oversight manager|monzo|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Compliance Oversight Manager",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "human resources generalist|caylent|mexico": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Human Resources Generalist",
+   "org": "Caylent",
+   "location": "Mexico"
+  },
+  "sr. tmf associate ( 18 months)|alimentiv|hungary, poland, romania, serbia": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Sr. TMF Associate ( 18 months)",
+   "org": "Alimentiv",
+   "location": "Hungary, Poland, Romania, Serbia"
+  },
+  "accounts payable associate|fresh prints|philippines": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Accounts Payable Associate",
+   "org": "Fresh Prints",
+   "location": "Philippines"
+  },
+  "complaints specialist, uk|lemonade|uk": {
+   "first_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-15T05:06:34+00:00",
+   "title": "Complaints Specialist, UK",
+   "org": "Lemonade",
+   "location": "UK"
   }
  }
 }

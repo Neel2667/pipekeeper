@@ -3,114 +3,61 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-14T07:53:09+00:00",
- "jobs_on_board": 100,
- "new_this_run": 33,
- "total_tracked": 1546,
+ "collected_at": "2026-12-15T05:06:39+00:00",
+ "jobs_on_board": 6,
+ "new_this_run": 5,
+ "total_tracked": 1551,
  "jobs": [
   {
-   "title": "WCO00199807D68W98214",
-   "org": "TETRA TECH EC, INC.",
+   "title": "TASK ORDER PURSUANT TO THE TERMS AND CONDITIONS OF THE GENERAL SERVICES ADMINISTRATION (GSA) MULTIPLE AWARD SCHEDULE (MAS), GSA CONTRACT NO. 47QTCA19D00LF & TASK ORDER 75FCMC27F0013 UNDER SOLICITATION/RFQ NO. 75FCMC27Q0006 THE CONTRACTOR SH",
+   "org": "CODE360 INC.",
    "location": null,
-   "detail": "$24,306,742 \u00b7 Environmental Protection Agency \u00b7 start 2000-08-15",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_WCO00199807D68W98214_6800_-NONE-_-NONE-",
+   "detail": "$6,208,062 \u00b7 Department of Health and Human Services \u00b7 start 2026-12-12",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC27F0013_7530_47QTCA19D00LF_4732",
+   "new_this_run": true
+  },
+  {
+   "title": "USCIS DATA AND VOICE SERVICES",
+   "org": "AT&T ENTERPRISES, LLC",
+   "location": null,
+   "detail": "$117,540,688 \u00b7 Department of Homeland Security \u00b7 start 2022-06-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR22F00000084_7003_GS00Q17NSD3000_4732",
    "new_this_run": false
   },
   {
-   "title": "BEIRUT, LEBANON NEW EMBASSY CONSTRUCTIONIGF::CL::IGF",
-   "org": "BL HARBERT INTERNATIONAL LLC",
+   "title": "BRIDGE CONTRACT FOR WHEELCHAIR TRANSPORTATION SVC AT SAN DIEGO VA",
+   "org": "ONE LIFE TRANSPORTATION LLC",
    "location": null,
-   "detail": "$737,602,308 \u00b7 Department of State \u00b7 start 2016-12-29",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA17C0079_1900_-NONE-_-NONE-",
-   "new_this_run": false
+   "detail": "$1,939,797 \u00b7 Department of Veterans Affairs \u00b7 start 2025-05-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C26225P1246_3600_-NONE-_-NONE-",
+   "new_this_run": true
   },
   {
-   "title": "PROJECT DEVELOPMENT SERVICES.",
-   "org": "BERKEBILE NELSON IMMENSCHUH MCDOWELL INCORPORATED",
+   "title": "DCC VISTA CHEMOTHERAPY MANAGER SOFTWARE PROGRAM",
+   "org": "BLUE TECH INC.",
    "location": null,
-   "detail": "$3,814,710 \u00b7 Department of State \u00b7 start 2016-08-23",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA16F1068_1900_SAQMMA13D0098_1900",
-   "new_this_run": false
+   "detail": "$1,688,950 \u00b7 Department of Veterans Affairs \u00b7 start 2024-03-04",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10A24F0021_3600_NNG15SD00B_8000",
+   "new_this_run": true
   },
   {
-   "title": "IGF::OT::IGF LIFE SUPPORT FOR THE UNION III COMPOUND IN BAGHDAD IRAQ- SUSTAINMENT PHASE",
-   "org": "PAE GOVERNMENT SERVICES, INC.",
+   "title": "MODALITY: XR-CT PURCHASE ORDER: 678B61031 STATION: VAMC TUCSON AZ REQUIREMENT: JUN FY26 EQ CONSOLIDATION",
+   "org": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
    "location": null,
-   "detail": "$195,255,977 \u00b7 Department of State \u00b7 start 2015-04-24",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA15F1246_1900_SAQMMA13D0120_1900",
-   "new_this_run": false
+   "detail": "$2,535,443 \u00b7 Department of Veterans Affairs \u00b7 start 2026-12-12",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36A79727F0052_3600_SPE2D117D0023_9700",
+   "new_this_run": true
   },
   {
-   "title": "IGF::OT::IGF OPERATIONS AND MAINTENANCE SUPPORT FOR UNION III COMPOUND IN BAGHDAD IRAQ- SUSTAINMENT PHASE",
-   "org": "PAE GOVERNMENT SERVICES, INC.",
+   "title": "LITIGATION SUPPORT SERVICES",
+   "org": "ABACUS TECHNOLOGY CORPORATION",
    "location": null,
-   "detail": "$272,273,432 \u00b7 Department of State \u00b7 start 2015-04-24",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA15F1245_1900_SAQMMA12D0165_1900",
-   "new_this_run": false
-  },
-  {
-   "title": "OPERATION AND MAINTENANCE OF THE MADRID DEEP SPACE COMMUNICATIONS COMPLEX.",
-   "org": "INSTITUTO NACIONAL DE TECNICA AEROESPACIAL ESTEBAN TERRADAS MDE",
-   "location": null,
-   "detail": "$411,963,365 \u00b7 National Aeronautics and Space Administration \u00b7 start 2005-10-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNN05AA02C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "IGF::CT::IGF RS-25 PRODUCTION RESTART TO BE UNDERTAKEN BY THE CONTRACTOR IN SUPPORT OF PROVIDING SIX RS-25 ENGINES MODIFIED AS NECESSARY FOR THE TECHNICAL REQUIREMENTS UNDER THE SPACE LAUNCH SYSTEM, RECERTIFICATION OF PRODUCTION, IMPROVEMEN",
-   "org": "AEROJET ROCKETDYNE OF DE, INC",
-   "location": null,
-   "detail": "$3,504,189,987 \u00b7 National Aeronautics and Space Administration \u00b7 start 2015-11-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNM16AA02C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "IGF::OT::IGF LAUNCH VEHICLE/STAGES ADAPTER",
-   "org": "TELEDYNE BROWN ENGINEERING, INC.",
-   "location": null,
-   "detail": "$217,826,024 \u00b7 National Aeronautics and Space Administration \u00b7 start 2014-02-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNM14AA89D_8000_NNM13AA35C_8000",
-   "new_this_run": false
-  },
-  {
-   "title": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. THE UPPER STAGE (US) ELEMENT IS AN INTEGRAL PART OF THE ARES I LAUNCH VEHICLE AND PROVIDES THE SECOND STAGE OF FLIGHT. THE US ELEMENT IS RES",
-   "org": "THE BOEING COMPANY",
-   "location": null,
-   "detail": "$10,525,628,993 \u00b7 National Aeronautics and Space Administration \u00b7 start 2007-09-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNM07AB03C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
-   "org": "LOCKHEED MARTIN CORP",
-   "location": null,
-   "detail": "$15,585,937,943 \u00b7 National Aeronautics and Space Administration \u00b7 start 2006-09-06",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNJ06TA25C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "THE LUCY SPACECRAFT AND MISSION OPERATIONS CONTRACT EMBODIES THE MISSION'S REQUIREMENT TO DESIGN, DEVELOPMENT, TEST, AND OPERATE THE LUCY SPACECRAFT BUS. LUCY WILL EXPLORE SIX JUPITER TROJAN ASTEROIDS TRAPPED BY JUPITERS GRAVITY IN TWO SWAR",
-   "org": "LOCKHEED MARTIN CORP",
-   "location": null,
-   "detail": "$354,111,828 \u00b7 National Aeronautics and Space Administration \u00b7 start 2017-06-14",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNG17FD73C_8000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "IGF::OT::IGF NASA, THROUGH THE SPACE TECHNOLOGY MISSION DIRECTORATE (STMD,) SEEKS TO DEMONSTRATE AN ADVANCED SOLAR ELECTRIC PROPULSION (EP) SYSTEM THAT WILL ENABLE FUTURE DEEP SPACE HUMAN AND ROBOTIC EXPLORATION APPLICABLE TO THE UNITED STA",
-   "org": "AEROJET ROCKETDYNE, INC.",
-   "location": null,
-   "detail": "$242,163,141 \u00b7 National Aeronautics and Space Administration \u00b7 start 2016-05-16",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_NNC16CA21C_8000_-NONE-_-NONE-",
-   "new_this_run": false
+   "detail": "$5,247,576 \u00b7 Department of State \u00b7 start 2024-11-11",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0025_1900_GS35F720GA_4732",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T03:14:19+00:00",
-   "jobs": 100,
-   "new": 38
-  },
   {
    "at": "2026-11-20T11:50:18+00:00",
    "jobs": 100,
@@ -355,6 +302,11 @@
    "at": "2026-12-14T07:53:09+00:00",
    "jobs": 100,
    "new": 33
+  },
+  {
+   "at": "2026-12-15T05:06:39+00:00",
+   "jobs": 6,
+   "new": 5
   }
  ],
  "jobs_seen": {
@@ -2152,7 +2104,7 @@
   },
   "uscis data and voice services|at&t enterprises, llc|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-19T03:27:12+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
    "title": "USCIS DATA AND VOICE SERVICES",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
@@ -11178,6 +11130,41 @@
    "last_seen": "2026-12-14T07:53:09+00:00",
    "title": "MISSION OPERATIONS SUPPORT FOR AQUILLA II SPACECRAFT",
    "org": "MILLENNIUM SPACE SYSTEMS, INC.",
+   "location": null
+  },
+  "task order pursuant to the terms and conditions of the general services administration (gsa) multiple award schedule (ma|code360 inc.|": {
+   "first_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
+   "title": "TASK ORDER PURSUANT TO THE TERMS AND CONDITIONS OF THE GENERAL SERVICES ADMINISTRATION (GSA) MULTIPLE AWARD SCHEDULE (MAS), GSA CONTRACT NO. 47QTCA19D00LF & TASK ORDER 75FCMC27F0013 UNDER SOLICITATION/RFQ NO. 75FCMC27Q0006 THE CONTRACTOR SH",
+   "org": "CODE360 INC.",
+   "location": null
+  },
+  "bridge contract for wheelchair transportation svc at san diego va|one life transportation llc|": {
+   "first_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
+   "title": "BRIDGE CONTRACT FOR WHEELCHAIR TRANSPORTATION SVC AT SAN DIEGO VA",
+   "org": "ONE LIFE TRANSPORTATION LLC",
+   "location": null
+  },
+  "dcc vista chemotherapy manager software program|blue tech inc.|": {
+   "first_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
+   "title": "DCC VISTA CHEMOTHERAPY MANAGER SOFTWARE PROGRAM",
+   "org": "BLUE TECH INC.",
+   "location": null
+  },
+  "modality: xr-ct purchase order: 678b61031 station: vamc tucson az requirement: jun fy26 eq consolidation|siemens medical solutions usa, inc.|": {
+   "first_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
+   "title": "MODALITY: XR-CT PURCHASE ORDER: 678B61031 STATION: VAMC TUCSON AZ REQUIREMENT: JUN FY26 EQ CONSOLIDATION",
+   "org": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "location": null
+  },
+  "litigation support services|abacus technology corporation|": {
+   "first_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-15T05:06:39+00:00",
+   "title": "LITIGATION SUPPORT SERVICES",
+   "org": "ABACUS TECHNOLOGY CORPORATION",
    "location": null
   }
  }
