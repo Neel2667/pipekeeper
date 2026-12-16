@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-15T05:06:34+00:00",
+ "collected_at": "2026-12-16T01:10:49+00:00",
  "jobs_on_board": 50,
- "new_this_run": 50,
- "total_tracked": 2828,
+ "new_this_run": 49,
+ "total_tracked": 2877,
  "jobs": [
   {
-   "title": "Cloud Alliance Manager (Remote: US East Coast)",
-   "org": "Veeam Software",
-   "location": "USA",
+   "title": "Senior PR Manager, Europe (m/w/d)",
+   "org": "Wellhub",
+   "location": "Germany",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior PR Manager, Europe",
+   "org": "Wellhub",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169233-senior-pr-manager-europe",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Spain)",
+   "org": "Docplanner",
+   "location": "Spain",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
+   "new_this_run": true
+  },
+  {
+   "title": "Site Reliability Engineer (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Poland, UK",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/169066-cloud-alliance-manager-remote-us-east-coast",
+   "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
    "new_this_run": true
   },
   {
-   "title": "Senior Support Engineer I",
-   "org": "Afresh",
-   "location": "USA",
+   "title": "Fuse - AI Engineer, People Operations",
+   "org": "Silver.dev",
+   "location": "LATAM",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Marketing Manager, Japan",
+   "org": "Instructure",
+   "location": "Japan",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169065-senior-support-engineer-i",
+   "url": "https://jobicy.com/jobs/169228-senior-marketing-manager-japan",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive, Acquisition | New York | Remote",
-   "org": "Grafana Labs",
-   "location": "USA",
+   "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Poland)",
+   "org": "Docplanner",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland",
+   "new_this_run": true
+  },
+  {
+   "title": "Project Consultant (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, France, Germany, Hungary, Italy, Poland, Portugal, Spain, UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169225-project-consultant-f-m-d-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Legal Counsel- (German-Speaking)",
+   "org": "Wellhub",
+   "location": "Italy",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169224-legal-counsel-german-speaking-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+   "org": "Silver.dev",
+   "location": "LATAM",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization",
+   "new_this_run": true
+  },
+  {
+   "title": "Procurement Ops Manager",
+   "org": "Instructure",
+   "location": "Philippines",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169064-enterprise-account-executive-acquisition-new-york-remote",
+   "url": "https://jobicy.com/jobs/169222-procurement-ops-manager",
    "new_this_run": true
   },
   {
-   "title": "Paid Media Lead, Native & Google Discover",
-   "org": "Launch Potato",
-   "location": "USA",
+   "title": "Quality Analyst -",
+   "org": "Inizio Medical",
+   "location": "Philippines",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169063-paid-media-lead-native-google-discover",
-   "new_this_run": true
-  },
-  {
-   "title": "Alliances Sales Director - GSI",
-   "org": "Veeam Software",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169062-alliances-sales-director-gsi",
-   "new_this_run": true
-  },
-  {
-   "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
-   "org": "Grafana Labs",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169060-engineering-manager-grafana-infrastructure-usa-remote",
-   "new_this_run": true
-  },
-  {
-   "title": "Paid Marketing Lead, Search",
-   "org": "Launch Potato",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169059-paid-marketing-lead-search",
-   "new_this_run": true
-  },
-  {
-   "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
-   "org": "Grafana Labs",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169057-engineering-manager-grafana-infrastructure-canada-remote",
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Affiliate Manager",
-   "org": "Launch Potato",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169056-lead-affiliate-manager-2",
-   "new_this_run": true
-  },
-  {
-   "title": "VP of People",
-   "org": "Maze",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169055-vp-of-people-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Manager, Ad Tech",
-   "org": "Newsweek",
-   "location": "Argentina",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169052-senior-product-manager-ad-tech",
-   "new_this_run": true
-  },
-  {
-   "title": "Finance & Billing Support Specialist",
-   "org": "Samsara",
-   "location": "Mexico",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169051-finance-billing-support-specialist",
+   "url": "https://jobicy.com/jobs/169221-quality-analyst",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-22T15:16:55+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-22T21:45:36+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-15T05:06:34+00:00",
    "jobs": 50,
    "new": 50
+  },
+  {
+   "at": "2026-12-16T01:10:49+00:00",
+   "jobs": 50,
+   "new": 49
   }
  ],
  "jobs_seen": {
@@ -17930,7 +17930,7 @@
   },
   "senior solutions engineer emea, graphaware|neo4j|europe": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T03:26:55+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
    "title": "Senior Solutions Engineer EMEA, GraphAware",
    "org": "Neo4j",
    "location": "Europe"
@@ -20153,6 +20153,349 @@
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
+  },
+  "senior pr manager, europe (m/w/d)|wellhub|germany": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior PR Manager, Europe (m/w/d)",
+   "org": "Wellhub",
+   "location": "Germany"
+  },
+  "senior pr manager, europe|wellhub|uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior PR Manager, Europe",
+   "org": "Wellhub",
+   "location": "UK"
+  },
+  "senior engineering manager \u2013 payments (100% remote within spain)|docplanner|spain": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Spain)",
+   "org": "Docplanner",
+   "location": "Spain"
+  },
+  "site reliability engineer (f/m/d)|ecosio|austria, croatia, germany, hungary, italy, poland, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Site Reliability Engineer (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Poland, UK"
+  },
+  "fuse - ai engineer, people operations|silver.dev|latam": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Fuse - AI Engineer, People Operations",
+   "org": "Silver.dev",
+   "location": "LATAM"
+  },
+  "senior marketing manager, japan|instructure|japan": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Marketing Manager, Japan",
+   "org": "Instructure",
+   "location": "Japan"
+  },
+  "senior engineering manager \u2013 payments (100% remote within poland)|docplanner|poland": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Poland)",
+   "org": "Docplanner",
+   "location": "Poland"
+  },
+  "project consultant (f/m/d)|ecosio|austria, croatia, france, germany, hungary, italy, poland, portugal, spain, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Project Consultant (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, France, Germany, Hungary, Italy, Poland, Portugal, Spain, UK"
+  },
+  "legal counsel- (german-speaking)|wellhub|italy": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Legal Counsel- (German-Speaking)",
+   "org": "Wellhub",
+   "location": "Italy"
+  },
+  "fuse - forward deployed engineer, business optimization|silver.dev|latam": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+   "org": "Silver.dev",
+   "location": "LATAM"
+  },
+  "procurement ops manager|instructure|philippines": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Procurement Ops Manager",
+   "org": "Instructure",
+   "location": "Philippines"
+  },
+  "quality analyst -|inizio medical|philippines": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Quality Analyst -",
+   "org": "Inizio Medical",
+   "location": "Philippines"
+  },
+  "director partnerships, europe|cloudbeds|austria, germany, netherlands, switzerland, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Director Partnerships, Europe",
+   "org": "Cloudbeds",
+   "location": "Austria, Germany, Netherlands, Switzerland, UK"
+  },
+  "pre-sales technical edi solutions engineer (f/m/d) - with german or spanish|ecosio|austria, croatia, france, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
+   "org": "ecosio",
+   "location": "Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "associate general counsel, b2b enterprise|higgsfield|uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Associate General Counsel, B2B Enterprise",
+   "org": "Higgsfield",
+   "location": "UK"
+  },
+  "legal counsel (german-speaking)|wellhub|spain": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Legal Counsel (German-Speaking)",
+   "org": "Wellhub",
+   "location": "Spain"
+  },
+  "sr. enterprise account executive|neo4j|brazil": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Sr. Enterprise Account Executive",
+   "org": "Neo4j",
+   "location": "Brazil"
+  },
+  "the mobile first company - senior/staff mobile engineer|silver.dev|argentina": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "The Mobile First Company - Senior/Staff Mobile Engineer",
+   "org": "Silver.dev",
+   "location": "Argentina"
+  },
+  "customer service operations analyst|instructure|mexico": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Customer Service Operations Analyst",
+   "org": "Instructure",
+   "location": "Mexico"
+  },
+  "salesforce administrator|dataiku|france": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Salesforce Administrator",
+   "org": "Dataiku",
+   "location": "France"
+  },
+  "medical information specialist - team lead (licensed) -|inizio medical|philippines": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Medical Information Specialist - Team Lead (Licensed) -",
+   "org": "Inizio Medical",
+   "location": "Philippines"
+  },
+  "accounting specialist - philippines|cloudbeds|philippines": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Accounting Specialist - Philippines",
+   "org": "Cloudbeds",
+   "location": "Philippines"
+  },
+  "enterprise account executive, eu|workera ai|uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Enterprise Account Executive, EU",
+   "org": "Workera AI",
+   "location": "UK"
+  },
+  "lead energy market analyst|energy exemplar|germany, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Lead Energy Market Analyst",
+   "org": "Energy Exemplar",
+   "location": "Germany, UK"
+  },
+  "account director, large enterprise|openai|spain": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Account Director, Large Enterprise",
+   "org": "OpenAI",
+   "location": "Spain"
+  },
+  "junior sales representative - german speaker (f/m/d)|ecosio|austria, croatia, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Junior Sales Representative - German Speaker (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "strategic account executive, singapore \u2014 advertising and entertainment|higgsfield|singapore": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Strategic Account Executive, Singapore \u2014 Advertising and Entertainment",
+   "org": "Higgsfield",
+   "location": "Singapore"
+  },
+  "senior fullstack data analyst (commercial analytics)|pleo|denmark, portugal, spain, uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
+   "org": "Pleo",
+   "location": "Denmark, Portugal, Spain, UK"
+  },
+  "acquisition account executive|skillsoft|uk": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Acquisition Account Executive",
+   "org": "Skillsoft",
+   "location": "UK"
+  },
+  "senior analyst relations manager|keyfactor, inc.|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Analyst Relations Manager",
+   "org": "Keyfactor, Inc.",
+   "location": "USA"
+  },
+  "legal counsel, fda advertising & promotion|ro|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Legal Counsel, FDA Advertising & Promotion",
+   "org": "Ro",
+   "location": "USA"
+  },
+  "senior accountant|armada|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Accountant",
+   "org": "Armada",
+   "location": "USA"
+  },
+  "senior engineering manager, data platform|brightwheel|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Engineering Manager, Data Platform",
+   "org": "brightwheel",
+   "location": "USA"
+  },
+  "sr analyst, ai analytics|hims &#038; hers|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Sr Analyst, AI Analytics",
+   "org": "hims &#038; hers",
+   "location": "USA"
+  },
+  "mid-market regional sales director|keyfactor, inc.|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Mid-Market Regional Sales Director",
+   "org": "Keyfactor, Inc.",
+   "location": "USA"
+  },
+  "full-time, virtual physician (salaried)|ro|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Full-Time, Virtual Physician (Salaried)",
+   "org": "Ro",
+   "location": "USA"
+  },
+  "director, brand partnerships|ispot|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Director, Brand Partnerships",
+   "org": "iSpot",
+   "location": "USA"
+  },
+  "mechanical / bim designer|armada|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Mechanical / BIM Designer",
+   "org": "Armada",
+   "location": "USA"
+  },
+  "customer account specialist|brightwheel|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Customer Account Specialist",
+   "org": "brightwheel",
+   "location": "USA"
+  },
+  "operations planner, demand planning|hims &#038; hers|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Operations Planner, Demand Planning",
+   "org": "hims &#038; hers",
+   "location": "USA"
+  },
+  "global account executive|keyfactor, inc.|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Global Account Executive",
+   "org": "Keyfactor, Inc.",
+   "location": "USA"
+  },
+  "senior serverless architect (aws)|dev technology group, inc.|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Senior Serverless Architect (AWS)",
+   "org": "Dev Technology Group, Inc.",
+   "location": "USA"
+  },
+  "brand partnerships sr. account executive|ispot|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Brand Partnerships Sr. Account Executive",
+   "org": "iSpot",
+   "location": "USA"
+  },
+  "clinical application specialist - east|butterfly network, inc.|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Clinical Application Specialist - East",
+   "org": "Butterfly Network, Inc.",
+   "location": "USA"
+  },
+  "field cto, ai factory|armada|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Field CTO, AI Factory",
+   "org": "Armada",
+   "location": "USA"
+  },
+  "sr. manager, affiliate operations|crossfit|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Sr. Manager, Affiliate Operations",
+   "org": "CrossFit",
+   "location": "USA"
+  },
+  "talent brand marketing & events specialist|ghsmart|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Talent Brand Marketing & Events Specialist",
+   "org": "ghSMART",
+   "location": "USA"
+  },
+  "director, new initiatives|brightwheel|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "Director, New Initiatives",
+   "org": "brightwheel",
+   "location": "USA"
+  },
+  "sox it analyst|hims &#038; hers|usa": {
+   "first_seen": "2026-12-16T01:10:49+00:00",
+   "last_seen": "2026-12-16T01:10:49+00:00",
+   "title": "SOX IT Analyst",
+   "org": "hims &#038; hers",
+   "location": "USA"
   }
  }
 }
