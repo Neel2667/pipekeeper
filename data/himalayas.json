@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-16T12:24:55+00:00",
+ "collected_at": "2026-12-16T21:43:33+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1534,
+ "total_tracked": 1554,
  "jobs": [
   {
-   "title": "Security Operations Engineer",
-   "org": "Tailscale",
+   "title": "Large Enterprise Account Director - EMEA",
+   "org": "Factbird",
+   "location": "United Kingdom",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success Manager (Remote, LatAm)",
+   "org": "AltiSales",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "VP National Financial Business Development",
+   "org": "Loomis Armored US, LLC. and Loomis International (CA)",
    "location": "United States",
-   "detail": "$163,000\u2013$204,000/a",
+   "detail": "$95,000\u2013$105,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Customer Success Manager",
-   "org": "Snappy Kraken",
-   "location": "Canada, United States",
-   "detail": "$60,000\u2013$65,000/a",
+   "title": "Client Onboarding Concierge/SDR",
+   "org": "Growth Partner & Consultancy Limited",
+   "location": "United Kingdom",
+   "detail": "$2,000\u2013$3,000/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Analyst, Supply Chain Integrations",
-   "org": "Kontoor Brands",
+   "title": "Customer Success Manager, Digital (Payments)",
+   "org": "Versapay",
+   "location": "Canada",
+   "detail": "$80,000\u2013$100,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Marketing Campaign Manager",
+   "org": "RaiseRight LLC",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Head of Payment Integrity - LH",
-   "org": "Luminare Health",
-   "location": "United States",
-   "detail": "$102,900\u2013$193,200/a",
+   "title": "Asesor Patrimonial",
+   "org": "Grupo Financiero Inbursa",
+   "location": "Mexico",
+   "detail": "Part Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Manager, Emergency Medicine Executives",
-   "org": "Abbott",
-   "location": "United States",
-   "detail": "$129,300\u2013$258,700/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Business Analyst Internship \u2013 Remote-First",
-   "org": "European Payments Initiative (EPI)",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland",
-   "detail": "Intern",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "US Tax Lead",
-   "org": "Clubessential",
-   "location": "United States",
-   "detail": "$100,000\u2013$125,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Pharmaceutical Policy Advisor",
-   "org": "ADVI Health, LLC",
-   "location": "United States",
-   "detail": "$139,000\u2013$195,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Opener im Vertrieb (m/w/d), 100% Remote",
-   "org": "Powerprozesse",
-   "location": "Croatia, Czechia, Germany, Hungary, Poland, Romania",
-   "detail": "$2,500\u2013$6,000/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Sales Manager",
-   "org": "First Financial Bank",
+   "title": "R&D Director",
+   "org": "Nokia",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Underwater Acoustics & Bioacoustics Consultant",
-   "org": "SLR Consulting Ltd",
-   "location": "Canada, United States",
+   "title": "Informatica Architect",
+   "org": "Offprem Technology",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Director, Network",
-   "org": "Points of Light",
+   "title": "Analista Programador/a Java - 100% Remoto (Espa\u00f1a)",
+   "org": "Twtspain",
+   "location": "Spain",
+   "detail": "$22,000\u2013$24,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Renewals Program Manager - Splunk",
+   "org": "Cisco",
    "location": "United States",
-   "detail": "$85,000\u2013$105,000/a",
+   "detail": "$180,200\u2013$242,200/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Automation Integration Engineer - HR Technology",
+   "org": "General Motors",
+   "location": "United States",
+   "detail": "$80,700\u2013$109,400/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T02:44:53+00:00",
-   "jobs": 20,
-   "new": 17
-  },
   {
    "at": "2026-11-23T12:38:19+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-16T12:24:55+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-16T21:43:33+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -11095,6 +11095,146 @@
    "title": "Supply Chain Manager | Cellexia Labs | Remote",
    "org": "Cellexia Ltd",
    "location": "Philippines"
+  },
+  "large enterprise account director - emea|factbird|united kingdom": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Large Enterprise Account Director - EMEA",
+   "org": "Factbird",
+   "location": "United Kingdom"
+  },
+  "customer success manager (remote, latam)|altisales|anguilla, antigua and barbuda, argentina, aruba, bahamas, barbados, belize, bermuda, bolivia, bonaire, sint eustatius an": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Customer Success Manager (Remote, LatAm)",
+   "org": "AltiSales",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F"
+  },
+  "vp national financial business development|loomis armored us, llc. and loomis international (ca)|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "VP National Financial Business Development",
+   "org": "Loomis Armored US, LLC. and Loomis International (CA)",
+   "location": "United States"
+  },
+  "client onboarding concierge/sdr|growth partner & consultancy limited|united kingdom": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Client Onboarding Concierge/SDR",
+   "org": "Growth Partner & Consultancy Limited",
+   "location": "United Kingdom"
+  },
+  "customer success manager, digital (payments)|versapay|canada": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Customer Success Manager, Digital (Payments)",
+   "org": "Versapay",
+   "location": "Canada"
+  },
+  "marketing campaign manager|raiseright llc|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Marketing Campaign Manager",
+   "org": "RaiseRight LLC",
+   "location": "United States"
+  },
+  "asesor patrimonial|grupo financiero inbursa|mexico": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Asesor Patrimonial",
+   "org": "Grupo Financiero Inbursa",
+   "location": "Mexico"
+  },
+  "r&d director|nokia|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "R&D Director",
+   "org": "Nokia",
+   "location": "United States"
+  },
+  "informatica architect|offprem technology|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Informatica Architect",
+   "org": "Offprem Technology",
+   "location": "United States"
+  },
+  "analista programador/a java - 100% remoto (espa\u00f1a)|twtspain|spain": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Analista Programador/a Java - 100% Remoto (Espa\u00f1a)",
+   "org": "Twtspain",
+   "location": "Spain"
+  },
+  "renewals program manager - splunk|cisco|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Renewals Program Manager - Splunk",
+   "org": "Cisco",
+   "location": "United States"
+  },
+  "automation integration engineer - hr technology|general motors|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Automation Integration Engineer - HR Technology",
+   "org": "General Motors",
+   "location": "United States"
+  },
+  "senior python \u2013 genai|avenga|argentina": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Senior Python \u2013 GenAI",
+   "org": "Avenga",
+   "location": "Argentina"
+  },
+  "trabajo remoto /recepcionista de llamadas remoto/ gana hasta 2000 - 100 remoto|gea internacional|peru": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Trabajo Remoto /Recepcionista de Llamadas Remoto/ Gana Hasta 2000 - 100 Remoto",
+   "org": "GEA Internacional",
+   "location": "Peru"
+  },
+  "regional account director \u2013 data centre portfolio (critical operations & capital|jll|singapore": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Regional Account Director \u2013 Data Centre Portfolio (Critical Operations & Capital",
+   "org": "JLL",
+   "location": "Singapore"
+  },
+  "legal counsel, europe|alpaca|albania, andorra, austria, belarus, belgium, bosnia and herzegovina, bulgaria, croatia, cyprus, czechia, denmark, estoni": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Legal Counsel, Europe",
+   "org": "Alpaca",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland"
+  },
+  "corporate account manager (remote, nzd)|crowdstrike|new zealand": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Corporate Account Manager (Remote, NZD)",
+   "org": "Crowdstrike",
+   "location": "New Zealand"
+  },
+  "key account manager|oregon freeze dry|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "Key Account Manager",
+   "org": "Oregon Freeze Dry",
+   "location": "United States"
+  },
+  "it trainer i|nordic global|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "IT Trainer I",
+   "org": "Nordic Global",
+   "location": "United States"
+  },
+  "rfp & proposal management expert - ai training|beech valley solutions|united states": {
+   "first_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-16T21:43:33+00:00",
+   "title": "RFP & Proposal Management Expert - AI Training",
+   "org": "Beech Valley Solutions",
+   "location": "United States"
   }
  }
 }
