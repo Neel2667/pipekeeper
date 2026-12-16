@@ -1,14 +1,14 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-16T01:10:46+00:00",
+ "collected_at": "2026-12-16T12:24:53+00:00",
  "jobs_on_board": 15,
  "new_this_run": 1,
- "total_tracked": 37,
+ "total_tracked": 38,
  "jobs": [
   {
    "title": "EEG Technologist",
    "location": "Fargo, ND",
-   "pay_amount": "6,923.9",
+   "pay_amount": "6,723.9",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -24,18 +24,18 @@
    "new_this_run": false
   },
   {
-   "title": "CRNA",
-   "location": "Bigfork, MN",
-   "pay_amount": "6,212.5",
+   "title": "EEG Technologist",
+   "location": "Houston, TX",
+   "pay_amount": "6,032.5",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
    "new_this_run": false
   },
   {
-   "title": "EEG Technologist",
-   "location": "Houston, TX",
-   "pay_amount": "6,212.5",
+   "title": "CRNA",
+   "location": "Bigfork, MN",
+   "pay_amount": "6,032.5",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -44,7 +44,7 @@
   {
    "title": "Director of Oncology - Executive Leadership",
    "location": "Santa Maria, CA",
-   "pay_amount": "4,463.2",
+   "pay_amount": "4,335.5",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -62,7 +62,7 @@
   {
    "title": "Cath Lab Tech",
    "location": "Bakersfield, CA",
-   "pay_amount": "4,409.1",
+   "pay_amount": "4,282.9",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -71,7 +71,7 @@
   {
    "title": "Cath Lab Tech",
    "location": "Bakersfield, CA",
-   "pay_amount": "4,409.1",
+   "pay_amount": "4,282.9",
    "pay_unit": "week",
    "weeks": 20,
    "kind": "travel",
@@ -98,7 +98,7 @@
   {
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY",
-   "pay_amount": "4,035.7",
+   "pay_amount": "3,916.9",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -120,21 +120,21 @@
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
-   "new_this_run": true
-  },
-  {
-   "title": "Cath Lab Tech",
-   "location": "Bakersfield, CA",
-   "pay_amount": "3,830.2",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
    "new_this_run": false
   },
   {
+   "title": "RN - Medsurg/Tele",
+   "location": "Pleasanton, CA",
+   "pay_amount": "3,850.0",
+   "pay_unit": "week",
+   "weeks": 13,
+   "kind": "travel",
+   "new_this_run": true
+  },
+  {
    "title": "RN - OR-First Assist",
-   "location": "Arroyo Grande, CA",
-   "pay_amount": "3,830.2",
+   "location": "Templeton, CA",
+   "pay_amount": "3,818.0",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
@@ -142,11 +142,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-22T21:45:34+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-11-23T02:44:51+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-16T01:10:46+00:00",
    "jobs": 15,
    "new": 1
+  },
+  {
+   "at": "2026-12-16T12:24:53+00:00",
+   "jobs": 15,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -420,7 +420,7 @@
   },
   "director of oncology - executive leadership|santa maria, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "Director of Oncology - Executive Leadership",
    "location": "Santa Maria, CA"
   },
@@ -438,7 +438,7 @@
   },
   "cath lab tech|bakersfield, ca": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "Cath Lab Tech",
    "location": "Bakersfield, CA"
   },
@@ -456,7 +456,7 @@
   },
   "rn - nurse manager|bronx, ny": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY"
   },
@@ -486,7 +486,7 @@
   },
   "eeg technologist|houston, tx": {
    "first_seen": "2026-11-19T03:27:09+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "EEG Technologist",
    "location": "Houston, TX"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -582,13 +582,13 @@
   },
   "rn - or-first assist|templeton, ca": {
    "first_seen": "2026-12-09T20:56:47+00:00",
-   "last_seen": "2026-12-13T17:40:20+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "RN - OR-First Assist",
    "location": "Templeton, CA"
   },
   "eeg technologist|fargo, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "EEG Technologist",
    "location": "Fargo, ND"
   },
@@ -612,9 +612,15 @@
   },
   "rn - obstetrics & gynecology|east machias, me": {
    "first_seen": "2026-12-16T01:10:46+00:00",
-   "last_seen": "2026-12-16T01:10:46+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
    "title": "RN - Obstetrics & Gynecology",
    "location": "East Machias, ME"
+  },
+  "rn - medsurg/tele|pleasanton, ca": {
+   "first_seen": "2026-12-16T12:24:53+00:00",
+   "last_seen": "2026-12-16T12:24:53+00:00",
+   "title": "RN - Medsurg/Tele",
+   "location": "Pleasanton, CA"
   }
  }
 }

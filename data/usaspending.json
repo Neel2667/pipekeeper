@@ -3,66 +3,109 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-15T05:06:39+00:00",
- "jobs_on_board": 6,
- "new_this_run": 5,
- "total_tracked": 1551,
+ "collected_at": "2026-12-16T12:25:00+00:00",
+ "jobs_on_board": 100,
+ "new_this_run": 87,
+ "total_tracked": 1638,
  "jobs": [
   {
-   "title": "TASK ORDER PURSUANT TO THE TERMS AND CONDITIONS OF THE GENERAL SERVICES ADMINISTRATION (GSA) MULTIPLE AWARD SCHEDULE (MAS), GSA CONTRACT NO. 47QTCA19D00LF & TASK ORDER 75FCMC27F0013 UNDER SOLICITATION/RFQ NO. 75FCMC27Q0006 THE CONTRACTOR SH",
-   "org": "CODE360 INC.",
+   "title": "BRASILIA NEW EMBASSY COMPOUND.IGF::OT::IGF",
+   "org": "STUDIO GANG ARCHITECTS LTD",
    "location": null,
-   "detail": "$6,208,062 \u00b7 Department of Health and Human Services \u00b7 start 2026-12-12",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC27F0013_7530_47QTCA19D00LF_4732",
+   "detail": "$43,668,362 \u00b7 Department of State \u00b7 start 2017-09-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_SAQMMA17C0017_1900_-NONE-_-NONE-",
    "new_this_run": true
   },
   {
-   "title": "USCIS DATA AND VOICE SERVICES",
-   "org": "AT&T ENTERPRISES, LLC",
+   "title": "VOICE SWITCH REPLACEMETN SYSTEM (VSRS) AWARD",
+   "org": "FREQUENTIS USA, INC",
    "location": null,
-   "detail": "$117,540,688 \u00b7 Department of Homeland Security \u00b7 start 2022-06-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR22F00000084_7003_GS00Q17NSD3000_4732",
+   "detail": "$150,105,204 \u00b7 Department of Transportation \u00b7 start 2012-09-13",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_DTFAWA12C00055_6920_-NONE-_-NONE-",
+   "new_this_run": true
+  },
+  {
+   "title": "AWARD OF OUTREACH AND ADMISSIONS AND CTS CONTRACT FOR THE STATE OF VIRGINIA.",
+   "org": "INSIGHTS TRAINING GROUP, LLC",
+   "location": null,
+   "detail": "$9,685,564 \u00b7 Department of Labor \u00b7 start 2012-09-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_DOLJ12PA20007_1605_-NONE-_-NONE-",
+   "new_this_run": true
+  },
+  {
+   "title": "IGF::OT::IGF PERFORMANCE MEASUREMENT TOOL BRIDGE TASK ORDER",
+   "org": "CSR INC.",
+   "location": null,
+   "detail": "$7,006,042 \u00b7 Department of Justice \u00b7 start 2015-09-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_DJOBJA15G0173_1550_GS10F0114L_4730",
+   "new_this_run": true
+  },
+  {
+   "title": "ENTERPRISE INFRASTRUCTURE SOLUTIONS",
+   "org": "VERIZON BUSINESS NETWORK SERVICES LLC",
+   "location": null,
+   "detail": "$1,208,407 \u00b7 Corporation for National and Community Service \u00b7 start 2026-01-26",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_95332A26F00011_9577_GS00Q17NSD3009_4732",
+   "new_this_run": true
+  },
+  {
+   "title": "NATIONAL CENTER FOR EDUCATION STATISTICS - ANNUAL REPORT DEVELOPMENT AND PRODUCTION SERVICES, INCLUDING STATISTICAL ANALYSIS, QUALITY ASSURANCE, REPORT AND TABLE PRODUCTION, WEB SUPPORT, AND PUBLIC DISSEMINATION.",
+   "org": "MATHEMATICA INC.",
+   "location": null,
+   "detail": "$1,911,040 \u00b7 Department of Education \u00b7 start 2026-12-11",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91990027F0006_9100_47QRCA25DU541_4732",
+   "new_this_run": true
+  },
+  {
+   "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
+   "org": "MAXIMUS EDUCATION LLC",
+   "location": null,
+   "detail": "$172,733,499 \u00b7 Department of Education \u00b7 start 2026-04-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91003126F0018_9100_91003123D0001_9100",
    "new_this_run": false
   },
   {
-   "title": "BRIDGE CONTRACT FOR WHEELCHAIR TRANSPORTATION SVC AT SAN DIEGO VA",
-   "org": "ONE LIFE TRANSPORTATION LLC",
+   "title": "THE PURPOSE OF DMCS IS TO MANAGE THE DEFAULT LOAN PORTFOLIO, AND STORE, MANAGE, PROTECT, AND PROVIDE STUDENT LOAN DEBTORS IN DEFAULT AVAILABLE INFORMATION UNDER THE HEA. DMCS ENABLES BORROWERS, WHO SO CHOSE, TO MAKE PAYMENTS ON THEIR ACCOUN",
+   "org": "MAXIMUS FEDERAL SERVICES, INC.",
    "location": null,
-   "detail": "$1,939,797 \u00b7 Department of Veterans Affairs \u00b7 start 2025-05-29",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C26225P1246_3600_-NONE-_-NONE-",
+   "detail": "$327,711,284 \u00b7 Department of Education \u00b7 start 2025-02-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91003125C0011_9100_-NONE-_-NONE-",
+   "new_this_run": false
+  },
+  {
+   "title": "RENEWAL OF THE SUBSCRIPTION FOR MCG ENERGY SOLUTIONS, LLC SOFTWARE SERVICES.",
+   "org": "MCG ENERGY SOLUTIONS LLC",
+   "location": null,
+   "detail": "$1,550,301 \u00b7 Department of Energy \u00b7 start 2026-12-14",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89503027FWA401243_8900_GS35F0332T_4730",
    "new_this_run": true
   },
   {
-   "title": "DCC VISTA CHEMOTHERAPY MANAGER SOFTWARE PROGRAM",
-   "org": "BLUE TECH INC.",
+   "title": "TASK ORDER FOR OPTION PERIOD 3, OAK RIDGE RESERVATION MANAGEMENT SERVICES.",
+   "org": "ACCORD FEDERAL SERVICES, LLC",
    "location": null,
-   "detail": "$1,688,950 \u00b7 Department of Veterans Affairs \u00b7 start 2024-03-04",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10A24F0021_3600_NNG15SD00B_8000",
+   "detail": "$1,627,934 \u00b7 Department of Energy \u00b7 start 2026-07-23",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89243126FSC400895_8900_89243123DSC000014_8900",
    "new_this_run": true
   },
   {
-   "title": "MODALITY: XR-CT PURCHASE ORDER: 678B61031 STATION: VAMC TUCSON AZ REQUIREMENT: JUN FY26 EQ CONSOLIDATION",
-   "org": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "title": "TECHNICAL SUPPORT SERVICES FOR STOCKPILE SERVICES DIVISION (NA-12)",
+   "org": "TECHSOURCE, LLC",
    "location": null,
-   "detail": "$2,535,443 \u00b7 Department of Veterans Affairs \u00b7 start 2026-12-12",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36A79727F0052_3600_SPE2D117D0023_9700",
+   "detail": "$41,791,746 \u00b7 Department of Energy \u00b7 start 2025-09-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89233125FNA400727_8900_GS00F003DA_4732",
    "new_this_run": true
   },
   {
-   "title": "LITIGATION SUPPORT SERVICES",
-   "org": "ABACUS TECHNOLOGY CORPORATION",
+   "title": "GOOGLE WORKSPACE SUBSCRIPTIONS - ENTERPRISE EDITION",
+   "org": "DH TECHNOLOGIES, INC.",
    "location": null,
-   "detail": "$5,247,576 \u00b7 Department of State \u00b7 start 2024-11-11",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0025_1900_GS35F720GA_4732",
+   "detail": "$4,620,338 \u00b7 National Archives and Records Administration \u00b7 start 2022-11-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_88310323F00033_8800_NNG15SC70B_8000",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T11:50:18+00:00",
-   "jobs": 100,
-   "new": 58
-  },
   {
    "at": "2026-11-20T20:17:31+00:00",
    "jobs": 100,
@@ -307,6 +350,11 @@
    "at": "2026-12-15T05:06:39+00:00",
    "jobs": 6,
    "new": 5
+  },
+  {
+   "at": "2026-12-16T12:25:00+00:00",
+   "jobs": 100,
+   "new": 87
   }
  ],
  "jobs_seen": {
@@ -466,7 +514,7 @@
   },
   "the purpose of dmcs is to manage the default loan portfolio, and store, manage, protect, and provide student loan debtor|maximus federal services, inc.|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-11T20:51:54+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "THE PURPOSE OF DMCS IS TO MANAGE THE DEFAULT LOAN PORTFOLIO, AND STORE, MANAGE, PROTECT, AND PROVIDE STUDENT LOAN DEBTORS IN DEFAULT AVAILABLE INFORMATION UNDER THE HEA. DMCS ENABLES BORROWERS, WHO SO CHOSE, TO MAKE PAYMENTS ON THEIR ACCOUN",
    "org": "MAXIMUS FEDERAL SERVICES, INC.",
    "location": null
@@ -907,7 +955,7 @@
   },
   "ofaam131 c 6457 acquisition support services|kaiva tech, llc|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-11-15T21:49:47+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "OFAAM131 C 6457 ACQUISITION SUPPORT SERVICES",
    "org": "KAIVA TECH, LLC",
    "location": null
@@ -956,7 +1004,7 @@
   },
   "wssc (water) nih campus and lease invoicing (fy22) contract# 75n99022c00001|washington suburban sanitary commission|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-11-15T21:49:47+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "WSSC (WATER) NIH CAMPUS AND LEASE INVOICING (FY22) CONTRACT# 75N99022C00001",
    "org": "WASHINGTON SUBURBAN SANITARY COMMISSION",
    "location": null
@@ -2020,7 +2068,7 @@
   },
   "construction inspection services to support uscg ceu juneau|bratslavsky consulting engineers, inc.|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-19T03:27:12+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "CONSTRUCTION INSPECTION SERVICES TO SUPPORT USCG CEU JUNEAU",
    "org": "BRATSLAVSKY CONSULTING ENGINEERS, INC.",
    "location": null
@@ -2048,7 +2096,7 @@
   },
   "dry-dock: uscgc venturous fy26 dd period of performance: 24 august 2026 to 01 november 2026|gmd shipyard corp.|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-19T03:27:12+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "DRY-DOCK: USCGC VENTUROUS FY26 DD PERIOD OF PERFORMANCE: 24 AUGUST 2026 TO 01 NOVEMBER 2026",
    "org": "GMD SHIPYARD CORP.",
    "location": null
@@ -2104,7 +2152,7 @@
   },
   "uscis data and voice services|at&t enterprises, llc|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-12-15T05:06:39+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "USCIS DATA AND VOICE SERVICES",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
@@ -2153,7 +2201,7 @@
   },
   "the purpose of this task order is to procure voice and data (v&d) services for fema. this is a firm fixed price task ord|at&t enterprises, llc|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-11-19T03:27:12+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
@@ -2286,7 +2334,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|maximus education llc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-11-20T20:17:31+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "MAXIMUS EDUCATION LLC",
    "location": null
@@ -4050,7 +4098,7 @@
   },
   "delivery order for liquid nitrogen for stennis space center (ssc) as described on kennedy space center's (ksc's) base co|messer llc|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-11-22T21:45:39+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "DELIVERY ORDER FOR LIQUID NITROGEN FOR STENNIS SPACE CENTER (SSC) AS DESCRIBED ON KENNEDY SPACE CENTER'S (KSC'S) BASE CONTRACT.",
    "org": "MESSER LLC",
    "location": null
@@ -5765,7 +5813,7 @@
   },
   "kennedy space center liquid nitrogen and liquid oxygen delivery|linde inc.|": {
    "first_seen": "2026-11-27T02:10:27+00:00",
-   "last_seen": "2026-12-09T20:56:54+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "KENNEDY SPACE CENTER LIQUID NITROGEN AND LIQUID OXYGEN DELIVERY",
    "org": "LINDE INC.",
    "location": null
@@ -6745,7 +6793,7 @@
   },
   "the purpose of this task order is for individual assistance modernization.|monkton, inc.|": {
    "first_seen": "2026-11-29T08:51:19+00:00",
-   "last_seen": "2026-11-30T22:34:07+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "THE PURPOSE OF THIS TASK ORDER IS FOR INDIVIDUAL ASSISTANCE MODERNIZATION.",
    "org": "MONKTON, INC.",
    "location": null
@@ -7319,7 +7367,7 @@
   },
   "the purpose of this procurement is for liquid nitrogen and liquid oxygen.|air products and chemicals, inc|": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-02T10:52:40+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "THE PURPOSE OF THIS PROCUREMENT IS FOR LIQUID NITROGEN AND LIQUID OXYGEN.",
    "org": "AIR PRODUCTS AND CHEMICALS, INC",
    "location": null
@@ -9615,7 +9663,7 @@
   },
   "uscgc hawksbill dd fy26|bay ship & yacht co|": {
    "first_seen": "2026-12-09T05:44:50+00:00",
-   "last_seen": "2026-12-09T20:56:54+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
    "title": "USCGC HAWKSBILL DD FY26",
    "org": "BAY SHIP & YACHT CO",
    "location": null
@@ -11165,6 +11213,615 @@
    "last_seen": "2026-12-15T05:06:39+00:00",
    "title": "LITIGATION SUPPORT SERVICES",
    "org": "ABACUS TECHNOLOGY CORPORATION",
+   "location": null
+  },
+  "brasilia new embassy compound.igf::ot::igf|studio gang architects ltd|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "BRASILIA NEW EMBASSY COMPOUND.IGF::OT::IGF",
+   "org": "STUDIO GANG ARCHITECTS LTD",
+   "location": null
+  },
+  "voice switch replacemetn system (vsrs) award|frequentis usa, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "VOICE SWITCH REPLACEMETN SYSTEM (VSRS) AWARD",
+   "org": "FREQUENTIS USA, INC",
+   "location": null
+  },
+  "award of outreach and admissions and cts contract for the state of virginia.|insights training group, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "AWARD OF OUTREACH AND ADMISSIONS AND CTS CONTRACT FOR THE STATE OF VIRGINIA.",
+   "org": "INSIGHTS TRAINING GROUP, LLC",
+   "location": null
+  },
+  "igf::ot::igf performance measurement tool bridge task order|csr inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "IGF::OT::IGF PERFORMANCE MEASUREMENT TOOL BRIDGE TASK ORDER",
+   "org": "CSR INC.",
+   "location": null
+  },
+  "enterprise infrastructure solutions|verizon business network services llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "ENTERPRISE INFRASTRUCTURE SOLUTIONS",
+   "org": "VERIZON BUSINESS NETWORK SERVICES LLC",
+   "location": null
+  },
+  "national center for education statistics - annual report development and production services, including statistical anal|mathematica inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NATIONAL CENTER FOR EDUCATION STATISTICS - ANNUAL REPORT DEVELOPMENT AND PRODUCTION SERVICES, INCLUDING STATISTICAL ANALYSIS, QUALITY ASSURANCE, REPORT AND TABLE PRODUCTION, WEB SUPPORT, AND PUBLIC DISSEMINATION.",
+   "org": "MATHEMATICA INC.",
+   "location": null
+  },
+  "renewal of the subscription for mcg energy solutions, llc software services.|mcg energy solutions llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "RENEWAL OF THE SUBSCRIPTION FOR MCG ENERGY SOLUTIONS, LLC SOFTWARE SERVICES.",
+   "org": "MCG ENERGY SOLUTIONS LLC",
+   "location": null
+  },
+  "task order for option period 3, oak ridge reservation management services.|accord federal services, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "TASK ORDER FOR OPTION PERIOD 3, OAK RIDGE RESERVATION MANAGEMENT SERVICES.",
+   "org": "ACCORD FEDERAL SERVICES, LLC",
+   "location": null
+  },
+  "technical support services for stockpile services division (na-12)|techsource, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "TECHNICAL SUPPORT SERVICES FOR STOCKPILE SERVICES DIVISION (NA-12)",
+   "org": "TECHSOURCE, LLC",
+   "location": null
+  },
+  "google workspace subscriptions - enterprise edition|dh technologies, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "GOOGLE WORKSPACE SUBSCRIPTIONS - ENTERPRISE EDITION",
+   "org": "DH TECHNOLOGIES, INC.",
+   "location": null
+  },
+  "controlled information program (cip)|zen strategics llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CONTROLLED INFORMATION PROGRAM (CIP)",
+   "org": "ZEN STRATEGICS LLC",
+   "location": null
+  },
+  "nasa ntss contract year 3 task order|colsa corp|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NASA NTSS CONTRACT YEAR 3 TASK ORDER",
+   "org": "COLSA CORP",
+   "location": null
+  },
+  "fy22 sbir phase iii - design, development, fabrication testing, and delivery of lunar construction system for demonstrat|icon technology inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "FY22 SBIR PHASE III - DESIGN, DEVELOPMENT, FABRICATION TESTING, AND DELIVERY OF LUNAR CONSTRUCTION SYSTEM FOR DEMONSTRATION",
+   "org": "ICON TECHNOLOGY INC",
+   "location": null
+  },
+  "jpl extended mission support for cosmic-2 tgrs on-orbit activities/operations (88-219925)|california institute of technology|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "JPL EXTENDED MISSION SUPPORT FOR COSMIC-2 TGRS ON-ORBIT ACTIVITIES/OPERATIONS (88-219925)",
+   "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+   "location": null
+  },
+  "science mission directorate, research and analysis for space science, outer solar system and asteroid science|california institute of technology|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "SCIENCE MISSION DIRECTORATE, RESEARCH AND ANALYSIS FOR SPACE SCIENCE, OUTER SOLAR SYSTEM AND ASTEROID SCIENCE",
+   "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+   "location": null
+  },
+  "delivery order for the bulk purchase of liquid hydrogen for marshall space flight center.|air products and chemicals, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "DELIVERY ORDER FOR THE BULK PURCHASE OF LIQUID HYDROGEN FOR MARSHALL SPACE FLIGHT CENTER.",
+   "org": "AIR PRODUCTS AND CHEMICALS, INC",
+   "location": null
+  },
+  "centaur upper stage for space launch system (sls) to be provided in support of the artemis program to meet nasa sls perf|united launch services, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CENTAUR UPPER STAGE FOR SPACE LAUNCH SYSTEM (SLS) TO BE PROVIDED IN SUPPORT OF THE ARTEMIS PROGRAM TO MEET NASA SLS PERFORMANCE SPECIFICATIONS AND TECHNICAL REQUIREMENTS.",
+   "org": "UNITED LAUNCH SERVICES, LLC",
+   "location": null
+  },
+  "new task order for support to ev70 systems engineering and integration division moon to mars (m2m) analysis integration|the aerospace corporation|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NEW TASK ORDER FOR SUPPORT TO EV70 SYSTEMS ENGINEERING AND INTEGRATION DIVISION MOON TO MARS (M2M) ANALYSIS INTEGRATION",
+   "org": "THE AEROSPACE CORPORATION",
+   "location": null
+  },
+  "california department of toxic substance control (dtsc) oversight for santa susana field laboratory (ssfl).|state of california department of toxic substances control|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CALIFORNIA DEPARTMENT OF TOXIC SUBSTANCE CONTROL (DTSC) OVERSIGHT FOR SANTA SUSANA FIELD LABORATORY (SSFL).",
+   "org": "STATE OF CALIFORNIA DEPARTMENT OF TOXIC SUBSTANCES CONTROL",
+   "location": null
+  },
+  "strategic professional engineering assessment contract ii task order 195 - earth science data systems (esds) assessment.|booz allen hamilton inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "STRATEGIC PROFESSIONAL ENGINEERING ASSESSMENT CONTRACT II TASK ORDER 195 - EARTH SCIENCE DATA SYSTEMS (ESDS) ASSESSMENT.",
+   "org": "BOOZ ALLEN HAMILTON INC",
+   "location": null
+  },
+  "private astronaut mission 6, vast-pam-1 mission specific order (mso).|vast, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PRIVATE ASTRONAUT MISSION 6, VAST-PAM-1 MISSION SPECIFIC ORDER (MSO).",
+   "org": "VAST, INC.",
+   "location": null
+  },
+  "nois3-to-028-nasa techleap prize: 2026 challenge|luminary labs llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NOIS3-TO-028-NASA TECHLEAP PRIZE: 2026 CHALLENGE",
+   "org": "LUMINARY LABS LLC",
+   "location": null
+  },
+  "standing discipline committees with national academy of science|national academy of sciences|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "STANDING DISCIPLINE COMMITTEES WITH NATIONAL ACADEMY OF SCIENCE",
+   "org": "NATIONAL ACADEMY OF SCIENCES",
+   "location": null
+  },
+  "space reactor-1 freedom nuclear power module power conversion system do-14-305|sierra lobo inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "SPACE REACTOR-1 FREEDOM NUCLEAR POWER MODULE POWER CONVERSION SYSTEM DO-14-305",
+   "org": "SIERRA LOBO INC",
+   "location": null
+  },
+  "msc project formulation support- assistance to help lead the day to day project management (including the development of|the aerospace corporation|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "MSC PROJECT FORMULATION SUPPORT- ASSISTANCE TO HELP LEAD THE DAY TO DAY PROJECT MANAGEMENT (INCLUDING THE DEVELOPMENT OF PROJECT PLANS, SEMPS) OF SEVERAL PROJECTS WITHIN THE MSC OFFICE PORTFOLIO.",
+   "org": "THE AEROSPACE CORPORATION",
+   "location": null
+  },
+  "oit-services38 c 7201 - end user information technology support services|cmcvr inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "OIT-SERVICES38 C 7201 - END USER INFORMATION TECHNOLOGY SUPPORT SERVICES",
+   "org": "CMCVR INC",
+   "location": null
+  },
+  "partnership intermediary agreement enable & accelerate technology transition (eatt)|research triangle institute|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PARTNERSHIP INTERMEDIARY AGREEMENT ENABLE & ACCELERATE TECHNOLOGY TRANSITION (EATT)",
+   "org": "RESEARCH TRIANGLE INSTITUTE",
+   "location": null
+  },
+  "soar-d12-05018 kelly -- task order # 513|kelly services, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "SOAR-D12-05018 KELLY -- TASK ORDER # 513",
+   "org": "KELLY SERVICES, INC.",
+   "location": null
+  },
+  "management, operation, professional, technical and support services for niaid animal care facilities|charles river laboratories, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "MANAGEMENT, OPERATION, PROFESSIONAL, TECHNICAL AND SUPPORT SERVICES FOR NIAID ANIMAL CARE FACILITIES",
+   "org": "CHARLES RIVER LABORATORIES, INC.",
+   "location": null
+  },
+  "comprehensive in vitro antiviral screening against viruses of pandemic potential under antiviral program for pandemics (|utah state university|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "COMPREHENSIVE IN VITRO ANTIVIRAL SCREENING AGAINST VIRUSES OF PANDEMIC POTENTIAL UNDER ANTIVIRAL PROGRAM FOR PANDEMICS (APP)",
+   "org": "UTAH STATE UNIVERSITY",
+   "location": null
+  },
+  "bioinformatics and computational biosciences support services - bioinformatics and computational biology analysis servic|guidehouse digital llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "BIOINFORMATICS AND COMPUTATIONAL BIOSCIENCES SUPPORT SERVICES - BIOINFORMATICS AND COMPUTATIONAL BIOLOGY ANALYSIS SERVICES INCLUDING SHORT-TERM CONSULTATIONS AS WELL AS HANDS-ON COLLABORATIVE LONG TERM DATA ANALYSIS. TRAINING SERVICES IN BO",
+   "org": "GUIDEHOUSE DIGITAL LLC",
+   "location": null
+  },
+  "award of the base to st. jude for ceirr contract 75n93021c00016. this contract will support niaid centers of excellence |st jude children's research hospital inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "AWARD OF THE BASE TO ST. JUDE FOR CEIRR CONTRACT 75N93021C00016. THIS CONTRACT WILL SUPPORT NIAID CENTERS OF EXCELLENCE FOR INFLUENZA RESEARCH AND RESPONSE (CEIRR).",
+   "org": "ST JUDE CHILDREN'S RESEARCH HOSPITAL INC",
+   "location": null
+  },
+  "development of second-generation probiotics as radiation mitigators|chromologic llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "DEVELOPMENT OF SECOND-GENERATION PROBIOTICS AS RADIATION MITIGATORS",
+   "org": "CHROMOLOGIC LLC",
+   "location": null
+  },
+  "cell-based immunotherapy products|leidos biomedical research inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CELL-BASED IMMUNOTHERAPY PRODUCTS",
+   "org": "LEIDOS BIOMEDICAL RESEARCH INC",
+   "location": null
+  },
+  "the contractor shall provide all equipment, labor, materials, seed, chemicals and other supplies necessary for all groun|yuma desert contractors, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE CONTRACTOR SHALL PROVIDE ALL EQUIPMENT, LABOR, MATERIALS, SEED, CHEMICALS AND OTHER SUPPLIES NECESSARY FOR ALL GROUND MAINTENANCE AT THE PHOENIX INDIAN MEDICAL CENTER (PIMC)",
+   "org": "YUMA DESERT CONTRACTORS, LLC",
+   "location": null
+  },
+  "csu - fy2025 pediatric care unit (pcu) registered nurses - pcn mc4112 - pcn mc4115 - pcn mc4117 - pcn mc4119|ware river consulting llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CSU - FY2025 PEDIATRIC CARE UNIT (PCU) REGISTERED NURSES - PCN MC4112 - PCN MC4115 - PCN MC4117 - PCN MC4119",
+   "org": "WARE RIVER CONSULTING LLC",
+   "location": null
+  },
+  "csu - fy2025 pediatric care unit (pcu) registered nurses - pcn mc4108 - pcn mc4109 - pcn mc4110 - pcn mc4111|ellsworth, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CSU - FY2025 PEDIATRIC CARE UNIT (PCU) REGISTERED NURSES - PCN MC4108 - PCN MC4109 - PCN MC4110 - PCN MC4111",
+   "org": "ELLSWORTH, LLC",
+   "location": null
+  },
+  "locum psychologist for ihs fort peck service unit|consilium staffing, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "LOCUM PSYCHOLOGIST FOR IHS FORT PECK SERVICE UNIT",
+   "org": "CONSILIUM STAFFING, LLC",
+   "location": null
+  },
+  "task order for inpt rn service for rosebud ihs hospital - pop: 7/1/2026 - 9/30/2026|prime physicians pllc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "TASK ORDER FOR INPT RN SERVICE FOR ROSEBUD IHS HOSPITAL - POP: 7/1/2026 - 9/30/2026",
+   "org": "PRIME PHYSICIANS PLLC",
+   "location": null
+  },
+  "nambe wastewater treatment plant improvements - construction|legacy general contracting, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NAMBE WASTEWATER TREATMENT PLANT IMPROVEMENTS - CONSTRUCTION",
+   "org": "LEGACY GENERAL CONTRACTING, INC",
+   "location": null
+  },
+  "the purpose of the task order is to obtain contractor services to conduct an independent evaluation of the increasing or|american institutes for research in the behavioral sciences|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE PURPOSE OF THE TASK ORDER IS TO OBTAIN CONTRACTOR SERVICES TO CONDUCT AN INDEPENDENT EVALUATION OF THE INCREASING ORGAN ACCESS TRANSPLANT (IOTA) MODEL. THE TASK ORDER WILL ASSESS THE MODEL'S EFFECT ON THE DELIVERY OF KIDNEY TRANSPLANTS,",
+   "org": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
+   "location": null
+  },
+  "the center for medicaid and chip services (cmcs) data and systems group (dsg) has a need to provide comprehensive data a|index analytics llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE CENTER FOR MEDICAID AND CHIP SERVICES (CMCS) DATA AND SYSTEMS GROUP (DSG) HAS A NEED TO PROVIDE COMPREHENSIVE DATA ANALYTICS AND TECHNICAL ASSISTANCE SERVICES THAT SUPPORT CRITICAL PROGRAM MONITORING, POLICY IMPLEMENTATION, AND HEALTHCA",
+   "org": "INDEX ANALYTICS LLC",
+   "location": null
+  },
+  "data modernization phase 3|deloitte consulting llp|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "DATA MODERNIZATION PHASE 3",
+   "org": "DELOITTE CONSULTING LLP",
+   "location": null
+  },
+  "business process improvement/strategic planning services|eagle hill consulting, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "BUSINESS PROCESS IMPROVEMENT/STRATEGIC PLANNING SERVICES",
+   "org": "EAGLE HILL CONSULTING, LLC",
+   "location": null
+  },
+  "human food inspections - oregon|oregon dept of agriculture|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "HUMAN FOOD INSPECTIONS - OREGON",
+   "org": "OREGON DEPT OF AGRICULTURE",
+   "location": null
+  },
+  "human food inspections - ohio|agriculture, ohio department of|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "HUMAN FOOD INSPECTIONS - OHIO",
+   "org": "AGRICULTURE, OHIO DEPARTMENT OF",
+   "location": null
+  },
+  "dissemination of fda education and outreach campaign public service announcements|mediaforce llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "DISSEMINATION OF FDA EDUCATION AND OUTREACH CAMPAIGN PUBLIC SERVICE ANNOUNCEMENTS",
+   "org": "MEDIAFORCE LLC",
+   "location": null
+  },
+  "the scope of work for this contract includes preclinical, regulatory, and manufacturing development activities.|keranetics inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE SCOPE OF WORK FOR THIS CONTRACT INCLUDES PRECLINICAL, REGULATORY, AND MANUFACTURING DEVELOPMENT ACTIVITIES.",
+   "org": "KERANETICS INC.",
+   "location": null
+  },
+  "provides education technical and support services as needed including but not limited to monitoring, evaluation, researc|devtech systems inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROVIDES EDUCATION TECHNICAL AND SUPPORT SERVICES AS NEEDED INCLUDING BUT NOT LIMITED TO MONITORING, EVALUATION, RESEARCH, LEARNING, PROFESSIONAL DEVELOPMENT, EVENT LOGISTICS SUPPORT, AND TRANSLATION TO THE USAID LAC BUREAU AND FOR OPERATIN",
+   "org": "DEVTECH SYSTEMS INC",
+   "location": null
+  },
+  "accelerated design-build to budget for relocate hitron h-13 to h-1820 cecil airfield field, jacksonville, fl|the haskell company|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+   "org": "THE HASKELL COMPANY",
+   "location": null
+  },
+  "uscgc haddock\\npop: 11/3/2026 - 2/2/2027|platypus marine inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "USCGC HADDOCK\\NPOP: 11/3/2026 - 2/2/2027",
+   "org": "PLATYPUS MARINE INC",
+   "location": null
+  },
+  "cgc northland upds mde|tecnico corporation|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CGC NORTHLAND UPDS MDE",
+   "org": "TECNICO CORPORATION",
+   "location": null
+  },
+  "r21 coastal ffp sustainment task order#1 base period award - incrementally funded.|general dynamics mission systems, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "R21 COASTAL FFP SUSTAINMENT TASK ORDER#1 BASE PERIOD AWARD - INCREMENTALLY FUNDED.",
+   "org": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+   "location": null
+  },
+  "r21 alaska network modernization|chugach dynamic solutions llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "R21 ALASKA NETWORK MODERNIZATION",
+   "org": "CHUGACH DYNAMIC SOLUTIONS LLC",
+   "location": null
+  },
+  "overhaul of engine power unit.|general electric company|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "OVERHAUL OF ENGINE POWER UNIT.",
+   "org": "GENERAL ELECTRIC COMPANY",
+   "location": null
+  },
+  "repair of rt5000 and rt5000 sar to be utilized on uscg mh-60t aircraft.|chelton avionics, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "REPAIR OF RT5000 AND RT5000 SAR TO BE UTILIZED ON USCG MH-60T AIRCRAFT.",
+   "org": "CHELTON AVIONICS, INC",
+   "location": null
+  },
+  "task order for the repair of hoist assemblies used on uscg mh-65 aircraft.|breeze-eastern llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "TASK ORDER FOR THE REPAIR OF HOIST ASSEMBLIES USED ON USCG MH-65 AIRCRAFT.",
+   "org": "BREEZE-EASTERN LLC",
+   "location": null
+  },
+  "overhaul of engine and engine components.|general electric company|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "OVERHAUL OF ENGINE AND ENGINE COMPONENTS.",
+   "org": "GENERAL ELECTRIC COMPANY",
+   "location": null
+  },
+  "the purpose of this task order is for cgis to obtain contractor support to train field agents in mobile forensics using |mirlogic solutions corporation|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS FOR CGIS TO OBTAIN CONTRACTOR SUPPORT TO TRAIN FIELD AGENTS IN MOBILE FORENSICS USING CELLEBRITE TOOLS, ENSURING THEY CAN INDEPENDENTLY PERFORM CELL PHONE DATA EXTRACTIONS, ANALYSIS, AND REPORTING.",
+   "org": "MIRLOGIC SOLUTIONS CORPORATION",
+   "location": null
+  },
+  "maintenance and usage fee|city of hoover|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "MAINTENANCE AND USAGE FEE",
+   "org": "CITY OF HOOVER",
+   "location": null
+  },
+  "fy24 rtc janitorial services|icmc alliance, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "FY24 RTC JANITORIAL SERVICES",
+   "org": "ICMC ALLIANCE, LLC",
+   "location": null
+  },
+  "the purpose of this order is to provide excepted maintenance and warranty support for credential authentication technolo|idemia identity & security usa llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE PURPOSE OF THIS ORDER IS TO PROVIDE EXCEPTED MAINTENANCE AND WARRANTY SUPPORT FOR CREDENTIAL AUTHENTICATION TECHNOLOGY (CAT) UNITS.",
+   "org": "IDEMIA IDENTITY & SECURITY USA LLC",
+   "location": null
+  },
+  "cid seeks to procure 205 portable, secure, and rugged interview-recording kits to include hardware, maintenance, and sof|v3gate, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CID SEEKS TO PROCURE 205 PORTABLE, SECURE, AND RUGGED INTERVIEW-RECORDING KITS TO INCLUDE HARDWARE, MAINTENANCE, AND SOFTWARE, TO CAPTURE, PRESERVE, AND SECURELY MANAGE VIDEO AND AUDIO EVIDENCE DURING CRIMINAL INVESTIGATIONS.",
+   "org": "V3GATE, LLC",
+   "location": null
+  },
+  "this order if to procure furniture, design services and and installation for the los angeles verification operation cent|steelcase inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THIS ORDER IF TO PROCURE FURNITURE, DESIGN SERVICES AND AND INSTALLATION FOR THE LOS ANGELES VERIFICATION OPERATION CENTER (LVOC) OFFICE RENOVATION.",
+   "org": "STEELCASE INC.",
+   "location": null
+  },
+  "provide for the execution of zscaler software licensing during the indicated time of performance, the professional confi|carahsoft technology corp|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROVIDE FOR THE EXECUTION OF ZSCALER SOFTWARE LICENSING DURING THE INDICATED TIME OF PERFORMANCE, THE PROFESSIONAL CONFIGURATION SERVICES THAT ARE REQUIRED TO CONFIGURE OURENVIRONMENT AND PERFORM THE INSTALLATION. POP 06/29/2026-04/28/2027",
+   "org": "CARAHSOFT TECHNOLOGY CORP",
+   "location": null
+  },
+  "uscis office of equal opportunity and inclusion (oeoi), conflict resolution division (crd) eeo investigation and counsel|crossroads mediation services, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "USCIS OFFICE OF EQUAL OPPORTUNITY AND INCLUSION (OEOI), CONFLICT RESOLUTION DIVISION (CRD) EEO INVESTIGATION AND COUNSELING SERVICES CONTRACT",
+   "org": "CROSSROADS MEDIATION SERVICES, INC",
+   "location": null
+  },
+  "new contract for desktop ct/xrd system for small bulk screening of containers and electronic devices.|halo x ray technologies limited|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "NEW CONTRACT FOR DESKTOP CT/XRD SYSTEM FOR SMALL BULK SCREENING OF CONTAINERS AND ELECTRONIC DEVICES.",
+   "org": "HALO X RAY TECHNOLOGIES LIMITED",
+   "location": null
+  },
+  "armed protective security officer (pso) services - state of virginia|golden svcs, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "ARMED PROTECTIVE SECURITY OFFICER (PSO) SERVICES - STATE OF VIRGINIA",
+   "org": "GOLDEN SVCS, LLC",
+   "location": null
+  },
+  "armed guard ii services in washington dc|universal protection service, limited partnership|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "ARMED GUARD II SERVICES IN WASHINGTON DC",
+   "org": "UNIVERSAL PROTECTION SERVICE, LIMITED PARTNERSHIP",
+   "location": null
+  },
+  "protective security officer (pso) services in virginia|kerberos international, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROTECTIVE SECURITY OFFICER (PSO) SERVICES IN VIRGINIA",
+   "org": "KERBEROS INTERNATIONAL, INC.",
+   "location": null
+  },
+  "protective security officer (pso) services throughout the state of alabama|golden svcs, llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROTECTIVE SECURITY OFFICER (PSO) SERVICES THROUGHOUT THE STATE OF ALABAMA",
+   "org": "GOLDEN SVCS, LLC",
+   "location": null
+  },
+  "protective security officer (pso) services through new england territory|american eagle protective services corp|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROTECTIVE SECURITY OFFICER (PSO) SERVICES THROUGH NEW ENGLAND TERRITORY",
+   "org": "AMERICAN EAGLE PROTECTIVE SERVICES CORP",
+   "location": null
+  },
+  "utility energy savins contract(uesc) - it is a utility energy savings contract (uesc) that will have the following const|new mexico gas company, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "UTILITY ENERGY SAVINS CONTRACT(UESC) - IT IS A UTILITY ENERGY SAVINGS CONTRACT (UESC) THAT WILL HAVE THE FOLLOWING CONSTRUCTION UPGRADES FOR FEDERAL LAW ENFORCEMENT TRAINING CENTER (FLETC), LOCATED IN ARTESIA, NM: CONTROLS UPGRADES, VRF UPG",
+   "org": "NEW MEXICO GAS COMPANY, INC",
+   "location": null
+  },
+  "the contractor shall provide professional engineering and facility condition assessments (fca) services to measure the c|gft infrastructure, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THE CONTRACTOR SHALL PROVIDE PROFESSIONAL ENGINEERING AND FACILITY CONDITION ASSESSMENTS (FCA) SERVICES TO MEASURE THE CURRENT CONDITION AND FUNCTIONALITY OF BUILDINGS AND INFRASTRUCTURE FOR THE FEDERAL LAW ENFORCEMENT TRAINING CENTERS (FLE",
+   "org": "GFT INFRASTRUCTURE, INC.",
+   "location": null
+  },
+  "this delivery order is for the manufacture and delivery of 25 alternative transportable temporary housing units in suppo|kastel enterprises mk llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THIS DELIVERY ORDER IS FOR THE MANUFACTURE AND DELIVERY OF 25 ALTERNATIVE TRANSPORTABLE TEMPORARY HOUSING UNITS IN SUPPORT OF DISASTER SURVIVORS.",
+   "org": "KASTEL ENTERPRISES MK LLC",
+   "location": null
+  },
+  "emergency lodging support in support of dr-4781-tx|corporate lodging consultants, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "EMERGENCY LODGING SUPPORT IN SUPPORT OF DR-4781-TX",
+   "org": "CORPORATE LODGING CONSULTANTS, INC.",
+   "location": null
+  },
+  "gsa cs3 task order for integrated contingency satellite services using existing government-furnished satellite terminal |global enterprise solutions, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "GSA CS3 TASK ORDER FOR INTEGRATED CONTINGENCY SATELLITE SERVICES USING EXISTING GOVERNMENT-FURNISHED SATELLITE TERMINAL EQUIPMENT AND TWO GROUND ENTRY POINTS. EXCLUDED CONTRACTS ACQ ALERT 25-07: SECTION 2(D).",
+   "org": "GLOBAL ENTERPRISE SOLUTIONS, INC.",
+   "location": null
+  },
+  "gtoss call order #15, action office support services for fema resilience directorate|hite consulting, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "GTOSS CALL ORDER #15, ACTION OFFICE SUPPORT SERVICES FOR FEMA RESILIENCE DIRECTORATE",
+   "org": "HITE CONSULTING, INC",
+   "location": null
+  },
+  "web management services (wms) sharepoint - collab domain swift|dev technology group inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "WEB MANAGEMENT SERVICES (WMS) SHAREPOINT - COLLAB DOMAIN SWIFT",
+   "org": "DEV TECHNOLOGY GROUP INC",
+   "location": null
+  },
+  "this contract provides detention and transportation services at houston contract detention facility.|corecivic, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THIS CONTRACT PROVIDES DETENTION AND TRANSPORTATION SERVICES AT HOUSTON CONTRACT DETENTION FACILITY.",
+   "org": "CORECIVIC, INC.",
+   "location": null
+  },
+  "this task order provides detention and transportation at the torrance county detention facility. the purpose of this act|corecivic, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THIS TASK ORDER PROVIDES DETENTION AND TRANSPORTATION AT THE TORRANCE COUNTY DETENTION FACILITY. THE PURPOSE OF THIS ACTION IS TO ISSUE A NEW TASK ORDER AND ADD FUNDING FOR THESE SERVICES.",
+   "org": "CORECIVIC, INC.",
+   "location": null
+  },
+  "this contract provides detention and transportation support services at the port isabel detention center.|akima infrastructure protection llc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "THIS CONTRACT PROVIDES DETENTION AND TRANSPORTATION SUPPORT SERVICES AT THE PORT ISABEL DETENTION CENTER.",
+   "org": "AKIMA INFRASTRUCTURE PROTECTION LLC",
+   "location": null
+  },
+  "analytic and program management services for ero|salient crgt, inc.|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "ANALYTIC AND PROGRAM MANAGEMENT SERVICES FOR ERO",
+   "org": "SALIENT CRGT, INC.",
+   "location": null
+  },
+  "body armor|aspetto inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "BODY ARMOR",
+   "org": "ASPETTO INC",
+   "location": null
+  },
+  "program support|vision centric inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "PROGRAM SUPPORT",
+   "org": "VISION CENTRIC INC",
+   "location": null
+  },
+  "cellular over the horizon enforcement network support services|at&t technical services company, inc|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "CELLULAR OVER THE HORIZON ENFORCEMENT NETWORK SUPPORT SERVICES",
+   "org": "AT&T TECHNICAL SERVICES COMPANY, INC",
+   "location": null
+  },
+  "it service and support|science applications international corporation|": {
+   "first_seen": "2026-12-16T12:25:00+00:00",
+   "last_seen": "2026-12-16T12:25:00+00:00",
+   "title": "IT SERVICE AND SUPPORT",
+   "org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "location": null
   }
  }
