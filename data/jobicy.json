@@ -3,9 +3,9 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-16T21:43:33+00:00",
+ "collected_at": "2026-12-17T02:24:25+00:00",
  "jobs_on_board": 50,
- "new_this_run": 44,
+ "new_this_run": 0,
  "total_tracked": 2949,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/169500-medicare-investigator-ii",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Enterprise Account Executive- Western Canada",
@@ -22,7 +22,7 @@
    "location": "Canada",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Director, Product Security",
@@ -30,7 +30,7 @@
    "location": "Canada, USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169497-senior-director-product-security",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Enterprise Account Executive- Quebec",
@@ -38,7 +38,7 @@
    "location": "Canada",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Self-Serve Campaigns Manager",
@@ -46,7 +46,7 @@
    "location": "Canada, USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Client Experience Director",
@@ -54,7 +54,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169491-client-experience-director",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Director, Enterprise and Strategic Implementation",
@@ -62,7 +62,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Physical Therapist (PT)",
@@ -70,7 +70,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/169487-physical-therapist-pt",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Developer, Device Trust",
@@ -78,7 +78,7 @@
    "location": "Canada, USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Case Resolution Analyst",
@@ -86,7 +86,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/169485-case-resolution-analyst",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Field Account Executive | Italian Market (Verona/Padova)",
@@ -94,7 +94,7 @@
    "location": "Italy",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/169481-field-account-executive-italian-market-verona-padova",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Site Reliability Engineer",
@@ -102,15 +102,10 @@
    "location": "Bulgaria, Hungary, Ireland, Italy, Poland, Spain, Switzerland, UK, USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T12:38:19+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-24T00:50:42+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-16T21:43:33+00:00",
    "jobs": 50,
    "new": 44
+  },
+  {
+   "at": "2026-12-17T02:24:25+00:00",
+   "jobs": 50,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -10510,7 +10510,7 @@
   },
   "b2b marketing - france|elevenlabs|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "B2B Marketing - France",
    "org": "Elevenlabs",
    "location": "France"
@@ -11266,14 +11266,14 @@
   },
   "affiliate manager (remote - turkey)|everai|t\u00fcrkiye": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Turkey)",
    "org": "EverAI",
    "location": "T\u00fcrkiye"
   },
   "affiliate manager (remote - bulgaria)|everai|bulgaria": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Bulgaria)",
    "org": "EverAI",
    "location": "Bulgaria"
@@ -11287,7 +11287,7 @@
   },
   "affiliate manager (remote - lithuania)|everai|lithuania": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Lithuania)",
    "org": "EverAI",
    "location": "Lithuania"
@@ -11301,7 +11301,7 @@
   },
   "affiliate manager (remote - uae)|everai|uae": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - UAE)",
    "org": "EverAI",
    "location": "UAE"
@@ -12435,7 +12435,7 @@
   },
   "affiliate manager (remote - estonia)|everai|estonia": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Estonia)",
    "org": "EverAI",
    "location": "Estonia"
@@ -20695,308 +20695,308 @@
   },
   "medicare investigator ii|attain talent|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Medicare Investigator II",
    "org": "Attain Talent",
    "location": "USA"
   },
   "enterprise account executive- western canada|motive|canada": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Enterprise Account Executive- Western Canada",
    "org": "Motive",
    "location": "Canada"
   },
   "senior director, product security|1password|canada, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Director, Product Security",
    "org": "1Password",
    "location": "Canada, USA"
   },
   "enterprise account executive- quebec|motive|canada": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Enterprise Account Executive- Quebec",
    "org": "Motive",
    "location": "Canada"
   },
   "senior self-serve campaigns manager|1password|canada, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Self-Serve Campaigns Manager",
    "org": "1Password",
    "location": "Canada, USA"
   },
   "client experience director|attain talent|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Client Experience Director",
    "org": "Attain Talent",
    "location": "USA"
   },
   "director, enterprise and strategic implementation|motive|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Director, Enterprise and Strategic Implementation",
    "org": "Motive",
    "location": "USA"
   },
   "physical therapist (pt)|adaptive home health|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Physical Therapist (PT)",
    "org": "Adaptive Home Health",
    "location": "USA"
   },
   "senior developer, device trust|1password|canada, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Developer, Device Trust",
    "org": "1Password",
    "location": "Canada, USA"
   },
   "case resolution analyst|attain talent|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Case Resolution Analyst",
    "org": "Attain Talent",
    "location": "USA"
   },
   "field account executive | italian market (verona/padova)|lexroom|italy": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Field Account Executive | Italian Market (Verona/Padova)",
    "org": "Lexroom",
    "location": "Italy"
   },
   "site reliability engineer|elevenlabs|bulgaria, hungary, ireland, italy, poland, spain, switzerland, uk, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Site Reliability Engineer",
    "org": "Elevenlabs",
    "location": "Bulgaria, Hungary, Ireland, Italy, Poland, Spain, Switzerland, UK, USA"
   },
   "full-stack engineer - poland|elevenlabs|poland": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Full-Stack Engineer - Poland",
    "org": "Elevenlabs",
    "location": "Poland"
   },
   "affiliate manager (remote - ukraine)|everai|ukraine": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Ukraine)",
    "org": "EverAI",
    "location": "Ukraine"
   },
   "full-stack engineer (frontend leaning) - elevenai|elevenlabs|bulgaria, czechia, denmark, germany, hungary, ireland, sweden, switzerland, uae, uk": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
    "org": "Elevenlabs",
    "location": "Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, Switzerland, UAE, UK"
   },
   "affiliate manager (remote - italy)|everai|italy": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Affiliate Manager (Remote - Italy)",
    "org": "EverAI",
    "location": "Italy"
   },
   "full-stack engineer (front-end leaning) - poland|elevenlabs|poland": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
    "org": "Elevenlabs",
    "location": "Poland"
   },
   "territory account manager - enterprise|tenable|brazil": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Territory Account Manager - Enterprise",
    "org": "Tenable",
    "location": "Brazil"
   },
   "senior java engineer (aws & microservices)|oowlish technology|brazil": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Java Engineer (AWS & Microservices)",
    "org": "Oowlish Technology",
    "location": "Brazil"
   },
   "full-stack engineer (backend leaning) - poland|elevenlabs|poland": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Full-Stack Engineer (Backend Leaning) - Poland",
    "org": "Elevenlabs",
    "location": "Poland"
   },
   "technical support engineer - bilingual english/portuguese \u2013 brasil/ s\u00e3o paulo|tenable|brazil": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Technical Support Engineer - Bilingual English/Portuguese \u2013 Brasil/ S\u00e3o Paulo",
    "org": "Tenable",
    "location": "Brazil"
   },
   "azure cloud engineer|oowlish technology|brazil": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Azure Cloud Engineer",
    "org": "Oowlish Technology",
    "location": "Brazil"
   },
   "public sector partnerships - australia|elevenlabs|australia": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Public Sector Partnerships - Australia",
    "org": "Elevenlabs",
    "location": "Australia"
   },
   "platform engineering lead [gn] \u2013 data intelligence platform|actian|france, germany, spain, uk, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Platform Engineering Lead [gn] \u2013 Data Intelligence Platform",
    "org": "Actian",
    "location": "France, Germany, Spain, UK, USA"
   },
   "business development lead - media buyers (m/f/d)|kayzen|latam, europe, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Business Development Lead - Media Buyers (m/f/d)",
    "org": "Kayzen",
    "location": "LATAM, Europe, USA"
   },
   "scale customer success manager|amplemarket|europe, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Scale Customer Success Manager",
    "org": "Amplemarket",
    "location": "Europe, USA"
   },
   "channel account manager|tenable|switzerland": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Channel Account Manager",
    "org": "Tenable",
    "location": "Switzerland"
   },
   "salesforce operations senior manager|superside|spain": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Salesforce Operations Senior Manager",
    "org": "Superside",
    "location": "Spain"
   },
   "aws cloud engineer|oowlish technology|brazil": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "AWS Cloud Engineer",
    "org": "Oowlish Technology",
    "location": "Brazil"
   },
   "technical solutions consultant (x/f/m)|pigment|germany": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Technical Solutions Consultant (x/f/m)",
    "org": "Pigment",
    "location": "Germany"
   },
   "program manager|iceye|uk": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Program Manager",
    "org": "ICEYE",
    "location": "UK"
   },
   "deal operations support|okta|philippines": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Deal Operations Support",
    "org": "Okta",
    "location": "Philippines"
   },
   "customer growth advisory lead|revenuecat|emea, latam, canada, usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Customer Growth Advisory Lead",
    "org": "RevenueCat",
    "location": "EMEA, LATAM, Canada, USA"
   },
   "ontologist [gn] | actian ontology lab apag|actian|australia": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Ontologist [gn] | Actian Ontology Lab APAG",
    "org": "Actian",
    "location": "Australia"
   },
   "director, clinical product (payer & outcomes)|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Director, Clinical Product (Payer & Outcomes)",
    "org": "Headway.co",
    "location": "USA"
   },
   "principal, clinical product|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Principal, Clinical Product",
    "org": "Headway.co",
    "location": "USA"
   },
   "senior engineering manager (infrastructure)|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Engineering Manager (Infrastructure)",
    "org": "Headway.co",
    "location": "USA"
   },
   "director, patient and brand marketing|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Director, Patient and Brand Marketing",
    "org": "Headway.co",
    "location": "USA"
   },
   "security engineer (product)|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Security Engineer (Product)",
    "org": "Headway.co",
    "location": "USA"
   },
   "bda team lead, care partnerships|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "BDA Team Lead, Care Partnerships",
    "org": "Headway.co",
    "location": "USA"
   },
   "senior engineering manager (patient new verticals)|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Senior Engineering Manager (Patient New Verticals)",
    "org": "Headway.co",
    "location": "USA"
   },
   "staff product manager, growth automation & sales effectiveness|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
    "org": "Headway.co",
    "location": "USA"
   },
   "accounting manager|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Accounting Manager",
    "org": "Headway.co",
    "location": "USA"
   },
   "accounts payable manager|headway.co|usa": {
    "first_seen": "2026-12-16T21:43:33+00:00",
-   "last_seen": "2026-12-16T21:43:33+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
    "title": "Accounts Payable Manager",
    "org": "Headway.co",
    "location": "USA"

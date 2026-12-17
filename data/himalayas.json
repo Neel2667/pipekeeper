@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-16T21:43:33+00:00",
+ "collected_at": "2026-12-17T02:24:25+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1554,
+ "total_tracked": 1574,
  "jobs": [
   {
-   "title": "Large Enterprise Account Director - EMEA",
-   "org": "Factbird",
+   "title": "Partner Sales Manager",
+   "org": "Kong",
+   "location": "United States",
+   "detail": "$230,000\u2013$260,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Engineer - Stock Trading App",
+   "org": "Bjak",
+   "location": "Indonesia",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Education Evaluator - Domain Expert",
+   "org": "Mercor",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia,",
+   "detail": "$80\u2013$120/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Trabaja en call center desde casa sueldo fijo ingreso directo en asesor de reten",
+   "org": "Partner Service SAC",
+   "location": "Peru",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive",
+   "org": "JusticeText",
+   "location": "United States",
+   "detail": "$80,000\u2013$120,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Implementation Manager \u2013 US",
+   "org": "Corsearch",
    "location": "United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Customer Success Manager (Remote, LatAm)",
-   "org": "AltiSales",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "VP National Financial Business Development",
-   "org": "Loomis Armored US, LLC. and Loomis International (CA)",
+   "title": "(USA) Senior Analyst, Strategic Account Management - Ad Operations",
+   "org": "Walmart - Internal",
    "location": "United States",
-   "detail": "$95,000\u2013$105,000/a",
+   "detail": "$84,000\u2013$156,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Client Onboarding Concierge/SDR",
-   "org": "Growth Partner & Consultancy Limited",
-   "location": "United Kingdom",
-   "detail": "$2,000\u2013$3,000/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, Digital (Payments)",
-   "org": "Versapay",
-   "location": "Canada",
-   "detail": "$80,000\u2013$100,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Marketing Campaign Manager",
-   "org": "RaiseRight LLC",
+   "title": "Clinical Team Lead III",
+   "org": "Humaneva Group",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Asesor Patrimonial",
-   "org": "Grupo Financiero Inbursa",
-   "location": "Mexico",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "R&D Director",
-   "org": "Nokia",
-   "location": "United States",
+   "title": "Full Stack Software Engineer",
+   "org": "Sarj.ai",
+   "location": "Saudi Arabia",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Informatica Architect",
-   "org": "Offprem Technology",
-   "location": "United States",
+   "title": "Technical Product Manager - AI Finance",
+   "org": "Bjak",
+   "location": "Taiwan",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Analista Programador/a Java - 100% Remoto (Espa\u00f1a)",
-   "org": "Twtspain",
-   "location": "Spain",
-   "detail": "$22,000\u2013$24,000/a",
+   "title": "Engineering Manager - AI Payments App",
+   "org": "Bjak",
+   "location": "Malaysia",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Renewals Program Manager - Splunk",
-   "org": "Cisco",
+   "title": "Product Manager (2x YC founder mentorship)",
+   "org": "Jerry",
    "location": "United States",
-   "detail": "$180,200\u2013$242,200/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Automation Integration Engineer - HR Technology",
-   "org": "General Motors",
-   "location": "United States",
-   "detail": "$80,700\u2013$109,400/a",
+   "detail": "$130,000\u2013$160,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T12:38:19+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-24T00:50:43+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-16T21:43:33+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-17T02:24:25+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -11235,6 +11235,146 @@
    "title": "RFP & Proposal Management Expert - AI Training",
    "org": "Beech Valley Solutions",
    "location": "United States"
+  },
+  "partner sales manager|kong|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Partner Sales Manager",
+   "org": "Kong",
+   "location": "United States"
+  },
+  "lead engineer - stock trading app|bjak|indonesia": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Lead Engineer - Stock Trading App",
+   "org": "Bjak",
+   "location": "Indonesia"
+  },
+  "education evaluator - domain expert|mercor|albania, algeria, angola, antigua and barbuda, argentina, australia, austria, bahrain, bangladesh, belgium, benin, boliv": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Education Evaluator - Domain Expert",
+   "org": "Mercor",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia,"
+  },
+  "trabaja en call center desde casa sueldo fijo ingreso directo en asesor de reten|partner service sac|peru": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Trabaja en call center desde casa sueldo fijo ingreso directo en asesor de reten",
+   "org": "Partner Service SAC",
+   "location": "Peru"
+  },
+  "account executive|justicetext|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Account Executive",
+   "org": "JusticeText",
+   "location": "United States"
+  },
+  "implementation manager \u2013 us|corsearch|united kingdom": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Implementation Manager \u2013 US",
+   "org": "Corsearch",
+   "location": "United Kingdom"
+  },
+  "(usa) senior analyst, strategic account management - ad operations|walmart - internal|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "(USA) Senior Analyst, Strategic Account Management - Ad Operations",
+   "org": "Walmart - Internal",
+   "location": "United States"
+  },
+  "clinical team lead iii|humaneva group|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Clinical Team Lead III",
+   "org": "Humaneva Group",
+   "location": "United States"
+  },
+  "full stack software engineer|sarj.ai|saudi arabia": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Full Stack Software Engineer",
+   "org": "Sarj.ai",
+   "location": "Saudi Arabia"
+  },
+  "technical product manager - ai finance|bjak|taiwan": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Technical Product Manager - AI Finance",
+   "org": "Bjak",
+   "location": "Taiwan"
+  },
+  "engineering manager - ai payments app|bjak|malaysia": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Engineering Manager - AI Payments App",
+   "org": "Bjak",
+   "location": "Malaysia"
+  },
+  "product manager (2x yc founder mentorship)|jerry|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Product Manager (2x YC founder mentorship)",
+   "org": "Jerry",
+   "location": "United States"
+  },
+  "senior qa engineer|neogenomics laboratories|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Senior QA Engineer",
+   "org": "NeoGenomics Laboratories",
+   "location": "United States"
+  },
+  "product owner|the headhunter|kosovo": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Product Owner",
+   "org": "The Headhunter",
+   "location": "Kosovo"
+  },
+  "technical project manager|creative chaos|pakistan": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Technical Project Manager",
+   "org": "Creative Chaos",
+   "location": "Pakistan"
+  },
+  "senior software engineer, inference project|kong|united states": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Senior Software Engineer, Inference Project",
+   "org": "Kong",
+   "location": "United States"
+  },
+  "engineering manager - ai payments app|bjak|china": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Engineering Manager - AI Payments App",
+   "org": "Bjak",
+   "location": "China"
+  },
+  "cross-border product owner|inpost|belgium, luxembourg": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Cross-Border Product Owner",
+   "org": "InPost",
+   "location": "Belgium, Luxembourg"
+  },
+  "lead engineer - wealth management app|bjak|japan": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Lead Engineer - Wealth Management App",
+   "org": "Bjak",
+   "location": "Japan"
+  },
+  "commercial director|kobold metals|afghanistan, albania, algeria, andorra, angola, antarctica, armenia, austria, azerbaijan, bahrain, belarus, belgium, ben": {
+   "first_seen": "2026-12-17T02:24:25+00:00",
+   "last_seen": "2026-12-17T02:24:25+00:00",
+   "title": "Commercial Director",
+   "org": "KoBold Metals",
+   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Canada, Cent"
   }
  }
 }

@@ -3,19 +3,11 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-16T21:43:35+00:00",
- "jobs_on_board": 13,
+ "collected_at": "2026-12-17T02:24:27+00:00",
+ "jobs_on_board": 11,
  "new_this_run": 0,
  "total_tracked": 59,
  "jobs": [
-  {
-   "title": "Otonomi, Inc. raised (Form D)",
-   "org": "Otonomi, Inc.",
-   "location": "Brooklyn, NY",
-   "detail": "SEC Form D \u00b7 filed 2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/2098855/000209885526000003/0002098855-26-000003-index.htm",
-   "new_this_run": false
-  },
   {
    "title": "New Lantern, Inc. raised (Form D)",
    "org": "New Lantern, Inc.",
@@ -38,14 +30,6 @@
    "location": "Victoria",
    "detail": "SEC Form D \u00b7 filed 2026-12-15",
    "url": "https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/0001062993-26-006542-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "USPD Grand Cayman Opportunity Fund LLC raised (Form D)",
-   "org": "USPD Grand Cayman Opportunity Fund LLC",
-   "location": "Fort Worth, TX",
-   "detail": "SEC Form D \u00b7 filed 2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161516/000216151626000002/0002161516-26-000002-index.htm",
    "new_this_run": false
   },
   {
@@ -103,14 +87,17 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-11",
    "url": "https://www.sec.gov/Archives/edgar/data/2088764/000208876426000001/0002088764-26-000001-index.htm",
    "new_this_run": false
+  },
+  {
+   "title": "MDP Arevi Fund I-B, L.P. raised (Form D)",
+   "org": "MDP Arevi Fund I-B, L.P.",
+   "location": "Chicago, IL",
+   "detail": "SEC Form D \u00b7 filed 2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2093521/000209352126000001/0002093521-26-000001-index.htm",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T02:44:55+00:00",
-   "jobs": 11,
-   "new": 0
-  },
   {
    "at": "2026-11-23T12:38:22+00:00",
    "jobs": 11,
@@ -354,6 +341,11 @@
   {
    "at": "2026-12-16T21:43:35+00:00",
    "jobs": 13,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T02:24:27+00:00",
+   "jobs": 11,
    "new": 0
   }
  ],
@@ -696,77 +688,77 @@
   },
   "blacksun private equity inc raised (form d)|blacksun private equity inc|washington, dc": {
    "first_seen": "2026-12-11T03:26:57+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "BLACKSUN PRIVATE EQUITY INC raised (Form D)",
    "org": "BLACKSUN PRIVATE EQUITY INC",
    "location": "Washington, DC"
   },
   "jfl executive investors vii, l.p. raised (form d)|jfl executive investors vii, l.p.|new york, ny": {
    "first_seen": "2026-12-11T03:26:57+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "JFL Executive Investors VII, L.P. raised (Form D)",
    "org": "JFL Executive Investors VII, L.P.",
    "location": "New York, NY"
   },
   "new lantern, inc. raised (form d)|new lantern, inc.|san francisco, ca": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "New Lantern, Inc. raised (Form D)",
    "org": "New Lantern, Inc.",
    "location": "San Francisco, CA"
   },
   "kb port wentworth, dst raised (form d)|kb port wentworth, dst|las vegas, nv": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "KB Port Wentworth, DST raised (Form D)",
    "org": "KB Port Wentworth, DST",
    "location": "Las Vegas, NV"
   },
   "mdp arevi fund i executive-b, l.p. raised (form d)|mdp arevi fund i executive-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "MDP Arevi Fund I Executive-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-B, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-a, l.p. raised (form d)|mdp arevi fund i-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "MDP Arevi Fund I-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-c, l.p. raised (form d)|mdp arevi fund i-c, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "MDP Arevi Fund I-C, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-C, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i executive-a, l.p. raised (form d)|mdp arevi fund i executive-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "MDP Arevi Fund I Executive-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-b, l.p. raised (form d)|mdp arevi fund i-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "MDP Arevi Fund I-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-B, L.P.",
    "location": "Chicago, IL"
   },
   "ai/ml innovations inc. raised (form d)|ai/ml innovations inc.|victoria": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "AI/ML Innovations Inc. raised (Form D)",
    "org": "AI/ML Innovations Inc.",
    "location": "Victoria"
   },
   "carlin gold corp (cgdcf) raised (form d)|carlin gold corp (cgdcf)|vancouver": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-16T21:43:35+00:00",
+   "last_seen": "2026-12-17T02:24:27+00:00",
    "title": "Carlin Gold Corp (CGDCF) raised (Form D)",
    "org": "Carlin Gold Corp (CGDCF)",
    "location": "Vancouver"
