@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-17T09:48:36+00:00",
+ "collected_at": "2026-12-17T16:34:07+00:00",
  "jobs_on_board": 50,
- "new_this_run": 32,
- "total_tracked": 2981,
+ "new_this_run": 49,
+ "total_tracked": 3030,
  "jobs": [
   {
-   "title": "Clinical Operations Specialist",
-   "org": "Generator Health",
+   "title": "Senior Product Manager, Shopping",
+   "org": "Babylist",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Customer Care Tax Expert",
+   "org": "Toast",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/169521-clinical-operations-specialist",
+   "url": "https://jobicy.com/jobs/169629-customer-care-tax-expert-2",
    "new_this_run": true
   },
   {
-   "title": "Director, Enterprise Sales, Key Accounts",
-   "org": "Ironclad",
+   "title": "Senior IT Infrastructure Architect",
+   "org": "EDB",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Manager, Growth Marketing",
+   "org": "Felix Health",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169627-senior-manager-growth-marketing",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior People Operations Specialist",
+   "org": "Peerspace",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169520-director-enterprise-sales-key-accounts",
+   "url": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2",
    "new_this_run": true
   },
   {
-   "title": "Large Enterprise Account Executive",
-   "org": "Dandy",
+   "title": "Client Success Operations Manager",
+   "org": "Maven Clinic",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169624-client-success-operations-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Creator and Community Manager",
+   "org": "Grove Collaborative",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169623-creator-and-community-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
+   "org": "Toast",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169519-large-enterprise-account-executive-2",
+   "url": "https://jobicy.com/jobs/169622-bilingual-strategic-cuisines-inside-account-executive-mandarin-3",
    "new_this_run": true
   },
   {
-   "title": "Director of Talent Development",
-   "org": "Tekmetric",
-   "location": "USA",
+   "title": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
+   "org": "EDB",
+   "location": "Brazil",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169518-director-of-talent-development",
+   "url": "https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking",
    "new_this_run": true
   },
   {
-   "title": "Automation Engineer",
-   "org": "RFA",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169517-automation-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager (North America)",
-   "org": "Valdera",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169516-customer-success-manager-north-america-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Salesforce Administrator",
-   "org": "Unison",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169515-salesforce-administrator-4",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Engineer, AI & Data Platform",
-   "org": "Vantage",
+   "title": "Sr. Software Engineer",
+   "org": "Felix Health",
    "location": "Canada",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+   "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
    "new_this_run": true
   },
   {
-   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
-   "org": "Truelogic",
-   "location": "LATAM",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Product Marketing Management - United States",
-   "org": "JumpCloud",
+   "title": "Account Executive, Commercial ( West)",
+   "org": "Samsara",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169512-director-product-marketing-management-united-states",
+   "url": "https://jobicy.com/jobs/169619-account-executive-commercial-west-3",
    "new_this_run": true
   },
   {
-   "title": "Freelance TikTok Account Setup Assistant",
-   "org": "TokPortal",
+   "title": "Freelance Art Director",
+   "org": "HUSH",
    "location": "USA",
-   "detail": "Entry-Level",
-   "url": "https://jobicy.com/jobs/169508-freelance-tiktok-account-setup-assistant",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169618-freelance-art-director",
    "new_this_run": true
-  },
-  {
-   "title": "Senior Software Engineer, Consumer Facing Web Products",
-   "org": "NerdWallet",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/164119-senior-software-engineer-consumer-facing-web-products",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-24T10:55:00+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-24T21:11:15+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-17T09:48:36+00:00",
    "jobs": 50,
    "new": 32
+  },
+  {
+   "at": "2026-12-17T16:34:07+00:00",
+   "jobs": 50,
+   "new": 49
   }
  ],
  "jobs_seen": {
@@ -12106,7 +12106,7 @@
   },
   "senior product manager, shopping|babylist|usa": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
    "title": "Senior Product Manager, Shopping",
    "org": "Babylist",
    "location": "USA"
@@ -21223,6 +21223,349 @@
    "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Sales Engineer, Public Sector - Germany",
    "org": "Zscaler",
+   "location": "Germany"
+  },
+  "customer care tax expert|toast|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Customer Care Tax Expert",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "senior it infrastructure architect|edb|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior IT Infrastructure Architect",
+   "org": "EDB",
+   "location": "USA"
+  },
+  "senior manager, growth marketing|felix health|canada": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior Manager, Growth Marketing",
+   "org": "Felix Health",
+   "location": "Canada"
+  },
+  "senior people operations specialist|peerspace|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior People Operations Specialist",
+   "org": "Peerspace",
+   "location": "USA"
+  },
+  "client success operations manager|maven clinic|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Client Success Operations Manager",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "creator and community manager|grove collaborative|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Creator and Community Manager",
+   "org": "Grove Collaborative",
+   "location": "USA"
+  },
+  "bilingual strategic cuisines inside account executive (mandarin)|toast|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "account executive, latam ( english and portuguese/spanish speaking)|edb|brazil": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
+   "org": "EDB",
+   "location": "Brazil"
+  },
+  "sr. software engineer|felix health|canada": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Sr. Software Engineer",
+   "org": "Felix Health",
+   "location": "Canada"
+  },
+  "account executive, commercial ( west)|samsara|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Account Executive, Commercial ( West)",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "freelance art director|hush|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Freelance Art Director",
+   "org": "HUSH",
+   "location": "USA"
+  },
+  "program manager, brand programs (contract)|greenlight workforce solutions inc|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Program Manager, Brand Programs (Contract)",
+   "org": "GreenLight Workforce Solutions Inc",
+   "location": "USA"
+  },
+  "director, consumer comms & social media|headway.co|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Director, Consumer Comms & Social Media",
+   "org": "Headway.co",
+   "location": "USA"
+  },
+  "florida-licensed child & adolescent therapist (virtual, school-based, part-time)|hazel health|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Florida-Licensed Child & Adolescent Therapist (Virtual, School-Based, Part-Time)",
+   "org": "Hazel Health",
+   "location": "USA"
+  },
+  "senior data analyst, revops (gtm)|keyfactor, inc.|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior Data Analyst, RevOps (GTM)",
+   "org": "Keyfactor, Inc.",
+   "location": "USA"
+  },
+  "freelance architectural designer|hush|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Freelance Architectural Designer",
+   "org": "HUSH",
+   "location": "USA"
+  },
+  "integrated marketing manager, policy & reputation (contract)|greenlight workforce solutions inc|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Integrated Marketing Manager, Policy & Reputation (Contract)",
+   "org": "GreenLight Workforce Solutions Inc",
+   "location": "USA"
+  },
+  "staff software engineer, provider|headway.co|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Software Engineer, Provider",
+   "org": "Headway.co",
+   "location": "USA"
+  },
+  "senior technical recruiter, data center infrastructure|gimlet labs|usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior Technical Recruiter, Data Center Infrastructure",
+   "org": "Gimlet Labs",
+   "location": "USA"
+  },
+  "korean to spanish (mexico) lyrics evaluator/annotator|welo global|mexico, south korea, usa": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
+   "org": "Welo Global",
+   "location": "Mexico, South Korea, USA"
+  },
+  "brazilian subject matter expert in sports|welo global|brazil": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Brazilian Subject Matter Expert in Sports",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "technical project manager|newsweek|argentina": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Technical Project Manager",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "bellatrix: spanish > portuguese (br) lyric translation reviewer|welo global|brazil": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "web automation test engineer|caylent|mexico": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Web Automation Test Engineer",
+   "org": "Caylent",
+   "location": "Mexico"
+  },
+  "gtm ai systems, revenue ops|trm labs|argentina, brazil": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "GTM AI Systems, Revenue Ops",
+   "org": "TRM Labs",
+   "location": "Argentina, Brazil"
+  },
+  "principal devops engineer|cision|brazil, mexico": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Principal DevOps Engineer",
+   "org": "Cision",
+   "location": "Brazil, Mexico"
+  },
+  "qa engineer|newsweek|argentina": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "QA Engineer",
+   "org": "Newsweek",
+   "location": "Argentina"
+  },
+  "bellatrix: korean > spanish (mx) lyric translation reviewer|welo global|argentina": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer",
+   "org": "Welo Global",
+   "location": "Argentina"
+  },
+  "senior manager, customer expansion|dandy|mexico": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior Manager, Customer Expansion",
+   "org": "Dandy",
+   "location": "Mexico"
+  },
+  "strategic channel manager | asia coverage | singapore based|grafana labs|singapore": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Strategic Channel Manager | Asia Coverage | Singapore Based",
+   "org": "Grafana Labs",
+   "location": "Singapore"
+  },
+  "bellatrix: english > portuguese (br) lyric translation reviewer|welo global|brazil": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "staff machine learning engineer - ai models, grafana ai/ml | uk | remote|grafana labs|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
+   "org": "Grafana Labs",
+   "location": "UK"
+  },
+  "associate quality analyst - generative ai data quality|welo global|mexico": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Associate Quality Analyst - Generative AI Data Quality",
+   "org": "Welo Global",
+   "location": "Mexico"
+  },
+  "staff machine learning engineer - ai models, grafana ai/ml | sweden | remote|grafana labs|sweden": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
+   "org": "Grafana Labs",
+   "location": "Sweden"
+  },
+  "artemis ai data rater - japanese|welo global|philippines, thailand, vietnam": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Artemis AI Data Rater - Japanese",
+   "org": "Welo Global",
+   "location": "Philippines, Thailand, Vietnam"
+  },
+  "staff machine learning engineer - ai models, grafana ai/ml | spain | remote|grafana labs|spain": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
+   "org": "Grafana Labs",
+   "location": "Spain"
+  },
+  "staff machine learning engineer - ai models, grafana ai/ml | ireland | remote|grafana labs|ireland": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
+   "org": "Grafana Labs",
+   "location": "Ireland"
+  },
+  "staff machine learning engineer - ai models, grafana ai/ml | germany | remote|grafana labs|germany": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
+   "org": "Grafana Labs",
+   "location": "Germany"
+  },
+  "sales development representative | uk | remote|grafana labs|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Sales Development Representative | UK | Remote",
+   "org": "Grafana Labs",
+   "location": "UK"
+  },
+  "supplier ops performance manager, vulnerable customers|monzo|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Supplier Ops Performance Manager, Vulnerable Customers",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "regional sales director, growth (germany)|grafana labs|germany": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Regional Sales Director, Growth (Germany)",
+   "org": "Grafana Labs",
+   "location": "Germany"
+  },
+  "senior operations manager, complaints|monzo|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Senior Operations Manager, Complaints",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "people technology analyst | united kingdom | remote|grafana labs|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "People Technology Analyst | United Kingdom | Remote",
+   "org": "Grafana Labs",
+   "location": "UK"
+  },
+  "risk and operational controls lead, 6 month fixed term contract|monzo|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Risk and Operational Controls Lead, 6 Month Fixed Term Contract",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "people technology analyst | spain | remote|grafana labs|europe": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "People Technology Analyst | Spain | Remote",
+   "org": "Grafana Labs",
+   "location": "Europe"
+  },
+  "people governance and accountability senior manager|monzo|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "People Governance and Accountability Senior Manager",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "people technology analyst | ireland| remote|grafana labs|ireland": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "People Technology Analyst | Ireland| Remote",
+   "org": "Grafana Labs",
+   "location": "Ireland"
+  },
+  "compliance advisory manager - payments and digital assets|monzo|uk": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "Compliance Advisory Manager - Payments and Digital Assets",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "people technology analyst | germany | remote|grafana labs|germany": {
+   "first_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T16:34:07+00:00",
+   "title": "People Technology Analyst | Germany | Remote",
+   "org": "Grafana Labs",
    "location": "Germany"
   }
  }
