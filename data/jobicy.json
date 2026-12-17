@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-17T16:34:07+00:00",
+ "collected_at": "2026-12-17T21:12:41+00:00",
  "jobs_on_board": 50,
- "new_this_run": 49,
- "total_tracked": 3030,
+ "new_this_run": 26,
+ "total_tracked": 3056,
  "jobs": [
   {
-   "title": "Senior Product Manager, Shopping",
-   "org": "Babylist",
-   "location": "USA",
+   "title": "Website Developer and Designer",
+   "org": "Foundry for Good",
+   "location": "Philippines",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169670-website-developer-and-designer",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Backend Engineer: Product Application Team",
+   "org": "Logz.io",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169669-senior-backend-engineer-product-application-team",
+   "new_this_run": true
+  },
+  {
+   "title": "Marketing Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2",
+   "url": "https://jobicy.com/jobs/169668-marketing-specialist",
+   "new_this_run": true
+  },
+  {
+   "title": "CX Insights Analyst",
+   "org": "Instructure",
+   "location": "Mexico",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169667-cx-insights-analyst",
+   "new_this_run": true
+  },
+  {
+   "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+   "org": "Logz.io",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
+   "new_this_run": true
+  },
+  {
+   "title": "Client Success Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169663-client-success-specialist-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Marketing Manager (Maternity Cover)",
+   "org": "Instructure",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169662-marketing-manager-maternity-cover-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Software Engineer, Cloud Platform",
+   "org": "Samsara",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169660-staff-software-engineer-cloud-platform",
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Product Marketing Manager",
+   "org": "Samsara",
+   "location": "Mexico",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169659-sr-product-marketing-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+   "org": "Samsara",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169658-senior-software-engineer-agentic-customer-platform-poland-remote-b2b-3",
    "new_this_run": false
   },
   {
-   "title": "Customer Care Tax Expert",
-   "org": "Toast",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169629-customer-care-tax-expert-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior IT Infrastructure Architect",
-   "org": "EDB",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, Growth Marketing",
-   "org": "Felix Health",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169627-senior-manager-growth-marketing",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior People Operations Specialist",
-   "org": "Peerspace",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Client Success Operations Manager",
-   "org": "Maven Clinic",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169624-client-success-operations-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Creator and Community Manager",
-   "org": "Grove Collaborative",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169623-creator-and-community-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
-   "org": "Toast",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169622-bilingual-strategic-cuisines-inside-account-executive-mandarin-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
-   "org": "EDB",
-   "location": "Brazil",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking",
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. Software Engineer",
-   "org": "Felix Health",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive, Commercial ( West)",
+   "title": "Senior Security Engineer - Enterprise Security",
    "org": "Samsara",
-   "location": "USA",
+   "location": "UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169619-account-executive-commercial-west-3",
+   "url": "https://jobicy.com/jobs/169657-senior-security-engineer-enterprise-security-2",
    "new_this_run": true
   },
   {
-   "title": "Freelance Art Director",
-   "org": "HUSH",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169618-freelance-art-director",
-   "new_this_run": true
+   "title": "Senior Sales Engineer, France",
+   "org": "Samsara",
+   "location": "France",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169656-senior-sales-engineer-france-3",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-24T21:11:15+00:00",
-   "jobs": 50,
-   "new": 49
-  },
   {
    "at": "2026-11-25T04:12:46+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-17T16:34:07+00:00",
    "jobs": 50,
    "new": 49
+  },
+  {
+   "at": "2026-12-17T21:12:41+00:00",
+   "jobs": 50,
+   "new": 26
   }
  ],
  "jobs_seen": {
@@ -1459,7 +1459,7 @@
   },
   "senior software engineer, agentic customer platform (poland, remote, b2b)|samsara|poland": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
    "org": "Samsara",
    "location": "Poland"
@@ -1487,7 +1487,7 @@
   },
   "senior sales engineer, france|samsara|france": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Sales Engineer, France",
    "org": "Samsara",
    "location": "France"
@@ -1501,7 +1501,7 @@
   },
   "senior sales engineer, dach|samsara|germany": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Sales Engineer, DACH",
    "org": "Samsara",
    "location": "Germany"
@@ -10188,7 +10188,7 @@
   },
   "senior software engineer, containers|chainguard|canada, germany, uk, usa": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-11-28T11:43:55+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Software Engineer, Containers",
    "org": "Chainguard",
    "location": "Canada, Germany, UK, USA"
@@ -12106,7 +12106,7 @@
   },
   "senior product manager, shopping|babylist|usa": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Product Manager, Shopping",
    "org": "Babylist",
    "location": "USA"
@@ -21227,133 +21227,133 @@
   },
   "customer care tax expert|toast|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Customer Care Tax Expert",
    "org": "Toast",
    "location": "USA"
   },
   "senior it infrastructure architect|edb|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior IT Infrastructure Architect",
    "org": "EDB",
    "location": "USA"
   },
   "senior manager, growth marketing|felix health|canada": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Manager, Growth Marketing",
    "org": "Felix Health",
    "location": "Canada"
   },
   "senior people operations specialist|peerspace|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior People Operations Specialist",
    "org": "Peerspace",
    "location": "USA"
   },
   "client success operations manager|maven clinic|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Client Success Operations Manager",
    "org": "Maven Clinic",
    "location": "USA"
   },
   "creator and community manager|grove collaborative|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Creator and Community Manager",
    "org": "Grove Collaborative",
    "location": "USA"
   },
   "bilingual strategic cuisines inside account executive (mandarin)|toast|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
    "org": "Toast",
    "location": "USA"
   },
   "account executive, latam ( english and portuguese/spanish speaking)|edb|brazil": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
    "org": "EDB",
    "location": "Brazil"
   },
   "sr. software engineer|felix health|canada": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Sr. Software Engineer",
    "org": "Felix Health",
    "location": "Canada"
   },
   "account executive, commercial ( west)|samsara|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Account Executive, Commercial ( West)",
    "org": "Samsara",
    "location": "USA"
   },
   "freelance art director|hush|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Freelance Art Director",
    "org": "HUSH",
    "location": "USA"
   },
   "program manager, brand programs (contract)|greenlight workforce solutions inc|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Program Manager, Brand Programs (Contract)",
    "org": "GreenLight Workforce Solutions Inc",
    "location": "USA"
   },
   "director, consumer comms & social media|headway.co|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Director, Consumer Comms & Social Media",
    "org": "Headway.co",
    "location": "USA"
   },
   "florida-licensed child & adolescent therapist (virtual, school-based, part-time)|hazel health|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Florida-Licensed Child & Adolescent Therapist (Virtual, School-Based, Part-Time)",
    "org": "Hazel Health",
    "location": "USA"
   },
   "senior data analyst, revops (gtm)|keyfactor, inc.|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Data Analyst, RevOps (GTM)",
    "org": "Keyfactor, Inc.",
    "location": "USA"
   },
   "freelance architectural designer|hush|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Freelance Architectural Designer",
    "org": "HUSH",
    "location": "USA"
   },
   "integrated marketing manager, policy & reputation (contract)|greenlight workforce solutions inc|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Integrated Marketing Manager, Policy & Reputation (Contract)",
    "org": "GreenLight Workforce Solutions Inc",
    "location": "USA"
   },
   "staff software engineer, provider|headway.co|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Staff Software Engineer, Provider",
    "org": "Headway.co",
    "location": "USA"
   },
   "senior technical recruiter, data center infrastructure|gimlet labs|usa": {
    "first_seen": "2026-12-17T16:34:07+00:00",
-   "last_seen": "2026-12-17T16:34:07+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
    "title": "Senior Technical Recruiter, Data Center Infrastructure",
    "org": "Gimlet Labs",
    "location": "USA"
@@ -21566,6 +21566,188 @@
    "last_seen": "2026-12-17T16:34:07+00:00",
    "title": "People Technology Analyst | Germany | Remote",
    "org": "Grafana Labs",
+   "location": "Germany"
+  },
+  "website developer and designer|foundry for good|philippines": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Website Developer and Designer",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "senior backend engineer: product application team|logz.io|poland": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Backend Engineer: Product Application Team",
+   "org": "Logz.io",
+   "location": "Poland"
+  },
+  "marketing specialist|foundry for good|philippines": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Marketing Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "cx insights analyst|instructure|mexico": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "CX Insights Analyst",
+   "org": "Instructure",
+   "location": "Mexico"
+  },
+  "full-stack engineer (mid-level): product application team|logz.io|poland": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+   "org": "Logz.io",
+   "location": "Poland"
+  },
+  "client success specialist|foundry for good|philippines": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Client Success Specialist",
+   "org": "Foundry for Good",
+   "location": "Philippines"
+  },
+  "marketing manager (maternity cover)|instructure|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Marketing Manager (Maternity Cover)",
+   "org": "Instructure",
+   "location": "UK"
+  },
+  "staff software engineer, cloud platform|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Staff Software Engineer, Cloud Platform",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "sr. product marketing manager|samsara|mexico": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Sr. Product Marketing Manager",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "senior security engineer - enterprise security|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Security Engineer - Enterprise Security",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "senior corporate recruiter (g&a), emea|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Corporate Recruiter (G&A), EMEA",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "sales execution lead|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Sales Execution Lead",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "senior technical writer|zscaler|croatia": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Technical Writer",
+   "org": "Zscaler",
+   "location": "Croatia"
+  },
+  "mid-market sales engineer|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Mid-Market Sales Engineer",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "sales account executive -public sector|zscaler|netherlands": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Sales Account Executive -Public Sector",
+   "org": "Zscaler",
+   "location": "Netherlands"
+  },
+  "installation manager|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Installation Manager",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "implementation consultant|hudl|china": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Implementation Consultant",
+   "org": "Hudl",
+   "location": "China"
+  },
+  "head of customer marketing|sosafe|germany": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Head of Customer Marketing",
+   "org": "SoSafe",
+   "location": "Germany"
+  },
+  "public sector account executive - uk|chainguard|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Public Sector Account Executive - UK",
+   "org": "Chainguard",
+   "location": "UK"
+  },
+  "enterprise core account executive, uk|samsara|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Enterprise Core Account Executive, UK",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "senior strategy and insights analyst - b2b saas|rithum|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Strategy and Insights Analyst - B2B SaaS",
+   "org": "Rithum",
+   "location": "UK"
+  },
+  "data engineer|elevenlabs|bulgaria, france, hungary, italy, netherlands, poland, spain, uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Data Engineer",
+   "org": "Elevenlabs",
+   "location": "Bulgaria, France, Hungary, Italy, Netherlands, Poland, Spain, UK"
+  },
+  "business development representative - dach|chainguard|germany": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Business Development Representative - DACH",
+   "org": "Chainguard",
+   "location": "Germany"
+  },
+  "senior pre-sales engineer|sonatus|japan": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Senior Pre-Sales Engineer",
+   "org": "Sonatus",
+   "location": "Japan"
+  },
+  "invoice finance lead|allica bank|uk": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Invoice Finance Lead",
+   "org": "Allica Bank",
+   "location": "UK"
+  },
+  "customer success account manager, mid-market - german|samsara|germany": {
+   "first_seen": "2026-12-17T21:12:41+00:00",
+   "last_seen": "2026-12-17T21:12:41+00:00",
+   "title": "Customer Success Account Manager, Mid-Market - German",
+   "org": "Samsara",
    "location": "Germany"
   }
  }
