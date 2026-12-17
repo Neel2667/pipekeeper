@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-17T02:24:25+00:00",
+ "collected_at": "2026-12-17T09:48:36+00:00",
  "jobs_on_board": 50,
- "new_this_run": 0,
- "total_tracked": 2949,
+ "new_this_run": 32,
+ "total_tracked": 2981,
  "jobs": [
   {
-   "title": "Medicare Investigator II",
-   "org": "Attain Talent",
+   "title": "Clinical Operations Specialist",
+   "org": "Generator Health",
    "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169500-medicare-investigator-ii",
-   "new_this_run": false
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169521-clinical-operations-specialist",
+   "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive- Western Canada",
-   "org": "Motive",
+   "title": "Director, Enterprise Sales, Key Accounts",
+   "org": "Ironclad",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169520-director-enterprise-sales-key-accounts",
+   "new_this_run": true
+  },
+  {
+   "title": "Large Enterprise Account Executive",
+   "org": "Dandy",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169519-large-enterprise-account-executive-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Director of Talent Development",
+   "org": "Tekmetric",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169518-director-of-talent-development",
+   "new_this_run": true
+  },
+  {
+   "title": "Automation Engineer",
+   "org": "RFA",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169517-automation-engineer",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success Manager (North America)",
+   "org": "Valdera",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169516-customer-success-manager-north-america-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Salesforce Administrator",
+   "org": "Unison",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169515-salesforce-administrator-4",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Engineer, AI & Data Platform",
+   "org": "Vantage",
    "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Director, Product Security",
-   "org": "1Password",
-   "location": "Canada, USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169497-senior-director-product-security",
-   "new_this_run": false
-  },
-  {
-   "title": "Enterprise Account Executive- Quebec",
-   "org": "Motive",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Self-Serve Campaigns Manager",
-   "org": "1Password",
-   "location": "Canada, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+   "new_this_run": true
   },
   {
-   "title": "Client Experience Director",
-   "org": "Attain Talent",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169491-client-experience-director",
-   "new_this_run": false
-  },
-  {
-   "title": "Director, Enterprise and Strategic Implementation",
-   "org": "Motive",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
-   "new_this_run": false
-  },
-  {
-   "title": "Physical Therapist (PT)",
-   "org": "Adaptive Home Health",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169487-physical-therapist-pt",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Developer, Device Trust",
-   "org": "1Password",
-   "location": "Canada, USA",
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+   "org": "Truelogic",
+   "location": "LATAM",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+   "new_this_run": true
   },
   {
-   "title": "Case Resolution Analyst",
-   "org": "Attain Talent",
+   "title": "Director, Product Marketing Management - United States",
+   "org": "JumpCloud",
    "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169485-case-resolution-analyst",
-   "new_this_run": false
-  },
-  {
-   "title": "Field Account Executive | Italian Market (Verona/Padova)",
-   "org": "Lexroom",
-   "location": "Italy",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169481-field-account-executive-italian-market-verona-padova",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/169512-director-product-marketing-management-united-states",
+   "new_this_run": true
   },
   {
-   "title": "Site Reliability Engineer",
-   "org": "Elevenlabs",
-   "location": "Bulgaria, Hungary, Ireland, Italy, Poland, Spain, Switzerland, UK, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+   "title": "Freelance TikTok Account Setup Assistant",
+   "org": "TokPortal",
+   "location": "USA",
+   "detail": "Entry-Level",
+   "url": "https://jobicy.com/jobs/169508-freelance-tiktok-account-setup-assistant",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Consumer Facing Web Products",
+   "org": "NerdWallet",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/164119-senior-software-engineer-consumer-facing-web-products",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-24T00:50:42+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-24T10:55:00+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-17T02:24:25+00:00",
    "jobs": 50,
    "new": 0
+  },
+  {
+   "at": "2026-12-17T09:48:36+00:00",
+   "jobs": 50,
+   "new": 32
   }
  ],
  "jobs_seen": {
@@ -1438,7 +1438,7 @@
   },
   "vp, sales emea|stackadapt|europe": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "VP, Sales EMEA",
    "org": "StackAdapt",
    "location": "Europe"
@@ -1452,7 +1452,7 @@
   },
   "manager, developer advocacy (emea)|temporal technologies|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Manager, Developer Advocacy (EMEA)",
    "org": "Temporal Technologies",
    "location": "UK"
@@ -1466,7 +1466,7 @@
   },
   "sales director, commercial|temporal technologies|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Sales Director, Commercial",
    "org": "Temporal Technologies",
    "location": "UK"
@@ -1508,14 +1508,14 @@
   },
   "senior paid search specialist|docplanner|italy, poland, spain": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Paid Search Specialist",
    "org": "Docplanner",
    "location": "Italy, Poland, Spain"
   },
   "senior account executive, growth|temporal technologies|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Account Executive, Growth",
    "org": "Temporal Technologies",
    "location": "UK"
@@ -1571,7 +1571,7 @@
   },
   "site reliability engineer (remote)(located in the united kingdom)|knowbe4, inc.|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Site Reliability Engineer (Remote)(Located in the United Kingdom)",
    "org": "KnowBe4, Inc.",
    "location": "UK"
@@ -1606,7 +1606,7 @@
   },
   "major account manager (uk)|datadog|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Major Account Manager (UK)",
    "org": "Datadog",
    "location": "UK"
@@ -1620,14 +1620,14 @@
   },
   "senior systems administrator|consensys|emea, latam, canada, usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Systems Administrator",
    "org": "Consensys",
    "location": "EMEA, LATAM, Canada, USA"
   },
   "product engineer (ai driven)|ae studio|brazil": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Product Engineer (AI Driven)",
    "org": "AE Studio",
    "location": "Brazil"
@@ -1648,7 +1648,7 @@
   },
   "applied ai data scientist (brazil)|ae studio|brazil": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Applied AI Data Scientist (Brazil)",
    "org": "AE Studio",
    "location": "Brazil"
@@ -1662,7 +1662,7 @@
   },
   "senior sales development representative|upcodes|latam, canada, usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Sales Development Representative",
    "org": "UpCodes",
    "location": "LATAM, Canada, USA"
@@ -1683,7 +1683,7 @@
   },
   "support engineer|kinsta|mexico": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Support Engineer",
    "org": "Kinsta",
    "location": "Mexico"
@@ -1697,21 +1697,21 @@
   },
   "territory manager (west virginia)|halter|usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Territory Manager (West Virginia)",
    "org": "Halter",
    "location": "USA"
   },
   "senior product manager (credit cards) - canada|nerdwallet|canada": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Product Manager (Credit Cards) - Canada",
    "org": "NerdWallet",
    "location": "Canada"
   },
   "principal product marketing manager - identity|huntress|usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Principal Product Marketing Manager - Identity",
    "org": "Huntress",
    "location": "USA"
@@ -1725,14 +1725,14 @@
   },
   "territory manager (virginia)|halter|usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Territory Manager (Virginia)",
    "org": "Halter",
    "location": "USA"
   },
   "senior product manager (credit cards)|nerdwallet|usa": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-11-17T03:53:06+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Product Manager (Credit Cards)",
    "org": "NerdWallet",
    "location": "USA"
@@ -7598,7 +7598,7 @@
   },
   "senior software engineer, consumer facing web products|nerdwallet|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-24T21:11:15+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
    "title": "Senior Software Engineer, Consumer Facing Web Products",
    "org": "NerdWallet",
    "location": "USA"
@@ -21000,6 +21000,230 @@
    "title": "Accounts Payable Manager",
    "org": "Headway.co",
    "location": "USA"
+  },
+  "clinical operations specialist|generator health|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Clinical Operations Specialist",
+   "org": "Generator Health",
+   "location": "USA"
+  },
+  "director, enterprise sales, key accounts|ironclad|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Director, Enterprise Sales, Key Accounts",
+   "org": "Ironclad",
+   "location": "USA"
+  },
+  "large enterprise account executive|dandy|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Large Enterprise Account Executive",
+   "org": "Dandy",
+   "location": "USA"
+  },
+  "director of talent development|tekmetric|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Director of Talent Development",
+   "org": "Tekmetric",
+   "location": "USA"
+  },
+  "automation engineer|rfa|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Automation Engineer",
+   "org": "RFA",
+   "location": "USA"
+  },
+  "customer success manager (north america)|valdera|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Customer Success Manager (North America)",
+   "org": "Valdera",
+   "location": "USA"
+  },
+  "salesforce administrator|unison|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Salesforce Administrator",
+   "org": "Unison",
+   "location": "USA"
+  },
+  "senior engineer, ai & data platform|vantage|canada": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Engineer, AI & Data Platform",
+   "org": "Vantage",
+   "location": "Canada"
+  },
+  "senior back-end engineer (.net/azure) - creative, media & social (dr)|truelogic|latam": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+   "org": "Truelogic",
+   "location": "LATAM"
+  },
+  "director, product marketing management - united states|jumpcloud|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Director, Product Marketing Management - United States",
+   "org": "JumpCloud",
+   "location": "USA"
+  },
+  "freelance tiktok account setup assistant|tokportal|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Freelance TikTok Account Setup Assistant",
+   "org": "TokPortal",
+   "location": "USA"
+  },
+  "senior ai engineer (gtm)|paddle|canada, uk": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior AI Engineer (GTM)",
+   "org": "Paddle",
+   "location": "Canada, UK"
+  },
+  "staff software engineer, ckd|nerdwallet|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Staff Software Engineer, CKD",
+   "org": "NerdWallet",
+   "location": "USA"
+  },
+  "enterprise account director, west|cision|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Enterprise Account Director, West",
+   "org": "Cision",
+   "location": "USA"
+  },
+  "territory manager (north east montana)|halter|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Territory Manager (North East Montana)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "staff product manager, self-hosted and connected temporal|temporal technologies|canada, usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
+   "org": "Temporal Technologies",
+   "location": "Canada, USA"
+  },
+  "sales executive|social influence llc|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Sales Executive",
+   "org": "Social Influence LLC",
+   "location": "USA"
+  },
+  "associate general counsel, commercial|motive|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Associate General Counsel, Commercial",
+   "org": "Motive",
+   "location": "USA"
+  },
+  "freelance executive producer|nve experience agency|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Freelance Executive Producer",
+   "org": "NVE Experience Agency",
+   "location": "USA"
+  },
+  "territory manager (north east wyoming)|halter|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Territory Manager (North East Wyoming)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "territory manager (wisconsin)|halter|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Territory Manager (Wisconsin)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "director, business process|amplify|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Director, Business Process",
+   "org": "Amplify",
+   "location": "USA"
+  },
+  "enterprise sales engineer - bay area|chainguard|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Enterprise Sales Engineer - Bay Area",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "director, product communications and special projects|amplify|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Director, Product Communications and Special Projects",
+   "org": "Amplify",
+   "location": "USA"
+  },
+  "manager, deployment team - accounting solutions|rillet|usa": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Manager, Deployment Team - Accounting Solutions",
+   "org": "Rillet",
+   "location": "USA"
+  },
+  "senior sales engineer - italy|zscaler|italy": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Sales Engineer - Italy",
+   "org": "Zscaler",
+   "location": "Italy"
+  },
+  "senior sales engineer - germany|zscaler|germany": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Sales Engineer - Germany",
+   "org": "Zscaler",
+   "location": "Germany"
+  },
+  "security compliance analyst|masabi|romania": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Security Compliance Analyst",
+   "org": "Masabi",
+   "location": "Romania"
+  },
+  "account executive, commercial new logo|temporal technologies|uk": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Account Executive, Commercial New Logo",
+   "org": "Temporal Technologies",
+   "location": "UK"
+  },
+  "staff backend developer - threat intelligence|zscaler|uk": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Staff Backend Developer - Threat Intelligence",
+   "org": "Zscaler",
+   "location": "UK"
+  },
+  "senior sales engineer - uk|zscaler|uk": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Sales Engineer - UK",
+   "org": "Zscaler",
+   "location": "UK"
+  },
+  "senior sales engineer, public sector - germany|zscaler|germany": {
+   "first_seen": "2026-12-17T09:48:36+00:00",
+   "last_seen": "2026-12-17T09:48:36+00:00",
+   "title": "Senior Sales Engineer, Public Sector - Germany",
+   "org": "Zscaler",
+   "location": "Germany"
   }
  }
 }
