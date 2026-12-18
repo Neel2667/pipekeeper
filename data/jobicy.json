@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-18T06:34:43+00:00",
+ "collected_at": "2026-12-18T13:52:11+00:00",
  "jobs_on_board": 50,
- "new_this_run": 30,
- "total_tracked": 3086,
+ "new_this_run": 48,
+ "total_tracked": 3134,
  "jobs": [
   {
-   "title": "Mid Market Platform Partner",
-   "org": "Life360",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169698-mid-market-platform-partner",
-   "new_this_run": true
-  },
-  {
-   "title": "Integrated Marketing Manager Verticals",
-   "org": "Life360",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169697-integrated-marketing-manager-verticals",
-   "new_this_run": true
-  },
-  {
-   "title": "Forward Deployed Engineer (US)",
-   "org": "ArmorCode Inc.",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)",
-   "org": "Life360",
+   "title": "Commercial Counsel",
+   "org": "StackAdapt",
    "location": "Canada, USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169695-director-sales-gtm-business-partner-growth-productivity-ai-transformation",
+   "url": "https://jobicy.com/jobs/169751-commercial-counsel-8",
    "new_this_run": true
   },
   {
-   "title": "Customer Success Engineer - CSE / Sr. CSE (US)",
-   "org": "ArmorCode Inc.",
+   "title": "Principal Data Analyst",
+   "org": "Tendo",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169750-principal-data-analyst",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Content Marketer",
+   "org": "Zocks",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/169694-customer-success-engineer-cse-sr-cse-us",
+   "url": "https://jobicy.com/jobs/169749-principal-content-marketer",
    "new_this_run": true
   },
   {
-   "title": "HEAD OF REVENUE OPERATIONS",
-   "org": "Nash",
+   "title": "Account Manager, Quebec",
+   "org": "StackAdapt",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/169748-account-manager-quebec",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager",
+   "org": "Vanilla Technologies",
    "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169693-head-of-revenue-operations-2",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169747-senior-product-manager-25",
    "new_this_run": true
   },
   {
-   "title": "Director, Integrated Marketing - Germany",
-   "org": "Life360",
-   "location": "UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169691-director-integrated-marketing-germany",
-   "new_this_run": true
-  },
-  {
-   "title": "Director of Sales",
-   "org": "Nash",
+   "title": "Clinical Documentation Specialist (CDS)",
+   "org": "Tendo",
    "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169689-director-of-sales-4",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/169746-clinical-documentation-specialist-cds",
    "new_this_run": true
   },
   {
    "title": "Enterprise Account Executive",
-   "org": "Findigs",
+   "org": "Zocks",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169687-enterprise-account-executive-55",
+   "url": "https://jobicy.com/jobs/169745-enterprise-account-executive-57",
    "new_this_run": true
   },
   {
-   "title": "Corporate Finance Manager, FP&A",
-   "org": "Life360",
-   "location": "Canada, USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/169685-corporate-finance-manager-fp-a",
+   "title": "Head of Security",
+   "org": "Rillet",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169744-head-of-security-2",
    "new_this_run": true
   },
   {
-   "title": "Account Manager - Kentucky",
-   "org": "ParetoHealth",
+   "title": "Customer Success Manager",
+   "org": "Verse",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169684-account-manager-kentucky",
+   "url": "https://jobicy.com/jobs/169743-customer-success-manager-11",
    "new_this_run": true
   },
   {
-   "title": "Business Operations Associate",
-   "org": "Manifest Cyber",
+   "title": "Account Manager, PNW",
+   "org": "StackAdapt",
    "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169742-account-manager-pnw",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Renewals Manager - France",
+   "org": "GitLab",
+   "location": "France, Germany, Ireland, Spain, UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/169683-business-operations-associate-3",
+   "url": "https://jobicy.com/jobs/169741-senior-renewals-manager-france",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager, Authentication",
+   "org": "GitLab",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/169740-senior-product-manager-authentication",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T23:36:50+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-26T08:16:49+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-18T06:34:43+00:00",
    "jobs": 50,
    "new": 30
+  },
+  {
+   "at": "2026-12-18T13:52:11+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -8858,7 +8858,7 @@
   },
   "associate insurance product manager, car|lemonade|usa": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
    "title": "Associate Insurance Product Manager, Car",
    "org": "Lemonade",
    "location": "USA"
@@ -17825,7 +17825,7 @@
   },
   "senior insurance product manager, property|lemonade|usa": {
    "first_seen": "2026-12-11T03:26:55+00:00",
-   "last_seen": "2026-12-11T03:26:55+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
    "title": "Senior Insurance Product Manager, Property",
    "org": "Lemonade",
    "location": "USA"
@@ -21958,6 +21958,342 @@
    "last_seen": "2026-12-18T06:34:43+00:00",
    "title": "Senior Software Engineer - Lead Platform",
    "org": "A Place For Mom",
+   "location": "USA"
+  },
+  "commercial counsel|stackadapt|canada, usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Commercial Counsel",
+   "org": "StackAdapt",
+   "location": "Canada, USA"
+  },
+  "principal data analyst|tendo|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Principal Data Analyst",
+   "org": "Tendo",
+   "location": "USA"
+  },
+  "principal content marketer|zocks|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Principal Content Marketer",
+   "org": "Zocks",
+   "location": "USA"
+  },
+  "account manager, quebec|stackadapt|canada": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Account Manager, Quebec",
+   "org": "StackAdapt",
+   "location": "Canada"
+  },
+  "senior product manager|vanilla technologies|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Product Manager",
+   "org": "Vanilla Technologies",
+   "location": "USA"
+  },
+  "clinical documentation specialist (cds)|tendo|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Clinical Documentation Specialist (CDS)",
+   "org": "Tendo",
+   "location": "USA"
+  },
+  "enterprise account executive|zocks|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Zocks",
+   "location": "USA"
+  },
+  "head of security|rillet|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Head of Security",
+   "org": "Rillet",
+   "location": "USA"
+  },
+  "customer success manager|verse|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Customer Success Manager",
+   "org": "Verse",
+   "location": "USA"
+  },
+  "account manager, pnw|stackadapt|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Account Manager, PNW",
+   "org": "StackAdapt",
+   "location": "USA"
+  },
+  "senior renewals manager - france|gitlab|france, germany, ireland, spain, uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Renewals Manager - France",
+   "org": "GitLab",
+   "location": "France, Germany, Ireland, Spain, UK"
+  },
+  "senior product manager, authentication|gitlab|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Product Manager, Authentication",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "senior backend engineer (python), ai platform: ai model services|gitlab|poland, uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "org": "GitLab",
+   "location": "Poland, UK"
+  },
+  "recruiter, sales (emea) - german speaking|gitlab|ireland, netherlands, uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Recruiter, Sales (EMEA) - German Speaking",
+   "org": "GitLab",
+   "location": "Ireland, Netherlands, UK"
+  },
+  "engineering manager, architecture engineering|gitlab|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Engineering Manager, Architecture Engineering",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "counsel, senior compliance specialist|gitlab|netherlands": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Counsel, Senior Compliance Specialist",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "business development representative, japan|gitlab|japan": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Business Development Representative, Japan",
+   "org": "GitLab",
+   "location": "Japan"
+  },
+  "associate backend engineer|gitlab|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Associate Backend Engineer",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "senior solution engineer - atlassian ecosystem|appfire|poland": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Solution Engineer - Atlassian Ecosystem",
+   "org": "Appfire",
+   "location": "Poland"
+  },
+  "account executive, netherlands public sector|gitlab|netherlands": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Account Executive, Netherlands Public Sector",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "senior deal desk analyst|appfire|bulgaria": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Deal Desk Analyst",
+   "org": "Appfire",
+   "location": "Bulgaria"
+  },
+  "support account manager|ping identity|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Support Account Manager",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "sovereign cloud manager|veeam software|germany": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Sovereign Cloud Manager",
+   "org": "Veeam Software",
+   "location": "Germany"
+  },
+  "site reliability engineer|ping identity|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Site Reliability Engineer",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "senior technical account manager|ping identity|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Technical Account Manager",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "senior account executive, commercial accounts|veeam software|switzerland": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Account Executive, Commercial Accounts",
+   "org": "Veeam Software",
+   "location": "Switzerland"
+  },
+  "senior principal value advisor|ping identity|singapore": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Principal Value Advisor",
+   "org": "Ping Identity",
+   "location": "Singapore"
+  },
+  "director, public sector \u2013 uk&i|veeam software|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Director, Public Sector \u2013 UK&I",
+   "org": "Veeam Software",
+   "location": "UK"
+  },
+  "regional alliance manager|ping identity|australia, singapore": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Regional Alliance Manager",
+   "org": "Ping Identity",
+   "location": "Australia, Singapore"
+  },
+  "sr. vip relationship manager, latam|okx|latam": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Sr. VIP Relationship Manager, LatAm",
+   "org": "OKX",
+   "location": "LATAM"
+  },
+  "sales engineer manager|motive|mexico": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Sales Engineer Manager",
+   "org": "Motive",
+   "location": "Mexico"
+  },
+  "principal technical consultant|ping identity|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Principal Technical Consultant",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "sr. business development manager, affiliates & kols|okx|latam": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Sr. Business Development Manager, Affiliates & KOLs",
+   "org": "OKX",
+   "location": "LATAM"
+  },
+  "senior account executive - uk&i|customer.io|ireland, uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Account Executive - UK&I",
+   "org": "Customer.io",
+   "location": "Ireland, UK"
+  },
+  "associate manager, support delivery|motive|mexico": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Associate Manager, Support Delivery",
+   "org": "Motive",
+   "location": "Mexico"
+  },
+  "software engineering internship, remote vehicle assistance (rva)|motional|singapore": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+   "org": "Motional",
+   "location": "Singapore"
+  },
+  "contract support analyst|ping identity|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Contract Support Analyst",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "assistant relationship manager, latam|okx|latam": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Assistant Relationship Manager, LatAm",
+   "org": "OKX",
+   "location": "LATAM"
+  },
+  "engineering manager - performance & reliability|feedzai|uk": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Engineering Manager - Performance & Reliability",
+   "org": "Feedzai",
+   "location": "UK"
+  },
+  "senior account executive - amer|customer.io|latam, canada, usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Senior Account Executive - AMER",
+   "org": "Customer.io",
+   "location": "LATAM, Canada, USA"
+  },
+  "agency partner manager-midwest region|lemonade|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Agency Partner Manager-Midwest Region",
+   "org": "Lemonade",
+   "location": "USA"
+  },
+  "clx car advocate, file owner|lemonade|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "CLX Car Advocate, File Owner",
+   "org": "Lemonade",
+   "location": "USA"
+  },
+  "lead adobe journey optimizer (ajo) architect|qualified digital|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Lead Adobe Journey Optimizer (AJO) Architect",
+   "org": "Qualified Digital",
+   "location": "USA"
+  },
+  "client service operations manager, creditors rights|proof|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Client Service Operations Manager, Creditors Rights",
+   "org": "Proof",
+   "location": "USA"
+  },
+  "lead adobe experience platform (aep) architect|qualified digital|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Lead Adobe Experience Platform (AEP) Architect",
+   "org": "Qualified Digital",
+   "location": "USA"
+  },
+  "design manager (ev infrastructure)|voltera power|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Design Manager (EV Infrastructure)",
+   "org": "Voltera Power",
+   "location": "USA"
+  },
+  "consultant|legion|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Consultant",
+   "org": "Legion",
+   "location": "USA"
+  },
+  "enterprise account executive|prophecy|usa": {
+   "first_seen": "2026-12-18T13:52:11+00:00",
+   "last_seen": "2026-12-18T13:52:11+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Prophecy",
    "location": "USA"
   }
  }
