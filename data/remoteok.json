@@ -3,18 +3,34 @@
  "name": "RemoteOK \u2014 remote tech jobs",
  "category": "jobs",
  "source": "https://remoteok.com/api",
- "collected_at": "2026-12-18T13:52:10+00:00",
+ "collected_at": "2026-12-18T18:54:32+00:00",
  "jobs_on_board": 100,
- "new_this_run": 11,
- "total_tracked": 967,
+ "new_this_run": 2,
+ "total_tracked": 969,
  "jobs": [
+  {
+   "title": "Head of Marketing & Communications",
+   "org": "garden3d",
+   "location": "remote",
+   "detail": "$140,000\u2013$250,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager - AI Services",
+   "org": "CDW",
+   "location": "US Only",
+   "detail": "product",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+   "new_this_run": true
+  },
   {
    "title": "Applied Protocol Cryptographer (100% remote)",
    "org": "Tether Operations Limited",
    "location": "UK Only",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "OpenShift Sales Specialist",
@@ -22,7 +38,7 @@
    "location": "US Only",
    "detail": "devops",
    "url": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Strategic Accounts Manager 3",
@@ -30,7 +46,7 @@
    "location": "US Only",
    "detail": "devops",
    "url": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "AI Business Architect -Global Performance Solutions",
@@ -38,7 +54,7 @@
    "location": "US Only",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Teamcenter Application Support Engineer",
@@ -46,7 +62,7 @@
    "location": "US Only",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Use-Case Lead",
@@ -54,7 +70,7 @@
    "location": "UK Only",
    "detail": "exec",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-use-case-lead-aduna-1139097",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Applications Support Analyst",
@@ -62,7 +78,7 @@
    "location": "US Only",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Specialist Solutions II",
@@ -70,7 +86,7 @@
    "location": "North America",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-specialist-solutions-ii-motorola-solutions-1139095",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer, Full Stack",
@@ -78,7 +94,7 @@
    "location": "US Only",
    "detail": "programming",
    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
@@ -86,31 +102,10 @@
    "location": "Latin America",
    "detail": "customer support",
    "url": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
-   "new_this_run": true
-  },
-  {
-   "title": "SDE II Frontend (Contract)",
-   "org": "Netomi",
-   "location": "Canada Only",
-   "detail": "programming",
-   "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-   "new_this_run": true
-  },
-  {
-   "title": "Service Operations Lead",
-   "org": "Valsoft Corporation",
-   "location": "Canada Only",
-   "detail": "programming",
-   "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-26T08:16:48+00:00",
-   "jobs": 100,
-   "new": 9
-  },
   {
    "at": "2026-11-26T18:59:47+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-18T13:52:10+00:00",
    "jobs": 100,
    "new": 11
+  },
+  {
+   "at": "2026-12-18T18:54:32+00:00",
+   "jobs": 100,
+   "new": 2
   }
  ],
  "jobs_seen": {
@@ -6387,21 +6387,21 @@
   },
   "staff software engineer, blockchain|paxos|us only": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Software Engineer, Blockchain",
    "org": "Paxos",
    "location": "US Only"
   },
   "senior partner manager - alliances (dach)|datadog|europe": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Partner Manager - Alliances (DACH)",
    "org": "Datadog",
    "location": "Europe"
   },
   "staff backend engineer, unified search and query api|gitlab|us only": {
    "first_seen": "2026-12-14T07:53:03+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Backend Engineer, Unified Search and Query API",
    "org": "GitLab",
    "location": "US Only"
@@ -6415,91 +6415,91 @@
   },
   "senior backend engineer, gitlab orbit|gitlab|uk only": {
    "first_seen": "2026-12-14T07:53:03+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Backend Engineer, GitLab Orbit",
    "org": "GitLab",
    "location": "UK Only"
   },
   "senior it systems engineer|pantheon systems, inc|canada only": {
    "first_seen": "2026-12-14T07:53:03+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior IT Systems Engineer",
    "org": "Pantheon Systems, Inc",
    "location": "Canada Only"
   },
   "senior/staff engineer - agent shield|twilio|us only": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior/Staff Engineer - Agent Shield",
    "org": "Twilio",
    "location": "US Only"
   },
   "ai software engineer|ensono|europe": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "AI Software Engineer",
    "org": "Ensono",
    "location": "Europe"
   },
   "staff backend engineer, sf extensibility and ecosystem|gitlab|uk only": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
    "org": "GitLab",
    "location": "UK Only"
   },
   "regional sales director - commercial, new york|clickhouse|us only": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Regional Sales Director - Commercial, New York",
    "org": "ClickHouse",
    "location": "US Only"
   },
   "content marketing manager|salesloft|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Content Marketing Manager",
    "org": "Salesloft",
    "location": "US Only"
   },
   "splunk soar engineer ii|uv cyber|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Splunk SOAR Engineer II",
    "org": "UV Cyber",
    "location": "US Only"
   },
   "accounting specialist philippines|cloudbeds|philippines": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Accounting Specialist Philippines",
    "org": "Cloudbeds",
    "location": "Philippines"
   },
   "product owner, integrations|agiloft|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Product Owner, Integrations",
    "org": "agiloft",
    "location": "US Only"
   },
   "smb onboarding coach|cloudbeds|indonesia": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "SMB Onboarding Coach",
    "org": "Cloudbeds",
    "location": "Indonesia"
   },
   "director of marketing - clinical data|veeva systems|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Director of Marketing - Clinical Data",
    "org": "Veeva Systems",
    "location": "US Only"
   },
   "technical support manager - clinical research sites|veeva systems|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Technical Support Manager - Clinical Research Sites",
    "org": "Veeva Systems",
    "location": "US Only"
@@ -6520,126 +6520,126 @@
   },
   "principal sales compensation consultant|guidewire|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Principal Sales Compensation Consultant",
    "org": "Guidewire",
    "location": "US Only"
   },
   "account executive - midmarket vast|zoom|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Account Executive - Midmarket VAST",
    "org": "Zoom",
    "location": "US Only"
   },
   "senior it program manager|murmuration|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior IT Program Manager",
    "org": "Murmuration",
    "location": "US Only"
   },
   "media operations associate director|eversana|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Media Operations Associate Director",
    "org": "EVERSANA",
    "location": "US Only"
   },
   "account executive, commercial, ksa|zoom|emea": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Account Executive, Commercial, KSA",
    "org": "Zoom",
    "location": "EMEA"
   },
   "account executive, supplier network - 11996|coupa|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Account Executive, Supplier Network - 11996",
    "org": "Coupa",
    "location": "US Only"
   },
   "sales enablement manager|think ahead|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Sales Enablement Manager",
    "org": "Think Ahead",
    "location": "US Only"
   },
   "marketing qa specialist|one|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Marketing QA Specialist",
    "org": "ONE",
    "location": "US Only"
   },
   "business development - alliances|kyndryl|north america": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Business Development - Alliances",
    "org": "Kyndryl",
    "location": "North America"
   },
   "manager, channel sales - united kingdom|jumpcloud|uk only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Manager, Channel Sales - United Kingdom",
    "org": "JumpCloud",
    "location": "UK Only"
   },
   "senior technical account manager|paxos|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Technical Account Manager",
    "org": "Paxos",
    "location": "US Only"
   },
   "cro manager e commerce \u00e2|evolve digital gmbh|remote": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "CRO Manager E Commerce \u00c2",
    "org": "Evolve Digital GmbH",
    "location": "remote"
   },
   "platform engineer|kagi|remote": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Platform Engineer",
    "org": "Kagi",
    "location": "remote"
   },
   "senior sales executive, tax workflow|thomson reuters|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Sales Executive, Tax Workflow",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "site activation specialist ii - sponsor dedicated (pfizer)|syneos health|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Site Activation Specialist II - Sponsor Dedicated (Pfizer)",
    "org": "Syneos Health",
    "location": "US Only"
   },
   "vp sales, audit workflow|thomson reuters|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "VP Sales, Audit Workflow",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "ontologist [gn] | actian ontology lab|actian|us only": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Ontologist [gn] | Actian Ontology Lab",
    "org": "actian",
    "location": "US Only"
   },
   "employee wellness specialist|syneos health|asia": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Employee Wellness Specialist",
    "org": "Syneos Health",
    "location": "Asia"
@@ -6653,63 +6653,63 @@
   },
   "enrollment outreach coordinator|medsien|united states": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Enrollment Outreach Coordinator",
    "org": "Medsien",
    "location": "United States"
   },
   "current openings|remote raven|remote": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Current Openings",
    "org": "Remote Raven",
    "location": "remote"
   },
   "senior sde - customer engineering | automation testing - selenium | pre-sales & post-sales ||browserstack|asia": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
    "org": "BrowserStack",
    "location": "Asia"
   },
   "talent acquisition consultant|browserstack|asia": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Talent Acquisition Consultant",
    "org": "BrowserStack",
    "location": "Asia"
   },
   "senior applied research scientist \u00e2\u0080\u0093 computational geometry and meshing|nvidia|us only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Applied Research Scientist \u00e2\u0080\u0093 Computational Geometry and Meshing",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "senior reliability engineer, dgx cloud|nvidia|us only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Reliability Engineer, DGX Cloud",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "senior forward deployed engineer, post-training|nvidia|uk only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Forward Deployed Engineer, Post-Training",
    "org": "NVIDIA",
    "location": "UK Only"
   },
   "lead engineer - customer engineering | automation testing - selenium | pre-sales & post-sales|browserstack|asia": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
    "org": "BrowserStack",
    "location": "Asia"
   },
   "enterprise account executive - major accounts, minnesota|darktrace|us only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Enterprise Account Executive - Major Accounts, Minnesota",
    "org": "Darktrace",
    "location": "US Only"
@@ -6730,49 +6730,49 @@
   },
   "hefty (wow forever) \u00e2\u0080\u0093 artist / graphic designer|gamurs group|oceania": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Artist / Graphic Designer",
    "org": "GAMURS Group",
    "location": "Oceania"
   },
   "hefty (wow forever) \u00e2\u0080\u0093 content creator|gamurs group|oceania": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Content Creator",
    "org": "GAMURS Group",
    "location": "Oceania"
   },
   "account manager|valsoft corporation|uk only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Account Manager",
    "org": "Valsoft Corporation",
    "location": "UK Only"
   },
   "implementation consultant|valsoft corporation|uk only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Implementation Consultant",
    "org": "Valsoft Corporation",
    "location": "UK Only"
   },
   "saas account executive, north america|machinio|us only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "SaaS Account Executive, North America",
    "org": "Machinio",
    "location": "US Only"
   },
   "staff product designer, ai agents|oscilar|latin america": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Product Designer, AI Agents",
    "org": "Oscilar",
    "location": "Latin America"
   },
   "public sector partnerships - us|elevenlabs|us only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Public Sector Partnerships - US",
    "org": "ElevenLabs",
    "location": "US Only"
@@ -6786,182 +6786,182 @@
   },
   "safety engineer (backend leaning)|elevenlabs|uk only": {
    "first_seen": "2026-12-16T12:24:54+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Safety Engineer (Backend Leaning)",
    "org": "ElevenLabs",
    "location": "UK Only"
   },
   "staff engineer ai native commerce|reign|u.s.": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Engineer AI Native Commerce",
    "org": "Reign",
    "location": "U.S."
   },
   "panel content manager|m3usa|uk only": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Panel Content Manager",
    "org": "M3USA",
    "location": "UK Only"
   },
   "lead customer value consultant - germany|tricentis|europe": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Lead Customer Value Consultant - Germany",
    "org": "Tricentis",
    "location": "Europe"
   },
   "talent development internship (master's or phd)|j.s. held llc|us only": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Talent Development Internship (Master's or PHD)",
    "org": "J.S. Held LLC",
    "location": "US Only"
   },
   "sales & solutions specialist|adobe|asia": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Sales & Solutions Specialist",
    "org": "Adobe",
    "location": "Asia"
   },
   "system technologist|motorola solutions|us only": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "System Technologist",
    "org": "Motorola Solutions",
    "location": "US Only"
   },
   "financial translator (english-spanish)|transperfect|us only": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Financial Translator (English-Spanish)",
    "org": "TransPerfect",
    "location": "US Only"
   },
   "account executive, executive (san diego)|everpure|us only": {
    "first_seen": "2026-12-17T02:24:24+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Account Executive, Executive (San Diego)",
    "org": "Everpure",
    "location": "US Only"
   },
   "senior sales engineer - ohio|saviynt|us only": {
    "first_seen": "2026-12-17T02:24:24+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Sales Engineer - Ohio",
    "org": "Saviynt",
    "location": "US Only"
   },
   "customer marketing lead|lyra health|us only": {
    "first_seen": "2026-12-17T02:24:24+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Customer Marketing Lead",
    "org": "Lyra Health",
    "location": "US Only"
   },
   "scheduling coordinator|magnals|us only": {
    "first_seen": "2026-12-17T02:24:24+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Scheduling Coordinator",
    "org": "Magnals",
    "location": "US Only"
   },
   "referral operations representative (bilingual - spanish)|foodsmart|us only": {
    "first_seen": "2026-12-17T02:24:24+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Referral Operations Representative (Bilingual - Spanish)",
    "org": "Foodsmart",
    "location": "US Only"
   },
   "sales manager, growth - corporates smb|thomson reuters|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Sales Manager, Growth - Corporates SMB",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "corporate account executive (remote, nzd)|crowdstrike|oceania": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Corporate Account Executive (Remote, NZD)",
    "org": "CrowdStrike",
    "location": "Oceania"
   },
   "data ctr operations support|unisys|latin america": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Data Ctr Operations Support",
    "org": "Unisys",
    "location": "Latin America"
   },
   "customer success manager (e-invoicing)|thomson reuters|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Customer Success Manager (E-Invoicing)",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "commercial account executive (korea)|clickhouse|asia": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Commercial Account Executive (Korea)",
    "org": "ClickHouse",
    "location": "Asia"
   },
   "creative strategy manager|performyard|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Creative Strategy Manager",
    "org": "PerformYard",
    "location": "US Only"
   },
   "healthshare engineer (remote opportunity)|vetsez|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "HealthShare Engineer (Remote Opportunity)",
    "org": "VetsEZ",
    "location": "US Only"
   },
   "sr. director, sales - retail analytics|nielseniq|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Sr. Director, Sales - Retail Analytics",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "territory sales specialist - cns - san antonio/austin|eversana|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
    "org": "EVERSANA",
    "location": "US Only"
   },
   "senior sales engineer - atlanta, ga|saviynt|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Sales Engineer - Atlanta, GA",
    "org": "Saviynt",
    "location": "US Only"
   },
   "product marketing manager (b2b)|salsify|us only": {
    "first_seen": "2026-12-17T09:48:35+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Product Marketing Manager (B2B)",
    "org": "Salsify",
    "location": "US Only"
   },
   "principal technical support engineer|red hat|asia": {
    "first_seen": "2026-12-17T16:34:06+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Principal Technical Support Engineer",
    "org": "Red Hat",
    "location": "Asia"
   },
   "senior business development manager - dsx|nvidia|us only": {
    "first_seen": "2026-12-17T16:34:06+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Business Development Manager - DSX",
    "org": "NVIDIA",
    "location": "US Only"
@@ -6975,157 +6975,171 @@
   },
   "sales executive|thomson reuters|canada only": {
    "first_seen": "2026-12-17T16:34:06+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Sales Executive",
    "org": "Thomson Reuters",
    "location": "Canada Only"
   },
   "manager, solutions architecture - fsi solution architect manager|nvidia|uk only": {
    "first_seen": "2026-12-17T16:34:06+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
    "org": "NVIDIA",
    "location": "UK Only"
   },
   "enterprise account executive - israel|clickhouse|emea": {
    "first_seen": "2026-12-17T16:34:06+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Enterprise Account Executive - Israel",
    "org": "ClickHouse",
    "location": "EMEA"
   },
   "agentic growth & conversion specialist (remote)|decile group|us only": {
    "first_seen": "2026-12-18T00:39:18+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Agentic Growth & Conversion Specialist (Remote)",
    "org": "Decile Group",
    "location": "US Only"
   },
   "territory account executive - indianapolis, ohio valley|saviynt|us only": {
    "first_seen": "2026-12-18T00:39:18+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Territory Account Executive - Indianapolis, Ohio Valley",
    "org": "Saviynt",
    "location": "US Only"
   },
   "service operations lead|valsoft corporation|canada only": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Service Operations Lead",
    "org": "Valsoft Corporation",
    "location": "Canada Only"
   },
   "senior software engineer (ui/ux)|finstrat management|asia": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Software Engineer (UI/UX)",
    "org": "FinStrat Management",
    "location": "Asia"
   },
   "senior frontend engineer (react|finstrat management|latin america": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Frontend Engineer (React",
    "org": "FinStrat Management",
    "location": "Latin America"
   },
   "senior deal desk manager|clickhouse|us only": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Deal Desk Manager",
    "org": "ClickHouse",
    "location": "US Only"
   },
   "strategic account executive, france|gitlab|europe": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Strategic Account Executive, France",
    "org": "GitLab",
    "location": "Europe"
   },
   "strategic account executive (hunter)|salsify|us only": {
    "first_seen": "2026-12-18T06:34:43+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Strategic Account Executive (Hunter)",
    "org": "Salsify",
    "location": "US Only"
   },
   "applied protocol cryptographer (100% remote)|tether operations limited|uk only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Applied Protocol Cryptographer (100% remote)",
    "org": "Tether Operations Limited",
    "location": "UK Only"
   },
   "openshift sales specialist|red hat|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "OpenShift Sales Specialist",
    "org": "Red Hat",
    "location": "US Only"
   },
   "strategic accounts manager 3|red hat|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Strategic Accounts Manager 3",
    "org": "Red Hat",
    "location": "US Only"
   },
   "ai business architect -global performance solutions|guidewire|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "AI Business Architect -Global Performance Solutions",
    "org": "Guidewire",
    "location": "US Only"
   },
   "senior teamcenter application support engineer|unisys|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Teamcenter Application Support Engineer",
    "org": "Unisys",
    "location": "US Only"
   },
   "senior use-case lead|aduna|uk only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Senior Use-Case Lead",
    "org": "aduna",
    "location": "UK Only"
   },
   "applications support analyst|thomson reuters|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Applications Support Analyst",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "specialist solutions ii|motorola solutions|north america": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Specialist Solutions II",
    "org": "Motorola Solutions",
    "location": "North America"
   },
   "staff software engineer, full stack|nvidia|us only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "Staff Software Engineer, Full Stack",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "ra regulatory lead (regulatory consultant in argentina)|syneos health|latin america": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
    "org": "Syneos Health",
    "location": "Latin America"
   },
   "sde ii frontend (contract)|netomi|canada only": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-18T13:52:10+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
    "title": "SDE II Frontend (Contract)",
    "org": "Netomi",
    "location": "Canada Only"
+  },
+  "head of marketing & communications|garden3d|remote": {
+   "first_seen": "2026-12-18T18:54:32+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
+   "title": "Head of Marketing & Communications",
+   "org": "garden3d",
+   "location": "remote"
+  },
+  "senior product manager - ai services|cdw|us only": {
+   "first_seen": "2026-12-18T18:54:32+00:00",
+   "last_seen": "2026-12-18T18:54:32+00:00",
+   "title": "Senior Product Manager - AI Services",
+   "org": "CDW",
+   "location": "US Only"
   }
  }
 }

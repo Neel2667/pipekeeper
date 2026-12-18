@@ -3,9 +3,9 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-18T13:52:13+00:00",
+ "collected_at": "2026-12-18T18:54:34+00:00",
  "jobs_on_board": 15,
- "new_this_run": 1,
+ "new_this_run": 0,
  "total_tracked": 65,
  "jobs": [
   {
@@ -22,7 +22,7 @@
    "location": "San Francisco, CA",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T14:28:44+00:00",
-   "jobs": 14,
-   "new": 0
-  },
   {
    "at": "2026-11-25T23:36:52+00:00",
    "jobs": 14,
@@ -355,6 +350,11 @@
    "at": "2026-12-18T13:52:13+00:00",
    "jobs": 15,
    "new": 1
+  },
+  {
+   "at": "2026-12-18T18:54:34+00:00",
+   "jobs": 15,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -710,105 +710,105 @@
   },
   "new lantern, inc. raised (form d)|new lantern, inc.|san francisco, ca": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "New Lantern, Inc. raised (Form D)",
    "org": "New Lantern, Inc.",
    "location": "San Francisco, CA"
   },
   "kb port wentworth, dst raised (form d)|kb port wentworth, dst|las vegas, nv": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "KB Port Wentworth, DST raised (Form D)",
    "org": "KB Port Wentworth, DST",
    "location": "Las Vegas, NV"
   },
   "mdp arevi fund i executive-b, l.p. raised (form d)|mdp arevi fund i executive-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "MDP Arevi Fund I Executive-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-B, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-a, l.p. raised (form d)|mdp arevi fund i-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "MDP Arevi Fund I-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-c, l.p. raised (form d)|mdp arevi fund i-c, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "MDP Arevi Fund I-C, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-C, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i executive-a, l.p. raised (form d)|mdp arevi fund i executive-a, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "MDP Arevi Fund I Executive-A, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I Executive-A, L.P.",
    "location": "Chicago, IL"
   },
   "mdp arevi fund i-b, l.p. raised (form d)|mdp arevi fund i-b, l.p.|chicago, il": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "MDP Arevi Fund I-B, L.P. raised (Form D)",
    "org": "MDP Arevi Fund I-B, L.P.",
    "location": "Chicago, IL"
   },
   "ai/ml innovations inc. raised (form d)|ai/ml innovations inc.|victoria": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "AI/ML Innovations Inc. raised (Form D)",
    "org": "AI/ML Innovations Inc.",
    "location": "Victoria"
   },
   "carlin gold corp (cgdcf) raised (form d)|carlin gold corp (cgdcf)|vancouver": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "Carlin Gold Corp (CGDCF) raised (Form D)",
    "org": "Carlin Gold Corp (CGDCF)",
    "location": "Vancouver"
   },
   "visionaries fund iii gmbh & co. kg raised (form d)|visionaries fund iii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
    "org": "Visionaries Fund III GmbH & Co. KG",
    "location": "Berlin"
   },
   "hpc master fund ii (ontario), l.p. raised (form d)|hpc master fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "HPC Master Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Master Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "hpc feeder fund ii (ontario), l.p. raised (form d)|hpc feeder fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "HPC Feeder Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Feeder Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "kb texas renal, dst raised (form d)|kb texas renal, dst|las vegas, nv": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "KB Texas Renal, DST raised (Form D)",
    "org": "KB Texas Renal, DST",
    "location": "Las Vegas, NV"
   },
   "asana partners fund iv, lp raised (form d)|asana partners fund iv, lp|charlotte, nc": {
    "first_seen": "2026-12-18T00:39:22+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "Asana Partners Fund IV, LP raised (Form D)",
    "org": "Asana Partners Fund IV, LP",
    "location": "Charlotte, NC"
   },
   "rythm health, inc. raised (form d)|rythm health, inc.|san francisco, ca": {
    "first_seen": "2026-12-18T13:52:13+00:00",
-   "last_seen": "2026-12-18T13:52:13+00:00",
+   "last_seen": "2026-12-18T18:54:34+00:00",
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
    "location": "San Francisco, CA"
