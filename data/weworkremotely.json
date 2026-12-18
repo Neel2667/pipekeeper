@@ -3,10 +3,10 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-17T21:12:40+00:00",
+ "collected_at": "2026-12-18T00:39:18+00:00",
  "jobs_on_board": 25,
- "new_this_run": 2,
- "total_tracked": 124,
+ "new_this_run": 1,
+ "total_tracked": 125,
  "jobs": [
   {
    "title": "Senior React Full-stack Developer",
@@ -17,12 +17,12 @@
    "new_this_run": false
   },
   {
-   "title": "AI Creative Engineer (Social Media)",
-   "org": "Elvoro",
+   "title": "Senior Customer Support Engineer",
+   "org": "Collibra",
    "location": null,
-   "detail": "Back-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": false
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
   },
   {
    "title": "Machine Learning Engineer, Assistance Engineering",
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer, Delivery Engineering",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Director, Solutions Engineering",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T04:12:46+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-11-25T14:28:37+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-17T21:12:40+00:00",
    "jobs": 25,
    "new": 2
+  },
+  {
+   "at": "2026-12-18T00:39:18+00:00",
+   "jobs": 25,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -1053,42 +1053,42 @@
   },
   "render wrangler|lightbox animation|": {
    "first_seen": "2026-12-07T21:53:00+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Render Wrangler",
    "org": "Lightbox Animation",
    "location": null
   },
   "software engineer ii|g-p|": {
    "first_seen": "2026-12-08T20:26:15+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Software Engineer II",
    "org": "G-P",
    "location": null
   },
   "noc engineer|cato networks|": {
    "first_seen": "2026-12-09T20:56:48+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "NOC Engineer",
    "org": "Cato Networks",
    "location": null
   },
   "engineering manager, marketing technology|airbnb|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Engineering Manager, Marketing Technology",
    "org": "Airbnb",
    "location": null
   },
   "engineering manager, external search & ai optimization|airbnb|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Engineering Manager, External Search & AI Optimization",
    "org": "Airbnb",
    "location": null
   },
   "network administrator (remote)|intelligent technical solutions|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Network Administrator (Remote)",
    "org": "Intelligent Technical Solutions",
    "location": null
@@ -1102,128 +1102,135 @@
   },
   "senior power systems consultant|siemens|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Senior Power Systems Consultant",
    "org": "Siemens",
    "location": null
   },
   "senior servicenow developer|proarch|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Senior ServiceNow Developer",
    "org": "ProArch",
    "location": null
   },
   "growth marketing engineer|pipe17|": {
    "first_seen": "2026-12-11T20:51:50+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Growth Marketing Engineer",
    "org": "Pipe17",
    "location": null
   },
   "senior software engineer, query|circleci|": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Senior Software Engineer, Query",
    "org": "CircleCI",
    "location": null
   },
   "solutions architect|checkr|": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Solutions Architect",
    "org": "Checkr",
    "location": null
   },
   "principal software engineer, devops|legion|": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Principal Software Engineer, DevOps",
    "org": "Legion",
    "location": null
   },
   "staff software engineer - query planner & reflections|dremio|": {
    "first_seen": "2026-12-13T17:40:21+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Staff Software Engineer - Query Planner & Reflections",
    "org": "Dremio",
    "location": null
   },
   "senior react full-stack developer|lemon.io|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Senior React Full-stack Developer",
    "org": "Lemon.io",
    "location": null
   },
   "field cto, ai factory|armada|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Field CTO, AI Factory",
    "org": "Armada",
    "location": null
   },
   "plm analyst|chargepoint|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "PLM Analyst",
    "org": "ChargePoint",
    "location": null
   },
   "finance systems engineer|go1 australia|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Finance Systems Engineer",
    "org": "Go1 Australia",
    "location": null
   },
   "staff software engineer, os integration|mozilla|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Staff Software Engineer, OS Integration",
    "org": "Mozilla",
    "location": null
   },
   "ai factory customer engineer|armada|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "AI Factory Customer Engineer",
    "org": "Armada",
    "location": null
   },
   "solutions engineer|backblaze external website|": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Solutions Engineer",
    "org": "Backblaze External Website",
    "location": null
   },
   "director, solutions engineering|fin|": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Director, Solutions Engineering",
    "org": "Fin",
    "location": null
   },
   "senior software engineer, issuing|lithic|": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Senior Software Engineer, Issuing",
    "org": "Lithic",
    "location": null
   },
   "machine learning engineer, assistance engineering|airbnb|": {
    "first_seen": "2026-12-17T21:12:40+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Machine Learning Engineer, Assistance Engineering",
    "org": "Airbnb",
    "location": null
   },
   "staff software engineer, delivery engineering|circleci|": {
    "first_seen": "2026-12-17T21:12:40+00:00",
-   "last_seen": "2026-12-17T21:12:40+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
    "title": "Staff Software Engineer, Delivery Engineering",
    "org": "CircleCI",
+   "location": null
+  },
+  "senior customer support engineer|collibra|": {
+   "first_seen": "2026-12-18T00:39:18+00:00",
+   "last_seen": "2026-12-18T00:39:18+00:00",
+   "title": "Senior Customer Support Engineer",
+   "org": "Collibra",
    "location": null
   }
  }
