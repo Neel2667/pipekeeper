@@ -3,19 +3,11 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-18T22:47:03+00:00",
- "jobs_on_board": 21,
- "new_this_run": 6,
+ "collected_at": "2026-12-19T02:09:40+00:00",
+ "jobs_on_board": 14,
+ "new_this_run": 0,
  "total_tracked": 71,
  "jobs": [
-  {
-   "title": "New Lantern, Inc. raised (Form D)",
-   "org": "New Lantern, Inc.",
-   "location": "San Francisco, CA",
-   "detail": "SEC Form D \u00b7 filed 2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/2168958/000123191926001706/0001231919-26-001706-index.htm",
-   "new_this_run": false
-  },
   {
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
@@ -70,7 +62,7 @@
    "location": "New York, NY",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2088753/000208875326000001/0002088753-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Blue Wolf Capital Fund VI-A, L.P. raised (Form D)",
@@ -78,7 +70,7 @@
    "location": "New York, NY",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2088752/000208875226000001/0002088752-26-000001-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Columbia Capital Equity Partners IX-A, L.P. raised (Form D)",
@@ -86,7 +78,7 @@
    "location": "Alexandria, VA",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/0001012975-26-001202-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Columbia Capital Opportunities Fund II-B, L.P. raised (Form D)",
@@ -94,7 +86,7 @@
    "location": "Alexandria, VA",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2169760/000101297526001206/0001012975-26-001206-index.htm",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Columbia Capital Opportunities Fund II-A, L.P. raised (Form D)",
@@ -102,15 +94,18 @@
    "location": "Alexandria, VA",
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2169761/000101297526001204/0001012975-26-001204-index.htm",
-   "new_this_run": true
+   "new_this_run": false
+  },
+  {
+   "title": "Columbia Capital Equity Partners IX-B, L.P. raised (Form D)",
+   "org": "Columbia Capital Equity Partners IX-B, L.P.",
+   "location": "Alexandria, VA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/0001012975-26-001203-index.htm",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-26T08:16:51+00:00",
-   "jobs": 13,
-   "new": 0
-  },
   {
    "at": "2026-11-26T18:59:50+00:00",
    "jobs": 13,
@@ -355,6 +350,11 @@
    "at": "2026-12-18T22:47:03+00:00",
    "jobs": 21,
    "new": 6
+  },
+  {
+   "at": "2026-12-19T02:09:40+00:00",
+   "jobs": 14,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -759,98 +759,98 @@
   },
   "ai/ml innovations inc. raised (form d)|ai/ml innovations inc.|victoria": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "AI/ML Innovations Inc. raised (Form D)",
    "org": "AI/ML Innovations Inc.",
    "location": "Victoria"
   },
   "carlin gold corp (cgdcf) raised (form d)|carlin gold corp (cgdcf)|vancouver": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Carlin Gold Corp (CGDCF) raised (Form D)",
    "org": "Carlin Gold Corp (CGDCF)",
    "location": "Vancouver"
   },
   "visionaries fund iii gmbh & co. kg raised (form d)|visionaries fund iii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
    "org": "Visionaries Fund III GmbH & Co. KG",
    "location": "Berlin"
   },
   "hpc master fund ii (ontario), l.p. raised (form d)|hpc master fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "HPC Master Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Master Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "hpc feeder fund ii (ontario), l.p. raised (form d)|hpc feeder fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "HPC Feeder Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Feeder Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "kb texas renal, dst raised (form d)|kb texas renal, dst|las vegas, nv": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "KB Texas Renal, DST raised (Form D)",
    "org": "KB Texas Renal, DST",
    "location": "Las Vegas, NV"
   },
   "asana partners fund iv, lp raised (form d)|asana partners fund iv, lp|charlotte, nc": {
    "first_seen": "2026-12-18T00:39:22+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Asana Partners Fund IV, LP raised (Form D)",
    "org": "Asana Partners Fund IV, LP",
    "location": "Charlotte, NC"
   },
   "rythm health, inc. raised (form d)|rythm health, inc.|san francisco, ca": {
    "first_seen": "2026-12-18T13:52:13+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
    "location": "San Francisco, CA"
   },
   "blue wolf capital fund vi, l.p. raised (form d)|blue wolf capital fund vi, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Blue Wolf Capital Fund VI, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI, L.P.",
    "location": "New York, NY"
   },
   "blue wolf capital fund vi-a, l.p. raised (form d)|blue wolf capital fund vi-a, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Blue Wolf Capital Fund VI-A, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI-A, L.P.",
    "location": "New York, NY"
   },
   "columbia capital equity partners ix-a, l.p. raised (form d)|columbia capital equity partners ix-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Columbia Capital Equity Partners IX-A, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-b, l.p. raised (form d)|columbia capital opportunities fund ii-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Columbia Capital Opportunities Fund II-B, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-B, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-a, l.p. raised (form d)|columbia capital opportunities fund ii-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Columbia Capital Opportunities Fund II-A, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital equity partners ix-b, l.p. raised (form d)|columbia capital equity partners ix-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-18T22:47:03+00:00",
+   "last_seen": "2026-12-19T02:09:40+00:00",
    "title": "Columbia Capital Equity Partners IX-B, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-B, L.P.",
    "location": "Alexandria, VA"
