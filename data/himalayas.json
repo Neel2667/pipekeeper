@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-19T07:53:45+00:00",
+ "collected_at": "2026-12-19T14:09:53+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 1774,
+ "new_this_run": 17,
+ "total_tracked": 1791,
  "jobs": [
   {
-   "title": "Customer Care Specialist",
-   "org": "Invictus Direct",
-   "location": "Czechia, Denmark, France, Germany, Spain, United Kingdom",
-   "detail": "$70,000\u2013$70,000/a",
+   "title": "Automotive Design Lead, Machined Parts and GD&T",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$100\u2013$200/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Foreign Language Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Rust Engineer",
-   "org": "Uptech",
-   "location": "Ukraine",
-   "detail": "Full Time",
+   "title": "English & Literature Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Manager - Incident Management",
-   "org": "Nucleus Financial",
+   "title": "Arts & Humanities Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Natural Sciences Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Biostatistician",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$60\u2013$65/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Sr. AI Validation Software Engineer II",
+   "org": "Intellia Therapeutics, Inc.",
+   "location": "United States",
+   "detail": "$163,106\u2013$199,352/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "System Engineer (m/f/d)",
+   "org": "InPost",
+   "location": "Poland",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Security Engineer, I",
+   "org": "Walker & Dunlop",
+   "location": "United States",
+   "detail": "$140,000\u2013$160,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Engineer - Ripjar Screening",
+   "org": "Ripjar",
    "location": "United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Referral Coordinator, Specialty Pharmacy (CA)",
-   "org": "Navitus Health Solutions",
-   "location": "United States",
-   "detail": "$21\u2013$25/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Junior Databricks Engineer",
-   "org": "Edgewater Federal Solutions",
-   "location": "United States",
+   "title": "Senior Quality Assurance Engineer",
+   "org": "Pearson",
+   "location": "India",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Founding MTS - Site Feasibility Engineer (Civil, Geotechnical & Survey)",
-   "org": "Aran Industries",
-   "location": "Canada, United States",
-   "detail": "$150,000\u2013$250,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Client Director, Europe (f/m/d) - Remote Germany",
-   "org": "Otera",
-   "location": "Germany",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Developer",
-   "org": "SEIDOR",
-   "location": "France",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Founding Member of Technical Staff - Civil Engineer",
-   "org": "Aran Industries",
-   "location": "Canada, United States",
-   "detail": "$150,000\u2013$250,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Telecom SIP Engineer",
-   "org": "MMDSmart Ltd",
-   "location": "Bulgaria",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Solutions Engineer",
-   "org": "Deliverect",
-   "location": "United States",
-   "detail": "$115,948\u2013$140,063/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Manager (m/w/d)",
-   "org": "Tekkie Award",
-   "location": "Germany",
+   "title": "Senior System/Cloud Engineer (Immediate Joiners Preferred)",
+   "org": "Ergomed",
+   "location": "India",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-27T19:56:36+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-28T02:40:28+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-19T07:53:45+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2026-12-19T14:09:53+00:00",
+   "jobs": 20,
+   "new": 17
   }
  ],
  "jobs_seen": {
@@ -12176,14 +12176,14 @@
   },
   "automotive design lead, machined parts and gd&t|micro1|remote": {
    "first_seen": "2026-12-18T13:52:12+00:00",
-   "last_seen": "2026-12-18T13:52:12+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
    "title": "Automotive Design Lead, Machined Parts and GD&T",
    "org": "micro1",
    "location": "remote"
   },
   "natural sciences education specialist|micro1|united states": {
    "first_seen": "2026-12-18T13:52:12+00:00",
-   "last_seen": "2026-12-18T13:52:12+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
    "title": "Natural Sciences Education Specialist",
    "org": "micro1",
    "location": "United States"
@@ -12204,7 +12204,7 @@
   },
   "biostatistician|micro1|united states": {
    "first_seen": "2026-12-18T13:52:12+00:00",
-   "last_seen": "2026-12-18T13:52:12+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
    "title": "Biostatistician",
    "org": "micro1",
    "location": "United States"
@@ -12775,6 +12775,125 @@
    "title": "Manager, Curriculum (AI)",
    "org": "KodeKloud",
    "location": "India"
+  },
+  "foreign language education specialist|micro1|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Foreign Language Education Specialist",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "english & literature education specialist|micro1|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "English & Literature Education Specialist",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "arts & humanities education specialist|micro1|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Arts & Humanities Education Specialist",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "sr. ai validation software engineer ii|intellia therapeutics, inc.|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Sr. AI Validation Software Engineer II",
+   "org": "Intellia Therapeutics, Inc.",
+   "location": "United States"
+  },
+  "system engineer (m/f/d)|inpost|poland": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "System Engineer (m/f/d)",
+   "org": "InPost",
+   "location": "Poland"
+  },
+  "senior security engineer, i|walker & dunlop|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior Security Engineer, I",
+   "org": "Walker & Dunlop",
+   "location": "United States"
+  },
+  "principal engineer - ripjar screening|ripjar|united kingdom": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Principal Engineer - Ripjar Screening",
+   "org": "Ripjar",
+   "location": "United Kingdom"
+  },
+  "senior quality assurance engineer|pearson|india": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior Quality Assurance Engineer",
+   "org": "Pearson",
+   "location": "India"
+  },
+  "senior system/cloud engineer (immediate joiners preferred)|ergomed|india": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior System/Cloud Engineer (Immediate Joiners Preferred)",
+   "org": "Ergomed",
+   "location": "India"
+  },
+  "staff engineer|nagarro|romania": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Staff Engineer",
+   "org": "Nagarro",
+   "location": "Romania"
+  },
+  "senior ai quality & validation engineer \u2013 frontline operations|cerence|canada, united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior AI Quality & Validation Engineer \u2013 Frontline Operations",
+   "org": "Cerence",
+   "location": "Canada, United States"
+  },
+  "senior gtm engineer (f/m/d)|cremanski & company|spain": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior GTM Engineer (f/m/d)",
+   "org": "Cremanski & Company",
+   "location": "Spain"
+  },
+  "qa automation engineer - latin america - remote|azumo|anguilla, antigua and barbuda, argentina, aruba, bahamas, barbados, belize, bermuda, bolivia, bonaire, sint eustatius an": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "QA Automation Engineer - Latin America - Remote",
+   "org": "Azumo",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F"
+  },
+  "everhealth - lead application security engineer (remote, us)|evercommerce|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "EverHealth - Lead Application Security Engineer (Remote, US)",
+   "org": "EverCommerce",
+   "location": "United States"
+  },
+  "senior systems safety engineer|antramo, inc.|united states": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior Systems Safety Engineer",
+   "org": "Antramo, Inc.",
+   "location": "United States"
+  },
+  "senior software engineer \u2014 ai-native product builder|applaudo|anguilla, antigua and barbuda, argentina, aruba, bahamas, barbados, belize, bermuda, bolivia, bonaire, sint eustatius an": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Senior Software Engineer \u2014 AI-Native Product Builder",
+   "org": "Applaudo",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F"
+  },
+  "sr vmware/openshift engineer|ss&c technologies|australia": {
+   "first_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-19T14:09:53+00:00",
+   "title": "Sr VMware/Openshift Engineer",
+   "org": "SS&C Technologies",
+   "location": "Australia"
   }
  }
 }
