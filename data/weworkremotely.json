@@ -3,10 +3,10 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-19T02:09:17+00:00",
+ "collected_at": "2026-12-19T07:53:44+00:00",
  "jobs_on_board": 25,
- "new_this_run": 0,
- "total_tracked": 132,
+ "new_this_run": 6,
+ "total_tracked": 138,
  "jobs": [
   {
    "title": "Senior React Full-stack Developer",
@@ -15,6 +15,54 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
+  },
+  {
+   "title": "Manager, Solutions Engineer",
+   "org": "Backblaze External Website",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/backblaze-external-website-manager-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Data Scientist, Model Risk Management (R14365)",
+   "org": "Oportun",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/oportun-senior-data-scientist-model-risk-management-r14365?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Data Scientist (R14369)",
+   "org": "Oportun",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/oportun-senior-data-scientist-r14369?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Self-Host Orchestration",
+   "org": "Bitwarden",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-software-engineer-self-host-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Analytics Engineer",
+   "org": "Modern Health",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/modern-health-staff-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Mainframe Systems Programmer - CICS",
+   "org": "Ensono",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/ensono-senior-mainframe-systems-programmer-cics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
   },
   {
    "title": "Implementation Consultant, Fire Prevention",
@@ -55,62 +103,9 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "Architect",
-   "org": "Twilio",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Client Services Analyst - Swedish",
-   "org": "Bybit",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Customer Support Engineer",
-   "org": "Collibra",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Machine Learning Engineer, Assistance Engineering",
-   "org": "Airbnb",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Staff Software Engineer, Delivery Engineering",
-   "org": "CircleCI",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Director, Solutions Engineering",
-   "org": "Fin",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-27T10:51:50+00:00",
-   "jobs": 25,
-   "new": 1
-  },
   {
    "at": "2026-11-27T19:56:36+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-19T02:09:17+00:00",
    "jobs": 25,
    "new": 0
+  },
+  {
+   "at": "2026-12-19T07:53:44+00:00",
+   "jobs": 25,
+   "new": 6
   }
  ],
  "jobs_seen": {
@@ -1151,135 +1151,177 @@
   },
   "senior react full-stack developer|lemon.io|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior React Full-stack Developer",
    "org": "Lemon.io",
    "location": null
   },
   "field cto, ai factory|armada|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Field CTO, AI Factory",
    "org": "Armada",
    "location": null
   },
   "plm analyst|chargepoint|": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "PLM Analyst",
    "org": "ChargePoint",
    "location": null
   },
   "finance systems engineer|go1 australia|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Finance Systems Engineer",
    "org": "Go1 Australia",
    "location": null
   },
   "staff software engineer, os integration|mozilla|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Staff Software Engineer, OS Integration",
    "org": "Mozilla",
    "location": null
   },
   "ai factory customer engineer|armada|": {
    "first_seen": "2026-12-15T05:06:33+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "AI Factory Customer Engineer",
    "org": "Armada",
    "location": null
   },
   "solutions engineer|backblaze external website|": {
    "first_seen": "2026-12-16T01:10:47+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Solutions Engineer",
    "org": "Backblaze External Website",
    "location": null
   },
   "director, solutions engineering|fin|": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Director, Solutions Engineering",
    "org": "Fin",
    "location": null
   },
   "senior software engineer, issuing|lithic|": {
    "first_seen": "2026-12-16T21:43:32+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior Software Engineer, Issuing",
    "org": "Lithic",
    "location": null
   },
   "machine learning engineer, assistance engineering|airbnb|": {
    "first_seen": "2026-12-17T21:12:40+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Machine Learning Engineer, Assistance Engineering",
    "org": "Airbnb",
    "location": null
   },
   "staff software engineer, delivery engineering|circleci|": {
    "first_seen": "2026-12-17T21:12:40+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Staff Software Engineer, Delivery Engineering",
    "org": "CircleCI",
    "location": null
   },
   "senior customer support engineer|collibra|": {
    "first_seen": "2026-12-18T00:39:18+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior Customer Support Engineer",
    "org": "Collibra",
    "location": null
   },
   "implementation consultant, fire prevention|first due|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Implementation Consultant, Fire Prevention",
    "org": "First Due",
    "location": null
   },
   "senior manager, solutions engineering|fin|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior Manager, Solutions Engineering",
    "org": "Fin",
    "location": null
   },
   "senior security engineer|squarespace|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior Security Engineer",
    "org": "Squarespace",
    "location": null
   },
   "senior fullstack engineer, customer context|postscript|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Senior Fullstack Engineer, Customer Context",
    "org": "Postscript",
    "location": null
   },
   "engineering manager - bank accounts|mercury|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Engineering Manager - Bank Accounts",
    "org": "Mercury",
    "location": null
   },
   "architect|twilio|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Architect",
    "org": "Twilio",
    "location": null
   },
   "client services analyst - swedish|bybit|": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-19T02:09:17+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
    "title": "Client Services Analyst - Swedish",
    "org": "Bybit",
+   "location": null
+  },
+  "manager, solutions engineer|backblaze external website|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Manager, Solutions Engineer",
+   "org": "Backblaze External Website",
+   "location": null
+  },
+  "senior data scientist, model risk management (r14365)|oportun|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Senior Data Scientist, Model Risk Management (R14365)",
+   "org": "Oportun",
+   "location": null
+  },
+  "senior data scientist (r14369)|oportun|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Senior Data Scientist (R14369)",
+   "org": "Oportun",
+   "location": null
+  },
+  "senior software engineer, self-host orchestration|bitwarden|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Senior Software Engineer, Self-Host Orchestration",
+   "org": "Bitwarden",
+   "location": null
+  },
+  "staff analytics engineer|modern health|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Staff Analytics Engineer",
+   "org": "Modern Health",
+   "location": null
+  },
+  "senior mainframe systems programmer - cics|ensono|": {
+   "first_seen": "2026-12-19T07:53:44+00:00",
+   "last_seen": "2026-12-19T07:53:44+00:00",
+   "title": "Senior Mainframe Systems Programmer - CICS",
+   "org": "Ensono",
    "location": null
   }
  }
