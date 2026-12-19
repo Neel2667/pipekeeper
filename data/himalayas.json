@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-19T18:25:07+00:00",
+ "collected_at": "2026-12-19T22:07:49+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1811,
+ "total_tracked": 1831,
  "jobs": [
   {
-   "title": "Senior Engineer- Technical and Planning Solutions",
-   "org": "GE Vernova",
+   "title": "Embedded Software Engineer \u2013 Launch Systems",
+   "org": "Voyager Technologies, Inc.",
    "location": "United States",
-   "detail": "$98,400\u2013$164,000/a",
+   "detail": "$101,000\u2013$202,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Project Manager - Power Conversion and Storage",
-   "org": "GE Vernova",
-   "location": "United States",
-   "detail": "$132,200\u2013$220,400/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Transformation Lead",
-   "org": "Finsbury Food Group",
-   "location": "United Kingdom",
-   "detail": "$75,000\u2013$95,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Pull Management Productivity Leader (Operational Excellence / Transactional Flow",
-   "org": "GE Vernova",
-   "location": "Germany, Hungary",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Marketing Business Operations Leader (m/f)",
-   "org": "GE Vernova",
-   "location": "United States",
-   "detail": "$64,000\u2013$96,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Commercial Manager \u2013 Multi-Year Agreements and CM&Us",
-   "org": "GE Vernova",
-   "location": "United States",
-   "detail": "$108,600\u2013$181,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Digital Learning Designer",
-   "org": "InterVarsity",
-   "location": "United States",
-   "detail": "$45,324\u2013$60,420/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Technical Support Specialist",
-   "org": "GE Vernova",
-   "location": "United Arab Emirates",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Lead ITO Logistics Specialist - Americas",
-   "org": "GE Vernova",
-   "location": "United States",
-   "detail": "$86,300\u2013$143,900/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Key Account Executive Commercial",
-   "org": "Staples",
+   "title": "Account Manager",
+   "org": "ECP",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "AI Engineering Manager",
-   "org": "Zensar",
-   "location": "India",
+   "title": "Director of Security Engineering",
+   "org": "Everlywell",
+   "location": "United States",
+   "detail": "$140,000\u2013$165,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Corporate & Securities Paralegal",
+   "org": "Upwork",
+   "location": "United States",
+   "detail": "$117,500\u2013$140,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "BIM Designer",
+   "org": "Western Partitions Inc.",
+   "location": "United States",
+   "detail": "$30\u2013$35/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Digital Sales Representative",
+   "org": "Intuitive",
+   "location": "Germany",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sr Systems Analyst",
-   "org": "Health Care Service Corporation",
+   "title": "Senior Partner Manager, Business Development",
+   "org": "Tulip Interfaces",
    "location": "United States",
-   "detail": "$92,700\u2013$167,500/a",
+   "detail": "$115,000\u2013$155,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Associate Director, Copywriting- Creative - US Remote",
+   "org": "DEPT\u00ae",
+   "location": "United States",
+   "detail": "$12,000\u2013$155,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Creative - US Remote",
+   "org": "DEPT\u00ae",
+   "location": "United States",
+   "detail": "$138,000\u2013$162,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Deal Manager, Commercialization & Pricing | Canada | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada",
+   "detail": "$147,313\u2013$176,777/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Regulatory Operations",
+   "org": "Avalere Health",
+   "location": "United States",
+   "detail": "$165,000\u2013$180,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "DevOps Engineer (Intermediate)",
+   "org": "Mama Money",
+   "location": "South Africa",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T11:43:56+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-28T20:01:36+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-19T18:25:07+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-19T22:07:49+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -13033,6 +13033,146 @@
    "last_seen": "2026-12-19T18:25:07+00:00",
    "title": "Principal Consultant, Imaging Scheduling",
    "org": "Hummingbird Healthcare",
+   "location": "United States"
+  },
+  "embedded software engineer \u2013 launch systems|voyager technologies, inc.|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Embedded Software Engineer \u2013 Launch Systems",
+   "org": "Voyager Technologies, Inc.",
+   "location": "United States"
+  },
+  "account manager|ecp|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Account Manager",
+   "org": "ECP",
+   "location": "United States"
+  },
+  "director of security engineering|everlywell|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Director of Security Engineering",
+   "org": "Everlywell",
+   "location": "United States"
+  },
+  "corporate & securities paralegal|upwork|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Corporate & Securities Paralegal",
+   "org": "Upwork",
+   "location": "United States"
+  },
+  "bim designer|western partitions inc.|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "BIM Designer",
+   "org": "Western Partitions Inc.",
+   "location": "United States"
+  },
+  "digital sales representative|intuitive|germany": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Digital Sales Representative",
+   "org": "Intuitive",
+   "location": "Germany"
+  },
+  "senior partner manager, business development|tulip interfaces|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Senior Partner Manager, Business Development",
+   "org": "Tulip Interfaces",
+   "location": "United States"
+  },
+  "associate director, copywriting- creative - us remote|dept\u00ae|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Associate Director, Copywriting- Creative - US Remote",
+   "org": "DEPT\u00ae",
+   "location": "United States"
+  },
+  "director, creative - us remote|dept\u00ae|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Director, Creative - US Remote",
+   "org": "DEPT\u00ae",
+   "location": "United States"
+  },
+  "deal manager, commercialization & pricing | canada | remote|grafana labs|canada": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Deal Manager, Commercialization & Pricing | Canada | Remote",
+   "org": "Grafana Labs",
+   "location": "Canada"
+  },
+  "director, regulatory operations|avalere health|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Director, Regulatory Operations",
+   "org": "Avalere Health",
+   "location": "United States"
+  },
+  "devops engineer (intermediate)|mama money|south africa": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "DevOps Engineer (Intermediate)",
+   "org": "Mama Money",
+   "location": "South Africa"
+  },
+  "senior observability architect | uk | remote|grafana labs|united kingdom": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Senior Observability Architect | UK | Remote",
+   "org": "Grafana Labs",
+   "location": "United Kingdom"
+  },
+  "nonprofit bookkeeper|arvo|south africa": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Nonprofit Bookkeeper",
+   "org": "Arvo",
+   "location": "South Africa"
+  },
+  "salesforce consultant, revenue cloud|neuraflash|india": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Salesforce Consultant, Revenue Cloud",
+   "org": "NeuraFlash",
+   "location": "India"
+  },
+  "sr. c++ software developer \u2013 arcgis allsource|esri|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Sr. C++ Software Developer \u2013 ArcGIS AllSource",
+   "org": "Esri",
+   "location": "United States"
+  },
+  "senior business analyst- international|squadio|pakistan": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Senior Business Analyst- International",
+   "org": "Squadio",
+   "location": "Pakistan"
+  },
+  "technical support engineer|intuitive|france": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Technical Support Engineer",
+   "org": "Intuitive",
+   "location": "France"
+  },
+  "director, campaign management, auction|doximity|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Director, Campaign Management, Auction",
+   "org": "Doximity",
+   "location": "United States"
+  },
+  "design associate \u2013 transmission line design (pls-cadd)|olsson|united states": {
+   "first_seen": "2026-12-19T22:07:49+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
+   "title": "Design Associate \u2013 Transmission Line Design (PLS-CADD)",
+   "org": "Olsson",
    "location": "United States"
   }
  }

@@ -3,9 +3,9 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-19T18:25:07+00:00",
+ "collected_at": "2026-12-19T22:07:49+00:00",
  "jobs_on_board": 50,
- "new_this_run": 49,
+ "new_this_run": 0,
  "total_tracked": 3285,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": "Bulgaria",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170035-senior-digital-marketing-specialist",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Software Engineer (Mobile)",
@@ -22,7 +22,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Associate Director of Agency Partnerships, Telephonic",
@@ -30,7 +30,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/170042-associate-director-of-agency-partnerships-telephonic",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Bilingual Coach (English/Spanish, PST/MST)",
@@ -38,7 +38,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170041-bilingual-coach-english-spanish-pst-mst",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Financial Manager, Adaptive Planning",
@@ -46,7 +46,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170040-financial-manager-adaptive-planning",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Payroll Manager (UKG)",
@@ -54,7 +54,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/170039-payroll-manager-ukg",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Cost Manager",
@@ -62,7 +62,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/170038-cost-manager",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Customer Care Specialist",
@@ -70,7 +70,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170037-customer-care-specialist-3",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Software Engineer (Education)",
@@ -78,7 +78,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Underwriter II",
@@ -86,7 +86,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170034-underwriter-ii",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Technical Manager - Platform Services Mobile Foundations",
@@ -94,7 +94,7 @@
    "location": "Brazil",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Product Marketing Manager - LATAM",
@@ -102,15 +102,10 @@
    "location": "Brazil, Mexico",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170032-product-marketing-manager-latam",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T11:43:55+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-28T20:01:36+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-19T18:25:07+00:00",
    "jobs": 50,
    "new": 49
+  },
+  {
+   "at": "2026-12-19T22:07:49+00:00",
+   "jobs": 50,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -1641,7 +1641,7 @@
   },
   "application security engineer|dropbox|mexico": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Application Security Engineer",
    "org": "Dropbox",
    "location": "Mexico"
@@ -23012,343 +23012,343 @@
   },
   "senior digital marketing specialist|appfire|bulgaria": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Digital Marketing Specialist",
    "org": "Appfire",
    "location": "Bulgaria"
   },
   "senior software engineer (mobile)|centralreach|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Software Engineer (Mobile)",
    "org": "CentralReach",
    "location": "USA"
   },
   "associate director of agency partnerships, telephonic|spark advisors|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Associate Director of Agency Partnerships, Telephonic",
    "org": "Spark Advisors",
    "location": "USA"
   },
   "bilingual coach (english/spanish, pst/mst)|twin health|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Bilingual Coach (English/Spanish, PST/MST)",
    "org": "Twin Health",
    "location": "USA"
   },
   "financial manager, adaptive planning|collibra|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Financial Manager, Adaptive Planning",
    "org": "Collibra",
    "location": "USA"
   },
   "payroll manager (ukg)|livinghr|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Payroll Manager (UKG)",
    "org": "livingHR",
    "location": "USA"
   },
   "cost manager|lambda|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Cost Manager",
    "org": "Lambda",
    "location": "USA"
   },
   "customer care specialist|mg properties|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Customer Care Specialist",
    "org": "MG Properties",
    "location": "USA"
   },
   "senior software engineer (education)|centralreach|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Software Engineer (Education)",
    "org": "CentralReach",
    "location": "USA"
   },
   "underwriter ii|compscience|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Underwriter II",
    "org": "CompScience",
    "location": "USA"
   },
   "technical manager - platform services mobile foundations|wellhub|brazil": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Technical Manager - Platform Services Mobile Foundations",
    "org": "Wellhub",
    "location": "Brazil"
   },
   "product marketing manager - latam|binance|brazil, mexico": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Product Marketing Manager - LATAM",
    "org": "Binance",
    "location": "Brazil, Mexico"
   },
   "events manager growth (uk based|kyra|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Events Manager Growth (UK Based",
    "org": "Kyra",
    "location": "UK"
   },
   "sr. sales systems engineer|veeam software|netherlands": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Sr. Sales Systems Engineer",
    "org": "Veeam Software",
    "location": "Netherlands"
   },
   "conversion rate optimization specialist|foundry for good|philippines": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Conversion Rate Optimization Specialist",
    "org": "Foundry for Good",
    "location": "Philippines"
   },
   "senior backend software engineer | gps|wellhub|brazil": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Backend Software Engineer | GPS",
    "org": "Wellhub",
    "location": "Brazil"
   },
   "senior paid media manager freelance uk / europe|kyra|estonia, poland, romania, sweden, uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Paid Media Manager Freelance UK / Europe",
    "org": "Kyra",
    "location": "Estonia, Poland, Romania, Sweden, UK"
   },
   "marketing copywriter|foundry for good|philippines": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Marketing Copywriter",
    "org": "Foundry for Good",
    "location": "Philippines"
   },
   "partner marketing manager|wellhub|spain": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Partner Marketing Manager",
    "org": "Wellhub",
    "location": "Spain"
   },
   "community and events specialist|binance|brazil": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Community and Events Specialist",
    "org": "Binance",
    "location": "Brazil"
   },
   "senior client platform engineer, endpoint platform & automation|dropbox|ireland": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
    "org": "Dropbox",
    "location": "Ireland"
   },
   "senior paid media manager (uk based)|kyra|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Paid Media Manager (UK Based)",
    "org": "Kyra",
    "location": "UK"
   },
   "experienced social and community engagement manager|foundry for good|philippines": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Experienced Social and Community Engagement Manager",
    "org": "Foundry for Good",
    "location": "Philippines"
   },
   "staff solutions architect, australia|temporal technologies|australia": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Staff Solutions Architect, Australia",
    "org": "Temporal Technologies",
    "location": "Australia"
   },
   "process quality engineer, smt and electronics assembly|halter|thailand": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Process Quality Engineer, SMT and Electronics Assembly",
    "org": "Halter",
    "location": "Thailand"
   },
   "ai deployment strategist - mexico|axion|mexico": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "AI Deployment Strategist - Mexico",
    "org": "Axion",
    "location": "Mexico"
   },
   "payroll administrator, part-time (uk)|dandy|spain, uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Payroll Administrator, Part-Time (UK)",
    "org": "Dandy",
    "location": "Spain, UK"
   },
   "frontend software engineer|newsweek|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Frontend Software Engineer",
    "org": "Newsweek",
    "location": "UK"
   },
   "regional sales director anz|energy exemplar|australia, new zealand": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Regional Sales Director ANZ",
    "org": "Energy Exemplar",
    "location": "Australia, New Zealand"
   },
   "senior developer, machine identity|1password|canada, uk, usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Developer, Machine Identity",
    "org": "1Password",
    "location": "Canada, UK, USA"
   },
   "junior product manager (uk based)|kyra|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Junior Product Manager (UK Based)",
    "org": "Kyra",
    "location": "UK"
   },
   "principal product manager - professional trading tools & experience|okx|emea": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Principal Product Manager - Professional Trading Tools & Experience",
    "org": "OKX",
    "location": "EMEA"
   },
   "account executive, enterprise - north asia|hubspot|singapore": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Account Executive, Enterprise - North Asia",
    "org": "HubSpot",
    "location": "Singapore"
   },
   "country manager, uk|tin can|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Country Manager, UK",
    "org": "Tin Can",
    "location": "UK"
   },
   "creator & social marketing manager|duolingo|south korea": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Creator & Social Marketing Manager",
    "org": "Duolingo",
    "location": "South Korea"
   },
   "marketing services sales specialist|foundry for good|philippines": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Marketing Services Sales Specialist",
    "org": "Foundry for Good",
    "location": "Philippines"
   },
   "technical support engineer (l1/frontline support), europe|databento|emea": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Technical Support Engineer (L1/Frontline Support), Europe",
    "org": "Databento",
    "location": "EMEA"
   },
   "senior platform architect, emea|temporal technologies|uk": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Platform Architect, EMEA",
    "org": "Temporal Technologies",
    "location": "UK"
   },
   "ai solutions director - mexico|axion|mexico": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "AI Solutions Director - Mexico",
    "org": "Axion",
    "location": "Mexico"
   },
   "enterprise sales engineer - central|chainguard|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Enterprise Sales Engineer - Central",
    "org": "Chainguard",
    "location": "USA"
   },
   "lifecycle marketing manager, expansion|motive|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Lifecycle Marketing Manager, Expansion",
    "org": "Motive",
    "location": "USA"
   },
   "senior firmware engineer ii (ai native)|life360|canada, usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Firmware Engineer II (AI Native)",
    "org": "Life360",
    "location": "Canada, USA"
   },
   "enterprise business development representative, west|chainguard|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Enterprise Business Development Representative, West",
    "org": "Chainguard",
    "location": "USA"
   },
   "senior director, product, ads|life360|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Director, Product, Ads",
    "org": "Life360",
    "location": "USA"
   },
   "enterprise business development representative - canada|chainguard|canada": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Enterprise Business Development Representative - Canada",
    "org": "Chainguard",
    "location": "Canada"
   },
   "staff/senior data engineer|simbe robotics|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Staff/Senior Data Engineer",
    "org": "Simbe Robotics",
    "location": "USA"
   },
   "senior director, performance marketing|life360|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Senior Director, Performance Marketing",
    "org": "Life360",
    "location": "USA"
   },
   "sr. full stack developer|hatch i.t.|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Sr. Full Stack Developer",
    "org": "hatch I.T.",
    "location": "USA"
   },
   "enterprise account executive - tola|chainguard|usa": {
    "first_seen": "2026-12-19T18:25:07+00:00",
-   "last_seen": "2026-12-19T18:25:07+00:00",
+   "last_seen": "2026-12-19T22:07:49+00:00",
    "title": "Enterprise Account Executive - TOLA",
    "org": "Chainguard",
    "location": "USA"
