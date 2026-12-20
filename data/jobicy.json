@@ -3,9 +3,9 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-20T18:21:37+00:00",
+ "collected_at": "2026-12-20T22:23:14+00:00",
  "jobs_on_board": 50,
- "new_this_run": 20,
+ "new_this_run": 0,
  "total_tracked": 3363,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": "Anywhere",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Brand Designer, Marketing (Contract)",
@@ -22,7 +22,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Forward Deployed Engineer, East",
@@ -30,7 +30,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170193-forward-deployed-engineer-east",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Digital Customer Success Manager, Corporate",
@@ -38,7 +38,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Member of Technical Staff, Engineering",
@@ -46,7 +46,7 @@
    "location": "Canada",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170191-member-of-technical-staff-engineering",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Sr. Customer Success Executive",
@@ -54,7 +54,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/170190-sr-customer-success-executive",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Physical Security Systems Administrator",
@@ -62,7 +62,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Video Editor, Social Media (Contract)",
@@ -70,7 +70,7 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170187-video-editor-social-media-contract",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "AI Engineer",
@@ -78,7 +78,7 @@
    "location": "Canada, USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Account Director, Corporate (Energy and Industrials)",
@@ -86,7 +86,7 @@
    "location": "USA",
    "detail": "Director",
    "url": "https://jobicy.com/jobs/170185-account-director-corporate-energy-and-industrials",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Digital Marketing Channel Manager, SEO & AEO",
@@ -94,7 +94,7 @@
    "location": "USA",
    "detail": "Senior",
    "url": "https://jobicy.com/jobs/170183-senior-digital-marketing-channel-manager-seo-aeo",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Litigation Attorney",
@@ -102,15 +102,10 @@
    "location": "USA",
    "detail": "Any",
    "url": "https://jobicy.com/jobs/170182-litigation-attorney",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T00:13:59+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-11-30T08:35:08+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-20T18:21:37+00:00",
    "jobs": 50,
    "new": 20
+  },
+  {
+   "at": "2026-12-20T22:23:14+00:00",
+   "jobs": 50,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -1424,7 +1424,7 @@
   },
   "actuarial associate, uk|lemonade|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Actuarial Associate, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -5771,7 +5771,7 @@
   },
   "actuary, uk|lemonade|uk": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Actuary, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -7479,7 +7479,7 @@
   },
   "strategic account executive|twilio|ireland, spain, uk": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Strategic Account Executive",
    "org": "Twilio",
    "location": "Ireland, Spain, UK"
@@ -18427,7 +18427,7 @@
   },
   "claims experience advocate, french market (netherlands or france remote)|lemonade|france, netherlands": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "org": "Lemonade",
    "location": "France, Netherlands"
@@ -20149,7 +20149,7 @@
   },
   "complaints specialist, uk|lemonade|uk": {
    "first_seen": "2026-12-15T05:06:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -23453,175 +23453,175 @@
   },
   "solutions architect - esp|gitlab|spain": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Solutions Architect - ESP",
    "org": "GitLab",
    "location": "Spain"
   },
   "senior solutions architect (south korea)|gitlab|south korea": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Solutions Architect (South Korea)",
    "org": "GitLab",
    "location": "South Korea"
   },
   "senior data scientist / ml engineer|cloudbeds|europe": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Data Scientist / ML Engineer",
    "org": "Cloudbeds",
    "location": "Europe"
   },
   "senior insurance product manager, uk market|lemonade|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Insurance Product Manager, UK Market",
    "org": "Lemonade",
    "location": "UK"
   },
   "senior accounting specialist, onboarding|cloudbeds|latam, canada, europe": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Accounting Specialist, Onboarding",
    "org": "Cloudbeds",
    "location": "LATAM, Canada, Europe"
   },
   "senior solutions architect (japan)|gitlab|japan": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Solutions Architect (Japan)",
    "org": "GitLab",
    "location": "Japan"
   },
   "product marketing - agents|elevenlabs|poland, uk, usa": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Product Marketing - Agents",
    "org": "Elevenlabs",
    "location": "Poland, UK, USA"
   },
   "manager, hrbp|cloudbeds|canada, europe, usa": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Manager, HRBP",
    "org": "Cloudbeds",
    "location": "Canada, Europe, USA"
   },
   "renewals manager - dach|gitlab|ireland, uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Renewals Manager - DACH",
    "org": "GitLab",
    "location": "Ireland, UK"
   },
   "full-stack engineer - creative agents|elevenlabs|europe": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Full-Stack Engineer - Creative Agents",
    "org": "Elevenlabs",
    "location": "Europe"
   },
   "staff security vulnerability management engineer|mozilla|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Staff Security Vulnerability Management Engineer",
    "org": "Mozilla",
    "location": "UK"
   },
   "manager, global talent acquisition|cloudbeds|canada, europe, usa": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Manager, Global Talent Acquisition",
    "org": "Cloudbeds",
    "location": "Canada, Europe, USA"
   },
   "renewals manager - benelux|gitlab|ireland, uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Renewals Manager - Benelux",
    "org": "GitLab",
    "location": "Ireland, UK"
   },
   "channel account manager, emea|netbox labs|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Channel Account Manager, EMEA",
    "org": "NetBox Labs",
    "location": "UK"
   },
   "lead full stack engineer|aker systems|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Lead Full Stack Engineer",
    "org": "Aker Systems",
    "location": "UK"
   },
   "software engineer supernetwork|twilio|ireland": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Software Engineer Supernetwork",
    "org": "Twilio",
    "location": "Ireland"
   },
   "product support engineer - uk remote|formlabs|ireland, uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Product Support Engineer - UK Remote",
    "org": "Formlabs",
    "location": "Ireland, UK"
   },
   "full-stack engineer (backend leaning) - payments engineering|elevenlabs|europe, usa": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
    "org": "Elevenlabs",
    "location": "Europe, USA"
   },
   "senior software engineer, dom lws|mozilla|netherlands": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Software Engineer, DOM LWS",
    "org": "Mozilla",
    "location": "Netherlands"
   },
   "advanced support specialist rms|cloudbeds|latam": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Advanced Support Specialist RMS",
    "org": "Cloudbeds",
    "location": "LATAM"
   },
   "sr. specialist solutions architect - data engineering & warehousing uae|databricks|uae": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
    "org": "Databricks",
    "location": "UAE"
   },
   "product data scientist - new york|conveo.ai|belgium, uk, usa": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Product Data Scientist - New York",
    "org": "Conveo.ai",
    "location": "Belgium, UK, USA"
   },
   "ecosystem sales manager - benelux|gitlab|netherlands": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Ecosystem Sales Manager - Benelux",
    "org": "GitLab",
    "location": "Netherlands"
   },
   "account manager, emea channel - sharegate|workleap|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Account Manager, EMEA Channel - ShareGate",
    "org": "Workleap",
    "location": "UK"
   },
   "account director, central and eastern europe / ukraine|openai|poland": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Account Director, Central and Eastern Europe / Ukraine",
    "org": "OpenAI",
    "location": "Poland"
@@ -23761,140 +23761,140 @@
   },
   "senior engineering manager|firstprinciples|anywhere": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Engineering Manager",
    "org": "FirstPrinciples",
    "location": "Anywhere"
   },
   "brand designer, marketing (contract)|intro|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Brand Designer, Marketing (Contract)",
    "org": "Intro",
    "location": "USA"
   },
   "forward deployed engineer, east|ent|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Forward Deployed Engineer, East",
    "org": "Ent",
    "location": "USA"
   },
   "digital customer success manager, corporate|alphasense|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Digital Customer Success Manager, Corporate",
    "org": "AlphaSense",
    "location": "USA"
   },
   "member of technical staff, engineering|firstprinciples|canada": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Member of Technical Staff, Engineering",
    "org": "FirstPrinciples",
    "location": "Canada"
   },
   "sr. customer success executive|luma health|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Sr. Customer Success Executive",
    "org": "Luma Health",
    "location": "USA"
   },
   "physical security systems administrator|bogaard group international|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Physical Security Systems Administrator",
    "org": "Bogaard Group International",
    "location": "USA"
   },
   "video editor, social media (contract)|intro|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Video Editor, Social Media (Contract)",
    "org": "Intro",
    "location": "USA"
   },
   "ai engineer|ent|canada, usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "AI Engineer",
    "org": "Ent",
    "location": "Canada, USA"
   },
   "account director, corporate (energy and industrials)|alphasense|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Account Director, Corporate (Energy and Industrials)",
    "org": "AlphaSense",
    "location": "USA"
   },
   "senior digital marketing channel manager, seo & aeo|headway.co|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Digital Marketing Channel Manager, SEO & AEO",
    "org": "Headway.co",
    "location": "USA"
   },
   "litigation attorney|scale llp|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Litigation Attorney",
    "org": "Scale LLP",
    "location": "USA"
   },
   "digital marketing manager, emerging channels|headway.co|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Digital Marketing Manager, Emerging Channels",
    "org": "Headway.co",
    "location": "USA"
   },
   "litigation associate|scale llp|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Litigation Associate",
    "org": "Scale LLP",
    "location": "USA"
   },
   "digital marketing channel manager, social & premium video|headway.co|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Digital Marketing Channel Manager, Social & Premium Video",
    "org": "Headway.co",
    "location": "USA"
   },
   "labor & employment partner|scale llp|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Labor & Employment Partner",
    "org": "Scale LLP",
    "location": "USA"
   },
   "staff data scientist, seo & aeo|headway.co|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Staff Data Scientist, SEO & AEO",
    "org": "Headway.co",
    "location": "USA"
   },
   "commercial litigation associate|scale llp|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Commercial Litigation Associate",
    "org": "Scale LLP",
    "location": "USA"
   },
   "security engineer (detection & response)|headway.co|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Security Engineer (Detection & Response)",
    "org": "Headway.co",
    "location": "USA"
   },
   "senior software engineer, full-stack|flipturn|usa": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:14+00:00",
    "title": "Senior Software Engineer, Full-Stack",
    "org": "Flipturn",
    "location": "USA"

@@ -3,18 +3,50 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-20T18:21:37+00:00",
+ "collected_at": "2026-12-20T22:23:13+00:00",
  "jobs_on_board": 25,
- "new_this_run": 9,
- "total_tracked": 165,
+ "new_this_run": 4,
+ "total_tracked": 169,
  "jobs": [
+  {
+   "title": "Senior Integration Engineer",
+   "org": "Oddball",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Integration Engineer",
+   "org": "Oddball",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Applied AI Value Consultant",
+   "org": "Celonis",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/celonis-applied-ai-value-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Communications Generalist",
+   "org": "Coinbase",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-communications-generalist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
   {
    "title": "Associate General Counsel",
    "org": "OKX",
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Affiliate Manager",
@@ -22,7 +54,7 @@
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer, On-Prem",
@@ -30,7 +62,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Associate Manager, SOX and Internal Controls",
@@ -38,7 +70,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-sox-and-internal-controls?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Manager, Technical Brand & Content",
@@ -46,7 +78,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-manager-technical-brand-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Billing Engineer",
@@ -54,7 +86,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/tailscale-billing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Machine Learning Engineer",
@@ -62,7 +94,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Billing Engineer",
@@ -71,46 +103,9 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/tailscale-billing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "Deal Desk Specialist",
-   "org": "Instacart",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/instacart-deal-desk-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
-  },
-  {
-   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
-   "org": "GitLab",
-   "location": null,
-   "detail": "Back-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": true
-  },
-  {
-   "title": "Principal Software Security Architect",
-   "org": "BeyondTrust",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Manager, Network Medical Economics",
-   "org": "Oscar Health",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T00:13:59+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-11-30T08:35:07+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-20T18:21:37+00:00",
    "jobs": 25,
    "new": 9
+  },
+  {
+   "at": "2026-12-20T22:23:13+00:00",
+   "jobs": 25,
+   "new": 4
   }
  ],
  "jobs_seen": {
@@ -1375,142 +1375,170 @@
   },
   "member of technical staff (storage)|cockroach labs|": {
    "first_seen": "2026-12-19T22:07:48+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Member of Technical Staff (Storage)",
    "org": "Cockroach Labs",
    "location": null
   },
   "senior data scientist, people analytics & research|airbnb|": {
    "first_seen": "2026-12-19T22:07:48+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Senior Data Scientist, People Analytics & Research",
    "org": "Airbnb",
    "location": null
   },
   "principal, key accounts|elation health|": {
    "first_seen": "2026-12-19T22:07:48+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Principal, Key Accounts",
    "org": "Elation Health",
    "location": null
   },
   "staff software engineer, ai engineering|tebra|": {
    "first_seen": "2026-12-19T22:07:48+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Staff Software Engineer, AI Engineering",
    "org": "Tebra",
    "location": null
   },
   "principal software security architect|beyondtrust|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Principal Software Security Architect",
    "org": "BeyondTrust",
    "location": null
   },
   "senior manager, network medical economics|oscar health|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Senior Manager, Network Medical Economics",
    "org": "Oscar Health",
    "location": null
   },
   "senior commercial account manager|salesloft|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Senior Commercial Account Manager",
    "org": "Salesloft",
    "location": null
   },
   "senior product builder - talent pool|wrike|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Senior Product Builder - Talent Pool",
    "org": "Wrike",
    "location": null
   },
   "growth engineer|ritual|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Growth Engineer",
    "org": "Ritual",
    "location": null
   },
   "frontend engineer|ritual|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Frontend Engineer",
    "org": "Ritual",
    "location": null
   },
   "software engineer ii - full stack (remote eligible)|smartsheet|": {
    "first_seen": "2026-12-20T06:18:30+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Software Engineer II - Full Stack (Remote Eligible)",
    "org": "Smartsheet",
    "location": null
   },
   "associate general counsel|okx|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Associate General Counsel",
    "org": "OKX",
    "location": null
   },
   "affiliate manager|okx|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Affiliate Manager",
    "org": "OKX",
    "location": null
   },
   "staff software engineer, on-prem|circleci|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Staff Software Engineer, On-Prem",
    "org": "CircleCI",
    "location": null
   },
   "associate manager, sox and internal controls|coinbase|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Associate Manager, SOX and Internal Controls",
    "org": "Coinbase",
    "location": null
   },
   "senior manager, technical brand & content|airbnb|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Senior Manager, Technical Brand & Content",
    "org": "Airbnb",
    "location": null
   },
   "billing engineer|tailscale|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Billing Engineer",
    "org": "Tailscale",
    "location": null
   },
   "machine learning engineer|ritual|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Machine Learning Engineer",
    "org": "Ritual",
    "location": null
   },
   "deal desk specialist|instacart|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Deal Desk Specialist",
    "org": "Instacart",
    "location": null
   },
   "backend engineer (ruby), ai engineering: ai catalog|gitlab|": {
    "first_seen": "2026-12-20T18:21:37+00:00",
-   "last_seen": "2026-12-20T18:21:37+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
    "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
    "org": "GitLab",
+   "location": null
+  },
+  "senior integration engineer|oddball|": {
+   "first_seen": "2026-12-20T22:23:13+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
+   "title": "Senior Integration Engineer",
+   "org": "Oddball",
+   "location": null
+  },
+  "integration engineer|oddball|": {
+   "first_seen": "2026-12-20T22:23:13+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
+   "title": "Integration Engineer",
+   "org": "Oddball",
+   "location": null
+  },
+  "applied ai value consultant|celonis|": {
+   "first_seen": "2026-12-20T22:23:13+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
+   "title": "Applied AI Value Consultant",
+   "org": "Celonis",
+   "location": null
+  },
+  "communications generalist|coinbase|": {
+   "first_seen": "2026-12-20T22:23:13+00:00",
+   "last_seen": "2026-12-20T22:23:13+00:00",
+   "title": "Communications Generalist",
+   "org": "Coinbase",
    "location": null
   }
  }
