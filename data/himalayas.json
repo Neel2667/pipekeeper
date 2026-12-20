@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-20T06:18:31+00:00",
+ "collected_at": "2026-12-20T13:18:34+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 1871,
+ "new_this_run": 17,
+ "total_tracked": 1888,
  "jobs": [
   {
-   "title": "Client Success Manager",
-   "org": "Market Leaders",
-   "location": "Singapore",
-   "detail": "$800\u2013$1,000/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Intermediate Intergration Developer",
-   "org": "TMA Proactive Partners",
-   "location": "South Africa",
+   "title": "Business Development Representative- UK",
+   "org": "Blockaid",
+   "location": "United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales Development Representative (SDR) B2B SaaS \u2013 100 % Remote (w/m/d)",
-   "org": "MOX Relations GmbH",
-   "location": "Germany",
-   "detail": "$48,000\u2013$60,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Full Stack Developer, Junior",
-   "org": "Client First Technologies",
-   "location": "United States",
+   "title": "Technical Support Engineer - Poland",
+   "org": "OSW Group",
+   "location": "Poland",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Creative Intern",
-   "org": "Give",
+   "title": "Operations AI Specialist",
+   "org": "vHive",
+   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central Afri",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "org": "Walmart - Internal",
    "location": "India",
-   "detail": "Intern",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Co-Simulation Engineer III",
-   "org": "DLB Associates",
+   "title": "Foreign Language Education Specialist",
+   "org": "micro1",
    "location": "United States",
-   "detail": "$130,502\u2013$130,502/a",
+   "detail": "$80\u2013$130/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "English & Literature Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Arts & Humanities Education Specialist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$130/h",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Oncologist",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$40\u2013$150/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Advogado(a) de Controladoria Jur\u00eddica e Indicadores",
-   "org": "LBCA - Lee, Brock, Camargo Advogados",
-   "location": "Brazil",
-   "detail": "Full Time",
+   "title": "Obstetrics and Gynecology (OB/GYN) Physician",
+   "org": "micro1",
+   "location": "United States",
+   "detail": "$80\u2013$120/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "ANALISTA REQUISITOS PL",
-   "org": "Stefanini",
-   "location": "Brazil",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Malay Language Project Contributor",
-   "org": "Productive Playhouse",
-   "location": "Malaysia",
+   "title": "Family Medicine Physician",
+   "org": "micro1",
+   "location": "remote",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Oil and Gas Document Controller",
-   "org": "ISS International SpA",
-   "location": "Italy",
-   "detail": "$29,000\u2013$31,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Implementations Project Manager - 1st Shift - Travel (Remote, OK, US, 999",
-   "org": "GXO Logistics",
+   "title": "Director, Global Sales Enablement and Execution",
+   "org": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$175,000\u2013$225,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Retail Opportunities with AGA Rangemaster",
-   "org": "Middleby UK",
-   "location": "United Kingdom",
-   "detail": "Full Time",
+   "title": "Principal, Software Engineer - Walmart Data Ventures",
+   "org": "Walmart - Internal",
+   "location": "United States",
+   "detail": "$132,000\u2013$264,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-29T08:51:17+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-11-29T17:50:35+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-20T06:18:31+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2026-12-20T13:18:34+00:00",
+   "jobs": 20,
+   "new": 17
   }
  ],
  "jobs_seen": {
@@ -12778,21 +12778,21 @@
   },
   "foreign language education specialist|micro1|united states": {
    "first_seen": "2026-12-19T14:09:53+00:00",
-   "last_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Foreign Language Education Specialist",
    "org": "micro1",
    "location": "United States"
   },
   "english & literature education specialist|micro1|united states": {
    "first_seen": "2026-12-19T14:09:53+00:00",
-   "last_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "English & Literature Education Specialist",
    "org": "micro1",
    "location": "United States"
   },
   "arts & humanities education specialist|micro1|united states": {
    "first_seen": "2026-12-19T14:09:53+00:00",
-   "last_seen": "2026-12-19T14:09:53+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Arts & Humanities Education Specialist",
    "org": "micro1",
    "location": "United States"
@@ -13454,6 +13454,125 @@
    "title": "Supplier Operations Advisor",
    "org": "Pontoon Solutions",
    "location": "India"
+  },
+  "business development representative- uk|blockaid|united kingdom": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Business Development Representative- UK",
+   "org": "Blockaid",
+   "location": "United Kingdom"
+  },
+  "technical support engineer - poland|osw group|poland": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Technical Support Engineer - Poland",
+   "org": "OSW Group",
+   "location": "Poland"
+  },
+  "operations ai specialist|vhive|afghanistan, albania, algeria, andorra, angola, antarctica, armenia, austria, azerbaijan, bahrain, belarus, belgium, ben": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Operations AI Specialist",
+   "org": "vHive",
+   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central Afri"
+  },
+  "distinguished, software engineer|walmart - internal|india": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "org": "Walmart - Internal",
+   "location": "India"
+  },
+  "oncologist|micro1|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Oncologist",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "obstetrics and gynecology (ob/gyn) physician|micro1|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Obstetrics and Gynecology (OB/GYN) Physician",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "family medicine physician|micro1|remote": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Family Medicine Physician",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "director, global sales enablement and execution|200510503z thermo fisher scientific pte. ltd.|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Director, Global Sales Enablement and Execution",
+   "org": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "location": "United States"
+  },
+  "principal, software engineer - walmart data ventures|walmart - internal|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Principal, Software Engineer - Walmart Data Ventures",
+   "org": "Walmart - Internal",
+   "location": "United States"
+  },
+  "enterprise account executive \u2013 sap | state, local & higher education|eftsure|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Enterprise Account Executive \u2013 SAP | State, Local & Higher Education",
+   "org": "Eftsure",
+   "location": "United States"
+  },
+  "patient access coordinator|aom infusion|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Patient Access Coordinator",
+   "org": "AOM Infusion",
+   "location": "United States"
+  },
+  "financial advisors, p&c agents & realtors | add a life production platform | rem|choate agency|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Financial Advisors, P&C Agents & Realtors | Add a Life Production Platform | Rem",
+   "org": "Choate Agency",
+   "location": "United States"
+  },
+  "manager, advanced analytics, gaming & toys|walmart - internal|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Manager, Advanced Analytics, Gaming & Toys",
+   "org": "Walmart - Internal",
+   "location": "United States"
+  },
+  "field clinical specialist - chicago|ebr systems, inc.|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Field Clinical Specialist - Chicago",
+   "org": "EBR Systems, Inc.",
+   "location": "United States"
+  },
+  "sr. motion designer|vibrant emotional health|united states": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Sr. Motion Designer",
+   "org": "Vibrant Emotional Health",
+   "location": "United States"
+  },
+  "senior specialist, usp npi|alvotech|iceland": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Specialist, USP NPI",
+   "org": "Alvotech",
+   "location": "Iceland"
+  },
+  "manager, account management - sharegate|workleap|canada": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Manager, Account Management - ShareGate",
+   "org": "Workleap",
+   "location": "Canada"
   }
  }
 }

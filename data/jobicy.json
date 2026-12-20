@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-20T06:18:31+00:00",
+ "collected_at": "2026-12-20T13:18:34+00:00",
  "jobs_on_board": 50,
- "new_this_run": 14,
- "total_tracked": 3299,
+ "new_this_run": 44,
+ "total_tracked": 3343,
  "jobs": [
   {
-   "title": "International Audio/Video Remote Spanish Interpreter",
-   "org": "Language Services Associates",
-   "location": "Anywhere",
+   "title": "Solutions Architect - ESP",
+   "org": "GitLab",
+   "location": "Spain",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/170172-solutions-architect-esp",
+   "new_this_run": true
   },
   {
-   "title": "Senior Backend Software Engineer | Identity Experience",
-   "org": "Wellhub",
-   "location": "Brazil",
+   "title": "Senior Solutions Architect (South Korea)",
+   "org": "GitLab",
+   "location": "South Korea",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea",
+   "new_this_run": true
   },
   {
-   "title": "Agency Partnerships Director",
-   "org": "6sense",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163353-agency-partnerships-director",
-   "new_this_run": false
-  },
-  {
-   "title": "Director, Revenue Enablement - Consultative Skills Enablement (Remote Eligible)",
-   "org": "Smartsheet",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163352-director-revenue-enablement-consultative-skills-enablement-remote-eligible",
-   "new_this_run": false
-  },
-  {
-   "title": "Event Travel Manager",
-   "org": "TripActions",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163351-event-travel-manager-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Customer Success Manager",
-   "org": "Clipboard",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163350-customer-success-manager-63",
-   "new_this_run": false
-  },
-  {
-   "title": "Programs Manager - Client Revenue Growth",
-   "org": "Wellhub",
-   "location": "Brazil",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163368-programs-manager-client-revenue-growth",
-   "new_this_run": false
-  },
-  {
-   "title": "Regional Sales Account Manager",
-   "org": "FreeBalance",
-   "location": "LATAM, USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163363-regional-sales-account-manager",
-   "new_this_run": false
-  },
-  {
-   "title": "Compensation Manager",
-   "org": "6sense",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/163359-compensation-manager",
-   "new_this_run": false
-  },
-  {
-   "title": "Software Engineer II - Full Stack (Remote Eligible)",
-   "org": "Smartsheet",
-   "location": "USA",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
-   "new_this_run": false
-  },
-  {
-   "title": "Navan Premier, Team Lead",
-   "org": "TripActions",
-   "location": "USA",
+   "title": "Senior Data Scientist / ML Engineer",
+   "org": "Cloudbeds",
+   "location": "Europe",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/163357-navan-premier-team-lead",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
+   "new_this_run": true
   },
   {
-   "title": "Revenue Strategy & Growth Associate",
-   "org": "Clipboard",
-   "location": "USA",
+   "title": "Senior Insurance Product Manager, UK Market",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170169-senior-insurance-product-manager-uk-market-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Accounting Specialist, Onboarding",
+   "org": "Cloudbeds",
+   "location": "LATAM, Canada, Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Solutions Architect (Japan)",
+   "org": "GitLab",
+   "location": "Japan",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Complaints Specialist, UK",
+   "org": "Lemonade",
+   "location": "UK",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/163356-revenue-strategy-growth-associate",
+   "url": "https://jobicy.com/jobs/170166-complaints-specialist-uk-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Product Marketing - Agents",
+   "org": "Elevenlabs",
+   "location": "Poland, UK, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170165-product-marketing-agents-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, HRBP",
+   "org": "Cloudbeds",
+   "location": "Canada, Europe, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170164-manager-hrbp",
+   "new_this_run": true
+  },
+  {
+   "title": "Renewals Manager - DACH",
+   "org": "GitLab",
+   "location": "Ireland, UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170163-renewals-manager-dach",
+   "new_this_run": true
+  },
+  {
+   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+   "org": "Lemonade",
+   "location": "France, Netherlands",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170162-claims-experience-advocate-french-market-netherlands-or-france-remote-4",
+   "new_this_run": false
+  },
+  {
+   "title": "Strategic Account Executive",
+   "org": "Twilio",
+   "location": "Ireland, Spain, UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170161-strategic-account-executive-24",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-29T08:51:17+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-11-29T17:50:35+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-20T06:18:31+00:00",
    "jobs": 50,
    "new": 14
+  },
+  {
+   "at": "2026-12-20T13:18:34+00:00",
+   "jobs": 50,
+   "new": 44
   }
  ],
  "jobs_seen": {
@@ -1424,7 +1424,7 @@
   },
   "actuarial associate, uk|lemonade|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
-   "last_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Actuarial Associate, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -5771,7 +5771,7 @@
   },
   "actuary, uk|lemonade|uk": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Actuary, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -7479,7 +7479,7 @@
   },
   "strategic account executive|twilio|ireland, spain, uk": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Strategic Account Executive",
    "org": "Twilio",
    "location": "Ireland, Spain, UK"
@@ -10153,7 +10153,7 @@
   },
   "principal software architect|testlio|emea, usa": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-11-28T11:43:55+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Principal Software Architect",
    "org": "Testlio",
    "location": "EMEA, USA"
@@ -18427,7 +18427,7 @@
   },
   "claims experience advocate, french market (netherlands or france remote)|lemonade|france, netherlands": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-13T02:53:33+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "org": "Lemonade",
    "location": "France, Netherlands"
@@ -20149,7 +20149,7 @@
   },
   "complaints specialist, uk|lemonade|uk": {
    "first_seen": "2026-12-15T05:06:34+00:00",
-   "last_seen": "2026-12-15T05:06:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -23450,6 +23450,314 @@
    "title": "Backend Software Engineer - AI Finance Agent",
    "org": "BJAK",
    "location": "Austria"
+  },
+  "solutions architect - esp|gitlab|spain": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Solutions Architect - ESP",
+   "org": "GitLab",
+   "location": "Spain"
+  },
+  "senior solutions architect (south korea)|gitlab|south korea": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Solutions Architect (South Korea)",
+   "org": "GitLab",
+   "location": "South Korea"
+  },
+  "senior data scientist / ml engineer|cloudbeds|europe": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Data Scientist / ML Engineer",
+   "org": "Cloudbeds",
+   "location": "Europe"
+  },
+  "senior insurance product manager, uk market|lemonade|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Insurance Product Manager, UK Market",
+   "org": "Lemonade",
+   "location": "UK"
+  },
+  "senior accounting specialist, onboarding|cloudbeds|latam, canada, europe": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Accounting Specialist, Onboarding",
+   "org": "Cloudbeds",
+   "location": "LATAM, Canada, Europe"
+  },
+  "senior solutions architect (japan)|gitlab|japan": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Solutions Architect (Japan)",
+   "org": "GitLab",
+   "location": "Japan"
+  },
+  "product marketing - agents|elevenlabs|poland, uk, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Product Marketing - Agents",
+   "org": "Elevenlabs",
+   "location": "Poland, UK, USA"
+  },
+  "manager, hrbp|cloudbeds|canada, europe, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Manager, HRBP",
+   "org": "Cloudbeds",
+   "location": "Canada, Europe, USA"
+  },
+  "renewals manager - dach|gitlab|ireland, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Renewals Manager - DACH",
+   "org": "GitLab",
+   "location": "Ireland, UK"
+  },
+  "full-stack engineer - creative agents|elevenlabs|europe": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Full-Stack Engineer - Creative Agents",
+   "org": "Elevenlabs",
+   "location": "Europe"
+  },
+  "staff security vulnerability management engineer|mozilla|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Staff Security Vulnerability Management Engineer",
+   "org": "Mozilla",
+   "location": "UK"
+  },
+  "manager, global talent acquisition|cloudbeds|canada, europe, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Manager, Global Talent Acquisition",
+   "org": "Cloudbeds",
+   "location": "Canada, Europe, USA"
+  },
+  "renewals manager - benelux|gitlab|ireland, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Renewals Manager - Benelux",
+   "org": "GitLab",
+   "location": "Ireland, UK"
+  },
+  "channel account manager, emea|netbox labs|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Channel Account Manager, EMEA",
+   "org": "NetBox Labs",
+   "location": "UK"
+  },
+  "lead full stack engineer|aker systems|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Lead Full Stack Engineer",
+   "org": "Aker Systems",
+   "location": "UK"
+  },
+  "software engineer supernetwork|twilio|ireland": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Software Engineer Supernetwork",
+   "org": "Twilio",
+   "location": "Ireland"
+  },
+  "product support engineer - uk remote|formlabs|ireland, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Product Support Engineer - UK Remote",
+   "org": "Formlabs",
+   "location": "Ireland, UK"
+  },
+  "full-stack engineer (backend leaning) - payments engineering|elevenlabs|europe, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "org": "Elevenlabs",
+   "location": "Europe, USA"
+  },
+  "senior software engineer, dom lws|mozilla|netherlands": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Software Engineer, DOM LWS",
+   "org": "Mozilla",
+   "location": "Netherlands"
+  },
+  "advanced support specialist rms|cloudbeds|latam": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Advanced Support Specialist RMS",
+   "org": "Cloudbeds",
+   "location": "LATAM"
+  },
+  "sr. specialist solutions architect - data engineering & warehousing uae|databricks|uae": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
+   "org": "Databricks",
+   "location": "UAE"
+  },
+  "product data scientist - new york|conveo.ai|belgium, uk, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Product Data Scientist - New York",
+   "org": "Conveo.ai",
+   "location": "Belgium, UK, USA"
+  },
+  "ecosystem sales manager - benelux|gitlab|netherlands": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Ecosystem Sales Manager - Benelux",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "account manager, emea channel - sharegate|workleap|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Account Manager, EMEA Channel - ShareGate",
+   "org": "Workleap",
+   "location": "UK"
+  },
+  "account director, central and eastern europe / ukraine|openai|poland": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Account Director, Central and Eastern Europe / Ukraine",
+   "org": "OpenAI",
+   "location": "Poland"
+  },
+  "sales development representative- uk german speaker|netbox labs|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Sales Development Representative- UK German Speaker",
+   "org": "NetBox Labs",
+   "location": "UK"
+  },
+  "crm specialist \u2013 lifecycle marketing & retention|cookunity|argentina": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "CRM Specialist \u2013 Lifecycle Marketing & Retention",
+   "org": "CookUnity",
+   "location": "Argentina"
+  },
+  "lead data engineer (active sc clearance)|aker systems|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Lead Data Engineer (Active SC clearance)",
+   "org": "Aker Systems",
+   "location": "UK"
+  },
+  "software engineer (l2) supernetwork|twilio|estonia": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Software Engineer (L2) Supernetwork",
+   "org": "Twilio",
+   "location": "Estonia"
+  },
+  "lead solutions engineer|veriff|estonia, spain, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Lead Solutions Engineer",
+   "org": "Veriff",
+   "location": "Estonia, Spain, UK"
+  },
+  "manager of mid-market customer success - emea|ashby|europe": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Manager of Mid-Market Customer Success - EMEA",
+   "org": "Ashby",
+   "location": "Europe"
+  },
+  "data lead|rundoo|philippines": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Data Lead",
+   "org": "Rundoo",
+   "location": "Philippines"
+  },
+  "field application engineer - uk remote|formlabs|ireland, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Field Application Engineer - UK Remote",
+   "org": "Formlabs",
+   "location": "Ireland, UK"
+  },
+  "full-stack engineer (backend leaning) - platform engineering|elevenlabs|europe, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "org": "Elevenlabs",
+   "location": "Europe, USA"
+  },
+  "freelance product matching technician|farfetch|portugal": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Freelance Product Matching Technician",
+   "org": "FARFETCH",
+   "location": "Portugal"
+  },
+  "director of data science|revenuecat|emea, latam, canada, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Director of Data Science",
+   "org": "RevenueCat",
+   "location": "EMEA, LATAM, Canada, USA"
+  },
+  "head of ai startups, emea|stripe|france, germany, ireland, sweden, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Head of AI Startups, EMEA",
+   "org": "Stripe",
+   "location": "France, Germany, Ireland, Sweden, UK"
+  },
+  "performance marketing specialist (12-month contract)|shopfully|italy": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Performance Marketing Specialist (12-month Contract)",
+   "org": "ShopFully",
+   "location": "Italy"
+  },
+  "senior security grc engineer|mozilla|sweden": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Security GRC Engineer",
+   "org": "Mozilla",
+   "location": "Sweden"
+  },
+  "senior institutional business development|nethermind|singapore": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Senior Institutional Business Development",
+   "org": "Nethermind",
+   "location": "Singapore"
+  },
+  "advanced support specialist - integrations|cloudbeds|czechia, greece, ireland, poland, portugal, romania, uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Advanced Support Specialist - Integrations",
+   "org": "Cloudbeds",
+   "location": "Czechia, Greece, Ireland, Poland, Portugal, Romania, UK"
+  },
+  "enterprise account executive - public sector|databricks|uk": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Enterprise Account Executive - Public Sector",
+   "org": "Databricks",
+   "location": "UK"
+  },
+  "product manager - new york|conveo.ai|belgium, uk, usa": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Product Manager - New york",
+   "org": "Conveo.ai",
+   "location": "Belgium, UK, USA"
+  },
+  "team lead, accounts payable|instructure|philippines": {
+   "first_seen": "2026-12-20T13:18:34+00:00",
+   "last_seen": "2026-12-20T13:18:34+00:00",
+   "title": "Team Lead, Accounts Payable",
+   "org": "Instructure",
+   "location": "Philippines"
   }
  }
 }
