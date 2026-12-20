@@ -3,7 +3,7 @@
  "name": "Federal Register \u2014 newest federal documents",
  "category": "government",
  "source": "https://www.federalregister.gov",
- "collected_at": "2026-12-19T22:07:54+00:00",
+ "collected_at": "2026-12-20T00:57:00+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 1830,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T20:01:44+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-11-29T01:15:25+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-19T22:07:54+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T00:57:00+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -500,7 +500,7 @@
   },
   "combined notice of filings|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Combined Notice of Filings",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -514,7 +514,7 @@
   },
   "combined notice of filings #1|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Combined Notice of Filings #1",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -724,7 +724,7 @@
   },
   "new postal products|postal regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "New Postal Products",
    "org": "Postal Regulatory Commission",
    "location": null
@@ -773,14 +773,14 @@
   },
   "formations of, acquisitions by, and mergers of bank holding companies|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
    "org": "Federal Reserve System",
    "location": null
   },
   "change in bank control notices; acquisitions of shares of a bank or bank holding company|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
    "org": "Federal Reserve System",
    "location": null
@@ -829,7 +829,7 @@
   },
   "sunshine act meetings|nuclear regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Sunshine Act Meetings",
    "org": "Nuclear Regulatory Commission",
    "location": null
@@ -892,7 +892,7 @@
   },
   "marine mammals and endangered species|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Marine Mammals and Endangered Species",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
@@ -962,7 +962,7 @@
   },
   "information collections being reviewed by the federal communications commission under delegated authority|federal communications commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Information Collections Being Reviewed by the Federal Communications Commission Under Delegated Authority",
    "org": "Federal Communications Commission",
    "location": null
@@ -1494,7 +1494,7 @@
   },
   "self-regulatory organizations; miax sapphire, llc; notice of filing and immediate effectiveness of a proposed rule chang|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; MIAX Sapphire, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Sapphire Options Exchange Fee Schedule To Exclude Options Volume Executed During Extended Trading Ho",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -1508,14 +1508,14 @@
   },
   "self-regulatory organizations; miax pearl, llc; notice of filing and immediate effectiveness of a proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; MIAX PEARL, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Pearl Options Exchange Fee Schedule To Exclude Options Volume Executed During Extended Trading Hours Fr",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; miami international securities exchange, llc; notice of filing and immediate effectivenes|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Fee Schedule To Exclude Options Volume Executed During Extended Trading Hours F",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2187,7 +2187,7 @@
   },
   "agency information collection activities; submission to the office of management and budget (omb) for review and approva|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Type-Approval Requirements for Vessel Monitoring Systems (VMS)",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
@@ -2614,7 +2614,7 @@
   },
   "agency information collection activities; submission to the office of management and budget (omb) for review and approva|commerce department, census bureau|": {
    "first_seen": "2026-11-19T13:05:40+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; National Survey of Children's Health",
    "org": "Commerce Department, Census Bureau",
    "location": null
@@ -3041,7 +3041,7 @@
   },
   "submission for omb review; comment request|agriculture department|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Submission for OMB Review; Comment Request",
    "org": "Agriculture Department",
    "location": null
@@ -3279,7 +3279,7 @@
   },
   "self-regulatory organizations; investors exchange llc; notice of filing and immediate effectiveness of proposed rule cha|securities and exchange commission|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.270 Clearly Erroneous Executions",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -4889,7 +4889,7 @@
   },
   "fisheries of the south atlantic; southeast data, assessment, and review; public meeting|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-11-26T08:16:54+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Fisheries of the South Atlantic; Southeast Data, Assessment, and Review; Public Meeting",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
@@ -5687,7 +5687,7 @@
   },
   "information collection being reviewed by the federal communications commission under delegated authority|federal communications commission|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
    "org": "Federal Communications Commission",
    "location": null
@@ -6471,7 +6471,7 @@
   },
   "foreign endangered species; receipt of permit applications|interior department, fish and wildlife service|": {
    "first_seen": "2026-12-03T13:24:18+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Foreign Endangered Species; Receipt of Permit Applications",
    "org": "Interior Department, Fish and Wildlife Service",
    "location": null
@@ -10440,7 +10440,7 @@
   },
   "agency information collection activities: submission for omb review; comment request|health and human services department, centers for medicare & medicaid services|": {
    "first_seen": "2026-12-12T11:04:54+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
    "org": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
    "location": null
@@ -11679,7 +11679,7 @@
   },
   "agency information collection activities: notice of request for extension of a currently approved information collection|transportation department, federal highway administration|": {
    "first_seen": "2026-12-17T16:34:18+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities: Notice of Request for Extension of a Currently Approved Information Collection",
    "org": "Transportation Department, Federal Highway Administration",
    "location": null
@@ -12631,539 +12631,539 @@
   },
   "removal of needs-based refugee act assistance from the list of public income-maintenance payments in the definition of a|social security administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
    "org": "Social Security Administration",
    "location": null
   },
   "1675 mhz and 2020 mhz auction (1675-1695 mhz and 2020-2025 mhz)|federal communications commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
    "org": "Federal Communications Commission",
    "location": null
   },
   "unleashing licensed spectrum for direct-to-device; single network future: supplemental coverage from space|federal communications commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
    "org": "Federal Communications Commission",
    "location": null
   },
   "responsibilities of sponsors and investigators for clinical investigations of drugs and biological products|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "federal management regulation; disposition of federal firearms|general services administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Federal Management Regulation; Disposition of Federal Firearms",
    "org": "General Services Administration",
    "location": null
   },
   "fisheries of the northeastern united states; framework adjustments to northeast multispecies, monkfish, northeast skate |commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "atlantic highly migratory species; pelagic and demersal indicator species regulations|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "heavy-walled rectangular welded carbon steel pipes and tubes from mexico: final results of antidumping duty changed circ|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "certain freight rail couplers and parts thereof from mexico: preliminary results and rescission, in part, of antidumping|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "reef fish fishery of the gulf of america; partial holdback of commercial quota for the deep-water grouper complex|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "potassium phosphate salts from china; determinations|international trade commission,|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Potassium Phosphate Salts from China; Determinations",
    "org": "International Trade Commission,",
    "location": null
   },
   "certain wireless communication devices and components thereof; notice of a commission determination to review in part a |international trade commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review in Part a Final Initial Determination Finding No Violation; Commission Final Determination Finding No Violation of Section 337; Te",
    "org": "International Trade Commission",
    "location": null
   },
   "foreign-trade zone (ftz) 31, notification of proposed production activity; traxys north america; (ferromanganese briquet|commerce department, foreign-trade zones board|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Foreign-Trade Zone (FTZ) 31, Notification of Proposed Production Activity; Traxys North America; (Ferromanganese Briquettes); Granite City, Illinois",
    "org": "Commerce Department, Foreign-Trade Zones Board",
    "location": null
   },
   "establishment and amendment of united states area navigation routes t-356, t-358, t-398, and t-582; eastern united state|transportation department, federal aviation administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
   },
   "paper file folders from the people's republic of china: initiation of circumvention inquiries on the antidumping duty or|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Paper File Folders From the People's Republic of China: Initiation of Circumvention Inquiries on the Antidumping Duty Order",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "takes of marine mammals incidental to specified activities; taking marine mammals incidental to juneau international air|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Juneau International Airport Rock Dump Fuel Terminal Reconstruction Project in Juneau, Alaska",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "duke energy progress, llc.; brunswick steam electric plant, units 1 and 2; subsequent license renewal application|nuclear regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Duke Energy Progress, LLC.; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application",
    "org": "Nuclear Regulatory Commission",
    "location": null
   },
   "foreign-trade zone (ftz) 265, notification of proposed production activity; unimacts company; (steel tubes and tube spli|commerce department, foreign-trade zones board|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Foreign-Trade Zone (FTZ) 265, Notification of Proposed Production Activity; Unimacts Company; (Steel Tubes and Tube Splices); Conroe, Texas",
    "org": "Commerce Department, Foreign-Trade Zones Board",
    "location": null
   },
   "tengrove etf trust and tengrove llc|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "TenGrove ETF Trust and TenGrove LLC",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "administrative declaration of an economic injury disaster for the state of new jersey|small business administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Administrative Declaration of an Economic Injury Disaster for the State of NEW JERSEY",
    "org": "Small Business Administration",
    "location": null
   },
   "notice of an extension of a currently approved information collection: omb no.: 0575-0043, self-help technical assistanc|agriculture department, rural housing service|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Notice of an Extension of a Currently Approved Information Collection: OMB No.: 0575-0043, Self-Help Technical Assistance Grants",
    "org": "Agriculture Department, Rural Housing Service",
    "location": null
   },
   "notice announcing upward bound program competition|education department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Notice Announcing Upward Bound Program Competition",
    "org": "Education Department",
    "location": null
   },
   "fisheries of the exclusive economic zone off alaska; pacific cod by catcher vessels greater than or equal to 50 feet len|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "medical devices; hematology and pathology devices; classification of the adamts13 (a disintegrin and metalloprotease wit|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "calaveras county water district; notice of intent to file license application, filing of pre-application document, appro|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Calaveras County Water District; Notice of Intent To File License Application, Filing of Pre-Application Document, Approving Use of the Traditional Licensing Process",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "saranac hydro, llc; notice of preliminary permit application accepted for filing and soliciting comments, motions to int|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Saranac Hydro, LLC; Notice of Preliminary Permit Application Accepted for Filing and Soliciting Comments, Motions To Intervene, and Competing Applications",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "cook inlet lng, llc; notice of scoping period requesting comments on environmental issues for the planned cook inlet lng|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Cook Inlet LNG, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Cook Inlet LNG Project",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "national organic program: 2027 sunset review and substance renewals-national list of allowed and prohibited substances|agriculture department, agricultural marketing service|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
    "org": "Agriculture Department, Agricultural Marketing Service",
    "location": null
   },
   "recommendations to reduce the risk of transmission of mycobacterium tuberculosis (mtb) by human cells, tissues, and cell|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "recommendations to reduce the risk of transmission of disease agents associated with sepsis by human cells, tissues, and|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "certain mammography systems with focal spot compensation technology and components thereof, including x-ray tubes; notic|international trade commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes; Notice of Institution of Investigation",
    "org": "International Trade Commission",
    "location": null
   },
   "notice of receipt of amended complaint; solicitation of comments relating to the public interest|international trade commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Notice of Receipt of Amended Complaint; Solicitation of Comments Relating to the Public Interest",
    "org": "International Trade Commission",
    "location": null
   },
   "rhodes pharmaceuticals llc, et al.; withdrawal of approval of 23 abbreviated new drug applications|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "international competitive services: discontinuation of airmail m-bags and changes to international priority airmail serv|postal service|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "International Competitive Services: Discontinuation of Airmail M-bags and Changes to International Priority Airmail Service",
    "org": "Postal Service",
    "location": null
   },
   "agency information collection activities; submission for office of management and budget review; comment request; focus |health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "agency information collection activities; submission for office of management and budget review; comment request; regist|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fe",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "agency information collection activities; submission for office of management and budget review; comment request; time a|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "south atlantic fishery management council (council)-public meetings|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "South Atlantic Fishery Management Council (Council)-Public Meetings",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "agency information collection activities; submission for office of management and budget review; comment request; protec|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "determination that adlarity (donepezil hydrochloride) transdermal system, 5 milligrams/day and 10 milligrams/day, were n|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "notice of intent to prepare resource management plans in southern utah and an associated environmental impact statement|interior department, land management bureau|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Notice of Intent To Prepare Resource Management Plans in Southern Utah and an Associated Environmental Impact Statement",
    "org": "Interior Department, Land Management Bureau",
    "location": null
   },
   "brass rod from brazil: final results of antidumping duty administrative review; 2023-2025|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Brass Rod From Brazil: Final Results of Antidumping Duty Administrative Review; 2023-2025",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "citric acid and certain citrate salts from belgium: final results of antidumping duty administrative review; 2024-2025|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Citric Acid and Certain Citrate Salts From Belgium: Final Results of Antidumping Duty Administrative Review; 2024-2025",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "certain activated carbon from the people's republic of china: final results of antidumping duty administrative review; 2|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Certain Activated Carbon From the People's Republic of China: Final Results of Antidumping Duty Administrative Review; 2024-2025",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "perfluoroalkoxy alkane from india: postponement of preliminary determination in the less-than-fair-value investigation|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Perfluoroalkoxy Alkane From India: Postponement of Preliminary Determination in the Less-Than-Fair-Value Investigation",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "wood mouldings and millwork products from the people's republic of china: rescission of countervailing duty administrati|commerce department, international trade administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Wood Mouldings and Millwork Products From the People's Republic of China: Rescission of Countervailing Duty Administrative Review; 2025; Correction",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "dodge & cox funds and dodge & cox|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Dodge & Cox Funds and Dodge & Cox",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "organic certification cost share program (occsp); extension of application deadline|agriculture department, commodity credit corporation|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
    "org": "Agriculture Department, Commodity Credit Corporation",
    "location": null
   },
   "safety zones; fireworks displays in the uscg east district-philadelphia, pa|homeland security department, coast guard|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Safety Zones; Fireworks Displays in the USCG East District-Philadelphia, PA",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "safety zone; lower mississippi river, natchez, ms|homeland security department, coast guard|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Safety Zone; Lower Mississippi River, Natchez, MS",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "agency information collection activities: submission to omb for review and approval; public comment request; healthy sta|health and human services department, health resources and services administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Healthy Start Evaluation and Quality Improvement, OMB No. 0915-0338-Revision",
    "org": "Health and Human Services Department, Health Resources and Services Administration",
    "location": null
   },
   "revisions to occupational radiation protection requirements to support reform of nuclear reactor testing|energy department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
    "org": "Energy Department",
    "location": null
   },
   "regulations for grazing administration, exclusive of alaska|interior department,|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Regulations for Grazing Administration, Exclusive of Alaska",
    "org": "Interior Department,",
    "location": null
   },
   "export administration regulations: combined space reform (csr)|commerce department, industry and security bureau|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Export Administration Regulations: Combined Space Reform (CSR)",
    "org": "Commerce Department, Industry and Security Bureau",
    "location": null
   },
   "international traffic in arms regulations: u.s. munitions list categories iv and xv|state department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
    "org": "State Department",
    "location": null
   },
   "bulk manufacturer of controlled substances application: noramco|justice department, drug enforcement administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Bulk Manufacturer of Controlled Substances Application: Noramco",
    "org": "Justice Department, Drug Enforcement Administration",
    "location": null
   },
   "importer of controlled substances application: janssen pharmaceuticals inc.|justice department, drug enforcement administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Importer of Controlled Substances Application: Janssen Pharmaceuticals Inc.",
    "org": "Justice Department, Drug Enforcement Administration",
    "location": null
   },
   "importation of fresh mombin fruit from mexico into the continental united states|agriculture department, animal and plant health inspection service|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Importation of Fresh Mombin Fruit From Mexico Into the Continental United States",
    "org": "Agriculture Department, Animal and Plant Health Inspection Service",
    "location": null
   },
   "importation of fresh mamey sapote fruit from mexico into the continental united states|agriculture department, animal and plant health inspection service|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Importation of Fresh Mamey Sapote Fruit from Mexico into the Continental United States",
    "org": "Agriculture Department, Animal and Plant Health Inspection Service",
    "location": null
   },
   "pacific island fisheries; 2026-2028 annual catch limits and accountability measures for deepwater shrimp and precious co|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "information collection: regulatory issue summary, importance of giving the nrc advance notice of intent to pursue licens|nuclear regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Information Collection: Regulatory Issue Summary, Importance of Giving the NRC Advance Notice of Intent To Pursue License Renewal",
    "org": "Nuclear Regulatory Commission",
    "location": null
   },
   "child nutrition programs: aligning program requirements with the 2025-2030 dietary guidelines for americans|agriculture department, food and nutrition administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
    "org": "Agriculture Department, Food and Nutrition Administration",
    "location": null
   },
   "agency information collection activity under omb review: title vi as it applies to fta grant programs|transportation department, federal transit administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activity Under OMB Review: Title VI as It Applies to FTA Grant Programs",
    "org": "Transportation Department, Federal Transit Administration",
    "location": null
   },
   "agency information collection activity under omb review: metropolitan and statewide and nonmetropolitan transportation p|transportation department, federal transit administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activity Under OMB Review: Metropolitan and Statewide and Nonmetropolitan Transportation Planning",
    "org": "Transportation Department, Federal Transit Administration",
    "location": null
   },
   "agency information collection activity under omb review: pre-award, post-delivery audit requirements under buy america.|transportation department, federal transit administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Agency Information Collection Activity Under OMB Review: Pre-Award, Post-Delivery Audit Requirements Under Buy America.",
    "org": "Transportation Department, Federal Transit Administration",
    "location": null
   },
   "prevention of alcohol misuse and prohibited drug use in transit operations|transportation department, federal transit administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Prevention of Alcohol Misuse and Prohibited Drug Use in Transit Operations",
    "org": "Transportation Department, Federal Transit Administration",
    "location": null
   },
   "energy northwest new nuclear, llc; cascade advanced energy generating station; exemption|nuclear regulatory commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Energy Northwest New Nuclear, LLC; Cascade Advanced Energy Generating Station; Exemption",
    "org": "Nuclear Regulatory Commission",
    "location": null
   },
   "announcement of the under secretary of war (personnel and readiness)'s issuance of memorandum regarding transition assis|defense department,|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Announcement of the Under Secretary of War (Personnel and Readiness)'s Issuance of Memorandum Regarding Transition Assistance Management Program Eligibility",
    "org": "Defense Department,",
    "location": null
   },
   "specially designated global terrorist designations of sa'ad bin atef al-awlaki and ibrahim ahmed mahmoud al-qosi|state department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Specially Designated Global Terrorist Designations of Sa'ad bin Atef al-Awlaki and Ibrahim Ahmed Mahmoud al-Qosi",
    "org": "State Department",
    "location": null
   },
   "specially designated global terrorist designation of maniac murder cult|state department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Specially Designated Global Terrorist Designation of Maniac Murder Cult",
    "org": "State Department",
    "location": null
   },
   "foreign terrorist organization designation of maniac murder cult|state department|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Foreign Terrorist Organization Designation of Maniac Murder Cult",
    "org": "State Department",
    "location": null
   },
   "filing of food additive petition from clean works, inc.; hydroxyl radicals as an antimicrobial agent|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Filing of Food Additive Petition From Clean Works, Inc.; Hydroxyl Radicals as an Antimicrobial Agent",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "self-regulatory organizations; memx llc; notice of filing and immediate effectiveness of a proposed rule change to estab|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan Governing the",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; texas stock exchange llc; notice of filing of a proposed rule change to amend rule 16.413|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 16.413 (Voting Rights), Delete Supplementary Material .01 to Rule 16.413, and Make Conforming Changes to Supplementary Materia",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations: notice of filing and immediate effectiveness of a proposed rule change by miax pearl, llc|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations: Notice of Filing and Immediate Effectiveness of a Proposed Rule Change by MIAX PEARL, LLC To Amend the MIAX Pearl Equities Fee Schedule To Establish Fees for Industry Members Related to Reasonably Budgeted CAT",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; investors exchange llc; notice of filing and immediate effectiveness of a proposed rule c|securities and exchange commission|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Supplementary Material .04 to IEX Rule 23.150(h) To Change One of the Values in the Options Risk Paramete",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "pipeline safety: repair criteria for hazardous liquid and gas transmission pipelines|transportation department, pipeline and hazardous materials safety administration|": {
    "first_seen": "2026-12-19T14:09:58+00:00",
-   "last_seen": "2026-12-19T22:07:54+00:00",
+   "last_seen": "2026-12-20T00:57:00+00:00",
    "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
    "org": "Transportation Department, Pipeline and Hazardous Materials Safety Administration",
    "location": null
