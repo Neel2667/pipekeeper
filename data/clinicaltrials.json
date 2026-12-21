@@ -3,7 +3,7 @@
  "name": "ClinicalTrials.gov \u2014 freshly updated studies",
  "category": "government",
  "source": "https://clinicaltrials.gov",
- "collected_at": "2026-12-21T02:03:13+00:00",
+ "collected_at": "2026-12-21T08:53:02+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 2302,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T22:34:07+00:00",
-   "jobs": 100,
-   "new": 95
-  },
   {
    "at": "2026-12-01T11:50:29+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-21T02:03:13+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-21T08:53:02+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -535,7 +535,7 @@
   },
   "a safety, reactogenicity and immunogenicity trial of rvx-scpd9 booster intranasal covid-19 vaccine|national institute of allergy and infectious diseases (niaid)|not_yet_recruiting": {
    "first_seen": "2026-11-15T10:13:53+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Safety, Reactogenicity and Immunogenicity Trial of RVX-sCPD9 Booster Intranasal COVID-19 Vaccine",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "NOT_YET_RECRUITING"
@@ -934,7 +934,7 @@
   },
   "a study to learn about salanersen's (biib115) effects on movement and its safety in participants aged 15 to 60 years wit|biogen|recruiting": {
    "first_seen": "2026-11-15T10:13:53+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety in Participants Aged 15 to 60 Years With Spinal Muscular Atrophy (SMA) Who Are Either New to SMA Treatment or Were Previously Treated With Risdiplam",
    "org": "Biogen",
    "location": "RECRUITING"
@@ -2677,7 +2677,7 @@
   },
   "trial of 225ac-dotatate (ryz101) in subjects with er+, her2-negative unresectable or metastatic breast cancer expressing|rayzebio, inc.|recruiting": {
    "first_seen": "2026-11-18T21:56:27+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Trial of 225Ac-DOTATATE (RYZ101) in Subjects With ER+, HER2-negative Unresectable or Metastatic Breast Cancer Expressing SSTRs.",
    "org": "RayzeBio, Inc.",
    "location": "RECRUITING"
@@ -4721,7 +4721,7 @@
   },
   "screening protocol|national center for complementary and integrative health (nccih)|not_yet_recruiting": {
    "first_seen": "2026-11-24T00:50:46+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Screening Protocol",
    "org": "National Center for Complementary and Integrative Health (NCCIH)",
    "location": "NOT_YET_RECRUITING"
@@ -8431,7 +8431,7 @@
   },
   "a study of milvexian in participants after a recent acute coronary syndrome|janssen research & development, llc|completed": {
    "first_seen": "2026-12-02T10:52:41+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome",
    "org": "Janssen Research & Development, LLC",
    "location": "COMPLETED"
@@ -12862,7 +12862,7 @@
   },
   "establishment of biobank of nasal epithelium samples from healthy volunteers|national institute of allergy and infectious diseases (niaid)|not_yet_recruiting": {
    "first_seen": "2026-12-11T20:51:54+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Establishment of Biobank of Nasal Epithelium Samples From Healthy Volunteers",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "NOT_YET_RECRUITING"
@@ -12897,7 +12897,7 @@
   },
   "recover-tlc semaglutide treatment trial|national institute of allergy and infectious diseases (niaid)|not_yet_recruiting": {
    "first_seen": "2026-12-11T20:51:54+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "RECOVER-TLC Semaglutide Treatment Trial",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "NOT_YET_RECRUITING"
@@ -13912,7 +13912,7 @@
   },
   "a study of the efficacy and safety of bcd-281 in patients with relapsing-remitting multiple sclerosis|biocad|active_not_recruiting": {
    "first_seen": "2026-12-16T01:10:52+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
    "org": "Biocad",
    "location": "ACTIVE_NOT_RECRUITING"
@@ -15501,7 +15501,7 @@
   },
   "testing the addition of an anti-cancer drug, camonsertib, to radiation therapy for recurrent head and neck squamous cell|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-12-17T16:34:16+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
@@ -15837,637 +15837,637 @@
   },
   "family model dsme in fbos in the rmi|university of arkansas|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Family Model DSME in FBOs in the RMI",
    "org": "University of Arkansas",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "online sleep and fatigue management education for first time mothers after birth|medipol university|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Online Sleep and Fatigue Management Education for First Time Mothers After Birth",
    "org": "Medipol University",
    "location": "NOT_YET_RECRUITING"
   },
   "a protocol of icotrokinra therapy in adult and adolescent participants with moderately to severely active ulcerative col|janssen research & development, llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
    "org": "Janssen Research & Development, LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "changes in cardiac contractility with age: an exploratory study|university hospital, grenoble|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Changes in Cardiac Contractility With Age: An Exploratory Study",
    "org": "University Hospital, Grenoble",
    "location": "NOT_YET_RECRUITING"
   },
   "the study is an observational post-market follow-up program to evaluate long term (5 years) safety of mentor breast impl|johnson & johnson medical (shanghai) ltd.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "The Study is an Observational Post-market Follow-up Program to Evaluate Long Term (5 Years) Safety of Mentor Breast Implants in Chinese Population",
    "org": "Johnson & Johnson Medical (Shanghai) Ltd.",
    "location": "RECRUITING"
   },
   "medtronic cardiac surgery pmcf registry|medtronic|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Medtronic Cardiac Surgery PMCF Registry",
    "org": "Medtronic",
    "location": "RECRUITING"
   },
   "safety, tolerability and efficacy of rgh-202 in social anxiety disorder (stage)|gedeon richter plc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Safety, Tolerability and Efficacy of RGH-202 in Social Anxiety Disorder (STAGE)",
    "org": "Gedeon Richter Plc.",
    "location": "RECRUITING"
   },
   "a registry study to assess syntheceltm dura repair|depuy synthes products, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Registry Study to Assess SYNTHECELTM Dura Repair",
    "org": "DePuy Synthes Products, Inc.",
    "location": "RECRUITING"
   },
   "one vs. two stents for gallbladder disease|mayo clinic|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "One vs. Two Stents for Gallbladder Disease",
    "org": "Mayo Clinic",
    "location": "RECRUITING"
   },
   "assessment of physician consideration of epro's, from patients with gout, rheumatoid arthritis, sjogren's syndrome or sy|university hospital, strasbourg, france|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Assessment of Physician Consideration of ePRO's, From Patients With Gout, Rheumatoid Arthritis, Sjogren's Syndrome or Systemic Lupus, on the Frequency of Therapeutic Adjustments",
    "org": "University Hospital, Strasbourg, France",
    "location": "RECRUITING"
   },
   "use of stratafix symmetric\u2122 to prevent incisional hernia in gastrointestinal and abdominal surgery|west michigan cancer center|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Use of Stratafix Symmetric\u2122 to Prevent Incisional Hernia in Gastrointestinal and Abdominal Surgery",
    "org": "West Michigan Cancer Center",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "an open-label long-term follow-up study of sat-3247 for participants with duchenne muscular dystrophy including those wh|satellos bioscience, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "An Open-label Long-term Follow-up Study of SAT-3247 for Participants With Duchenne Muscular Dystrophy Including Those Who Participated in SAT-3247-CL-101",
    "org": "Satellos Bioscience, Inc.",
    "location": "RECRUITING"
   },
   "validation of the jvpclinic device for jugular venous pressure measurement in heart failure|jras medical inc.|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Validation of the JVPClinic Device for Jugular Venous Pressure Measurement in Heart Failure",
    "org": "JRAS Medical Inc.",
    "location": "NOT_YET_RECRUITING"
   },
   "study of patritumab deruxtecan in participants with gastrointestinal cancers (mk-1022-011) (herthena-pantumor02)|merck sharp & dohme llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Study of Patritumab Deruxtecan in Participants With Gastrointestinal Cancers (MK-1022-011) (HERTHENA-PanTumor02)",
    "org": "Merck Sharp & Dohme LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "permanent pacemaker implantation after mitral valve surgery - incidence and risk factors|technion, israel institute of technology|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Permanent Pacemaker Implantation After Mitral Valve Surgery - Incidence and Risk Factors",
    "org": "Technion, Israel Institute of Technology",
    "location": "COMPLETED"
   },
   "ai-driven, adaptive radiotherapy workflow for treating participants with intermediate risk prostate cancer|case comprehensive cancer center|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "AI-Driven, Adaptive Radiotherapy Workflow for Treating Participants With Intermediate Risk Prostate Cancer",
    "org": "Case Comprehensive Cancer Center",
    "location": "NOT_YET_RECRUITING"
   },
   "ai-assisted gnw on adolescent emotional distress|peking university|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "AI-assisted GNW on Adolescent Emotional Distress",
    "org": "Peking University",
    "location": "COMPLETED"
   },
   "study of iti-1284 as monotherapy treatment in patients with generalized anxiety disorder|intra-cellular therapies, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Study of ITI-1284 as Monotherapy Treatment in Patients With Generalized Anxiety Disorder",
    "org": "Intra-Cellular Therapies, Inc.",
    "location": "RECRUITING"
   },
   "efficacy of asciminib in chronic phase cml patients with t315i mutations|thomas ernst, prof. dr. med.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Efficacy of Asciminib in Chronic Phase CML Patients With T315I Mutations",
    "org": "Thomas Ernst, Prof. Dr. med.",
    "location": "RECRUITING"
   },
   "efficacy of tezepelumab in peanut oral immunotherapy|national institute of allergy and infectious diseases (niaid)|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Efficacy of Tezepelumab in Peanut Oral Immunotherapy",
    "org": "National Institute of Allergy and Infectious Diseases (NIAID)",
    "location": "RECRUITING"
   },
   "a real-world study of guselkumab in ulcerative colitis and crohn's disease in saudi arabia|janssen research & development, llc|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Real-World Study of Guselkumab in Ulcerative Colitis and Crohn's Disease in Saudi Arabia",
    "org": "Janssen Research & Development, LLC",
    "location": "RECRUITING"
   },
   "car-t long term follow up (ltfu) study|novartis pharmaceuticals|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "CAR-T Long Term Follow Up (LTFU) Study",
    "org": "Novartis Pharmaceuticals",
    "location": "RECRUITING"
   },
   "development of context-adapted quality indicators for early sepsis care in sub-saharan africa - a modified delphi consen|charite university, berlin, germany|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Development of Context-Adapted Quality Indicators for Early Sepsis Care in Sub-Saharan Africa - A Modified Delphi Consensus Procedure",
    "org": "Charite University, Berlin, Germany",
    "location": "RECRUITING"
   },
   "obesity and asthma: clinical, functional, and inflammatory effects|university of sao paulo general hospital|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Obesity and Asthma: Clinical, Functional, and Inflammatory Effects",
    "org": "University of Sao Paulo General Hospital",
    "location": "RECRUITING"
   },
   "intratumoral administration of daromun in non-melanoma skin cancer patients|philogen s.p.a.|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Intratumoral Administration of Daromun in Non-melanoma Skin Cancer Patients",
    "org": "Philogen S.p.A.",
    "location": "COMPLETED"
   },
   "exploratory study of super dc cell injection in preventing recurrence after radical surgery for tumors|shanghai cell therapy group co.,ltd|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Exploratory Study of Super DC Cell Injection in Preventing Recurrence After Radical Surgery for Tumors",
    "org": "Shanghai Cell Therapy Group Co.,Ltd",
    "location": "COMPLETED"
   },
   "fluoride toothpaste with or without green tea rinsing in type ii diabetic orthodontic patients: plaque index over 6 mont|riyam haleem ibrahim|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Fluoride Toothpaste With or Without Green Tea Rinsing in Type II Diabetic Orthodontic Patients: Plaque Index Over 6 Months of Orthodontic Treatment",
    "org": "Riyam Haleem Ibrahim",
    "location": "COMPLETED"
   },
   "outcome study assessing a 75 milligrams (mg) dose of macitentan in patients with pulmonary arterial hypertension|actelion|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
    "org": "Actelion",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a pharmacokinetics study of gzr33 injection at different injection sites|gan & lee pharmaceuticals.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Pharmacokinetics Study of GZR33 Injection at Different Injection Sites",
    "org": "Gan & Lee Pharmaceuticals.",
    "location": "RECRUITING"
   },
   "substudy 01a: zilovertamab vedotin in pediatric and young adult participants with hematologic malignancies or solid tumo|merck sharp & dohme llc|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
    "org": "Merck Sharp & Dohme LLC",
    "location": "RECRUITING"
   },
   "evening glasses filtering blue-cyan and amber light and sleep in healthy adults using screens at home|essilor international|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Evening Glasses Filtering Blue-Cyan and Amber Light and Sleep in Healthy Adults Using Screens at Home",
    "org": "Essilor International",
    "location": "COMPLETED"
   },
   "predictive value of lower limb hypertonia for ndo after sci|shengjing hospital|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Predictive Value of Lower Limb Hypertonia for NDO After SCI",
    "org": "Shengjing Hospital",
    "location": "RECRUITING"
   },
   "effect of different hpv education methods on vaccination intention in young women|emel g\u00fc\u00e7l\u00fc ci\u0307han|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Effect of Different HPV Education Methods on Vaccination Intention in Young Women",
    "org": "Emel G\u00dc\u00c7L\u00dc C\u0130HAN",
    "location": "COMPLETED"
   },
   "a study of jnj-86974680 in participants with advanced non-small cell lung cancer|johnson & johnson enterprise innovation inc.|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of JNJ-86974680 in Participants With Advanced Non-small Cell Lung Cancer",
    "org": "Johnson & Johnson Enterprise Innovation Inc.",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "photo-based error room simulation effects on patient safety and clinical decision-making in nursing students|kocaeli sa\u011fl\u0131k ve teknoloji \u00fcniversitesi|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Photo-Based Error Room Simulation Effects on Patient Safety and Clinical Decision-Making in Nursing Students",
    "org": "Kocaeli Sa\u011fl\u0131k ve Teknoloji \u00dcniversitesi",
    "location": "RECRUITING"
   },
   "laser versus pneumatic lithotripsy for mid-ureteric stones|recep tayyip erdogan hospital pakistan - muzaffargarh|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Laser Versus Pneumatic Lithotripsy for Mid-Ureteric Stones",
    "org": "Recep Tayyip Erdogan Hospital Pakistan - Muzaffargarh",
    "location": "RECRUITING"
   },
   "time-restricted feeding and eating disorder risk|acibadem university|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Time-Restricted Feeding and Eating Disorder Risk",
    "org": "Acibadem University",
    "location": "COMPLETED"
   },
   "a study comparing talquetamab in combination with daratumumab or in combination with daratumumab and pomalidomide versus|janssen research & development, llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After",
    "org": "Janssen Research & Development, LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a study of kivu-107 in participants with locally advanced or metastatic solid tumors|kivu bioscience inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of KIVU-107 in Participants With Locally Advanced or Metastatic Solid Tumors",
    "org": "Kivu Bioscience Inc.",
    "location": "RECRUITING"
   },
   "tralokinumab monotherapy for children with moderate-to-severe atopic dermatitis - trapeds 1 (tralokinumab pediatric tria|leo pharma|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Tralokinumab Monotherapy for Children With Moderate-to-severe Atopic Dermatitis - TRAPEDS 1 (TRAlokinumab PEDiatric Trial no. 1)",
    "org": "LEO Pharma",
    "location": "COMPLETED"
   },
   "lp-168 and obinutuzumab for chronic lymphocytic leukemia/small lymphocytic lymphoma (cll/sll) and variants of this|zulfa omer|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "LP-168 and Obinutuzumab for Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL) and Variants of This",
    "org": "Zulfa Omer",
    "location": "RECRUITING"
   },
   "the feasibility of electrical impedance tomography to guide non-invasive respiratory interventions in chronic respirator|royal free hospital nhs foundation trust|enrolling_by_invitation": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "The Feasibility of Electrical Impedance Tomography to Guide Non-invasive Respiratory Interventions in Chronic Respiratory Disease",
    "org": "Royal Free Hospital NHS Foundation Trust",
    "location": "ENROLLING_BY_INVITATION"
   },
   "a study of tar-200 in combination with cetrelimab versus concurrent chemoradiotherapy in participants with muscle-invasi|janssen research & development, llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
    "org": "Janssen Research & Development, LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "clinical outcomes of stepwise dose-escalated ozone therapy in fibromyalgia|istanbul physical medicine rehabilitation training and research hospital|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Clinical Outcomes of Stepwise Dose-Escalated Ozone Therapy in Fibromyalgia",
    "org": "Istanbul Physical Medicine Rehabilitation Training and Research Hospital",
    "location": "NOT_YET_RECRUITING"
   },
   "bhb-1893 vs. placebo for symptomatic non-obstructive hypertrophic cardiomyopathy|braveheart bio, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "BHB-1893 vs. Placebo for Symptomatic Non-obstructive Hypertrophic Cardiomyopathy",
    "org": "Braveheart Bio, Inc.",
    "location": "RECRUITING"
   },
   "percutaneous neuromodulation and therapeutic exercise in patients with chronic neck pain|universidad de almeria|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Percutaneous Neuromodulation and Therapeutic Exercise in Patients With Chronic Neck Pain",
    "org": "Universidad de Almeria",
    "location": "COMPLETED"
   },
   "leukemia cell cultures for research of new anti-cancer therapies|university hospital, strasbourg, france|unknown": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Leukemia Cell Cultures for Research of New Anti-Cancer Therapies",
    "org": "University Hospital, Strasbourg, France",
    "location": "UNKNOWN"
   },
   "efficacy of botox injection of the masticatory muscles in head &neck cancer patients with trismus after radiotherapy|national taiwan university hospital|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Efficacy of Botox Injection of the Masticatory Muscles in Head &Neck Cancer Patients With Trismus After Radiotherapy",
    "org": "National Taiwan University Hospital",
    "location": "RECRUITING"
   },
   "a long-term extension (lte) study of guselkumab in pediatric participants|janssen research & development, llc|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
    "org": "Janssen Research & Development, LLC",
    "location": "RECRUITING"
   },
   "on the effect of a hybrid health literacy intervention on sexual function and digital health literacy in menopausal wome|kahramanmaras sutcu imam university|enrolling_by_invitation": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "On the Effect of a Hybrid Health Literacy Intervention on Sexual Function and Digital Health Literacy in Menopausal Women",
    "org": "Kahramanmaras Sutcu Imam University",
    "location": "ENROLLING_BY_INVITATION"
   },
   "a study to compare pharmacokinetics, pharmacodynamics and safety of ct-p41 and us-licensed xgeva in healthy japanese mal|celltrion|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study to Compare Pharmacokinetics, Pharmacodynamics and Safety of CT-P41 and US-licensed Xgeva in Healthy Japanese Male Subjects",
    "org": "Celltrion",
    "location": "COMPLETED"
   },
   "efficacy and speed of response of lebrikizumab in high-burden prurigo nodularis patients|university of maryland, baltimore|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Efficacy and Speed of Response of Lebrikizumab in High-Burden Prurigo Nodularis Patients",
    "org": "University of Maryland, Baltimore",
    "location": "RECRUITING"
   },
   "velocity loss, set configuration and executive function after bench press exercise|university of seville|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Velocity Loss, Set Configuration and Executive Function After Bench Press Exercise",
    "org": "University of Seville",
    "location": "COMPLETED"
   },
   "an observational post-marketing study using commercially approved biosense webster (bwi) medical devices for the treatme|biosense webster, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "An Observational Post-marketing Study Using Commercially Approved Biosense Webster (BWI) Medical Devices for the Treatment of Participants With Cardiac Arrhythmias",
    "org": "Biosense Webster, Inc.",
    "location": "RECRUITING"
   },
   "a cohort study (gut microbiota and hcc)|xu yong, md|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "a Cohort Study (Gut Microbiota and HCC)",
    "org": "Xu Yong, MD",
    "location": "RECRUITING"
   },
   "ai-integrated mobile education and self-management in hemodialysis|ataturk university|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "AI-Integrated Mobile Education and Self-Management in Hemodialysis",
    "org": "Ataturk University",
    "location": "COMPLETED"
   },
   "patient reported experiences and outcomes associated with standard c-section wound closure versus stratafix/dermabond pr|north york general hospital|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Patient Reported Experiences and Outcomes Associated With Standard C-Section Wound Closure Versus STRATAFIX/DERMABOND PRINEO Wound Closure (CS-PREO)",
    "org": "North York General Hospital",
    "location": "COMPLETED"
   },
   "a study of lebrikizumab in participants with uncontrolled asthma on inhaled corticosteroids and a second controller medi|hoffmann-la roche|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of Lebrikizumab in Participants With Uncontrolled Asthma on Inhaled Corticosteroids and a Second Controller Medication",
    "org": "Hoffmann-La Roche",
    "location": "COMPLETED"
   },
   "impact of artificial intelligence-based 3d modelling of breast cancer on the experience of surgical decision making by p|university health network, toronto|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Impact of Artificial Intelligence-based 3D Modelling of Breast Cancer on the Experience of Surgical Decision Making by Patients and Surgeons",
    "org": "University Health Network, Toronto",
    "location": "NOT_YET_RECRUITING"
   },
   "study of izalontamab brengitecan (bms-986507) versus platinum-based chemotherapy with or without amivantamab for egfr-mu|bristol-myers squibb|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
    "org": "Bristol-Myers Squibb",
    "location": "RECRUITING"
   },
   "home exercise program for prevention of acute low back pain recurrence|hospital san carlos, madrid|terminated": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Home Exercise Program for Prevention of Acute Low Back Pain Recurrence",
    "org": "Hospital San Carlos, Madrid",
    "location": "TERMINATED"
   },
   "effect of q angle and bmi on dynamic balance in spastic diplegic children|cairo university|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Effect of Q Angle and BMI on Dynamic Balance in Spastic Diplegic Children",
    "org": "Cairo University",
    "location": "COMPLETED"
   },
   "nipocalimab in moderate to severe sjogren's disease|janssen research & development, llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Nipocalimab in Moderate to Severe Sjogren's Disease",
    "org": "Janssen Research & Development, LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "effect of silymarin in patients with steatotic liver disease associated with metabolic dysfunction - the siliver trial|camila ribeiro de avelar|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Effect of Silymarin in Patients With Steatotic Liver Disease Associated With Metabolic Dysfunction - The SILIVER Trial",
    "org": "Camila Ribeiro de Avelar",
    "location": "COMPLETED"
   },
   "comparing different treatment lengths for venetoclax in older people with newly diagnosed acute myeloid leukemia (a myel|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Comparing Different Treatment Lengths for Venetoclax in Older People With Newly Diagnosed Acute Myeloid Leukemia (A MyeloMATCH Treatment Trial)",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "testing the impact of an anti-cancer drug, atezolizumab, after surgery to prevent early stage non-small cell lung cancer|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Testing the Impact of an Anti-Cancer Drug, Atezolizumab, After Surgery to Prevent Early Stage Non-small Cell Lung Cancer From Returning, AASI-NSCLC Trial",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "cohort for bardet-bield syndrome and alstr\u00f6m syndrome for translational research monocentric interventional study|university hospital, strasbourg, france|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "COhort for Bardet-Bield Syndrome and Alstr\u00f6m Syndrome for Translational Research Monocentric Interventional Study",
    "org": "University Hospital, Strasbourg, France",
    "location": "RECRUITING"
   },
   "computer-guided arthrocentesis for temporomandibular joint internal derangement copy|cairo university|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Computer-Guided Arthrocentesis for Temporomandibular Joint Internal Derangement Copy",
    "org": "Cairo University",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a study of jnj-68284528, a chimeric antigen receptor t cell (car-t) therapy directed against b-cell maturation antigen (|janssen research & development, llc|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of JNJ-68284528, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against B-cell Maturation Antigen (BCMA) in Participants With Multiple Myeloma",
    "org": "Janssen Research & Development, LLC",
    "location": "ACTIVE_NOT_RECRUITING"
   },
   "a post authorization registry study of participants treated with leqembi|eisai limited|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Post Authorization Registry Study of Participants Treated With LEQEMBI",
    "org": "Eisai Limited",
    "location": "RECRUITING"
   },
   "a comparative pharmacokinetic study of budesonide delayed release tablet d23a (d23)|triastek, lnc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Comparative Pharmacokinetic Study of Budesonide Delayed Release Tablet D23A (D23)",
    "org": "Triastek, lnc.",
    "location": "RECRUITING"
   },
   "personalized immunotherapy in adults with advanced cancers immunotherapy in adults with advanced cancers|aaron miller|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Personalized Immunotherapy in Adults With Advanced Cancers Immunotherapy in Adults With Advanced Cancers",
    "org": "Aaron Miller",
    "location": "COMPLETED"
   },
   "left atrial strain and cryptogenic stroke|university of pittsburgh|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Left Atrial Strain and Cryptogenic Stroke",
    "org": "University of Pittsburgh",
    "location": "RECRUITING"
   },
   "a study to evaluate mezigdomide, bortezomib and dexamethasone (mezivd) versus pomalidomide, bortezomib and dexamethasone|celgene|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study to Evaluate Mezigdomide, Bortezomib and Dexamethasone (MEZIVd) Versus Pomalidomide, Bortezomib and Dexamethasone (PVd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
    "org": "Celgene",
    "location": "RECRUITING"
   },
   "safespot survivors aim 2|boston medical center|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "SafeSpot Survivors Aim 2",
    "org": "Boston Medical Center",
    "location": "RECRUITING"
   },
   "venetoclax and hma treatment of older and unfit adults with flt3 mutated acute myeloid leukemia (aml) (a myelomatch trea|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Venetoclax and HMA Treatment of Older and Unfit Adults With FLT3 Mutated Acute Myeloid Leukemia (AML) (A MyeloMATCH Treatment Trial)",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "combination therapy for patients with untreated metastatic pancreatic ductal adenocarcinoma|honorhealth research institute|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Combination Therapy for Patients With Untreated Metastatic Pancreatic Ductal Adenocarcinoma",
    "org": "HonorHealth Research Institute",
    "location": "COMPLETED"
   },
   "a study of guselkumab treatment persistence in psoriatic arthritis participants|janssen-cilag ltd.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of Guselkumab Treatment Persistence in Psoriatic Arthritis Participants",
    "org": "Janssen-Cilag Ltd.",
    "location": "RECRUITING"
   },
   "a study of virtuguide system and depuy synthes lapidus implant in participants undergoing lapidus procedure|depuy synthes products, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of VIRTUGUIDE System and DePuy Synthes Lapidus Implant in Participants Undergoing Lapidus Procedure",
    "org": "DePuy Synthes Products, Inc.",
    "location": "RECRUITING"
   },
   "cytalux\u2122for the intraoperative imaging of prostate cancer|indiana university|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "CYTALUX\u2122for the Intraoperative Imaging of Prostate Cancer",
    "org": "Indiana University",
    "location": "COMPLETED"
   },
   "safety and efficacy study of pg2 to treat idiopathic thrombocytopenic purpura (itp) patients|phytohealth corporation|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Safety and Efficacy Study of PG2 to Treat Idiopathic Thrombocytopenic Purpura (ITP) Patients",
    "org": "PhytoHealth Corporation",
    "location": "COMPLETED"
   },
   "cervical radiculopathy imaging using mrn with electrodiagnostic correlation|hospital for special surgery, new york|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Cervical Radiculopathy Imaging Using MRN With Electrodiagnostic Correlation",
    "org": "Hospital for Special Surgery, New York",
    "location": "RECRUITING"
   },
   "a study of tsra-196 in adults with pizz alpha-1 antitrypsin deficiency (aatd)|tessera therapeutics, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of TSRA-196 in Adults With PiZZ Alpha-1 Antitrypsin Deficiency (AATD)",
    "org": "Tessera Therapeutics, Inc.",
    "location": "RECRUITING"
   },
   "a study to test the safety, tolerability, and efficacy of an antibody, regn7999, injected under the skin for the treatme|regeneron pharmaceuticals|terminated": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent \u03b2-thalassemia, Using MRI Scans to Measure Iron ",
    "org": "Regeneron Pharmaceuticals",
    "location": "TERMINATED"
   },
   "benefits of nutritional supplement in cancer care|the hong kong polytechnic university|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Benefits of Nutritional Supplement in Cancer Care",
    "org": "The Hong Kong Polytechnic University",
    "location": "RECRUITING"
   },
   "myelomatch: a screening study to assign people with myeloid cancer to a treatment study or standard of care treatment wi|national cancer institute (nci)|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
    "org": "National Cancer Institute (NCI)",
    "location": "RECRUITING"
   },
   "frailty in kidney transplant recipients during the first year after transplantation|chu de reims|not_yet_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Frailty in Kidney Transplant Recipients During the First Year After Transplantation",
    "org": "CHU de Reims",
    "location": "NOT_YET_RECRUITING"
   },
   "a study of lumateperone versus placebo in participants with major depressive disorder|intra-cellular therapies, inc.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "A Study of Lumateperone Versus Placebo in Participants With Major Depressive Disorder",
    "org": "Intra-Cellular Therapies, Inc.",
    "location": "RECRUITING"
   },
   "olvi-vec combined with platinum plus etoposide therapy in patients with late phase sclc|newsoara hyk biopharmaceutical (shanghai) co., ltd.|recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Olvi-Vec Combined With Platinum Plus Etoposide Therapy in Patients With Late Phase SCLC",
    "org": "Newsoara HYK Biopharmaceutical (Shanghai) Co., Ltd.",
    "location": "RECRUITING"
   },
   "cross-sectoral rehabilitation after stroke (cres)|nordsjaellands hospital|completed": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "Cross-sectoral Rehabilitation After Stroke (CRES)",
    "org": "Nordsjaellands Hospital",
    "location": "COMPLETED"
   },
   "14022 attune cementless rp clinical performance evaluation|depuy orthopaedics|active_not_recruiting": {
    "first_seen": "2026-12-18T13:52:15+00:00",
-   "last_seen": "2026-12-21T02:03:13+00:00",
+   "last_seen": "2026-12-21T08:53:02+00:00",
    "title": "14022 ATTUNE Cementless RP Clinical Performance Evaluation",
    "org": "DePuy Orthopaedics",
    "location": "ACTIVE_NOT_RECRUITING"
