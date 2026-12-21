@@ -3,11 +3,19 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-21T08:53:01+00:00",
- "jobs_on_board": 14,
- "new_this_run": 0,
- "total_tracked": 71,
+ "collected_at": "2026-12-21T18:56:38+00:00",
+ "jobs_on_board": 16,
+ "new_this_run": 1,
+ "total_tracked": 72,
  "jobs": [
+  {
+   "title": "Sabrina Inc. raised (Form D)",
+   "org": "Sabrina Inc.",
+   "location": "Walnut Creek, CA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2170870/000217087026000001/0002170870-26-000001-index.htm",
+   "new_this_run": true
+  },
   {
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
@@ -95,22 +103,9 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/2169761/000101297526001204/0001012975-26-001204-index.htm",
    "new_this_run": false
-  },
-  {
-   "title": "Columbia Capital Equity Partners IX-B, L.P. raised (Form D)",
-   "org": "Columbia Capital Equity Partners IX-B, L.P.",
-   "location": "Alexandria, VA",
-   "detail": "SEC Form D \u00b7 filed 2026-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/0001012975-26-001203-index.htm",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T08:35:10+00:00",
-   "jobs": 5,
-   "new": 0
-  },
   {
    "at": "2026-11-30T22:34:06+00:00",
    "jobs": 5,
@@ -355,6 +350,11 @@
    "at": "2026-12-21T08:53:01+00:00",
    "jobs": 14,
    "new": 0
+  },
+  {
+   "at": "2026-12-21T18:56:38+00:00",
+   "jobs": 16,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -479,7 +479,7 @@
   },
   "peachtree credit fund iv, lp raised (form d)|peachtree credit fund iv, lp|atlanta, ga": {
    "first_seen": "2026-11-19T21:33:38+00:00",
-   "last_seen": "2026-12-14T07:53:06+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Peachtree Credit Fund IV, LP raised (Form D)",
    "org": "Peachtree Credit Fund IV, LP",
    "location": "Atlanta, GA"
@@ -759,101 +759,108 @@
   },
   "ai/ml innovations inc. raised (form d)|ai/ml innovations inc.|victoria": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "AI/ML Innovations Inc. raised (Form D)",
    "org": "AI/ML Innovations Inc.",
    "location": "Victoria"
   },
   "carlin gold corp (cgdcf) raised (form d)|carlin gold corp (cgdcf)|vancouver": {
    "first_seen": "2026-12-16T01:10:51+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Carlin Gold Corp (CGDCF) raised (Form D)",
    "org": "Carlin Gold Corp (CGDCF)",
    "location": "Vancouver"
   },
   "visionaries fund iii gmbh & co. kg raised (form d)|visionaries fund iii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
    "org": "Visionaries Fund III GmbH & Co. KG",
    "location": "Berlin"
   },
   "hpc master fund ii (ontario), l.p. raised (form d)|hpc master fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "HPC Master Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Master Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "hpc feeder fund ii (ontario), l.p. raised (form d)|hpc feeder fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "HPC Feeder Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Feeder Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "kb texas renal, dst raised (form d)|kb texas renal, dst|las vegas, nv": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "KB Texas Renal, DST raised (Form D)",
    "org": "KB Texas Renal, DST",
    "location": "Las Vegas, NV"
   },
   "asana partners fund iv, lp raised (form d)|asana partners fund iv, lp|charlotte, nc": {
    "first_seen": "2026-12-18T00:39:22+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Asana Partners Fund IV, LP raised (Form D)",
    "org": "Asana Partners Fund IV, LP",
    "location": "Charlotte, NC"
   },
   "rythm health, inc. raised (form d)|rythm health, inc.|san francisco, ca": {
    "first_seen": "2026-12-18T13:52:13+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
    "location": "San Francisco, CA"
   },
   "blue wolf capital fund vi, l.p. raised (form d)|blue wolf capital fund vi, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Blue Wolf Capital Fund VI, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI, L.P.",
    "location": "New York, NY"
   },
   "blue wolf capital fund vi-a, l.p. raised (form d)|blue wolf capital fund vi-a, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Blue Wolf Capital Fund VI-A, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI-A, L.P.",
    "location": "New York, NY"
   },
   "columbia capital equity partners ix-a, l.p. raised (form d)|columbia capital equity partners ix-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Columbia Capital Equity Partners IX-A, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-b, l.p. raised (form d)|columbia capital opportunities fund ii-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Columbia Capital Opportunities Fund II-B, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-B, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-a, l.p. raised (form d)|columbia capital opportunities fund ii-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Columbia Capital Opportunities Fund II-A, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital equity partners ix-b, l.p. raised (form d)|columbia capital equity partners ix-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-21T08:53:01+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
    "title": "Columbia Capital Equity Partners IX-B, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-B, L.P.",
    "location": "Alexandria, VA"
+  },
+  "sabrina inc. raised (form d)|sabrina inc.|walnut creek, ca": {
+   "first_seen": "2026-12-21T18:56:38+00:00",
+   "last_seen": "2026-12-21T18:56:38+00:00",
+   "title": "Sabrina Inc. raised (Form D)",
+   "org": "Sabrina Inc.",
+   "location": "Walnut Creek, CA"
   }
  }
 }

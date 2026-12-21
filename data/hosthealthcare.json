@@ -1,9 +1,9 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-21T08:52:58+00:00",
+ "collected_at": "2026-12-21T18:56:34+00:00",
  "jobs_on_board": 15,
- "new_this_run": 0,
- "total_tracked": 41,
+ "new_this_run": 2,
+ "total_tracked": 43,
  "jobs": [
   {
    "title": "EEG Technologist",
@@ -24,8 +24,8 @@
    "new_this_run": false
   },
   {
-   "title": "EEG Technologist",
-   "location": "Houston, TX",
+   "title": "CRNA",
+   "location": "Bigfork, MN",
    "pay_amount": "6,032.5",
    "pay_unit": "week",
    "weeks": 13,
@@ -33,11 +33,29 @@
    "new_this_run": false
   },
   {
-   "title": "CRNA",
-   "location": "Bigfork, MN",
+   "title": "Perfusionist",
+   "location": "Houston, TX",
    "pay_amount": "6,032.5",
    "pay_unit": "week",
    "weeks": 13,
+   "kind": "travel",
+   "new_this_run": true
+  },
+  {
+   "title": "CT Technologist - Allied",
+   "location": "Berlin, VT",
+   "pay_amount": "95.0",
+   "pay_unit": "hour",
+   "weeks": 4,
+   "kind": "local",
+   "new_this_run": true
+  },
+  {
+   "title": "CT Technologist - Allied",
+   "location": "Berlin, VT",
+   "pay_amount": "4,325.5",
+   "pay_unit": "week",
+   "weeks": 4,
    "kind": "travel",
    "new_this_run": false
   },
@@ -121,32 +139,9 @@
    "weeks": 13,
    "kind": "local",
    "new_this_run": false
-  },
-  {
-   "title": "RN - OR-First Assist",
-   "location": "Templeton, CA",
-   "pay_amount": "3,818.0",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
-  },
-  {
-   "title": "RN - OR-First Assist",
-   "location": "Templeton, CA",
-   "pay_amount": "3,818.0",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-01T11:50:24+00:00",
-   "jobs": 15,
-   "new": 1
-  },
   {
    "at": "2026-12-02T10:52:36+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-21T08:52:58+00:00",
    "jobs": 15,
    "new": 0
+  },
+  {
+   "at": "2026-12-21T18:56:34+00:00",
+   "jobs": 15,
+   "new": 2
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -456,7 +456,7 @@
   },
   "rn - nurse manager|bronx, ny": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -582,13 +582,13 @@
   },
   "rn - or-first assist|templeton, ca": {
    "first_seen": "2026-12-09T20:56:47+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "RN - OR-First Assist",
    "location": "Templeton, CA"
   },
   "eeg technologist|fargo, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "EEG Technologist",
    "location": "Fargo, ND"
   },
@@ -624,7 +624,7 @@
   },
   "rn - ldrp|east machias, me": {
    "first_seen": "2026-12-16T21:43:31+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "RN - LDRP",
    "location": "East Machias, ME"
   },
@@ -636,9 +636,21 @@
   },
   "rn - nurse manager|washington, dc": {
    "first_seen": "2026-12-17T21:12:38+00:00",
-   "last_seen": "2026-12-21T08:52:58+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
    "title": "RN - Nurse Manager",
    "location": "Washington, DC"
+  },
+  "perfusionist|houston, tx": {
+   "first_seen": "2026-12-21T18:56:34+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
+   "title": "Perfusionist",
+   "location": "Houston, TX"
+  },
+  "ct technologist - allied|berlin, vt": {
+   "first_seen": "2026-12-21T18:56:34+00:00",
+   "last_seen": "2026-12-21T18:56:34+00:00",
+   "title": "CT Technologist - Allied",
+   "location": "Berlin, VT"
   }
  }
 }
