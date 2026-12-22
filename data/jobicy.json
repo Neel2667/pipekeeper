@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-22T08:53:27+00:00",
+ "collected_at": "2026-12-22T16:45:28+00:00",
  "jobs_on_board": 50,
- "new_this_run": 15,
- "total_tracked": 3431,
+ "new_this_run": 48,
+ "total_tracked": 3479,
  "jobs": [
   {
-   "title": "Programmatic Media Lead",
-   "org": "Thumbtack",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170345-programmatic-media-lead",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Software Engineer, Design Systems",
-   "org": "Thumbtack",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170343-senior-software-engineer-design-systems",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Sales Strategy & Operations",
-   "org": "Thumbtack",
-   "location": "USA",
+   "title": "Engineering Director",
+   "org": "Synthesia",
+   "location": "UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/170341-director-sales-strategy-operations",
+   "url": "https://jobicy.com/jobs/170511-engineering-director",
    "new_this_run": true
   },
   {
-   "title": "Senior Full Stack Engineer, People Products",
-   "org": "Thumbtack",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170339-senior-full-stack-engineer-people-products",
-   "new_this_run": true
-  },
-  {
-   "title": "Nurse Investigator",
-   "org": "Clipboard",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170338-nurse-investigator",
-   "new_this_run": true
-  },
-  {
-   "title": "Manager, Commercial Strategy (Partnership Operations)",
-   "org": "Thumbtack",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170336-manager-commercial-strategy-partnership-operations",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Strategy & Development Lead, New Verticals",
-   "org": "Clipboard",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170335-product-strategy-development-lead-new-verticals",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Software Engineer",
-   "org": "Two Six Technologies",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170333-senior-software-engineer-41",
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Pro Success Specialist, Pro Tools",
-   "org": "Thumbtack",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170331-lead-pro-success-specialist-pro-tools",
-   "new_this_run": true
-  },
-  {
-   "title": "Compliance Analyst",
-   "org": "Clipboard",
-   "location": "USA",
+   "title": "Test Automation Engineer (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/170330-compliance-analyst-5",
+   "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
    "new_this_run": true
   },
   {
-   "title": "VP of Communications",
-   "org": "TRM Labs",
-   "location": "UK, USA",
+   "title": "Sr. Clinical Research Associate (Poland)",
+   "org": "Alimentiv",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170508-sr-clinical-research-associate-poland-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Advanced Support Specialist, Reports",
+   "org": "Cloudbeds",
+   "location": "LATAM",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170506-advanced-support-specialist-reports",
+   "new_this_run": true
+  },
+  {
+   "title": "Paid Media Specialist (Brazil)",
+   "org": "Brafton",
+   "location": "Brazil",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/157172-vp-of-communications",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/170505-paid-media-specialist-brazil",
+   "new_this_run": true
   },
   {
-   "title": "English to German Austria Medical Devices Linguist",
-   "org": "Welo Global",
-   "location": "Europe",
+   "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Engineering Director (100% Remote within Poland)",
+   "org": "Docplanner",
+   "location": "Poland",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170503-engineering-director-100-remote-within-poland-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Project Coordinator",
+   "org": "Alimentiv",
+   "location": "Hungary, Poland, Romania",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/162110-english-to-german-austria-medical-devices-linguist",
+   "url": "https://jobicy.com/jobs/170502-project-coordinator",
+   "new_this_run": true
+  },
+  {
+   "title": "Coupa Post-Production Support (PPS) Manager",
+   "org": "CrossCountry Consulting",
+   "location": "Philippines",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170500-coupa-post-production-support-pps-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Operations Manager",
+   "org": "Binance",
+   "location": "Hong Kong",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170499-product-operations-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Partner Risk Delivery Lead",
+   "org": "Monzo",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170498-partner-risk-delivery-lead-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
+   "org": "Monzo",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170497-lead-financial-crime-analyst-transaction-monitoring-12-month-fixed-term-contract",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-04T08:36:48+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-04T17:57:50+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T08:53:27+00:00",
    "jobs": 50,
    "new": 15
+  },
+  {
+   "at": "2026-12-22T16:45:28+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -14934,7 +14934,7 @@
   },
   "1-on-1 middle school math tutor (remote in us, part-time)|think academy us|usa": {
    "first_seen": "2026-12-06T07:31:25+00:00",
-   "last_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
    "title": "1-on-1 Middle School Math Tutor (Remote in US, Part-Time)",
    "org": "Think Academy US",
    "location": "USA"
@@ -15018,7 +15018,7 @@
   },
   "1 on 1 high school math tutor (remote in us, part-time)|think academy us|usa": {
    "first_seen": "2026-12-06T07:31:25+00:00",
-   "last_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
    "title": "1 on 1 High School Math Tutor (Remote in US, Part-Time)",
    "org": "Think Academy US",
    "location": "USA"
@@ -24373,6 +24373,342 @@
    "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Applied AI Data Scientist",
    "org": "AE Studio",
+   "location": "USA"
+  },
+  "engineering director|synthesia|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Engineering Director",
+   "org": "Synthesia",
+   "location": "UK"
+  },
+  "test automation engineer (f/m/d)|ecosio|austria, croatia, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Test Automation Engineer (f/m/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "sr. clinical research associate (poland)|alimentiv|poland": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Sr. Clinical Research Associate (Poland)",
+   "org": "Alimentiv",
+   "location": "Poland"
+  },
+  "advanced support specialist, reports|cloudbeds|latam": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Advanced Support Specialist, Reports",
+   "org": "Cloudbeds",
+   "location": "LATAM"
+  },
+  "paid media specialist (brazil)|brafton|brazil": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Paid Media Specialist (Brazil)",
+   "org": "Brafton",
+   "location": "Brazil"
+  },
+  "(senior) java test automation engineer (m/f/d)|ecosio|austria, croatia, germany, hungary, italy, portugal, spain, uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+   "org": "ecosio",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK"
+  },
+  "engineering director (100% remote within poland)|docplanner|poland": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Engineering Director (100% Remote within Poland)",
+   "org": "Docplanner",
+   "location": "Poland"
+  },
+  "project coordinator|alimentiv|hungary, poland, romania": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Project Coordinator",
+   "org": "Alimentiv",
+   "location": "Hungary, Poland, Romania"
+  },
+  "coupa post-production support (pps) manager|crosscountry consulting|philippines": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Coupa Post-Production Support (PPS) Manager",
+   "org": "CrossCountry Consulting",
+   "location": "Philippines"
+  },
+  "product operations manager|binance|hong kong": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Product Operations Manager",
+   "org": "Binance",
+   "location": "Hong Kong"
+  },
+  "partner risk delivery lead|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Partner Risk Delivery Lead",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "lead financial crime analyst, transaction monitoring (12-month fixed term contract)|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "employee relations advisor, eu|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Employee Relations Advisor, EU",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "credit data commercial specialist|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Credit Data Commercial Specialist",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "credit analyst, business borrowing|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Credit Analyst, Business Borrowing",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "change partner, ftc|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Change Partner, FTC",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "change partner|monzo|uk": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Change Partner",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "site reliability engineer|godaddy|bulgaria": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Site Reliability Engineer",
+   "org": "GoDaddy",
+   "location": "Bulgaria"
+  },
+  "senior solutions engineer | france | remote|grafana labs|france": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior Solutions Engineer | France | Remote",
+   "org": "Grafana Labs",
+   "location": "France"
+  },
+  "customer success manager, fixed-term \u2014 parental leave coverage|activecampaign|australia": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Customer Success Manager, Fixed-Term \u2014 Parental Leave Coverage",
+   "org": "ActiveCampaign",
+   "location": "Australia"
+  },
+  "patient outreach supervisor - certified pharmacy technician|shields health solutions|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Patient Outreach Supervisor - Certified Pharmacy Technician",
+   "org": "Shields Health Solutions",
+   "location": "USA"
+  },
+  "middle school math teacher|think academy us|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Middle School Math Teacher",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "mission integration engineer, mobile|webai|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Mission Integration Engineer, Mobile",
+   "org": "webAI",
+   "location": "USA"
+  },
+  "staff security engineer|trolley|canada": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Staff Security Engineer",
+   "org": "Trolley",
+   "location": "Canada"
+  },
+  "territory manager - tulsa, ok|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Territory Manager - Tulsa, OK",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "senior ai enablement engineer|trolley|canada": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior AI Enablement Engineer",
+   "org": "Trolley",
+   "location": "Canada"
+  },
+  "edge network software engineer|webai|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Edge Network Software Engineer",
+   "org": "webAI",
+   "location": "USA"
+  },
+  "territory manager - pittsburgh, pa|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Territory Manager - Pittsburgh, PA",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "territory manager - cleveland, tn|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Territory Manager - Cleveland, TN",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "crdt software engineer - product|webai|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "CRDT Software Engineer - Product",
+   "org": "webAI",
+   "location": "USA"
+  },
+  "director, operations (specialty pharmacy)|shields health solutions|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Director, Operations (Specialty Pharmacy)",
+   "org": "Shields Health Solutions",
+   "location": "USA"
+  },
+  "trademark associate|scale llp|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Trademark Associate",
+   "org": "Scale LLP",
+   "location": "USA"
+  },
+  "sr. medical science liaisons (msl) -cardiovascular, north plains|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "peer to peer software engineer - product|webai|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Peer to Peer Software Engineer - Product",
+   "org": "webAI",
+   "location": "USA"
+  },
+  "principal architect|trolley|canada": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Principal Architect",
+   "org": "Trolley",
+   "location": "Canada"
+  },
+  "clinical pharmacist - tn license required|shields health solutions|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Clinical Pharmacist - TN License Required",
+   "org": "Shields Health Solutions",
+   "location": "USA"
+  },
+  "1 on 1 math competition tutor (us remote, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "1 on 1 Math Competition Tutor (US Remote, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "clinical pharmacist- delaware license required|shields health solutions|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Clinical Pharmacist- Delaware License Required",
+   "org": "Shields Health Solutions",
+   "location": "USA"
+  },
+  "payments & lending counsel|scale llp|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Payments & Lending Counsel",
+   "org": "Scale LLP",
+   "location": "USA"
+  },
+  "sr. medical science liaisons (msl) -cardiovascular, central ca|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "staff machine learning engineer|webai|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Staff Machine Learning Engineer",
+   "org": "webAI",
+   "location": "USA"
+  },
+  "1-on-1 lower elementary math tutor (us remote, part-time)|think academy us|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "1-on-1 Lower Elementary Math Tutor (US Remote, Part-Time)",
+   "org": "Think Academy US",
+   "location": "USA"
+  },
+  "patent attorney|scale llp|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Patent Attorney",
+   "org": "Scale LLP",
+   "location": "USA"
+  },
+  "manager, internal controls|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Manager, Internal Controls",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "senior solutions engineer|automox|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior Solutions Engineer",
+   "org": "Automox",
+   "location": "USA"
+  },
+  "senior fp&a manager|varicent|canada": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior FP&A Manager",
+   "org": "Varicent",
+   "location": "Canada"
+  },
+  "senior project manager|maya htt|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior Project Manager",
+   "org": "Maya HTT",
+   "location": "USA"
+  },
+  "clinical pharmacist|shields health solutions|usa": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Clinical Pharmacist",
+   "org": "Shields Health Solutions",
    "location": "USA"
   }
  }

@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-22T08:53:27+00:00",
+ "collected_at": "2026-12-22T16:45:28+00:00",
  "jobs_on_board": 20,
- "new_this_run": 19,
- "total_tracked": 2026,
+ "new_this_run": 20,
+ "total_tracked": 2046,
  "jobs": [
   {
-   "title": "Vice President, Wealth Enablement",
-   "org": "Mercer Advisors",
-   "location": "United States",
-   "detail": "$204,000\u2013$230,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Software Engineer",
-   "org": "Pathstream",
-   "location": "United States",
-   "detail": "$152,000\u2013$220,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. ML Engineer (Remote, Full-Time) [HR231] (PK)",
-   "org": "Smart Working",
-   "location": "Pakistan",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": false
-  },
-  {
-   "title": "VP, Product Management",
-   "org": "6sense Insights, Inc.",
-   "location": "United States",
-   "detail": "$236,250\u2013$346,500/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Virtual Care Customer Service Representative - Full Time",
-   "org": "Modern Animal",
-   "location": "United States",
-   "detail": "$16\u2013$20/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Support Representative - AMER",
-   "org": "Twist Bioscience",
-   "location": "United States",
-   "detail": "$55,000\u2013$75,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Clinical Review Coordinator",
-   "org": "Soleo Health",
-   "location": "United States",
-   "detail": "$65,000\u2013$80,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Infusion Patient Accounts Specialist",
-   "org": "Soleo Health",
-   "location": "United States",
+   "title": "Director, DC Production and Incidents",
+   "org": "Acronis",
+   "location": "Canada, Germany, United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales Development Representative",
-   "org": "Boulevard",
+   "title": "Enterprise Account Executive, Vertical Markets",
+   "org": "Asana",
    "location": "United States",
+   "detail": "$145,500\u2013$165,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Market Cost Pricing Coordinator",
+   "org": "Ferguson",
+   "location": "United States",
+   "detail": "$15\u2013$23/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Offensive Security Consultant",
+   "org": "SpecterOps",
+   "location": "United States",
+   "detail": "$120,000\u2013$150,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Delivery Lead",
+   "org": "Duck Creek Technologies",
+   "location": "United States",
+   "detail": "$173,300\u2013$302,500/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Backend Software Engineer \u2013 Stripe POS Integration (m/f/d)",
+   "org": "Sport Alliance GmbH",
+   "location": "United Kingdom",
+   "detail": "Temporary",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "GPO Implementation Specialist CoC",
+   "org": "Premier Inc.",
+   "location": "United States",
+   "detail": "$72,000\u2013$120,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Client Success Manager - Poland",
+   "org": "VALD",
+   "location": "Poland",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Software Engineer II",
-   "org": "Boulevard",
-   "location": "United States",
-   "detail": "$163,600\u2013$230,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Data Engineer",
-   "org": "Nextech Systems",
+   "title": "Technical Program Manager",
+   "org": "Ritchie Bros.",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "RCM Specialist",
-   "org": "AdaptHealth",
-   "location": "United States",
+   "title": "Lead Data Engineer",
+   "org": "ASAPP",
+   "location": "Argentina",
    "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Healthcare Contact Center Agent - Remote US (Any city, TX, US, 99999)",
+   "org": "Gainwell Technologies",
+   "location": "United States",
+   "detail": "$29,100\u2013$41,600/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Information Security Consultant (vCISO)",
+   "org": "FRSecure",
+   "location": "United States",
+   "detail": "$115,000\u2013$140,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-04T08:36:48+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-04T17:57:50+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T08:53:27+00:00",
    "jobs": 20,
    "new": 19
+  },
+  {
+   "at": "2026-12-22T16:45:28+00:00",
+   "jobs": 20,
+   "new": 20
   }
  ],
  "jobs_seen": {
@@ -14538,6 +14538,146 @@
    "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Strategic Customer Success Manager",
    "org": "solo.io",
+   "location": "United States"
+  },
+  "director, dc production and incidents|acronis|canada, germany, united kingdom": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Director, DC Production and Incidents",
+   "org": "Acronis",
+   "location": "Canada, Germany, United Kingdom"
+  },
+  "enterprise account executive, vertical markets|asana|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Enterprise Account Executive, Vertical Markets",
+   "org": "Asana",
+   "location": "United States"
+  },
+  "market cost pricing coordinator|ferguson|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Market Cost Pricing Coordinator",
+   "org": "Ferguson",
+   "location": "United States"
+  },
+  "offensive security consultant|specterops|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Offensive Security Consultant",
+   "org": "SpecterOps",
+   "location": "United States"
+  },
+  "director, delivery lead|duck creek technologies|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Director, Delivery Lead",
+   "org": "Duck Creek Technologies",
+   "location": "United States"
+  },
+  "senior backend software engineer \u2013 stripe pos integration (m/f/d)|sport alliance gmbh|united kingdom": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior Backend Software Engineer \u2013 Stripe POS Integration (m/f/d)",
+   "org": "Sport Alliance GmbH",
+   "location": "United Kingdom"
+  },
+  "gpo implementation specialist coc|premier inc.|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "GPO Implementation Specialist CoC",
+   "org": "Premier Inc.",
+   "location": "United States"
+  },
+  "client success manager - poland|vald|poland": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Client Success Manager - Poland",
+   "org": "VALD",
+   "location": "Poland"
+  },
+  "technical program manager|ritchie bros.|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Technical Program Manager",
+   "org": "Ritchie Bros.",
+   "location": "United States"
+  },
+  "lead data engineer|asapp|argentina": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Lead Data Engineer",
+   "org": "ASAPP",
+   "location": "Argentina"
+  },
+  "healthcare contact center agent - remote us (any city, tx, us, 99999)|gainwell technologies|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Healthcare Contact Center Agent - Remote US (Any city, TX, US, 99999)",
+   "org": "Gainwell Technologies",
+   "location": "United States"
+  },
+  "information security consultant (vciso)|frsecure|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Information Security Consultant (vCISO)",
+   "org": "FRSecure",
+   "location": "United States"
+  },
+  "business architect (temporary contract)|applaudo|guatemala": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Business Architect (Temporary contract)",
+   "org": "Applaudo",
+   "location": "Guatemala"
+  },
+  "v108c personal injury case manager x|job duck|argentina, brazil, chile, colombia, el salvador, honduras, mexico, peru, south africa, united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "V108C Personal Injury Case Manager X",
+   "org": "Job Duck",
+   "location": "Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States"
+  },
+  "full stack engineer|wilcore technologies, inc.|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Full Stack Engineer",
+   "org": "Wilcore Technologies, Inc.",
+   "location": "United States"
+  },
+  "human resources manager|southland industries|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Human Resources Manager",
+   "org": "Southland Industries",
+   "location": "United States"
+  },
+  "technical field advisor - field engineering program (tfa fep)|ge vernova|japan": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Technical Field Advisor - Field Engineering Program (TFA FEP)",
+   "org": "GE Vernova",
+   "location": "Japan"
+  },
+  "senior front-end developer (angular)|imaginary cloud|portugal": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Senior Front-End Developer (Angular)",
+   "org": "Imaginary Cloud",
+   "location": "Portugal"
+  },
+  "sr. coordinator, individualized care|cardinal health|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "Sr. Coordinator, Individualized Care",
+   "org": "Cardinal Health",
+   "location": "United States"
+  },
+  "[remote] account manager \u2013 waste management|#twiceasnice recruiting|united states": {
+   "first_seen": "2026-12-22T16:45:28+00:00",
+   "last_seen": "2026-12-22T16:45:28+00:00",
+   "title": "[Remote] Account Manager \u2013 Waste Management",
+   "org": "#twiceasnice Recruiting",
    "location": "United States"
   }
  }
