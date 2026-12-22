@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-21T18:56:36+00:00",
+ "collected_at": "2026-12-22T01:24:26+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 1987,
+ "total_tracked": 2007,
  "jobs": [
   {
-   "title": "Principal, Business Borrowing & Underwriting",
-   "org": "Monzo",
-   "location": "United Kingdom",
-   "detail": "$125,400\u2013$169,600/a",
+   "title": "Dev Sec Ops Engineer",
+   "org": "Peek",
+   "location": "Mexico",
+   "detail": "$75,000\u2013$100,000/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Regional Sales Manager, Aviation",
-   "org": "SGS",
-   "location": "United States",
-   "detail": "$77,300\u2013$128,800/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Talent Acquisition Partner",
-   "org": "ScaleOps",
+   "title": "Business Development Manager, West (Remote, US)",
+   "org": "Kramer",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Network Lead",
-   "org": "The Ardonagh Group",
-   "location": "United Kingdom",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Domain Researcher, Finance (M&A)",
-   "org": "micro1",
-   "location": "remote",
-   "detail": "$400,000\u2013$800,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "People Development HR Product Manager (m/f/d)",
-   "org": "Deutsche Telekom IT Solutions Slovakia",
-   "location": "Slovakia",
-   "detail": "$1,820\u2013$1,820/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Site Reliability Engineer - AWS & Observability",
-   "org": "Miratech",
+   "title": "Marketing Communications Associate (Contract)",
+   "org": "Sight Sciences",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Dynatrace Software Engineering",
-   "org": "DXC Technology",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Study Start Up Lead",
-   "org": "AbbVie",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Product Manager \u2013 Firefox Enterprise",
-   "org": "Mozilla",
+   "title": "Commercial Account Executive, Benelux",
+   "org": "GitLab",
    "location": "Netherlands",
-   "detail": "$78,000\u2013$104,500/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Executive (WFH - Ubon Ratchathani)",
-   "org": "Cartrack",
-   "location": "Thailand",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Manager - Partnerships",
-   "org": "LawVu",
-   "location": "Australia, New Zealand, United States",
+   "title": "Business Development Director",
+   "org": "Paper Transport, Inc.",
+   "location": "United States",
    "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Revenue Operations & Clean Claim Manager",
+   "org": "Zynex",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Technical Product Manager, Evals",
+   "org": "Hercules",
+   "location": "United States",
+   "detail": "$200,000\u2013$350,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "org": "GitLab",
+   "location": "Poland",
+   "detail": "$328,000\u2013$492,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Product Manager, Secrets Manager",
+   "org": "GitLab",
+   "location": "United States",
+   "detail": "$168,000\u2013$285,600/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+   "org": "Fusion Consulting",
+   "location": "Portugal",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "org": "Global App Testing",
+   "location": "Croatia",
+   "detail": "$8\u2013$20/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Director of Global Tax Reporting & Compliance",
+   "org": "Wellhub",
+   "location": "United States",
+   "detail": "$172,155\u2013$236,713/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-02T10:52:38+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-03T13:24:13+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-21T18:56:36+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-22T01:24:26+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -14266,6 +14266,146 @@
    "title": "Commission-Only Sales Agent \u2014 TLG Global (Worldwide / Remote)",
    "org": "TLG Global",
    "location": "Portugal"
+  },
+  "dev sec ops engineer|peek|mexico": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Dev Sec Ops Engineer",
+   "org": "Peek",
+   "location": "Mexico"
+  },
+  "business development manager, west (remote, us)|kramer|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Business Development Manager, West (Remote, US)",
+   "org": "Kramer",
+   "location": "United States"
+  },
+  "marketing communications associate (contract)|sight sciences|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Marketing Communications Associate (Contract)",
+   "org": "Sight Sciences",
+   "location": "United States"
+  },
+  "commercial account executive, benelux|gitlab|netherlands": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Commercial Account Executive, Benelux",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "business development director|paper transport, inc.|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Business Development Director",
+   "org": "Paper Transport, Inc.",
+   "location": "United States"
+  },
+  "revenue operations & clean claim manager|zynex|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Revenue Operations & Clean Claim Manager",
+   "org": "Zynex",
+   "location": "United States"
+  },
+  "staff technical product manager, evals|hercules|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Staff Technical Product Manager, Evals",
+   "org": "Hercules",
+   "location": "United States"
+  },
+  "staff software engineer (go), security platform: secrets manager|gitlab|poland": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "org": "GitLab",
+   "location": "Poland"
+  },
+  "staff product manager, secrets manager|gitlab|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Staff Product Manager, Secrets Manager",
+   "org": "GitLab",
+   "location": "United States"
+  },
+  "senior it project manager - commercial transformation & ecommerce (erp order-to-|fusion consulting|portugal": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+   "org": "Fusion Consulting",
+   "location": "Portugal"
+  },
+  "qa tester: test real apps, flexible hours|global app testing|croatia": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "org": "Global App Testing",
+   "location": "Croatia"
+  },
+  "sr. director of global tax reporting & compliance|wellhub|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Sr. Director of Global Tax Reporting & Compliance",
+   "org": "Wellhub",
+   "location": "United States"
+  },
+  "senior financial manager, partnerships|twilio|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Senior Financial Manager, Partnerships",
+   "org": "Twilio",
+   "location": "United States"
+  },
+  "principal manager, procurement enablement & contingent workforce|twilio|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Principal Manager, Procurement Enablement & Contingent Workforce",
+   "org": "Twilio",
+   "location": "United States"
+  },
+  "associate account executive, strategics|alphasense|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Associate Account Executive, Strategics",
+   "org": "AlphaSense",
+   "location": "United States"
+  },
+  "learner onboarding specialist (1 year ftc)|cambridge spark|united kingdom": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Learner Onboarding Specialist (1 year FTC)",
+   "org": "Cambridge Spark",
+   "location": "United Kingdom"
+  },
+  "lead solutions architect|micro1|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Lead Solutions Architect",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "program manager of technical development|dlb associates|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Program Manager of Technical Development",
+   "org": "DLB Associates",
+   "location": "United States"
+  },
+  "telehealth nurse practitioner|fast pace health|united states": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Telehealth Nurse Practitioner",
+   "org": "Fast Pace Health",
+   "location": "United States"
+  },
+  "commercial new business account executive (emea)|tailscale|united kingdom": {
+   "first_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T01:24:26+00:00",
+   "title": "Commercial New Business Account Executive (EMEA)",
+   "org": "Tailscale",
+   "location": "United Kingdom"
   }
  }
 }
