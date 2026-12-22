@@ -3,11 +3,51 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-22T01:24:25+00:00",
+ "collected_at": "2026-12-22T08:53:26+00:00",
  "jobs_on_board": 25,
- "new_this_run": 0,
- "total_tracked": 185,
+ "new_this_run": 5,
+ "total_tracked": 190,
  "jobs": [
+  {
+   "title": "Senior Mobile Software Engineer, Quality Engineering",
+   "org": "Airbnb",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Backend Engineer, Developer & End-user Experience Platform",
+   "org": "Stripe",
+   "location": null,
+   "detail": "Back-End Programming",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Frontend Engineer, Ads Campaign Manager",
+   "org": "Reddit",
+   "location": null,
+   "detail": "Front-End Programming",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Corporate Development Senior Manager",
+   "org": "Coinbase",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-corporate-development-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Payments & Reconciliation",
+   "org": "Maven Clinic",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
   {
    "title": "Staff Software Engineer",
    "org": "Elation Health",
@@ -63,54 +103,9 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "Senior Solutions Architect - Transaction Monitoring",
-   "org": "Alloy",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Frontend Software Engineer, Personal Loans",
-   "org": "Upstart",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Software Engineer, Data Platform",
-   "org": "Doximity",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Sr. Software Engineer I (Remote Eligible)",
-   "org": "Smartsheet",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Smart Contract Engineer",
-   "org": "Ritual",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-03T13:24:13+00:00",
-   "jobs": 25,
-   "new": 3
-  },
   {
    "at": "2026-12-04T08:36:48+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T01:24:25+00:00",
    "jobs": 25,
    "new": 0
+  },
+  {
+   "at": "2026-12-22T08:53:26+00:00",
+   "jobs": 25,
+   "new": 5
   }
  ],
  "jobs_seen": {
@@ -1515,14 +1515,14 @@
   },
   "senior integration engineer|oddball|": {
    "first_seen": "2026-12-20T22:23:13+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Senior Integration Engineer",
    "org": "Oddball",
    "location": null
   },
   "integration engineer|oddball|": {
    "first_seen": "2026-12-20T22:23:13+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Integration Engineer",
    "org": "Oddball",
    "location": null
@@ -1543,114 +1543,149 @@
   },
   "senior software engineer, data platform|doximity|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Senior Software Engineer, Data Platform",
    "org": "Doximity",
    "location": null
   },
   "sr. software engineer i (remote eligible)|smartsheet|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Sr. Software Engineer I (Remote Eligible)",
    "org": "Smartsheet",
    "location": null
   },
   "smart contract engineer|ritual|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Smart Contract Engineer",
    "org": "Ritual",
    "location": null
   },
   "engineering manager, ads product catalogs|reddit|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Engineering Manager, Ads Product Catalogs",
    "org": "Reddit",
    "location": null
   },
   "compliance analyst / senior compliance analyst (special investigations)|okx|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
    "org": "OKX",
    "location": null
   },
   "compliance, international investigations associate|coinbase|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Compliance, International Investigations Associate",
    "org": "Coinbase",
    "location": null
   },
   "servicenow developer|general dynamics information technology|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "ServiceNow Developer",
    "org": "General Dynamics Information Technology",
    "location": null
   },
   "data engineer|oddball|": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Data Engineer",
    "org": "Oddball",
    "location": null
   },
   "staff software engineer|elation health|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Staff Software Engineer",
    "org": "Elation Health",
    "location": null
   },
   "senior data engineer|oddball|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Senior Data Engineer",
    "org": "Oddball",
    "location": null
   },
   "analytics lead, full stack|affirm|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Analytics Lead, Full Stack",
    "org": "Affirm",
    "location": null
   },
   "compliance investigations associate|coinbase|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Compliance Investigations Associate",
    "org": "Coinbase",
    "location": null
   },
   "software engineer, product|descript|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Software Engineer, Product",
    "org": "Descript",
    "location": null
   },
   "site reliability engineer|beyondtrust|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Site Reliability Engineer",
    "org": "BeyondTrust",
    "location": null
   },
   "senior solutions architect - transaction monitoring|alloy|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Senior Solutions Architect - Transaction Monitoring",
    "org": "Alloy",
    "location": null
   },
   "frontend software engineer, personal loans|upstart|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T01:24:25+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
    "title": "Frontend Software Engineer, Personal Loans",
    "org": "Upstart",
+   "location": null
+  },
+  "senior mobile software engineer, quality engineering|airbnb|": {
+   "first_seen": "2026-12-22T08:53:26+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
+   "title": "Senior Mobile Software Engineer, Quality Engineering",
+   "org": "Airbnb",
+   "location": null
+  },
+  "backend engineer, developer & end-user experience platform|stripe|": {
+   "first_seen": "2026-12-22T08:53:26+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
+   "title": "Backend Engineer, Developer & End-user Experience Platform",
+   "org": "Stripe",
+   "location": null
+  },
+  "frontend engineer, ads campaign manager|reddit|": {
+   "first_seen": "2026-12-22T08:53:26+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
+   "title": "Frontend Engineer, Ads Campaign Manager",
+   "org": "Reddit",
+   "location": null
+  },
+  "corporate development senior manager|coinbase|": {
+   "first_seen": "2026-12-22T08:53:26+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
+   "title": "Corporate Development Senior Manager",
+   "org": "Coinbase",
+   "location": null
+  },
+  "manager, payments & reconciliation|maven clinic|": {
+   "first_seen": "2026-12-22T08:53:26+00:00",
+   "last_seen": "2026-12-22T08:53:26+00:00",
+   "title": "Manager, Payments & Reconciliation",
+   "org": "Maven Clinic",
    "location": null
   }
  }

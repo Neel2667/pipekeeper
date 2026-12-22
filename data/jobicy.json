@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-22T01:24:26+00:00",
+ "collected_at": "2026-12-22T08:53:27+00:00",
  "jobs_on_board": 50,
- "new_this_run": 0,
- "total_tracked": 3416,
+ "new_this_run": 15,
+ "total_tracked": 3431,
  "jobs": [
   {
-   "title": "Compliance Program Manager",
-   "org": "Solace",
+   "title": "Programmatic Media Lead",
+   "org": "Thumbtack",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170345-programmatic-media-lead",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Design Systems",
+   "org": "Thumbtack",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170343-senior-software-engineer-design-systems",
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Sales Strategy & Operations",
+   "org": "Thumbtack",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170341-director-sales-strategy-operations",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Full Stack Engineer, People Products",
+   "org": "Thumbtack",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170339-senior-full-stack-engineer-people-products",
+   "new_this_run": true
+  },
+  {
+   "title": "Nurse Investigator",
+   "org": "Clipboard",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170338-nurse-investigator",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Commercial Strategy (Partnership Operations)",
+   "org": "Thumbtack",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170336-manager-commercial-strategy-partnership-operations",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Strategy & Development Lead, New Verticals",
+   "org": "Clipboard",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170335-product-strategy-development-lead-new-verticals",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer",
+   "org": "Two Six Technologies",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170333-senior-software-engineer-41",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Pro Success Specialist, Pro Tools",
+   "org": "Thumbtack",
+   "location": "Canada",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170331-lead-pro-success-specialist-pro-tools",
+   "new_this_run": true
+  },
+  {
+   "title": "Compliance Analyst",
+   "org": "Clipboard",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/170305-compliance-program-manager",
+   "url": "https://jobicy.com/jobs/170330-compliance-analyst-5",
+   "new_this_run": true
+  },
+  {
+   "title": "VP of Communications",
+   "org": "TRM Labs",
+   "location": "UK, USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/157172-vp-of-communications",
    "new_this_run": false
   },
   {
-   "title": "Data Engineer",
-   "org": "Solace",
-   "location": "USA",
+   "title": "English to German Austria Medical Devices Linguist",
+   "org": "Welo Global",
+   "location": "Europe",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/170303-data-engineer-9",
-   "new_this_run": false
-  },
-  {
-   "title": "Staff Software Engineer, Safety Foundations",
-   "org": "Discord",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations",
-   "new_this_run": false
-  },
-  {
-   "title": "Sr. Demand Generation Manager",
-   "org": "Contentstack",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170300-sr-demand-generation-manager",
-   "new_this_run": false
-  },
-  {
-   "title": "Product Counsel",
-   "org": "Solace",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/170299-product-counsel-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Product Designer",
-   "org": "Phantom",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170298-senior-product-designer-26",
-   "new_this_run": false
-  },
-  {
-   "title": "QA Automation Engineer, Oracle ERP",
-   "org": "Discord",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-   "new_this_run": false
-  },
-  {
-   "title": "Sr. Customer Success Manager",
-   "org": "Contentstack",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/170296-sr-customer-success-manager-13",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Revenue Ops",
-   "org": "Alan",
-   "location": "Belgium, France, Spain",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170295-senior-revenue-ops-5",
-   "new_this_run": false
-  },
-  {
-   "title": "Technical Product Manager",
-   "org": "Solace",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/170294-technical-product-manager-7",
-   "new_this_run": false
-  },
-  {
-   "title": "People AI Operations Specialist",
-   "org": "Deepgram",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
-   "new_this_run": false
-  },
-  {
-   "title": "Program Coordinator",
-   "org": "Rain",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/170291-program-coordinator",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/162110-english-to-german-austria-medical-devices-linguist",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-03T13:24:13+00:00",
-   "jobs": 50,
-   "new": 48
-  },
   {
    "at": "2026-12-04T08:36:48+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T01:24:26+00:00",
    "jobs": 50,
    "new": 0
+  },
+  {
+   "at": "2026-12-22T08:53:27+00:00",
+   "jobs": 50,
+   "new": 15
   }
  ],
  "jobs_seen": {
@@ -4749,7 +4749,7 @@
   },
   "alpheratz project - swedish (sweden) translation quality rater|welo global|sweden": {
    "first_seen": "2026-11-21T02:13:51+00:00",
-   "last_seen": "2026-12-22T01:24:26+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Alpheratz Project - Swedish (Sweden) Translation Quality Rater",
    "org": "Welo Global",
    "location": "Sweden"
@@ -5232,7 +5232,7 @@
   },
   "head of sales, central argentina|halter|argentina": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Head of Sales, Central Argentina",
    "org": "Halter",
    "location": "Argentina"
@@ -5246,14 +5246,14 @@
   },
   "head of sales, grand chaco north|halter|argentina": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Head of Sales, Grand Chaco North",
    "org": "Halter",
    "location": "Argentina"
   },
   "hydrus - session director \u2014 spanish (mexico)|welo global|mexico": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Hydrus - Session Director \u2014 Spanish (Mexico)",
    "org": "Welo Global",
    "location": "Mexico"
@@ -5267,7 +5267,7 @@
   },
   "head of sales, buenos aires|halter|argentina": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Head of Sales, Buenos Aires",
    "org": "Halter",
    "location": "Argentina"
@@ -5281,7 +5281,7 @@
   },
   "senior software engineer|3y health|brazil": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Software Engineer",
    "org": "3Y Health",
    "location": "Brazil"
@@ -5302,7 +5302,7 @@
   },
   "sales manager, mid-market - emea|ashby|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Sales Manager, Mid-Market - EMEA",
    "org": "Ashby",
    "location": "Europe"
@@ -5330,7 +5330,7 @@
   },
   "senior security engineer - corporate security|ashby|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Security Engineer - Corporate Security",
    "org": "Ashby",
    "location": "Europe"
@@ -5358,21 +5358,21 @@
   },
   "customer success manager|semperis|france": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Customer Success Manager",
    "org": "Semperis",
    "location": "France"
   },
   "staff security engineer - secops & threats|6sense|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Staff Security Engineer - SecOps & Threats",
    "org": "6sense",
    "location": "USA"
   },
   "staff data product manager (machine learning) - canada|nerdwallet|canada": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Staff Data Product Manager (Machine Learning) - Canada",
    "org": "NerdWallet",
    "location": "Canada"
@@ -5393,7 +5393,7 @@
   },
   "staff data product manager (machine learning)|nerdwallet|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Staff Data Product Manager (Machine Learning)",
    "org": "NerdWallet",
    "location": "USA"
@@ -5407,21 +5407,21 @@
   },
   "sr. product manager|6sense|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Sr. Product Manager",
    "org": "6sense",
    "location": "USA"
   },
   "senior technical product manager, ai|teamworks|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Technical Product Manager, AI",
    "org": "Teamworks",
    "location": "USA"
   },
   "senior data scientist (applied ml) - canada|nerdwallet|canada": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Data Scientist (Applied ML) - Canada",
    "org": "NerdWallet",
    "location": "Canada"
@@ -5449,14 +5449,14 @@
   },
   "senior data scientist (applied ml)|nerdwallet|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Data Scientist (Applied ML)",
    "org": "NerdWallet",
    "location": "USA"
   },
   "sr. data scientist, forward-deployed|6sense|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Sr. Data Scientist, Forward-Deployed",
    "org": "6sense",
    "location": "USA"
@@ -5470,7 +5470,7 @@
   },
   "senior performance marketing manager|nerdwallet|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Performance Marketing Manager",
    "org": "NerdWallet",
    "location": "USA"
@@ -5491,14 +5491,14 @@
   },
   "senior software engineer (ams)|teamworks|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Software Engineer (AMS)",
    "org": "Teamworks",
    "location": "USA"
   },
   "senior corporate accounting & compliance analyst ii|nerdwallet|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Corporate Accounting & Compliance Analyst II",
    "org": "NerdWallet",
    "location": "USA"
@@ -5533,14 +5533,14 @@
   },
   "director, revenue accounting|6sense|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Director, Revenue Accounting",
    "org": "6sense",
    "location": "USA"
   },
   "head of product success (north america, gtm)|teamworks|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Head of Product Success (North America, GTM)",
    "org": "Teamworks",
    "location": "USA"
@@ -5554,7 +5554,7 @@
   },
   "staff ml/ai platform engineer|betterhelp|usa": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Staff ML/AI Platform Engineer",
    "org": "BetterHelp",
    "location": "USA"
@@ -5589,7 +5589,7 @@
   },
   "enterprise sales engineer - france|chainguard|france, uk": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Enterprise Sales Engineer - France",
    "org": "Chainguard",
    "location": "France, UK"
@@ -5610,14 +5610,14 @@
   },
   "senior product design manager|lastpass|hungary": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Product Design Manager",
    "org": "LastPass",
    "location": "Hungary"
   },
   "account executive|zone &#038; co|uk": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Account Executive",
    "org": "Zone &#038; Co",
    "location": "UK"
@@ -5638,21 +5638,21 @@
   },
   "tongan interpreter|language services associates|usa": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Tongan Interpreter",
    "org": "Language Services Associates",
    "location": "USA"
   },
   "senior software engineer, cloud data storage|temporal technologies|usa": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Senior Software Engineer, Cloud Data Storage",
    "org": "Temporal Technologies",
    "location": "USA"
   },
   "analytics engineer - campaign intelligence|vtex|brazil": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Analytics Engineer - Campaign Intelligence",
    "org": "VTEX",
    "location": "Brazil"
@@ -5666,7 +5666,7 @@
   },
   "508 compliance specialist|oddball|usa": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "508 Compliance Specialist",
    "org": "Oddball",
    "location": "USA"
@@ -5687,14 +5687,14 @@
   },
   "quechua interpreter|language services associates|usa": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Quechua Interpreter",
    "org": "Language Services Associates",
    "location": "USA"
   },
   "staff software engineer, open source server|temporal technologies|usa": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Staff Software Engineer, Open Source Server",
    "org": "Temporal Technologies",
    "location": "USA"
@@ -5708,7 +5708,7 @@
   },
   "head of sales, mesopotamia|halter|argentina": {
    "first_seen": "2026-11-21T23:15:21+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Head of Sales, Mesopotamia",
    "org": "Halter",
    "location": "Argentina"
@@ -8655,7 +8655,7 @@
   },
   "vp of communications|trm labs|uk, usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "VP of Communications",
    "org": "TRM Labs",
    "location": "UK, USA"
@@ -19645,7 +19645,7 @@
   },
   "mid-enterprise account executive, mexico city|horizon3.ai|mexico": {
    "first_seen": "2026-12-14T07:53:04+00:00",
-   "last_seen": "2026-12-14T07:53:04+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Mid-Enterprise Account Executive, Mexico City",
    "org": "Horizon3.ai",
    "location": "Mexico"
@@ -24269,6 +24269,111 @@
    "title": "LLM Engineer \u2014 Post-Training (Remote - Ukraine)",
    "org": "EverAI",
    "location": "Ukraine"
+  },
+  "programmatic media lead|thumbtack|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Programmatic Media Lead",
+   "org": "Thumbtack",
+   "location": "USA"
+  },
+  "senior software engineer, design systems|thumbtack|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Software Engineer, Design Systems",
+   "org": "Thumbtack",
+   "location": "USA"
+  },
+  "director, sales strategy & operations|thumbtack|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Director, Sales Strategy & Operations",
+   "org": "Thumbtack",
+   "location": "USA"
+  },
+  "senior full stack engineer, people products|thumbtack|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Full Stack Engineer, People Products",
+   "org": "Thumbtack",
+   "location": "USA"
+  },
+  "nurse investigator|clipboard|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Nurse Investigator",
+   "org": "Clipboard",
+   "location": "USA"
+  },
+  "manager, commercial strategy (partnership operations)|thumbtack|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Manager, Commercial Strategy (Partnership Operations)",
+   "org": "Thumbtack",
+   "location": "USA"
+  },
+  "product strategy & development lead, new verticals|clipboard|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Product Strategy & Development Lead, New Verticals",
+   "org": "Clipboard",
+   "location": "USA"
+  },
+  "senior software engineer|two six technologies|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Software Engineer",
+   "org": "Two Six Technologies",
+   "location": "USA"
+  },
+  "lead pro success specialist, pro tools|thumbtack|canada": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Lead Pro Success Specialist, Pro Tools",
+   "org": "Thumbtack",
+   "location": "Canada"
+  },
+  "compliance analyst|clipboard|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Compliance Analyst",
+   "org": "Clipboard",
+   "location": "USA"
+  },
+  "english to german austria medical devices linguist|welo global|europe": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "English to German Austria Medical Devices Linguist",
+   "org": "Welo Global",
+   "location": "Europe"
+  },
+  "regional sales manager|upguard|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Regional Sales Manager",
+   "org": "UpGuard",
+   "location": "USA"
+  },
+  "vp, mozilla studio|mozilla|canada, germany, uk, usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "VP, Mozilla Studio",
+   "org": "Mozilla",
+   "location": "Canada, Germany, UK, USA"
+  },
+  "account executive enterprise uki|1password|ireland, uk": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Account Executive Enterprise UKI",
+   "org": "1Password",
+   "location": "Ireland, UK"
+  },
+  "applied ai data scientist|ae studio|usa": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Applied AI Data Scientist",
+   "org": "AE Studio",
+   "location": "USA"
   }
  }
 }

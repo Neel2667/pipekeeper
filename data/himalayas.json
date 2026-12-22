@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-22T01:24:26+00:00",
+ "collected_at": "2026-12-22T08:53:27+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 2007,
+ "new_this_run": 19,
+ "total_tracked": 2026,
  "jobs": [
   {
-   "title": "Dev Sec Ops Engineer",
-   "org": "Peek",
-   "location": "Mexico",
-   "detail": "$75,000\u2013$100,000/m",
+   "title": "Vice President, Wealth Enablement",
+   "org": "Mercer Advisors",
+   "location": "United States",
+   "detail": "$204,000\u2013$230,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Business Development Manager, West (Remote, US)",
-   "org": "Kramer",
+   "title": "Staff Software Engineer",
+   "org": "Pathstream",
+   "location": "United States",
+   "detail": "$152,000\u2013$220,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. ML Engineer (Remote, Full-Time) [HR231] (PK)",
+   "org": "Smart Working",
+   "location": "Pakistan",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "VP, Product Management",
+   "org": "6sense Insights, Inc.",
+   "location": "United States",
+   "detail": "$236,250\u2013$346,500/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Virtual Care Customer Service Representative - Full Time",
+   "org": "Modern Animal",
+   "location": "United States",
+   "detail": "$16\u2013$20/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Support Representative - AMER",
+   "org": "Twist Bioscience",
+   "location": "United States",
+   "detail": "$55,000\u2013$75,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Clinical Review Coordinator",
+   "org": "Soleo Health",
+   "location": "United States",
+   "detail": "$65,000\u2013$80,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Infusion Patient Accounts Specialist",
+   "org": "Soleo Health",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Marketing Communications Associate (Contract)",
-   "org": "Sight Sciences",
-   "location": "United States",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Commercial Account Executive, Benelux",
-   "org": "GitLab",
-   "location": "Netherlands",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Business Development Director",
-   "org": "Paper Transport, Inc.",
+   "title": "Sales Development Representative",
+   "org": "Boulevard",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Revenue Operations & Clean Claim Manager",
-   "org": "Zynex",
+   "title": "Senior Software Engineer II",
+   "org": "Boulevard",
+   "location": "United States",
+   "detail": "$163,600\u2013$230,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Data Engineer",
+   "org": "Nextech Systems",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Staff Technical Product Manager, Evals",
-   "org": "Hercules",
+   "title": "RCM Specialist",
+   "org": "AdaptHealth",
    "location": "United States",
-   "detail": "$200,000\u2013$350,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
-   "org": "GitLab",
-   "location": "Poland",
-   "detail": "$328,000\u2013$492,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Product Manager, Secrets Manager",
-   "org": "GitLab",
-   "location": "United States",
-   "detail": "$168,000\u2013$285,600/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
-   "org": "Fusion Consulting",
-   "location": "Portugal",
    "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "org": "Global App Testing",
-   "location": "Croatia",
-   "detail": "$8\u2013$20/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. Director of Global Tax Reporting & Compliance",
-   "org": "Wellhub",
-   "location": "United States",
-   "detail": "$172,155\u2013$236,713/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-03T13:24:13+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-04T08:36:48+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T01:24:26+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2026-12-22T08:53:27+00:00",
+   "jobs": 20,
+   "new": 19
   }
  ],
  "jobs_seen": {
@@ -10083,7 +10083,7 @@
   },
   "sr. ml engineer (remote, full-time) [hr231] (pk)|smart working|pakistan": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-11T20:51:51+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
    "title": "Sr. ML Engineer (Remote, Full-Time) [HR231] (PK)",
    "org": "Smart Working",
    "location": "Pakistan"
@@ -14406,6 +14406,139 @@
    "title": "Commercial New Business Account Executive (EMEA)",
    "org": "Tailscale",
    "location": "United Kingdom"
+  },
+  "vice president, wealth enablement|mercer advisors|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Vice President, Wealth Enablement",
+   "org": "Mercer Advisors",
+   "location": "United States"
+  },
+  "staff software engineer|pathstream|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Staff Software Engineer",
+   "org": "Pathstream",
+   "location": "United States"
+  },
+  "vp, product management|6sense insights, inc.|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "VP, Product Management",
+   "org": "6sense Insights, Inc.",
+   "location": "United States"
+  },
+  "virtual care customer service representative - full time|modern animal|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Virtual Care Customer Service Representative - Full Time",
+   "org": "Modern Animal",
+   "location": "United States"
+  },
+  "customer support representative - amer|twist bioscience|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Customer Support Representative - AMER",
+   "org": "Twist Bioscience",
+   "location": "United States"
+  },
+  "clinical review coordinator|soleo health|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Clinical Review Coordinator",
+   "org": "Soleo Health",
+   "location": "United States"
+  },
+  "infusion patient accounts specialist|soleo health|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Infusion Patient Accounts Specialist",
+   "org": "Soleo Health",
+   "location": "United States"
+  },
+  "sales development representative|boulevard|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Sales Development Representative",
+   "org": "Boulevard",
+   "location": "United States"
+  },
+  "senior software engineer ii|boulevard|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Software Engineer II",
+   "org": "Boulevard",
+   "location": "United States"
+  },
+  "senior data engineer|nextech systems|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Data Engineer",
+   "org": "Nextech Systems",
+   "location": "United States"
+  },
+  "rcm specialist|adapthealth|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "RCM Specialist",
+   "org": "AdaptHealth",
+   "location": "United States"
+  },
+  "director, content marketing|algolia|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Director, Content Marketing",
+   "org": "Algolia",
+   "location": "United States"
+  },
+  "enterprise account manager - north america|sprinto|india": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Enterprise Account Manager - North America",
+   "org": "Sprinto",
+   "location": "India"
+  },
+  "senior manager, ad monetization|life360|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Manager, Ad Monetization",
+   "org": "Life360",
+   "location": "United States"
+  },
+  "senior data analyst, marketing|scale media|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Data Analyst, Marketing",
+   "org": "Scale Media",
+   "location": "United States"
+  },
+  "senior software engineer|harris global business services inc.|india": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Software Engineer",
+   "org": "Harris Global Business Services Inc.",
+   "location": "India"
+  },
+  "senior project manager \u2013 field operations|azurreo|lebanon": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Senior Project Manager \u2013 Field Operations",
+   "org": "AZURREO",
+   "location": "Lebanon"
+  },
+  "account manager|quid|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Account Manager",
+   "org": "Quid",
+   "location": "United States"
+  },
+  "strategic customer success manager|solo.io|united states": {
+   "first_seen": "2026-12-22T08:53:27+00:00",
+   "last_seen": "2026-12-22T08:53:27+00:00",
+   "title": "Strategic Customer Success Manager",
+   "org": "solo.io",
+   "location": "United States"
   }
  }
 }
