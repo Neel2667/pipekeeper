@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-23T09:57:58+00:00",
+ "collected_at": "2026-12-23T17:16:02+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2106,
+ "total_tracked": 2126,
  "jobs": [
   {
-   "title": "Gesundheitskoordinator*in / Health Care Coordinator (alle Identit\u00e4ten)",
-   "org": "Caspar Health",
+   "title": "Bilingual Registered Nurse - Oscar Virtual Care",
+   "org": "Oscar",
+   "location": "United States",
+   "detail": "$72,594\u2013$103,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "PHP Engineer (gn)",
+   "org": "The Quality Group GmbH",
    "location": "Germany",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Outbound Lead Development Representative (LDR) \u2013 National",
-   "org": "Duratuf Products Pvt. Ltd.",
-   "location": "India",
+   "title": "Editorial team lead",
+   "org": "AMICULUM",
+   "location": "Ireland, United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Area Sales Manager",
-   "org": "Axalta",
-   "location": "India",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Online Icelandic language tutor (MST) | ID 1140867",
-   "org": "Language Trainers",
-   "location": "Canada",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Programador Senior Java - Teletrabajo",
-   "org": "SCI Serviclients",
-   "location": "Spain",
-   "detail": "$36,000\u2013$36,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior MES SME Consultant - German Speaking",
-   "org": "Fusion Consulting",
-   "location": "France",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. Analyst, Portfolio Management (Commercial Lines)",
-   "org": "Nationwide",
+   "title": "Principal Forward Deployed Engineer",
+   "org": "Cloudflare",
    "location": "United States",
-   "detail": "$71,000\u2013$132,000/a",
+   "detail": "$212,000\u2013$290,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Expansion Strategy Manager (100% REMOTE)",
-   "org": "Tether Operations Limited",
-   "location": "Georgia",
+   "title": "Support Specialist",
+   "org": "Backlight",
+   "location": "Canada, United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting",
-   "org": "Lifted (an Upwork Company)",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F",
-   "detail": "Contractor",
+   "title": "Insegnante per Aiuto Compiti Matematica",
+   "org": "LeTueLezioni",
+   "location": "Italy",
+   "detail": "$30\u2013$30/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Operations Executive \u2013 North America",
-   "org": "SHY Aviation",
-   "location": "United States",
-   "detail": "$85,000\u2013$85,000/a",
+   "title": "Head of Software Sales, Life Science Modeling Software (f/m/d)",
+   "org": "ESQlabs GmbH",
+   "location": "Germany",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Principal Architect (CXOS)",
-   "org": "Circles",
+   "title": "Amazon Connect & GenAI Solutions Architect",
+   "org": "Miratech",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Customer Service Representative II",
-   "org": "SupportNinja",
+   "title": "Sales Operations & CRM Specialist",
+   "org": "Circle of Greatness",
    "location": "Philippines",
-   "detail": "Part Time",
+   "detail": "$2,000\u2013$4,000/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Solution Architect (DIGIT, remote)",
+   "org": "Bridge 351",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Swed",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "AWS Partner Manager",
+   "org": "Cintra",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "MLOps Engineer \u2013 L3",
+   "org": "Forbes",
+   "location": "India",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T17:58:25+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-06T00:03:29+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-23T09:57:58+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-23T17:16:02+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -15099,6 +15099,146 @@
    "title": "Copywriter",
    "org": "Yaqeen Institute",
    "location": "Canada"
+  },
+  "bilingual registered nurse - oscar virtual care|oscar|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Bilingual Registered Nurse - Oscar Virtual Care",
+   "org": "Oscar",
+   "location": "United States"
+  },
+  "php engineer (gn)|the quality group gmbh|germany": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "PHP Engineer (gn)",
+   "org": "The Quality Group GmbH",
+   "location": "Germany"
+  },
+  "editorial team lead|amiculum|ireland, united kingdom": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Editorial team lead",
+   "org": "AMICULUM",
+   "location": "Ireland, United Kingdom"
+  },
+  "principal forward deployed engineer|cloudflare|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Principal Forward Deployed Engineer",
+   "org": "Cloudflare",
+   "location": "United States"
+  },
+  "support specialist|backlight|canada, united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Support Specialist",
+   "org": "Backlight",
+   "location": "Canada, United States"
+  },
+  "insegnante per aiuto compiti matematica|letuelezioni|italy": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Insegnante per Aiuto Compiti Matematica",
+   "org": "LeTueLezioni",
+   "location": "Italy"
+  },
+  "head of software sales, life science modeling software (f/m/d)|esqlabs gmbh|germany": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Head of Software Sales, Life Science Modeling Software (f/m/d)",
+   "org": "ESQlabs GmbH",
+   "location": "Germany"
+  },
+  "amazon connect & genai solutions architect|miratech|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Amazon Connect & GenAI Solutions Architect",
+   "org": "Miratech",
+   "location": "United States"
+  },
+  "sales operations & crm specialist|circle of greatness|philippines": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Sales Operations & CRM Specialist",
+   "org": "Circle of Greatness",
+   "location": "Philippines"
+  },
+  "solution architect (digit, remote)|bridge 351|austria, belgium, bulgaria, croatia, cyprus, czechia, denmark, estonia, finland, france, germany, greece, hungary, irela": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Solution Architect (DIGIT, remote)",
+   "org": "Bridge 351",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Swed"
+  },
+  "aws partner manager|cintra|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "AWS Partner Manager",
+   "org": "Cintra",
+   "location": "United States"
+  },
+  "mlops engineer \u2013 l3|forbes|india": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "MLOps Engineer \u2013 L3",
+   "org": "Forbes",
+   "location": "India"
+  },
+  "media buyer (fb) (freelance) | partner company|boosta|albania, andorra, austria, belarus, belgium, bosnia and herzegovina, bulgaria, croatia, cyprus, czechia, denmark, estoni": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Media Buyer (FB) (Freelance) | Partner Company",
+   "org": "Boosta",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland"
+  },
+  "audit manager - affordable housing|beech valley solutions|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Audit Manager - Affordable Housing",
+   "org": "Beech Valley Solutions",
+   "location": "United States"
+  },
+  "backend developer .net \u2013 sql|consultec-ti|mexico": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Backend Developer .NET \u2013 SQL",
+   "org": "Consultec-TI",
+   "location": "Mexico"
+  },
+  "account executive ii|atlas governance|brazil": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Account Executive II",
+   "org": "Atlas Governance",
+   "location": "Brazil"
+  },
+  "information security lead (f/m/d)|characters connection ltd|albania, andorra, austria, belarus, belgium, bosnia and herzegovina, bulgaria, croatia, cyprus, czechia, denmark, estoni": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "INFORMATION SECURITY LEAD (F/M/D)",
+   "org": "CHARACTERS CONNECTION LTD",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland"
+  },
+  "senior cost manager / quantity surveyor - industrial|turner & townsend|united states": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Senior Cost Manager / Quantity Surveyor - Industrial",
+   "org": "Turner & Townsend",
+   "location": "United States"
+  },
+  "technical support engineer|sigma software|albania, andorra, austria, belarus, belgium, bosnia and herzegovina, bulgaria, croatia, cyprus, czechia, denmark, estoni": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Technical Support Engineer",
+   "org": "Sigma Software",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland"
+  },
+  "todo remoto! s\u00f3lo lunes a sabado! con o sin experiencia call center/ gana +s/200|atento|peru": {
+   "first_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T17:16:02+00:00",
+   "title": "Todo Remoto! S\u00f3lo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200",
+   "org": "Atento",
+   "location": "Peru"
   }
  }
 }
