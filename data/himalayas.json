@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-22T21:57:09+00:00",
+ "collected_at": "2026-12-23T02:19:32+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2066,
+ "total_tracked": 2086,
  "jobs": [
   {
-   "title": "Bhojpuri Language Project Contributor",
-   "org": "Productive Playhouse",
+   "title": "Sr Director, Client Payroll Operations",
+   "org": "Magnit",
+   "location": "United States",
+   "detail": "$170,000\u2013$190,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Care Tech Analyst",
+   "org": "MoneyGram",
    "location": "India",
+   "detail": "$1,248,500\u2013$1,941,500/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Head of Product",
+   "org": "Hashgraph",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Applications Programmer",
+   "org": "CACI International Inc",
+   "location": "United States",
+   "detail": "$75,200\u2013$158,100/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Remote Utility Inspector (Richfield, OH, US, 44286)",
+   "org": "The Davey Tree Expert Company",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior AI/ML Engineer (GenAI, AWS)",
+   "org": "Provectus",
+   "location": "North Macedonia, Serbia",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "React Native Developer (Senior)",
+   "org": "Digital Forms",
+   "location": "Poland",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Marketing/Administrative Support",
-   "org": "Alma Career Estonia O\u00dc",
-   "location": "Estonia",
-   "detail": "$2,140\u2013$2,140/m",
+   "title": "Sales Manager",
+   "org": "Hire Hangar",
+   "location": "Argentina, Belize, Chile, Colombia, Ethiopia, Ghana, Jamaica, Kenya, Mexico, Nigeria, Panama, Peru, South Africa, Ukraine",
+   "detail": "$1,500\u2013$2,500/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Director of Sales - Texas",
-   "org": "Checkmarx",
+   "title": "Lead RCM Specialist",
+   "org": "AdaptHealth",
    "location": "United States",
+   "detail": "$21\u2013$21/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Frontend Engineer",
+   "org": "Pavebank",
+   "location": "Malaysia",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Director, U.S. Lifecycle Management",
-   "org": "Jazz Pharmaceuticals",
-   "location": "United States",
-   "detail": "$192,000\u2013$288,000/a",
+   "title": "Full Stack Engineer",
+   "org": "Hire Hangar",
+   "location": "Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay",
+   "detail": "$2,500\u2013$7,000/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Technical Advisor Solar & Energy (Zona Levante)",
-   "org": "Fronius",
-   "location": "Spain",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Software Engineering Lead",
-   "org": "IGS Energy",
-   "location": "United States",
-   "detail": "$110,850\u2013$177,360/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Compliance UMAC 3 (M-F)",
-   "org": "Humana",
-   "location": "United States",
-   "detail": "$44,900\u2013$60,200/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Debitorenbuchhalter (m/w/d)",
-   "org": "Eye-Able",
-   "location": "Germany",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Strategic Sourcing Partner",
-   "org": "wex",
-   "location": "India",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Leader, Total Rewards Products",
-   "org": "GE Aerospace",
-   "location": "United States",
-   "detail": "$163,000\u2013$230,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Supply Chain Planning Manager",
-   "org": "Arxada",
-   "location": "United States",
-   "detail": "$130,000\u2013$145,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Specialty Banking Representative",
-   "org": "Enterprise Bank & Trust",
-   "location": "United States",
+   "title": "QA Analyst",
+   "org": "Consultec-TI",
+   "location": "Mexico",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T00:57:29+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-05T09:03:45+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-22T21:57:09+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-23T02:19:32+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -14819,6 +14819,146 @@
    "title": "Senior MES SME Consultant - German Speaking",
    "org": "Fusion Consulting",
    "location": "Luxembourg"
+  },
+  "sr director, client payroll operations|magnit|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Sr Director, Client Payroll Operations",
+   "org": "Magnit",
+   "location": "United States"
+  },
+  "customer care tech analyst|moneygram|india": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Customer Care Tech Analyst",
+   "org": "MoneyGram",
+   "location": "India"
+  },
+  "head of product|hashgraph|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Head of Product",
+   "org": "Hashgraph",
+   "location": "United States"
+  },
+  "senior applications programmer|caci international inc|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Senior Applications Programmer",
+   "org": "CACI International Inc",
+   "location": "United States"
+  },
+  "remote utility inspector (richfield, oh, us, 44286)|the davey tree expert company|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Remote Utility Inspector (Richfield, OH, US, 44286)",
+   "org": "The Davey Tree Expert Company",
+   "location": "United States"
+  },
+  "senior ai/ml engineer (genai, aws)|provectus|north macedonia, serbia": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Senior AI/ML Engineer (GenAI, AWS)",
+   "org": "Provectus",
+   "location": "North Macedonia, Serbia"
+  },
+  "react native developer (senior)|digital forms|poland": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "React Native Developer (Senior)",
+   "org": "Digital Forms",
+   "location": "Poland"
+  },
+  "sales manager|hire hangar|argentina, belize, chile, colombia, ethiopia, ghana, jamaica, kenya, mexico, nigeria, panama, peru, south africa, ukrain": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Sales Manager",
+   "org": "Hire Hangar",
+   "location": "Argentina, Belize, Chile, Colombia, Ethiopia, Ghana, Jamaica, Kenya, Mexico, Nigeria, Panama, Peru, South Africa, Ukraine"
+  },
+  "lead rcm specialist|adapthealth|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Lead RCM Specialist",
+   "org": "AdaptHealth",
+   "location": "United States"
+  },
+  "senior frontend engineer|pavebank|malaysia": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Senior Frontend Engineer",
+   "org": "Pavebank",
+   "location": "Malaysia"
+  },
+  "full stack engineer|hire hangar|argentina, belize, bolivia, chile, colombia, dominican republic, ecuador, egypt, honduras, jamaica, mexico, nicaragua, p": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Full Stack Engineer",
+   "org": "Hire Hangar",
+   "location": "Argentina, Belize, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay"
+  },
+  "qa analyst|consultec-ti|mexico": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "QA Analyst",
+   "org": "Consultec-TI",
+   "location": "Mexico"
+  },
+  "senior mechanical application engineer|galtra solutions, llc|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Senior Mechanical Application Engineer",
+   "org": "Galtra Solutions, LLC",
+   "location": "United States"
+  },
+  "remote french instructor (government|berlitz|mexico": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Remote French Instructor (Government",
+   "org": "Berlitz",
+   "location": "Mexico"
+  },
+  "v108c personal injury case manager iii|job duck|argentina, brazil, chile, colombia, el salvador, honduras, mexico, peru, south africa, united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "V108C Personal Injury Case Manager III",
+   "org": "Job Duck",
+   "location": "Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States"
+  },
+  "systems engineer sr|aurora healthcare|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Systems Engineer Sr",
+   "org": "Aurora Healthcare",
+   "location": "United States"
+  },
+  "home improvement inside sales rep|wonderly|united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Home Improvement Inside Sales Rep",
+   "org": "Wonderly",
+   "location": "United States"
+  },
+  "founding b2b sales lead, ai|clera|bermuda, canada, greenland, saint pierre and miquelon, united states": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Founding B2B Sales Lead, AI",
+   "org": "Clera",
+   "location": "Bermuda, Canada, Greenland, Saint Pierre and Miquelon, United States"
+  },
+  "lead engineer (philippines)|bjak|philippines": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Lead Engineer (Philippines)",
+   "org": "Bjak",
+   "location": "Philippines"
+  },
+  "sales excellence enablement manager (m/f/d)|sosafe|germany": {
+   "first_seen": "2026-12-23T02:19:32+00:00",
+   "last_seen": "2026-12-23T02:19:32+00:00",
+   "title": "Sales Excellence Enablement Manager (m/f/d)",
+   "org": "SoSafe",
+   "location": "Germany"
   }
  }
 }

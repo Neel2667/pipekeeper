@@ -3,9 +3,9 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-22T21:57:08+00:00",
+ "collected_at": "2026-12-23T02:19:31+00:00",
  "jobs_on_board": 25,
- "new_this_run": 9,
+ "new_this_run": 0,
  "total_tracked": 199,
  "jobs": [
   {
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "DevOps Engineer (Observability)",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Sales Engineer - AI Accounts",
@@ -46,7 +46,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Employment Counsel",
@@ -54,7 +54,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Adjunct Instructor- Cybersecurity- CTU Online",
@@ -62,7 +62,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Adjunct Instructor- Artificial Intelligence- CTU Online",
@@ -70,7 +70,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Adjunct Instructor - Healthcare Information Technology - CTU Online",
@@ -78,7 +78,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Plumeria - Voice Message Collection Project - India",
@@ -86,7 +86,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Global Professional Services Partner Leader, Professional Services",
@@ -94,7 +94,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-global-professional-services-partner-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Mobile Software Engineer, Quality Engineering",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T00:57:28+00:00",
-   "jobs": 25,
-   "new": 1
-  },
   {
    "at": "2026-12-05T09:03:44+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-22T21:57:08+00:00",
    "jobs": 25,
    "new": 9
+  },
+  {
+   "at": "2026-12-23T02:19:31+00:00",
+   "jobs": 25,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -423,7 +423,7 @@
   },
   "senior fullstack developer (react.js / node.js)|proxify ab|": {
    "first_seen": "2026-11-15T10:13:27+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Fullstack Developer (React.js / Node.js)",
    "org": "Proxify AB",
    "location": null
@@ -682,7 +682,7 @@
   },
   "front-end developer|cambridge information group inc|": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Front-End Developer",
    "org": "Cambridge Information Group Inc",
    "location": null
@@ -1599,154 +1599,154 @@
   },
   "staff software engineer|elation health|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Staff Software Engineer",
    "org": "Elation Health",
    "location": null
   },
   "senior data engineer|oddball|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Data Engineer",
    "org": "Oddball",
    "location": null
   },
   "analytics lead, full stack|affirm|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Analytics Lead, Full Stack",
    "org": "Affirm",
    "location": null
   },
   "compliance investigations associate|coinbase|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Compliance Investigations Associate",
    "org": "Coinbase",
    "location": null
   },
   "software engineer, product|descript|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Software Engineer, Product",
    "org": "Descript",
    "location": null
   },
   "site reliability engineer|beyondtrust|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Site Reliability Engineer",
    "org": "BeyondTrust",
    "location": null
   },
   "senior solutions architect - transaction monitoring|alloy|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Solutions Architect - Transaction Monitoring",
    "org": "Alloy",
    "location": null
   },
   "frontend software engineer, personal loans|upstart|": {
    "first_seen": "2026-12-21T18:56:35+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Frontend Software Engineer, Personal Loans",
    "org": "Upstart",
    "location": null
   },
   "senior mobile software engineer, quality engineering|airbnb|": {
    "first_seen": "2026-12-22T08:53:26+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Mobile Software Engineer, Quality Engineering",
    "org": "Airbnb",
    "location": null
   },
   "backend engineer, developer & end-user experience platform|stripe|": {
    "first_seen": "2026-12-22T08:53:26+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Backend Engineer, Developer & End-user Experience Platform",
    "org": "Stripe",
    "location": null
   },
   "frontend engineer, ads campaign manager|reddit|": {
    "first_seen": "2026-12-22T08:53:26+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Frontend Engineer, Ads Campaign Manager",
    "org": "Reddit",
    "location": null
   },
   "corporate development senior manager|coinbase|": {
    "first_seen": "2026-12-22T08:53:26+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Corporate Development Senior Manager",
    "org": "Coinbase",
    "location": null
   },
   "manager, payments & reconciliation|maven clinic|": {
    "first_seen": "2026-12-22T08:53:26+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Manager, Payments & Reconciliation",
    "org": "Maven Clinic",
    "location": null
   },
   "software engineer intern|ritual|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Software Engineer Intern",
    "org": "Ritual",
    "location": null
   },
   "devops engineer (observability)|twilio|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "DevOps Engineer (Observability)",
    "org": "Twilio",
    "location": null
   },
   "senior sales engineer - ai accounts|datadog|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Sales Engineer - AI Accounts",
    "org": "Datadog",
    "location": null
   },
   "senior employment counsel|zoominfo technologies llc|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Senior Employment Counsel",
    "org": "ZoomInfo Technologies LLC",
    "location": null
   },
   "adjunct instructor- cybersecurity- ctu online|perdoceo education corporation|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Adjunct Instructor- Cybersecurity- CTU Online",
    "org": "Perdoceo Education Corporation",
    "location": null
   },
   "adjunct instructor- artificial intelligence- ctu online|perdoceo education corporation|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Adjunct Instructor- Artificial Intelligence- CTU Online",
    "org": "Perdoceo Education Corporation",
    "location": null
   },
   "adjunct instructor - healthcare information technology - ctu online|perdoceo education corporation|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Adjunct Instructor - Healthcare Information Technology - CTU Online",
    "org": "Perdoceo Education Corporation",
    "location": null
   },
   "plumeria - voice message collection project - india|transperfect|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Plumeria - Voice Message Collection Project - India",
    "org": "TransPerfect",
    "location": null
   },
   "global professional services partner leader, professional services|rubrik job board|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-22T21:57:08+00:00",
+   "last_seen": "2026-12-23T02:19:31+00:00",
    "title": "Global Professional Services Partner Leader, Professional Services",
    "org": "Rubrik Job Board",
    "location": null

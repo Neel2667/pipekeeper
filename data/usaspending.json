@@ -3,19 +3,11 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-22T21:57:13+00:00",
- "jobs_on_board": 19,
+ "collected_at": "2026-12-23T02:19:43+00:00",
+ "jobs_on_board": 10,
  "new_this_run": 0,
  "total_tracked": 1923,
  "jobs": [
-  {
-   "title": "ENGAGEMENT SERVICES",
-   "org": "TEAM B MARKETING, INC",
-   "location": null,
-   "detail": "$26,064,853 \u00b7 Department of Energy \u00b7 start 2025-06-30",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_89233125CNA000421_8900_-NONE-_-NONE-",
-   "new_this_run": false
-  },
   {
    "title": "ELECTRICITY SERVICE ORDER PLACED AGAINST GSA CONTRACT: GS-00P-15-BSD-1134 AT THE JIMMY CARTER LIBRARY.",
    "org": "GEORGIA POWER COMPANY",
@@ -41,27 +33,11 @@
    "new_this_run": false
   },
   {
-   "title": "NON-PERSONAL DIAGNOSTIC RADIOLOGIC TECHNOLOGIST (CT) SERVICES***RADIOLOGY DEPARTMENT",
-   "org": "SEQUOYAH STAFFING AGENCY, LLC",
-   "location": null,
-   "detail": "$2,632,500 \u00b7 Department of Health and Human Services \u00b7 start 2024-12-29",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00240_7527_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
    "title": "REGISTERED NURSING (RN) SERVICES***EMERGENCY ROOM DEPARTMENT",
    "org": "RAO RADIOLOGISTS, INC.",
    "location": null,
    "detail": "$1,490,250 \u00b7 Department of Health and Human Services \u00b7 start 2024-09-16",
    "url": "https://www.usaspending.gov/award/CONT_AWD_75H71024P01526_7527_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
-   "title": "REGISTERED NURSING (RN) SERVICES***EMERGENCY ROOM DEPARTMENT",
-   "org": "FOUR WINDS STAFFING LLC",
-   "location": null,
-   "detail": "$1,428,025 \u00b7 Department of Health and Human Services \u00b7 start 2024-09-12",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_75H71024P01495_7527_-NONE-_-NONE-",
    "new_this_run": false
   },
   {
@@ -73,14 +49,6 @@
    "new_this_run": false
   },
   {
-   "title": "ODT SERVICENOW O&M AND OPTIONAL DME",
-   "org": "CENTENNIAL TECHNOLOGIES INC",
-   "location": null,
-   "detail": "$5,051,190 \u00b7 Department of Health and Human Services \u00b7 start 2025-09-11",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F19002_7524_75F40122D00022_7524",
-   "new_this_run": false
-  },
-  {
    "title": "CONSTRUCTION MONITORS",
    "org": "LAUKOA ENVIRONMENTAL SOLUTIONS, INC.",
    "location": null,
@@ -89,28 +57,39 @@
    "new_this_run": false
   },
   {
-   "title": "TASK ORDER",
-   "org": "HELIOTECH",
+   "title": "ART WALL REPAIRS, 11 WEST QUINCY FEDERAL BUILDING, CHICAGO, ILLINOIS",
+   "org": "ARTISAN CONSTRUCTION ENTERPRISES INC",
    "location": null,
-   "detail": "$1,251,645 \u00b7 Environmental Protection Agency \u00b7 start 2023-07-21",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_68HE0523F0082_6800_68HE0118D0014_6800",
+   "detail": "$3,660,353 \u00b7 General Services Administration \u00b7 start 2024-08-26",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PF0024F0914_4740_47PF0018D0061_4740",
    "new_this_run": false
   },
   {
-   "title": "MILGEARS - BASE AWARD PLUS THREE OPTION YEARS",
-   "org": "SOLUTIONS FOR INFORMATION DESIGN, INC.",
+   "title": "DENTAL PROSTHESES",
+   "org": "GKY DENTAL ARTS INC",
    "location": null,
-   "detail": "$5,081,576 \u00b7 General Services Administration \u00b7 start 2025-07-31",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_47QFHA25F0008_4732_GS10F085BA_4732",
+   "detail": "$1,423,154 \u00b7 Department of Veterans Affairs \u00b7 start 2025-10-01",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C26126N0085_3600_36C26123D0023_3600",
+   "new_this_run": false
+  },
+  {
+   "title": "REPLACE OF BOILERS MKE VAMC, EO14398",
+   "org": "PROGRESSIVE CONSTRUCTION SERVICES LLC",
+   "location": null,
+   "detail": "$3,098,400 \u00b7 Department of Veterans Affairs \u00b7 start 2026-12-20",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C25227C0008_3600_-NONE-_-NONE-",
+   "new_this_run": false
+  },
+  {
+   "title": "ISSLOB BPA CALL ORDER AGAINST 140D0422A0008",
+   "org": "GLOBAL SOLUTIONS GROUP, INC.",
+   "location": null,
+   "detail": "$1,925,505 \u00b7 Department of the Interior \u00b7 start 2025-09-13",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0425F0838_1406_140D0422A0008_1406",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T08:35:12+00:00",
-   "jobs": 63,
-   "new": 2
-  },
   {
    "at": "2026-11-30T22:34:07+00:00",
    "jobs": 63,
@@ -354,6 +333,11 @@
   {
    "at": "2026-12-22T21:57:13+00:00",
    "jobs": 19,
+   "new": 0
+  },
+  {
+   "at": "2026-12-23T02:19:43+00:00",
+   "jobs": 10,
    "new": 0
   }
  ],
@@ -724,7 +708,7 @@
   },
   "new task order for electric service at archives i. igf::ot::igf for other functions|potomac electric power co|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "NEW TASK ORDER FOR ELECTRIC SERVICE AT ARCHIVES I. IGF::OT::IGF FOR OTHER FUNCTIONS",
    "org": "POTOMAC ELECTRIC POWER CO",
    "location": null
@@ -4959,7 +4943,7 @@
   },
   "electricity service order placed against gsa contract: gs-00p-15-bsd-1134 at the jimmy carter library.|georgia power company|": {
    "first_seen": "2026-11-25T14:28:45+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "ELECTRICITY SERVICE ORDER PLACED AGAINST GSA CONTRACT: GS-00P-15-BSD-1134 AT THE JIMMY CARTER LIBRARY.",
    "org": "GEORGIA POWER COMPANY",
    "location": null
@@ -7283,7 +7267,7 @@
   },
   "electricity distribution services for the john f. kennedy library.|eversource energy service company|": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "ELECTRICITY DISTRIBUTION SERVICES FOR THE JOHN F. KENNEDY LIBRARY.",
    "org": "EVERSOURCE ENERGY SERVICE COMPANY",
    "location": null
@@ -13772,49 +13756,49 @@
   },
   "registered nursing (rn) services***emergency room department|rao radiologists, inc.|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "REGISTERED NURSING (RN) SERVICES***EMERGENCY ROOM DEPARTMENT",
    "org": "RAO RADIOLOGISTS, INC.",
    "location": null
   },
   "state of connecticut compliance and enforcement tobacco retail inspections idiq contract task order|mental health & addiction services conne|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "STATE OF CONNECTICUT COMPLIANCE AND ENFORCEMENT TOBACCO RETAIL INSPECTIONS IDIQ CONTRACT TASK ORDER",
    "org": "MENTAL HEALTH & ADDICTION SERVICES CONNE",
    "location": null
   },
   "construction monitors|laukoa environmental solutions, inc.|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "CONSTRUCTION MONITORS",
    "org": "LAUKOA ENVIRONMENTAL SOLUTIONS, INC.",
    "location": null
   },
   "art wall repairs, 11 west quincy federal building, chicago, illinois|artisan construction enterprises inc|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "ART WALL REPAIRS, 11 WEST QUINCY FEDERAL BUILDING, CHICAGO, ILLINOIS",
    "org": "ARTISAN CONSTRUCTION ENTERPRISES INC",
    "location": null
   },
   "dental prostheses|gky dental arts inc|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "DENTAL PROSTHESES",
    "org": "GKY DENTAL ARTS INC",
    "location": null
   },
   "replace of boilers mke vamc, eo14398|progressive construction services llc|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "REPLACE OF BOILERS MKE VAMC, EO14398",
    "org": "PROGRESSIVE CONSTRUCTION SERVICES LLC",
    "location": null
   },
   "isslob bpa call order against 140d0422a0008|global solutions group, inc.|": {
    "first_seen": "2026-12-22T08:53:30+00:00",
-   "last_seen": "2026-12-22T21:57:13+00:00",
+   "last_seen": "2026-12-23T02:19:43+00:00",
    "title": "ISSLOB BPA CALL ORDER AGAINST 140D0422A0008",
    "org": "GLOBAL SOLUTIONS GROUP, INC.",
    "location": null

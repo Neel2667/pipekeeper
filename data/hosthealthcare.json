@@ -1,9 +1,9 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-22T21:57:07+00:00",
+ "collected_at": "2026-12-23T02:19:30+00:00",
  "jobs_on_board": 15,
- "new_this_run": 0,
- "total_tracked": 45,
+ "new_this_run": 1,
+ "total_tracked": 46,
  "jobs": [
   {
    "title": "RN - Cardiac Cath Lab",
@@ -96,13 +96,13 @@
    "new_this_run": false
   },
   {
-   "title": "RN - Nurse Manager",
-   "location": "Bronx, NY",
-   "pay_amount": "95.0",
-   "pay_unit": "hour",
-   "weeks": 13,
-   "kind": "local",
-   "new_this_run": false
+   "title": "RN - PICU",
+   "location": "Albuquerque, NM",
+   "pay_amount": "3,928.4",
+   "pay_unit": "week",
+   "weeks": 10,
+   "kind": "travel",
+   "new_this_run": true
   },
   {
    "title": "RN - Nurse Manager",
@@ -111,6 +111,15 @@
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
+   "new_this_run": false
+  },
+  {
+   "title": "RN - Nurse Manager",
+   "location": "Bronx, NY",
+   "pay_amount": "95.0",
+   "pay_unit": "hour",
+   "weeks": 13,
+   "kind": "local",
    "new_this_run": false
   },
   {
@@ -130,23 +139,9 @@
    "weeks": 13,
    "kind": "local",
    "new_this_run": false
-  },
-  {
-   "title": "RN - OR-First Assist",
-   "location": "Templeton, CA",
-   "pay_amount": "82.4",
-   "pay_unit": "hour",
-   "weeks": 13,
-   "kind": "local",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T00:57:26+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-12-05T09:03:29+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-22T21:57:07+00:00",
    "jobs": 15,
    "new": 0
+  },
+  {
+   "at": "2026-12-23T02:19:30+00:00",
+   "jobs": 15,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -456,7 +456,7 @@
   },
   "rn - nurse manager|bronx, ny": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -582,13 +582,13 @@
   },
   "rn - or-first assist|templeton, ca": {
    "first_seen": "2026-12-09T20:56:47+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - OR-First Assist",
    "location": "Templeton, CA"
   },
   "eeg technologist|fargo, nd": {
    "first_seen": "2026-12-11T03:26:53+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "EEG Technologist",
    "location": "Fargo, ND"
   },
@@ -624,7 +624,7 @@
   },
   "rn - ldrp|east machias, me": {
    "first_seen": "2026-12-16T21:43:31+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - LDRP",
    "location": "East Machias, ME"
   },
@@ -642,27 +642,33 @@
   },
   "perfusionist|houston, tx": {
    "first_seen": "2026-12-21T18:56:34+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "Perfusionist",
    "location": "Houston, TX"
   },
   "ct technologist - allied|berlin, vt": {
    "first_seen": "2026-12-21T18:56:34+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "CT Technologist - Allied",
    "location": "Berlin, VT"
   },
   "rn - cardiac cath lab|alamogordo, nm": {
    "first_seen": "2026-12-22T01:24:25+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - Cardiac Cath Lab",
    "location": "Alamogordo, NM"
   },
   "rn - nurse manager - er|washington, dc": {
    "first_seen": "2026-12-22T01:24:25+00:00",
-   "last_seen": "2026-12-22T21:57:07+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
    "title": "RN - Nurse Manager - ER",
    "location": "Washington, DC"
+  },
+  "rn - picu|albuquerque, nm": {
+   "first_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T02:19:30+00:00",
+   "title": "RN - PICU",
+   "location": "Albuquerque, NM"
   }
  }
 }
