@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-23T17:16:02+00:00",
+ "collected_at": "2026-12-23T22:55:38+00:00",
  "jobs_on_board": 50,
- "new_this_run": 49,
- "total_tracked": 3571,
+ "new_this_run": 39,
+ "total_tracked": 3610,
  "jobs": [
   {
-   "title": "Staff Software Engineer, Builder Platform",
-   "org": "Temporal Technologies",
-   "location": "Canada, USA",
+   "title": "Controller",
+   "org": "BioIntelliSense",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170884-staff-software-engineer-builder-platform",
+   "url": "https://jobicy.com/jobs/170939-controller-5",
    "new_this_run": true
   },
   {
-   "title": "Director, Commercial Success",
-   "org": "Wrapbook",
-   "location": "Canada, USA",
+   "title": "Clinical LVN/LPN",
+   "org": "Foresight Health",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170938-clinical-lvn-lpn",
+   "new_this_run": true
+  },
+  {
+   "title": "Inside Sales Representative - Nordics",
+   "org": "OpenSpace",
+   "location": "UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/170883-director-commercial-success",
+   "url": "https://jobicy.com/jobs/170937-inside-sales-representative-nordics",
    "new_this_run": true
   },
   {
-   "title": "Technical Architect, D365 Finance & Operations",
-   "org": "Long View Systems",
-   "location": "Canada",
+   "title": "Channel Marketing Manager, BLE/Tile, Device Sales",
+   "org": "Life360",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170882-technical-architect-d365-finance-operations",
+   "url": "https://jobicy.com/jobs/170936-channel-marketing-manager-ble-tile-device-sales",
    "new_this_run": true
   },
   {
-   "title": "Senior Customer Education Delivery Manager",
+   "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
+   "org": "Freestar",
+   "location": "EMEA, LATAM",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Senior Integrated Campaign Manager, Corporate",
+   "org": "Panopto",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170934-senior-integrated-campaign-manager-corporate",
+   "new_this_run": true
+  },
+  {
+   "title": "Commercial Programs Associate",
+   "org": "BioIntelliSense",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/170933-commercial-programs-associate",
+   "new_this_run": true
+  },
+  {
+   "title": "Founding Account Executive",
+   "org": "Foresight Health",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170932-founding-account-executive",
+   "new_this_run": true
+  },
+  {
+   "title": "Inside Sales Representative",
+   "org": "OpenSpace",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/170931-inside-sales-representative-5",
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Property Account Executive",
    "org": "SOCi",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170881-senior-customer-education-delivery-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Staff Software Engineer, Builder Platform",
-   "org": "Temporal Technologies",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170880-senior-staff-software-engineer-builder-platform",
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Sales Operations Specialist",
-   "org": "Appfire",
-   "location": "Canada",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/170879-lead-sales-operations-specialist",
+   "url": "https://jobicy.com/jobs/170930-sr-property-account-executive",
    "new_this_run": true
   },
   {
-   "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)",
-   "org": "Docplanner",
-   "location": "Spain",
+   "title": "Security Engineer (MXC)",
+   "org": "AlertMedia",
+   "location": "Mexico",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/170878-senior-detection-response-engineer-secops-100-remote-within-spain",
+   "url": "https://jobicy.com/jobs/170929-security-engineer-mxc",
    "new_this_run": true
   },
   {
-   "title": "Senior Product Analyst, Digital Measurement",
-   "org": "Rush Street Interactive",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170877-senior-product-analyst-digital-measurement",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, Payroll Operations",
-   "org": "Wrapbook",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170876-senior-manager-payroll-operations",
-   "new_this_run": true
-  },
-  {
-   "title": "Solution Architect, D365 Finance & Operations",
-   "org": "Long View Systems",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170875-solution-architect-d365-finance-operations",
-   "new_this_run": true
-  },
-  {
-   "title": "Sr Account Manager, AMER",
-   "org": "Customer.io",
-   "location": "Ireland, UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/170874-sr-account-manager-amer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Development Representative",
-   "org": "SOCi",
-   "location": "Canada",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/170873-sales-development-representative-30",
+   "title": "Research Engineer - Pre-training",
+   "org": "Prime Intellect",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/170928-research-engineer-pre-training",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-06T00:03:28+00:00",
-   "jobs": 50,
-   "new": 10
-  },
   {
    "at": "2026-12-06T07:31:25+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-23T17:16:02+00:00",
    "jobs": 50,
    "new": 49
+  },
+  {
+   "at": "2026-12-23T22:55:38+00:00",
+   "jobs": 50,
+   "new": 39
   }
  ],
  "jobs_seen": {
@@ -15032,7 +15032,7 @@
   },
   "associate publisher support manager (emea or latam only)|freestar|emea, latam": {
    "first_seen": "2026-12-06T07:31:25+00:00",
-   "last_seen": "2026-12-06T07:31:25+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
    "org": "Freestar",
    "location": "EMEA, LATAM"
@@ -25014,70 +25014,70 @@
   },
   "staff software engineer, builder platform|temporal technologies|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Staff Software Engineer, Builder Platform",
    "org": "Temporal Technologies",
    "location": "Canada, USA"
   },
   "director, commercial success|wrapbook|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Director, Commercial Success",
    "org": "Wrapbook",
    "location": "Canada, USA"
   },
   "technical architect, d365 finance & operations|long view systems|canada": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Technical Architect, D365 Finance & Operations",
    "org": "Long View Systems",
    "location": "Canada"
   },
   "senior customer education delivery manager|soci|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Senior Customer Education Delivery Manager",
    "org": "SOCi",
    "location": "Canada, USA"
   },
   "senior staff software engineer, builder platform|temporal technologies|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Senior Staff Software Engineer, Builder Platform",
    "org": "Temporal Technologies",
    "location": "Canada, USA"
   },
   "lead sales operations specialist|appfire|canada": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Lead Sales Operations Specialist",
    "org": "Appfire",
    "location": "Canada"
   },
   "senior detection & response engineer (secops) (100% remote within spain)|docplanner|spain": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)",
    "org": "Docplanner",
    "location": "Spain"
   },
   "senior product analyst, digital measurement|rush street interactive|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Senior Product Analyst, Digital Measurement",
    "org": "Rush Street Interactive",
    "location": "Canada, USA"
   },
   "senior manager, payroll operations|wrapbook|canada, usa": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Senior Manager, Payroll Operations",
    "org": "Wrapbook",
    "location": "Canada, USA"
   },
   "solution architect, d365 finance & operations|long view systems|canada": {
    "first_seen": "2026-12-23T17:16:02+00:00",
-   "last_seen": "2026-12-23T17:16:02+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
    "title": "Solution Architect, D365 Finance & Operations",
    "org": "Long View Systems",
    "location": "Canada"
@@ -25354,6 +25354,279 @@
    "title": "Systems Administrator / Solutions Architect",
    "org": "van den Boom &#038; Associates",
    "location": "USA"
+  },
+  "controller|biointellisense|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Controller",
+   "org": "BioIntelliSense",
+   "location": "USA"
+  },
+  "clinical lvn/lpn|foresight health|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Clinical LVN/LPN",
+   "org": "Foresight Health",
+   "location": "USA"
+  },
+  "inside sales representative - nordics|openspace|uk": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Inside Sales Representative - Nordics",
+   "org": "OpenSpace",
+   "location": "UK"
+  },
+  "channel marketing manager, ble/tile, device sales|life360|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Channel Marketing Manager, BLE/Tile, Device Sales",
+   "org": "Life360",
+   "location": "USA"
+  },
+  "senior integrated campaign manager, corporate|panopto|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Senior Integrated Campaign Manager, Corporate",
+   "org": "Panopto",
+   "location": "USA"
+  },
+  "commercial programs associate|biointellisense|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Commercial Programs Associate",
+   "org": "BioIntelliSense",
+   "location": "USA"
+  },
+  "founding account executive|foresight health|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Founding Account Executive",
+   "org": "Foresight Health",
+   "location": "USA"
+  },
+  "inside sales representative|openspace|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Inside Sales Representative",
+   "org": "OpenSpace",
+   "location": "USA"
+  },
+  "sr. property account executive|soci|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Sr. Property Account Executive",
+   "org": "SOCi",
+   "location": "USA"
+  },
+  "security engineer (mxc)|alertmedia|mexico": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Security Engineer (MXC)",
+   "org": "AlertMedia",
+   "location": "Mexico"
+  },
+  "research engineer - pre-training|prime intellect|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Research Engineer - Pre-training",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "manager, customer analytics (sales & marketing)|jobber|canada": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Manager, Customer Analytics (Sales & Marketing)",
+   "org": "Jobber",
+   "location": "Canada"
+  },
+  "research engineer - inference|prime intellect|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Research Engineer - Inference",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "sales development representative (dublin, ca)|savvymoney|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Sales Development Representative (Dublin, CA)",
+   "org": "SavvyMoney",
+   "location": "USA"
+  },
+  "meteorologist (wed-sun 6am-2pm gmt) remote|alertmedia|ireland": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Meteorologist (Wed-Sun 6am-2pm GMT) Remote",
+   "org": "AlertMedia",
+   "location": "Ireland"
+  },
+  "staff service designer|jobber|canada": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Staff Service Designer",
+   "org": "Jobber",
+   "location": "Canada"
+  },
+  "research engineer - data and evaluation|prime intellect|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Research Engineer - Data and Evaluation",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "senior sales executive (dublin, ca or usa remote)|savvymoney|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Senior Sales Executive (Dublin, CA or USA Remote)",
+   "org": "SavvyMoney",
+   "location": "USA"
+  },
+  "vp of sales, us|solidgate|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "VP of Sales, US",
+   "org": "Solidgate",
+   "location": "USA"
+  },
+  "director of commercial marketing|ifit|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Director of Commercial Marketing",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "global alliance lead, capgemini|fivetran|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Global Alliance Lead, Capgemini",
+   "org": "Fivetran",
+   "location": "USA"
+  },
+  "director, fp&a - product & operations|ifit|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Director, FP&A - Product & Operations",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "director of growth, apac|neros technologies|apac": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Director of Growth, APAC",
+   "org": "Neros Technologies",
+   "location": "APAC"
+  },
+  "security architect|orion innovation|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Security Architect",
+   "org": "Orion Innovation",
+   "location": "USA"
+  },
+  "developer experience program manager|fivetran|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Developer Experience Program Manager",
+   "org": "Fivetran",
+   "location": "USA"
+  },
+  "director, data & analytics|ifit|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Director, Data & Analytics",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "account manager, supply chain esg|worldly|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Account Manager, Supply Chain ESG",
+   "org": "Worldly",
+   "location": "USA"
+  },
+  "rvp of sales, enterprise|impact.com|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "RVP of Sales, Enterprise",
+   "org": "impact.com",
+   "location": "USA"
+  },
+  "206840 - data architect-snr|orion innovation|anywhere": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "206840 - Data Architect-Snr",
+   "org": "Orion Innovation",
+   "location": "Anywhere"
+  },
+  "implementation consultant, audit|fieldguide|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Implementation Consultant, Audit",
+   "org": "Fieldguide",
+   "location": "USA"
+  },
+  "emerging enterprise account executive|amplitude|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Emerging Enterprise Account Executive",
+   "org": "Amplitude",
+   "location": "USA"
+  },
+  "contract recruiter|brightline|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Contract Recruiter",
+   "org": "Brightline",
+   "location": "USA"
+  },
+  "senior cost & inventory accountant|olly|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Senior Cost & Inventory Accountant",
+   "org": "OLLY",
+   "location": "USA"
+  },
+  "manager, account management - sharegate|workleap|canada": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Manager, Account Management - ShareGate",
+   "org": "Workleap",
+   "location": "Canada"
+  },
+  "research engineer / scientist - reinforcement learning|prime intellect|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Research Engineer / Scientist - Reinforcement Learning",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "agent manager|shopmy|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Agent Manager",
+   "org": "ShopMy",
+   "location": "USA"
+  },
+  "enterprise account executive, corporate|fieldguide|usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Enterprise Account Executive, Corporate",
+   "org": "Fieldguide",
+   "location": "USA"
+  },
+  "application security engineer (m/f/d)|sosafe|germany, uk": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Application Security Engineer (m/f/d)",
+   "org": "SoSafe",
+   "location": "Germany, UK"
+  },
+  "partner strategy architect|amplitude|canada, usa": {
+   "first_seen": "2026-12-23T22:55:38+00:00",
+   "last_seen": "2026-12-23T22:55:38+00:00",
+   "title": "Partner Strategy Architect",
+   "org": "Amplitude",
+   "location": "Canada, USA"
   }
  }
 }
