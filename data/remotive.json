@@ -3,8 +3,8 @@
  "name": "Remotive \u2014 remote jobs",
  "category": "jobs",
  "source": "https://remotive.com/api/remote-jobs",
- "collected_at": "2026-12-23T02:19:30+00:00",
- "jobs_on_board": 13,
+ "collected_at": "2026-12-23T09:57:57+00:00",
+ "jobs_on_board": 12,
  "new_this_run": 0,
  "total_tracked": 22,
  "jobs": [
@@ -97,20 +97,15 @@
    "new_this_run": false
   },
   {
-   "title": "Produktspezialist:in (German-speaking)",
-   "org": "Creative Force",
-   "location": "Europe, EMEA, Germany, European timezones",
-   "detail": "Customer Service",
-   "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
+   "title": "WordPress Theme & Plugin Developer",
+   "org": "Steward Web Development",
+   "location": "Americas, LATAM, Canada, USA timezones",
+   "detail": "$57K - $67K",
+   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T09:03:31+00:00",
-   "jobs": 16,
-   "new": 0
-  },
   {
    "at": "2026-12-05T17:58:23+00:00",
    "jobs": 15,
@@ -355,12 +350,17 @@
    "at": "2026-12-23T02:19:30+00:00",
    "jobs": 13,
    "new": 0
+  },
+  {
+   "at": "2026-12-23T09:57:57+00:00",
+   "jobs": 12,
+   "new": 0
   }
  ],
  "jobs_seen": {
   "remote office assistant|coalition technologies|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Remote Office Assistant",
    "org": "Coalition Technologies",
    "location": "Worldwide"
@@ -374,7 +374,7 @@
   },
   "customer service representative|shyftoff|usa": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Customer Service Representative",
    "org": "ShyftOff",
    "location": "USA"
@@ -388,28 +388,28 @@
   },
   "inside sales contractor|credit wellness, llc|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Inside Sales Contractor",
    "org": "Credit Wellness, LLC",
    "location": "Worldwide"
   },
   "tier iii service desk engineer|unio digital|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Tier III Service Desk Engineer",
    "org": "Unio Digital",
    "location": "Worldwide"
   },
   "us remote patient care advocate (customer service)|vxi global solutions|usa": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "US Remote Patient Care Advocate (Customer Service)",
    "org": "VXI Global Solutions",
    "location": "USA"
   },
   "freelance writer|iapwe|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Freelance Writer",
    "org": "IAPWE",
    "location": "Worldwide"
@@ -423,14 +423,14 @@
   },
   "freelance copywriter|coalition technologies|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Freelance Copywriter",
    "org": "Coalition Technologies",
    "location": "Worldwide"
   },
   "full-stack developer|fluence international, inc.|worldwide": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Full-Stack Developer",
    "org": "Fluence International, Inc.",
    "location": "Worldwide"
@@ -465,7 +465,7 @@
   },
   "tech lead full-stack rails engineer|mitre media|usa, canada, usa timezones": {
    "first_seen": "2026-11-15T10:17:27+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Tech Lead Full-Stack Rails Engineer",
    "org": "Mitre Media",
    "location": "USA, Canada, USA timezones"
@@ -486,7 +486,7 @@
   },
   "wordpress theme & plugin developer|steward web development|americas, latam, canada, usa timezones": {
    "first_seen": "2026-11-25T23:36:49+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "WordPress Theme & Plugin Developer",
    "org": "Steward Web Development",
    "location": "Americas, LATAM, Canada, USA timezones"
@@ -500,14 +500,14 @@
   },
   "relentlessly curious payments operations specialist|ynab|usa": {
    "first_seen": "2026-12-18T13:52:10+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Relentlessly Curious Payments Operations Specialist",
    "org": "YNAB",
    "location": "USA"
   },
   "senior react full-stack developer|lemon.io|usa, canada, south africa, morocco, europe, apac, latin america (latam), western asia (middle east)": {
    "first_seen": "2026-12-20T13:18:33+00:00",
-   "last_seen": "2026-12-23T02:19:30+00:00",
+   "last_seen": "2026-12-23T09:57:57+00:00",
    "title": "Senior React Full-stack Developer",
    "org": "Lemon.io",
    "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)"
