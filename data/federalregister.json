@@ -3,7 +3,7 @@
  "name": "Federal Register \u2014 newest federal documents",
  "category": "government",
  "source": "https://www.federalregister.gov",
- "collected_at": "2026-12-24T03:15:23+00:00",
+ "collected_at": "2026-12-24T10:37:26+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 1980,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-06T17:08:13+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-12-06T23:22:00+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-24T03:15:23+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-24T10:37:26+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -514,7 +514,7 @@
   },
   "combined notice of filings #1|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Combined Notice of Filings #1",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -724,7 +724,7 @@
   },
   "new postal products|postal regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "New Postal Products",
    "org": "Postal Regulatory Commission",
    "location": null
@@ -780,7 +780,7 @@
   },
   "change in bank control notices; acquisitions of shares of a bank or bank holding company|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
    "org": "Federal Reserve System",
    "location": null
@@ -1445,14 +1445,14 @@
   },
   "self-regulatory organizations; the nasdaq stock market llc; notice of filing and immediate effectiveness of proposed rul|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule General 8 Regarding Fees for Interfirm Cabinet Connectivity",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; financial industry regulatory authority, inc.; notice of filing and immediate effectivene|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend FINRA Rule 6121.02 Concerning the Resumption of Trading Following a Level 3 Market-W",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2481,7 +2481,7 @@
   },
   "airworthiness directives; atr-gie avions de transport r\u00e9gional airplanes|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-19T13:05:40+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Airworthiness Directives; ATR-GIE Avions de Transport R\u00e9gional Airplanes",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -3020,7 +3020,7 @@
   },
   "environmental impact statements; notice of availability|environmental protection agency|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Environmental Impact Statements; Notice of Availability",
    "org": "Environmental Protection Agency",
    "location": null
@@ -5351,7 +5351,7 @@
   },
   "notice of intended repatriation: university of california, berkeley, berkeley, ca|interior department, national park service|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA",
    "org": "Interior Department, National Park Service",
    "location": null
@@ -6051,7 +6051,7 @@
   },
   "notice of inventory completion: university of california, berkeley, berkeley, ca|interior department, national park service|": {
    "first_seen": "2026-12-01T11:50:31+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
    "org": "Interior Department, National Park Service",
    "location": null
@@ -9285,7 +9285,7 @@
   },
   "presidential declaration amendment of a major disaster for the state of florida|small business administration|": {
    "first_seen": "2026-12-10T09:36:38+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Presidential Declaration Amendment of a Major Disaster for the State of Florida",
    "org": "Small Business Administration",
    "location": null
@@ -11357,7 +11357,7 @@
   },
   "notice of inventory completion: american museum of natural history, new york, ny|interior department, national park service|": {
    "first_seen": "2026-12-16T12:25:02+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: American Museum of Natural History, New York, NY",
    "org": "Interior Department, National Park Service",
    "location": null
@@ -11371,14 +11371,14 @@
   },
   "notice of inventory completion: research laboratories of archaeology, university of north carolina at chapel hill, chape|interior department, national park service|": {
    "first_seen": "2026-12-16T12:25:02+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of intended repatriation: research laboratories of archaeology, university of north carolina at chapel hill, chap|interior department, national park service|": {
    "first_seen": "2026-12-16T12:25:02+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC",
    "org": "Interior Department, National Park Service",
    "location": null
@@ -13660,560 +13660,560 @@
   },
   "presidential declaration of a major disaster for public assistance only for the state of alabama|small business administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Alabama",
    "org": "Small Business Administration",
    "location": null
   },
   "airworthiness directives; bombardier, inc. airplanes|transportation department, federal aviation administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
   },
   "sunshine act meetings|national council on disability|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Sunshine Act Meetings",
    "org": "National Council on Disability",
    "location": null
   },
   "reconsideration of reclassification of areas in illinois, indiana, michigan, and wisconsin to serious for the 2015 ozone|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "medical devices; general and plastic surgery devices; classification of the anal fistula closure device|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "60-day notice of proposed information collection: community compass technical assistance needs assessment tool|housing and urban development department|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "60-Day Notice of Proposed Information Collection: Community Compass Technical Assistance Needs Assessment Tool",
    "org": "Housing and Urban Development Department",
    "location": null
   },
   "submission for office of management and budget review; annual model plan by the low income home energy assistance progra|health and human services department, children and families administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program",
    "org": "Health and Human Services Department, Children and Families Administration",
    "location": null
   },
   "air plan approval; pennsylvania; revisions to allegheny county article xxi permitting fees|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "takes of marine mammals incidental to specified activities; taking marine mammals incidental to the venture global cp2 l|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "air quality state implementation plan approval; arizona; infrastructure requirements for the 2010 sulfur dioxide nationa|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "reef fish fishery of the gulf of america; amendment 58b|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "hhs enforcement discretion policy regarding 503a compounding by pharmacies using certain peptide bulk drug substances; a|health and human services department|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
    "org": "Health and Human Services Department",
    "location": null
   },
   "designation of areas for air quality planning purposes; california; sacramento metro ozone nonattainment area; reclassif|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "fisheries of the exclusive economic zone off alaska; pacific ocean perch in the bering sea subarea of the bering sea and|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Bering Sea and Aleutian Islands Management Area",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "massachusetts bay transportation authority's request to amend its positive train control safety plan and positive train |transportation department, federal railroad administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Massachusetts Bay Transportation Authority's Request To Amend Its Positive Train Control Safety Plan and Positive Train Control System",
    "org": "Transportation Department, Federal Railroad Administration",
    "location": null
   },
   "approval and promulgation of state air quality plans for designated facilities and pollutants; albuquerque-bernalillo co|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "tennessee gas pipeline company, l.l.c.; notice of availability of the environmental assessment for the proposed south te|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Tennessee Gas Pipeline Company, L.L.C.; Notice of Availability of the Environmental Assessment for the Proposed South Texas Enhancement Project",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "freeport lng development, l.p.; flng liquefaction, llc; flng liquefaction 2, llc; flng liquefaction 3, llc; flng liquefa|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Freeport LNG Development, L.P.; FLNG Liquefaction, LLC; FLNG Liquefaction 2, LLC; FLNG Liquefaction 3, LLC; FLNG Liquefaction 4, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed PTF Flaring Reductio",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "wbi energy transmission, inc.|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "WBI Energy Transmission, Inc.",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "viking gas transmission company; notice of request under blanket authorization and establishing intervention and protest|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Viking Gas Transmission Company; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "notice of availability of the environmental assessment for the proposed revisions to the blanket certificate program for|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Availability of the Environmental Assessment for the Proposed Revisions to the Blanket Certificate Program for Interstate Natural Gas Pipelines",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
   },
   "application of the personal responsibility and work opportunity reconciliation act of 1996 to the refunded portion of ce|treasury department, internal revenue service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
    "org": "Treasury Department, Internal Revenue Service",
    "location": null
   },
   "circular welded non-alloy steel pipe from the republic of korea: preliminary results and rescission, in part, of antidum|commerce department, international trade administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
    "org": "Commerce Department, International Trade Administration",
    "location": null
   },
   "the trade-through rule and locked and crossed markets provisions of regulation nms|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "whistleblower incentives and protections|treasury department, financial crimes enforcement network|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Whistleblower Incentives and Protections",
    "org": "Treasury Department, Financial Crimes Enforcement Network",
    "location": null
   },
   "fortress multi-asset credit fund and fmac management llc|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Fortress Multi-Asset Credit Fund and FMAC Management LLC",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "victory apollo private markets fund and victory capital management inc.|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Victory Apollo Private Markets Fund and Victory Capital Management Inc.",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "arrow investments trust, et al.|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Arrow Investments Trust, et al.",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "rescinding the 2024 rule regarding tribal reserved rights under the clean water act|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "further reducing bureaucracy and burden from the administration for native americans|health and human services department, children and families administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Further Reducing Bureaucracy and Burden From the Administration for Native Americans",
    "org": "Health and Human Services Department, Children and Families Administration",
    "location": null
   },
   "procedures for chemical risk evaluation under the toxic substances control act (tsca)|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "reducing bureaucracy and burden for the repatriation of mentally ill nationals|health and human services department, children and families administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
    "org": "Health and Human Services Department, Children and Families Administration",
    "location": null
   },
   "determination that veltassa (patiromer) powder for oral suspension, equivalent to 25.2 grams, was not withdrawn from sal|health and human services department, food and drug administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Determination That VELTASSA (Patiromer) Powder for Oral Suspension, Equivalent to 25.2 Grams, Was Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
    "org": "Health and Human Services Department, Food and Drug Administration",
    "location": null
   },
   "safety zone, brandon road lock and dam to lake michigan including des plaines river, chicago sanitary and ship canal, ch|homeland security department, coast guard|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Safety Zone, Brandon Road Lock and Dam to Lake Michigan Including Des Plaines River, Chicago Sanitary and Ship Canal, Chicago River, and Calumet-Saganashkee Channel, Chicago, IL",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "proposed exemption for relationship banking and brokerage|labor department, employee benefits security administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Proposed Exemption for Relationship Banking and Brokerage",
    "org": "Labor Department, Employee Benefits Security Administration",
    "location": null
   },
   "safety zone; gulf of america and south bay, starbase, tx|homeland security department, coast guard|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Safety Zone; Gulf of America and South Bay, Starbase, TX",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "southern california annual firework events for the los angeles long beach captain of the port zone|homeland security department, coast guard|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port Zone",
    "org": "Homeland Security Department, Coast Guard",
    "location": null
   },
   "takes of marine mammals incidental to specified activities; taking marine mammals incidental to the petro marine service|commerce department, national oceanic and atmospheric administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Petro Marine Services Ketchikan Fuel Terminals Improvement Project in Ketchikan, Alaska",
    "org": "Commerce Department, National Oceanic and Atmospheric Administration",
    "location": null
   },
   "agency information collection activities; oil and gas facility site security, measurement of oil, and measurement of gas|interior department, land management bureau|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Agency Information Collection Activities; Oil and Gas Facility Site Security, Measurement of Oil, and Measurement of Gas",
    "org": "Interior Department, Land Management Bureau",
    "location": null
   },
   "office of the director, notice of charter renewal|health and human services department, national institutes of health|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Office of the Director, Notice of Charter Renewal",
    "org": "Health and Human Services Department, National Institutes of Health",
    "location": null
   },
   "national institute of diabetes and digestive and kidney diseases; amended notice of meeting|health and human services department, national institutes of health|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "National Institute of Diabetes and Digestive and Kidney Diseases; Amended Notice of Meeting",
    "org": "Health and Human Services Department, National Institutes of Health",
    "location": null
   },
   "national institute on aging; amended notice of meeting|health and human services department, national institutes of health|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "National Institute on Aging; Amended Notice of Meeting",
    "org": "Health and Human Services Department, National Institutes of Health",
    "location": null
   },
   "agency information collection activity: statement in support of claimed mental health disorder(s) due to an in-service t|veterans affairs department|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Agency Information Collection Activity: Statement in Support of Claimed Mental Health Disorder(s) Due to an In-Service Traumatic Event(s)",
    "org": "Veterans Affairs Department",
    "location": null
   },
   "agency information collection activity: conflicting interests certification for proprietary schools|veterans affairs department|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Agency Information Collection Activity: Conflicting Interests Certification for Proprietary Schools",
    "org": "Veterans Affairs Department",
    "location": null
   },
   "dairy products mandatory cost of manufacturing survey|agriculture department, agricultural marketing service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
    "org": "Agriculture Department, Agricultural Marketing Service",
    "location": null
   },
   "administrative declaration of a disaster for the state of delaware|small business administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Administrative Declaration of a Disaster for the State of Delaware",
    "org": "Small Business Administration",
    "location": null
   },
   "pipeline safety: repair criteria for hazardous liquid and gas transmission pipelines; correction|transportation department, pipeline and hazardous materials safety administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction",
    "org": "Transportation Department, Pipeline and Hazardous Materials Safety Administration",
    "location": null
   },
   "premium tax credit; correction|treasury department, internal revenue service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Premium Tax Credit; Correction",
    "org": "Treasury Department, Internal Revenue Service",
    "location": null
   },
   "determination pursuant to section 102 of the illegal immigration reform and immigrant responsibility act of 1996, as ame|homeland security department,|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
    "org": "Homeland Security Department,",
    "location": null
   },
   "information collection requirement; defense federal acquisition regulation supplement (dfars) part 215 negotiation|defense department, defense acquisition regulations system|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 215 Negotiation",
    "org": "Defense Department, Defense Acquisition Regulations System",
    "location": null
   },
   "information collection requirement; defense federal acquisition regulation supplement (dfars), occupational safety and d|defense department, defense acquisition regulations system|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS), Occupational Safety and Drug-Free Work Force",
    "org": "Defense Department, Defense Acquisition Regulations System",
    "location": null
   },
   "information collection requirement; defense federal acquisition regulation supplement (dfars) inspection and receiving r|defense department, defense acquisition regulations system|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Inspection and Receiving Report",
    "org": "Defense Department, Defense Acquisition Regulations System",
    "location": null
   },
   "information collection requirement; defense federal acquisition regulation supplement (dfars) part 245, government prope|defense department, defense acquisition regulations system|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 245, Government Property, Related Clauses and Forms",
    "org": "Defense Department, Defense Acquisition Regulations System",
    "location": null
   },
   "pipeline safety: minimum random drug testing rate for calendar year 2027|transportation department, pipeline and hazardous materials safety administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Pipeline Safety: Minimum Random Drug Testing Rate for Calendar Year 2027",
    "org": "Transportation Department, Pipeline and Hazardous Materials Safety Administration",
    "location": null
   },
   "calendar year 2027 home health prospective payment system (hh pps) rate update; requirements for the hh quality reportin|health and human services department, centers for medicare & medicaid services|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME",
    "org": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
    "location": null
   },
   "agency information collection activities; comment request on compliance assurance process (cap) application and associat|treasury department, internal revenue service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Agency Information Collection Activities; Comment Request on Compliance Assurance Process (CAP) Application and Associated Forms",
    "org": "Treasury Department, Internal Revenue Service",
    "location": null
   },
   "movement of fresh persian lime fruit for consumption from hawaii into the continental united states|agriculture department, animal and plant health inspection service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Movement of Fresh Persian Lime Fruit for Consumption From Hawaii Into the Continental United States",
    "org": "Agriculture Department, Animal and Plant Health Inspection Service",
    "location": null
   },
   "rescission of social security acquiescence ruling 88-4(1)|social security administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Rescission of Social Security Acquiescence Ruling 88-4(1)",
    "org": "Social Security Administration",
    "location": null
   },
   "notice of intended repatriation: university of illinois urbana-champaign, champaign, il|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: University of Illinois Urbana-Champaign, Champaign, IL",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: william s. webb museum of anthropology, university of kentucky, lexington, ky|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: William S. Webb Museum of Anthropology, University of Kentucky, Lexington, KY",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: university of texas at austin, texas archeological research laboratory, tx|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: University of Texas at Austin, Texas Archeological Research Laboratory, TX",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of intended repatriation: san diego state university, san diego, ca|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: San Diego State University, San Diego, CA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion amendment: pennsylvania historical and museum commission, state museum of pennsylvania, h|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion Amendment: Pennsylvania Historical and Museum Commission, State Museum of Pennsylvania, Harrisburg, PA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of intended repatriation: boston children's museum, boston, ma|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: Boston Children's Museum, Boston, MA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: auburn university at montgomery, montgomery, al|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: Auburn University at Montgomery, Montgomery, AL",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of intended repatriation: honolulu museum of art, honolulu, hi|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: Honolulu Museum of Art, Honolulu, HI",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of intended repatriation: california department of transportation, marysville, ca|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Intended Repatriation: California Department of Transportation, Marysville, CA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: california department of transportation, marysville, ca|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: California Department of Transportation, Marysville, CA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "mine safety and health research advisory committee; notice of charter renewal|health and human services department, centers for disease control and prevention|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Mine Safety and Health Research Advisory Committee; Notice of Charter Renewal",
    "org": "Health and Human Services Department, Centers for Disease Control and Prevention",
    "location": null
   },
   "notice of inventory completion: san bernardino county museum, redlands, ca|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: San Bernardino County Museum, Redlands, CA",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of proposed reinterment: baylor university's mayborn museum complex, waco, tx|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Proposed Reinterment: Baylor University's Mayborn Museum Complex, Waco, TX",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: university of nevada, reno museum of people place and time, reno, nv|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: University of Nevada, Reno Museum of People Place and Time, Reno, NV",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: university of nevada, reno museum of people, place, and time, reno, nv|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: University of Nevada, Reno Museum of People, Place, and Time, Reno, NV",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "notice of inventory completion: nassau county department of parks, recreation, and museums-garvies point museum and pres|interior department, national park service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Notice of Inventory Completion: Nassau County Department of Parks, Recreation, and Museums-Garvies Point Museum and Preserve, Glen Cove, NY",
    "org": "Interior Department, National Park Service",
    "location": null
   },
   "risk management and financial assurance for ocs lease and grant obligations|interior department, ocean energy management bureau|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
    "org": "Interior Department, Ocean Energy Management Bureau",
    "location": null
   },
   "passenger equipment safety standards; standards for high-speed trainsets|transportation department, federal railroad administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
    "org": "Transportation Department, Federal Railroad Administration",
    "location": null
   },
   "officials; purchasing of property and services|postal service|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Officials; Purchasing of Property and Services",
    "org": "Postal Service",
    "location": null
   },
   "extension of tolerances for emergency exemptions; multiple chemicals|environmental protection agency|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Extension of Tolerances for Emergency Exemptions; Multiple Chemicals",
    "org": "Environmental Protection Agency",
    "location": null
   },
   "self-regulatory organizations; memx llc; notice of filing and immediate effectiveness of a proposed rule change to confo|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Conform MEMX Rule 3.20 to FINRA Rule 3220",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; nyse american llc; notice of designation of a longer period for commission action on a pr|securities and exchange commission|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T03:15:23+00:00",
+   "last_seen": "2026-12-24T10:37:26+00:00",
    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Designation of a Longer Period for Commission Action on a Proposed Rule Change Amending Section 341 of the NYSE American Company Guide To Address Multi-Step Transactions",
    "org": "Securities and Exchange Commission",
    "location": null
