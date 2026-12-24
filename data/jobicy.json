@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-24T17:44:00+00:00",
+ "collected_at": "2026-12-24T22:53:39+00:00",
  "jobs_on_board": 50,
- "new_this_run": 46,
- "total_tracked": 3743,
+ "new_this_run": 41,
+ "total_tracked": 3784,
  "jobs": [
   {
-   "title": "Enterprise Account Executive - K-12",
-   "org": "Qualtrics",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171203-enterprise-account-executive-k-12",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior DevOps Engineering Manager",
-   "org": "BetterHelp",
-   "location": "USA",
+   "title": "Embedded Devices Software Solution Sales Manager (APAC)",
+   "org": "Canonical",
+   "location": "APAC",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171202-senior-devops-engineering-manager",
+   "url": "https://jobicy.com/jobs/171271-embedded-devices-software-solution-sales-manager-apac-2",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive - Healthcare Providers (West)",
-   "org": "Qualtrics",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171201-enterprise-account-executive-healthcare-providers-west-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Cloud Security Engineer",
-   "org": "BetterHelp",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, AR Accounting",
-   "org": "Chomps",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171199-senior-manager-ar-accounting",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Account Executive - Healthcare Providers (East)",
-   "org": "Qualtrics",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171198-enterprise-account-executive-healthcare-providers-east-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Principal Product Manager, Network Economics",
-   "org": "BetterHelp",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171197-principal-product-manager-network-economics-2",
+   "title": "Account Manager, France & Benelux (M/F/X)",
+   "org": "Plasmidsaurus",
+   "location": "Belgium",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171270-account-manager-france-benelux-m-f-x-2",
    "new_this_run": false
   },
   {
-   "title": "Learner, Media",
-   "org": "Chomps",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171194-learner-media",
-   "new_this_run": true
-  },
-  {
-   "title": "Pulmonary Rehab Therapist *(Pulmonary Rehab Experience Required)",
-   "org": "Aviary Health",
-   "location": "USA",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "org": "Canonical",
+   "location": "APAC, EMEA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171193-pulmonary-rehab-therapist-pulmonary-rehab-experience-required",
+   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive - Healthcare Providers (Central)",
-   "org": "Qualtrics",
+   "title": "Lead Creative",
+   "org": "Superside",
+   "location": "LATAM",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171268-lead-creative-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Senior Account Executive",
+   "org": "Dropbox",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171267-senior-account-executive-24",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Manager, DACH (m/f/d)",
+   "org": "Plasmidsaurus",
+   "location": "Germany",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171266-account-manager-dach-m-f-d-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Cloud Alliances Business Development Lead",
+   "org": "Canonical",
+   "location": "LATAM, Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171265-cloud-alliances-business-development-lead-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Creative Director / Associate Creative Director",
+   "org": "Superside",
+   "location": "Argentina",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171264-creative-director-associate-creative-director-2",
+   "new_this_run": true
+  },
+  {
+   "title": "APJ Communications Lead",
+   "org": "Dropbox",
+   "location": "Australia, Japan",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171263-apj-communications-lead-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Financial Crime Compliance Analyst",
+   "org": "Trolley",
+   "location": "Ireland",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171261-financial-crime-compliance-analyst",
+   "new_this_run": true
+  },
+  {
+   "title": "LiveOps & Feature Economy Manager (all genders)",
+   "org": "JustPlay GmbH",
+   "location": "Europe",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171260-liveops-feature-economy-manager-all-genders",
+   "new_this_run": true
+  },
+  {
+   "title": "Regional Business Director, Mid-Atlantic North",
+   "org": "Xenon Pharmaceuticals Inc.",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171192-enterprise-account-executive-healthcare-providers-central-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Head of Security Engineering",
-   "org": "BetterHelp",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171190-head-of-security-engineering-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, Operations Technology",
-   "org": "Aypa Power",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171177-senior-manager-operations-technology",
+   "url": "https://jobicy.com/jobs/171258-regional-business-director-mid-atlantic-north",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-07T08:08:45+00:00",
-   "jobs": 50,
-   "new": 48
-  },
   {
    "at": "2026-12-07T21:53:01+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-24T17:44:00+00:00",
    "jobs": 50,
    "new": 46
+  },
+  {
+   "at": "2026-12-24T22:53:39+00:00",
+   "jobs": 50,
+   "new": 41
   }
  ],
  "jobs_seen": {
@@ -5715,7 +5715,7 @@
   },
   "account manager, france & benelux (m/f/x)|plasmidsaurus|belgium": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Account Manager, France & Benelux (M/F/X)",
    "org": "Plasmidsaurus",
    "location": "Belgium"
@@ -5729,7 +5729,7 @@
   },
   "account manager, dach (m/f/d)|plasmidsaurus|germany": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Account Manager, DACH (m/f/d)",
    "org": "Plasmidsaurus",
    "location": "Germany"
@@ -5820,7 +5820,7 @@
   },
   "lead creative|superside|latam": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Lead Creative",
    "org": "Superside",
    "location": "LATAM"
@@ -6065,7 +6065,7 @@
   },
   "senior software engineer (platform engineer), cloud governance|vtex|brazil": {
    "first_seen": "2026-11-22T21:45:36+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Senior Software Engineer (Platform Engineer), Cloud Governance",
    "org": "VTEX",
    "location": "Brazil"
@@ -6079,7 +6079,7 @@
   },
   "senior software engineer, backend|vtex|brazil": {
    "first_seen": "2026-11-22T21:45:36+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Senior Software Engineer, Backend",
    "org": "VTEX",
    "location": "Brazil"
@@ -6338,7 +6338,7 @@
   },
   "sales engineer - germany|zscaler|germany": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Sales Engineer - Germany",
    "org": "Zscaler",
    "location": "Germany"
@@ -6457,7 +6457,7 @@
   },
   "cloud alliances business development lead|canonical|latam, canada, usa": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Cloud Alliances Business Development Lead",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
@@ -6905,7 +6905,7 @@
   },
   "staff software engineer, backend|vtex|brazil": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Staff Software Engineer, Backend",
    "org": "VTEX",
    "location": "Brazil"
@@ -6940,7 +6940,7 @@
   },
   "senior software engineer (platform engineer), cloud storage|vtex|brazil": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
    "title": "Senior Software Engineer (Platform Engineer), Cloud Storage",
    "org": "VTEX",
    "location": "Brazil"
@@ -26557,6 +26557,293 @@
    "last_seen": "2026-12-24T17:44:00+00:00",
    "title": "Product Manager I",
    "org": "The Movement Cooperative",
+   "location": "USA"
+  },
+  "embedded devices software solution sales manager (apac)|canonical|apac": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Embedded Devices Software Solution Sales Manager (APAC)",
+   "org": "Canonical",
+   "location": "APAC"
+  },
+  "c++/rust graphics and windowing system software engineer - mir|canonical|apac, emea": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "org": "Canonical",
+   "location": "APAC, EMEA"
+  },
+  "senior account executive|dropbox|australia": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Account Executive",
+   "org": "Dropbox",
+   "location": "Australia"
+  },
+  "creative director / associate creative director|superside|argentina": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Creative Director / Associate Creative Director",
+   "org": "Superside",
+   "location": "Argentina"
+  },
+  "apj communications lead|dropbox|australia, japan": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "APJ Communications Lead",
+   "org": "Dropbox",
+   "location": "Australia, Japan"
+  },
+  "financial crime compliance analyst|trolley|ireland": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Financial Crime Compliance Analyst",
+   "org": "Trolley",
+   "location": "Ireland"
+  },
+  "liveops & feature economy manager (all genders)|justplay gmbh|europe": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "LiveOps & Feature Economy Manager (all genders)",
+   "org": "JustPlay GmbH",
+   "location": "Europe"
+  },
+  "regional business director, mid-atlantic north|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Regional Business Director, Mid-Atlantic North",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "senior college admissions consultant|inspira education|canada, usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior College Admissions Consultant",
+   "org": "Inspira Education",
+   "location": "Canada, USA"
+  },
+  "regional business director, gulf coast|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Regional Business Director, Gulf Coast",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "senior academic advisor|inspira education|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Academic Advisor",
+   "org": "Inspira Education",
+   "location": "USA"
+  },
+  "regional business director, great lakes|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Regional Business Director, Great Lakes",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "sat tutor|inspira education|canada, usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "SAT Tutor",
+   "org": "Inspira Education",
+   "location": "Canada, USA"
+  },
+  "regional business director, northeast|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Regional Business Director, Northeast",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "databricks sales director|xebia|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Databricks Sales Director",
+   "org": "Xebia",
+   "location": "USA"
+  },
+  "dat tutor|inspira education|canada, usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "DAT Tutor",
+   "org": "Inspira Education",
+   "location": "Canada, USA"
+  },
+  "regional business director, northwest|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Regional Business Director, Northwest",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "implementation consultant|upguard|germany, ireland, uk": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Implementation Consultant",
+   "org": "UpGuard",
+   "location": "Germany, Ireland, UK"
+  },
+  "sales development representative - emea|swoogo|uk": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Sales Development Representative - EMEA",
+   "org": "Swoogo",
+   "location": "UK"
+  },
+  "sales development representative ii|godaddy|bulgaria": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Sales Development Representative II",
+   "org": "GoDaddy",
+   "location": "Bulgaria"
+  },
+  "senior software engineer|tremendous|latam, canada, usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Software Engineer",
+   "org": "Tremendous",
+   "location": "LATAM, Canada, USA"
+  },
+  "firefox enterprise partnership lead (france)|mozilla|france": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Firefox Enterprise Partnership Lead (France)",
+   "org": "Mozilla",
+   "location": "France"
+  },
+  "customer success manager, mid-market (portugese speaking)|harvey|brazil": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Customer Success Manager, Mid-Market (Portugese Speaking)",
+   "org": "Harvey",
+   "location": "Brazil"
+  },
+  "support engineer (apac)|supabase|apac": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Support Engineer (APAC)",
+   "org": "Supabase",
+   "location": "APAC"
+  },
+  "legal intern, contracts - spring 2027|golden hippo|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Legal Intern, Contracts - Spring 2027",
+   "org": "Golden Hippo",
+   "location": "USA"
+  },
+  "staff software engineer (developer experience)|amplitude|canada, usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Staff Software Engineer (Developer Experience)",
+   "org": "Amplitude",
+   "location": "Canada, USA"
+  },
+  "senior loan officer|renofi|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Loan Officer",
+   "org": "RenoFi",
+   "location": "USA"
+  },
+  "strategic partner director|deepgram|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Strategic Partner Director",
+   "org": "Deepgram",
+   "location": "USA"
+  },
+  "director, editorial content and strategy|astronomer|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Director, Editorial Content and Strategy",
+   "org": "Astronomer",
+   "location": "USA"
+  },
+  "software engineer|modern treasury|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Software Engineer",
+   "org": "Modern Treasury",
+   "location": "USA"
+  },
+  "health system partnerships, associate director #4932 (eastern u.s.)|grail, llc|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Health System Partnerships, Associate Director #4932 (Eastern U.S.)",
+   "org": "GRAIL, LLC",
+   "location": "USA"
+  },
+  "senior solutions engineer - dach|amplitude|germany": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Solutions Engineer - DACH",
+   "org": "Amplitude",
+   "location": "Germany"
+  },
+  "mortgage sales recruiter|renofi|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Mortgage Sales Recruiter",
+   "org": "RenoFi",
+   "location": "USA"
+  },
+  "copywriter intern - spring 2027|golden hippo|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Copywriter Intern - Spring 2027",
+   "org": "Golden Hippo",
+   "location": "USA"
+  },
+  "research staff, voice ai foundations|deepgram|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Research Staff, Voice AI Foundations",
+   "org": "Deepgram",
+   "location": "USA"
+  },
+  "senior platform operations coordinator, ads marketplace|life360|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Platform Operations Coordinator, Ads Marketplace",
+   "org": "Life360",
+   "location": "USA"
+  },
+  "channel account manager i, service providers|huntress|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Channel Account Manager I, Service Providers",
+   "org": "Huntress",
+   "location": "USA"
+  },
+  "engineering manager (frontend)|clickup|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Engineering Manager (Frontend)",
+   "org": "ClickUp",
+   "location": "USA"
+  },
+  "account executive, private equity|juniper square|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Account Executive, Private Equity",
+   "org": "Juniper Square",
+   "location": "USA"
+  },
+  "shift operations coordinator - us remote|perfectserve|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Shift Operations Coordinator - US Remote",
+   "org": "PerfectServe",
+   "location": "USA"
+  },
+  "senior manager, ad monetization|life360|usa": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Manager, Ad Monetization",
+   "org": "Life360",
    "location": "USA"
   }
  }

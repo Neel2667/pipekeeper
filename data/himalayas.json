@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-24T17:44:00+00:00",
+ "collected_at": "2026-12-24T22:53:39+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2206,
+ "total_tracked": 2226,
  "jobs": [
   {
-   "title": "693- Consultor(a) SAP EWM SR - Espanhol Avan\u00e7ado",
-   "org": "SEIDOR",
-   "location": "Brazil",
-   "detail": "Temporary",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Global Senior Manager of Benefits, Wellbeing & Mobility",
-   "org": "Wellhub",
-   "location": "Brazil",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "AppSec Engineer",
-   "org": "CommIT",
-   "location": "Canada",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Test Engineer - Mid",
-   "org": "General Dynamics Information Technology",
+   "title": "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
+   "org": "TJX",
    "location": "United States",
-   "detail": "$113,381\u2013$153,399/a",
+   "detail": "$128,600\u2013$167,200/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales and Service Support",
-   "org": "teleperformance.com",
+   "title": "Dam Safety Engineer III - Hydrology Hydraulics",
+   "org": "Cognitell",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Nepali Medical Interpreter",
-   "org": "GLS",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Director of Strategic Sales - Virginia",
-   "org": "Corpay",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Aprendiz Comercial \u2013 Estudia Mercadeo y Ventas (Sin experiencia) - Remoto",
-   "org": "Siigo",
-   "location": "Colombia",
-   "detail": "Intern",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Corporate English Trainer",
-   "org": "goFLUENT",
-   "location": "Costa Rica",
+   "title": "Financial Translator (Bosnian <-> English)",
+   "org": "TransPerfect",
+   "location": "Czechia, Estonia, Romania, Serbia",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "CR Business Partner Sr",
-   "org": "Sedgwick",
+   "title": "Data Platform Enablement Lead",
+   "org": "Rush Street Interactive",
+   "location": "Canada, United States",
+   "detail": "$120,000\u2013$150,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Cyber Engineer Principal (Payer EDI)",
+   "org": "Syms Strategic Group, LLC (SSG)",
    "location": "United States",
+   "detail": "$109,623\u2013$126,790/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Engineer (full-stack)",
+   "org": "ev.energy",
+   "location": "United Kingdom",
+   "detail": "$69,300\u2013$84,900/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sr Principal Supply Chain Subcontract Specialist",
+   "org": "Northrop Grumman",
+   "location": "United States",
+   "detail": "$110,500\u2013$166,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive",
+   "org": "Firstup",
+   "location": "United States",
+   "detail": "$140,000\u2013$150,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Technical Support",
+   "org": "Kainos",
+   "location": "United Kingdom",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Application Security Consultant",
-   "org": "Converge Technology Solutions",
-   "location": "United States",
-   "detail": "$100,000\u2013$135,000/a",
+   "title": "Customer Success Partner",
+   "org": "First Advantage",
+   "location": "India",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Project Manager I (Grid Services)",
-   "org": "Wesco",
-   "location": "United States",
+   "title": "Outreach and Booking Assistant",
+   "org": "OptiNizers",
+   "location": "Philippines",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Product Owner Sr - Ecommerce y productos transaccionales",
+   "org": "Siigo",
+   "location": "Colombia",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-07T08:08:45+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-07T21:53:01+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-24T17:44:00+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-24T22:53:39+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -15799,6 +15799,146 @@
    "title": "Senior Technology Modernization Advisor",
    "org": "Systems Engineering Solutions Corporation",
    "location": "United States"
+  },
+  "senior staff cybersecurity threat analyst - threat actor emulation|tjx|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
+   "org": "TJX",
+   "location": "United States"
+  },
+  "dam safety engineer iii - hydrology hydraulics|cognitell|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Dam Safety Engineer III - Hydrology Hydraulics",
+   "org": "Cognitell",
+   "location": "United States"
+  },
+  "financial translator (bosnian <-> english)|transperfect|czechia, estonia, romania, serbia": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Financial Translator (Bosnian <-> English)",
+   "org": "TransPerfect",
+   "location": "Czechia, Estonia, Romania, Serbia"
+  },
+  "data platform enablement lead|rush street interactive|canada, united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Data Platform Enablement Lead",
+   "org": "Rush Street Interactive",
+   "location": "Canada, United States"
+  },
+  "cyber engineer principal (payer edi)|syms strategic group, llc (ssg)|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Cyber Engineer Principal (Payer EDI)",
+   "org": "Syms Strategic Group, LLC (SSG)",
+   "location": "United States"
+  },
+  "senior product engineer (full-stack)|ev.energy|united kingdom": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Product Engineer (full-stack)",
+   "org": "ev.energy",
+   "location": "United Kingdom"
+  },
+  "sr principal supply chain subcontract specialist|northrop grumman|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Sr Principal Supply Chain Subcontract Specialist",
+   "org": "Northrop Grumman",
+   "location": "United States"
+  },
+  "account executive|firstup|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Account Executive",
+   "org": "Firstup",
+   "location": "United States"
+  },
+  "director, technical support|kainos|united kingdom": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Director, Technical Support",
+   "org": "Kainos",
+   "location": "United Kingdom"
+  },
+  "customer success partner|first advantage|india": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Customer Success Partner",
+   "org": "First Advantage",
+   "location": "India"
+  },
+  "outreach and booking assistant|optinizers|philippines": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Outreach and Booking Assistant",
+   "org": "OptiNizers",
+   "location": "Philippines"
+  },
+  "product owner sr - ecommerce y productos transaccionales|siigo|colombia": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Product Owner Sr - Ecommerce y productos transaccionales",
+   "org": "Siigo",
+   "location": "Colombia"
+  },
+  "key account manager retail | espa\u00f1a|iseazy|spain": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Key Account Manager Retail | Espa\u00f1a",
+   "org": "Iseazy",
+   "location": "Spain"
+  },
+  "network services coordinator|engaged - transforming workplaces|canada": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Network Services Coordinator",
+   "org": "Engaged - Transforming Workplaces",
+   "location": "Canada"
+  },
+  "remote travel specialist|sweetcarolinatravels|france": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Remote Travel Specialist",
+   "org": "Sweetcarolinatravels",
+   "location": "France"
+  },
+  "dam safety engineer iii - hydrology hydraulics|sealaska/woocheen family of businesses|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Dam Safety Engineer III - Hydrology Hydraulics",
+   "org": "Sealaska/Woocheen Family of Businesses",
+   "location": "United States"
+  },
+  "training & competence manager|trinitybridge|united kingdom": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Training & Competence Manager",
+   "org": "TrinityBridge",
+   "location": "United Kingdom"
+  },
+  "sales & marketing director|core technology systems|united kingdom": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Sales & Marketing Director",
+   "org": "Core Technology Systems",
+   "location": "United Kingdom"
+  },
+  "cambodian/khmer medical interpreter|gls|united states": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Cambodian/Khmer Medical Interpreter",
+   "org": "GLS",
+   "location": "United States"
+  },
+  "senior product manager (m/f/d)|aktiia sa|germany": {
+   "first_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-24T22:53:39+00:00",
+   "title": "Senior Product Manager (m/f/d)",
+   "org": "Aktiia SA",
+   "location": "Germany"
   }
  }
 }

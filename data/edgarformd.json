@@ -3,10 +3,10 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-23T17:16:07+00:00",
- "jobs_on_board": 19,
- "new_this_run": 1,
- "total_tracked": 76,
+ "collected_at": "2026-12-24T22:53:42+00:00",
+ "jobs_on_board": 26,
+ "new_this_run": 7,
+ "total_tracked": 83,
  "jobs": [
   {
    "title": "Sabrina Inc. raised (Form D)",
@@ -25,6 +25,14 @@
    "new_this_run": false
   },
   {
+   "title": "Bauplan, Inc. raised (Form D)",
+   "org": "Bauplan, Inc.",
+   "location": "New York, NY",
+   "detail": "SEC Form D \u00b7 filed 2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961751/000149315226058212/0001493152-26-058212-index.htm",
+   "new_this_run": true
+  },
+  {
    "title": "Haku Bio, Inc. raised (Form D)",
    "org": "Haku Bio, Inc.",
    "location": "Arlington, MA",
@@ -41,12 +49,36 @@
    "new_this_run": false
   },
   {
+   "title": "Ex Vinea LLC raised (Form D)",
+   "org": "Ex Vinea LLC",
+   "location": "Napanoch, NY",
+   "detail": "SEC Form D \u00b7 filed 2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2166785/000216678526000001/0002166785-26-000001-index.htm",
+   "new_this_run": true
+  },
+  {
+   "title": "Kayak Therapeutics, Inc. raised (Form D)",
+   "org": "Kayak Therapeutics, Inc.",
+   "location": "Austin, TX",
+   "detail": "SEC Form D \u00b7 filed 2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/0002088831-26-000004-index.htm",
+   "new_this_run": true
+  },
+  {
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
    "org": "Visionaries Fund III GmbH & Co. KG",
    "location": "Berlin",
    "detail": "SEC Form D \u00b7 filed 2026-12-17",
    "url": "https://www.sec.gov/Archives/edgar/data/2169720/000216972026000001/0002169720-26-000001-index.htm",
    "new_this_run": false
+  },
+  {
+   "title": "Horizon MH Communities Fund III, L.P. raised (Form D)",
+   "org": "Horizon MH Communities Fund III, L.P.",
+   "location": "Crofton, MD",
+   "detail": "SEC Form D \u00b7 filed 2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099560/000209956026000002/0002099560-26-000002-index.htm",
+   "new_this_run": true
   },
   {
    "title": "HPC Master Fund II (Ontario), L.P. raised (Form D)",
@@ -65,52 +97,15 @@
    "new_this_run": false
   },
   {
-   "title": "HPC Feeder Fund II (Ontario), L.P. raised (Form D)",
-   "org": "HPC Feeder Fund II (Ontario), L.P.",
-   "location": "New York, NY",
-   "detail": "SEC Form D \u00b7 filed 2026-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/2162212/000095010326019389/0000950103-26-019389-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "Anchorage Credit Opportunities Onshore Fund X, L.P. raised (Form D)",
-   "org": "Anchorage Credit Opportunities Onshore Fund X, L.P.",
+   "title": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P. raised (Form D)",
+   "org": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
    "location": "New York, NY",
    "detail": "SEC Form D \u00b7 filed 2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/2168451/000216845126000001/0002168451-26-000001-index.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/0002168546-26-000001-index.htm",
    "new_this_run": true
-  },
-  {
-   "title": "Blue Wolf Capital Fund VI, L.P. raised (Form D)",
-   "org": "Blue Wolf Capital Fund VI, L.P.",
-   "location": "New York, NY",
-   "detail": "SEC Form D \u00b7 filed 2026-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/2088753/000208875326000001/0002088753-26-000001-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "Blue Wolf Capital Fund VI-A, L.P. raised (Form D)",
-   "org": "Blue Wolf Capital Fund VI-A, L.P.",
-   "location": "New York, NY",
-   "detail": "SEC Form D \u00b7 filed 2026-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/2088752/000208875226000001/0002088752-26-000001-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
-   "org": "Conexeu Sciences Inc. (CNXU)",
-   "location": "Reno, NV",
-   "detail": "SEC Form D \u00b7 filed 2026-12-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/2066836/000206075526000074/0002060755-26-000074-index.htm",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-05T00:57:31+00:00",
-   "jobs": 17,
-   "new": 0
-  },
   {
    "at": "2026-12-05T09:03:51+00:00",
    "jobs": 17,
@@ -355,6 +350,11 @@
    "at": "2026-12-23T17:16:07+00:00",
    "jobs": 19,
    "new": 1
+  },
+  {
+   "at": "2026-12-24T22:53:42+00:00",
+   "jobs": 26,
+   "new": 7
   }
  ],
  "jobs_seen": {
@@ -479,7 +479,7 @@
   },
   "peachtree credit fund iv, lp raised (form d)|peachtree credit fund iv, lp|atlanta, ga": {
    "first_seen": "2026-11-19T21:33:38+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Peachtree Credit Fund IV, LP raised (Form D)",
    "org": "Peachtree Credit Fund IV, LP",
    "location": "Atlanta, GA"
@@ -556,7 +556,7 @@
   },
   "conexeu sciences inc. (cnxu) raised (form d)|conexeu sciences inc. (cnxu)|reno, nv": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Conexeu Sciences Inc. (CNXU) raised (Form D)",
    "org": "Conexeu Sciences Inc. (CNXU)",
    "location": "Reno, NV"
@@ -773,122 +773,171 @@
   },
   "visionaries fund iii gmbh & co. kg raised (form d)|visionaries fund iii gmbh & co. kg|berlin": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Visionaries Fund III GmbH & Co. KG raised (Form D)",
    "org": "Visionaries Fund III GmbH & Co. KG",
    "location": "Berlin"
   },
   "hpc master fund ii (ontario), l.p. raised (form d)|hpc master fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "HPC Master Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Master Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "hpc feeder fund ii (ontario), l.p. raised (form d)|hpc feeder fund ii (ontario), l.p.|new york, ny": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "HPC Feeder Fund II (Ontario), L.P. raised (Form D)",
    "org": "HPC Feeder Fund II (Ontario), L.P.",
    "location": "New York, NY"
   },
   "kb texas renal, dst raised (form d)|kb texas renal, dst|las vegas, nv": {
    "first_seen": "2026-12-17T16:34:10+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "KB Texas Renal, DST raised (Form D)",
    "org": "KB Texas Renal, DST",
    "location": "Las Vegas, NV"
   },
   "asana partners fund iv, lp raised (form d)|asana partners fund iv, lp|charlotte, nc": {
    "first_seen": "2026-12-18T00:39:22+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Asana Partners Fund IV, LP raised (Form D)",
    "org": "Asana Partners Fund IV, LP",
    "location": "Charlotte, NC"
   },
   "rythm health, inc. raised (form d)|rythm health, inc.|san francisco, ca": {
    "first_seen": "2026-12-18T13:52:13+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Rythm Health, Inc. raised (Form D)",
    "org": "Rythm Health, Inc.",
    "location": "San Francisco, CA"
   },
   "blue wolf capital fund vi, l.p. raised (form d)|blue wolf capital fund vi, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Blue Wolf Capital Fund VI, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI, L.P.",
    "location": "New York, NY"
   },
   "blue wolf capital fund vi-a, l.p. raised (form d)|blue wolf capital fund vi-a, l.p.|new york, ny": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Blue Wolf Capital Fund VI-A, L.P. raised (Form D)",
    "org": "Blue Wolf Capital Fund VI-A, L.P.",
    "location": "New York, NY"
   },
   "columbia capital equity partners ix-a, l.p. raised (form d)|columbia capital equity partners ix-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Columbia Capital Equity Partners IX-A, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-b, l.p. raised (form d)|columbia capital opportunities fund ii-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Columbia Capital Opportunities Fund II-B, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-B, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital opportunities fund ii-a, l.p. raised (form d)|columbia capital opportunities fund ii-a, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Columbia Capital Opportunities Fund II-A, L.P. raised (Form D)",
    "org": "Columbia Capital Opportunities Fund II-A, L.P.",
    "location": "Alexandria, VA"
   },
   "columbia capital equity partners ix-b, l.p. raised (form d)|columbia capital equity partners ix-b, l.p.|alexandria, va": {
    "first_seen": "2026-12-18T22:47:03+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Columbia Capital Equity Partners IX-B, L.P. raised (Form D)",
    "org": "Columbia Capital Equity Partners IX-B, L.P.",
    "location": "Alexandria, VA"
   },
   "sabrina inc. raised (form d)|sabrina inc.|walnut creek, ca": {
    "first_seen": "2026-12-21T18:56:38+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Sabrina Inc. raised (Form D)",
    "org": "Sabrina Inc.",
    "location": "Walnut Creek, CA"
   },
   "cross domain systems, inc. raised (form d)|cross domain systems, inc.|winchester, ma": {
    "first_seen": "2026-12-22T16:45:31+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Cross Domain Systems, Inc. raised (Form D)",
    "org": "Cross Domain Systems, Inc.",
    "location": "Winchester, MA"
   },
   "haku bio, inc. raised (form d)|haku bio, inc.|arlington, ma": {
    "first_seen": "2026-12-23T02:19:34+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Haku Bio, Inc. raised (Form D)",
    "org": "Haku Bio, Inc.",
    "location": "Arlington, MA"
   },
   "503 capital partners special situation credit fund i, lp raised (form d)|503 capital partners special situation credit fund i, lp|leawood, ks": {
    "first_seen": "2026-12-23T02:19:34+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "503 CAPITAL PARTNERS SPECIAL SITUATION CREDIT FUND I, LP raised (Form D)",
    "org": "503 CAPITAL PARTNERS SPECIAL SITUATION CREDIT FUND I, LP",
    "location": "Leawood, KS"
   },
   "anchorage credit opportunities onshore fund x, l.p. raised (form d)|anchorage credit opportunities onshore fund x, l.p.|new york, ny": {
    "first_seen": "2026-12-23T17:16:07+00:00",
-   "last_seen": "2026-12-23T17:16:07+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
    "title": "Anchorage Credit Opportunities Onshore Fund X, L.P. raised (Form D)",
    "org": "Anchorage Credit Opportunities Onshore Fund X, L.P.",
    "location": "New York, NY"
+  },
+  "bauplan, inc. raised (form d)|bauplan, inc.|new york, ny": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Bauplan, Inc. raised (Form D)",
+   "org": "Bauplan, Inc.",
+   "location": "New York, NY"
+  },
+  "ex vinea llc raised (form d)|ex vinea llc|napanoch, ny": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Ex Vinea LLC raised (Form D)",
+   "org": "Ex Vinea LLC",
+   "location": "Napanoch, NY"
+  },
+  "kayak therapeutics, inc. raised (form d)|kayak therapeutics, inc.|austin, tx": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Kayak Therapeutics, Inc. raised (Form D)",
+   "org": "Kayak Therapeutics, Inc.",
+   "location": "Austin, TX"
+  },
+  "horizon mh communities fund iii, l.p. raised (form d)|horizon mh communities fund iii, l.p.|crofton, md": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Horizon MH Communities Fund III, L.P. raised (Form D)",
+   "org": "Horizon MH Communities Fund III, L.P.",
+   "location": "Crofton, MD"
+  },
+  "anchorage credit opportunities onshore fund x (te), l.p. raised (form d)|anchorage credit opportunities onshore fund x (te), l.p.|new york, ny": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P. raised (Form D)",
+   "org": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
+   "location": "New York, NY"
+  },
+  "anchorage credit opportunities offshore fund x (de), l.p. raised (form d)|anchorage credit opportunities offshore fund x (de), l.p.|new york, ny": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "Anchorage Credit Opportunities Offshore Fund X (DE), L.P. raised (Form D)",
+   "org": "Anchorage Credit Opportunities Offshore Fund X (DE), L.P.",
+   "location": "New York, NY"
+  },
+  "cf venture partners xvi, l.p. raised (form d)|cf venture partners xvi, l.p.|norwalk, ct": {
+   "first_seen": "2026-12-24T22:53:42+00:00",
+   "last_seen": "2026-12-24T22:53:42+00:00",
+   "title": "CF Venture Partners XVI, L.P. raised (Form D)",
+   "org": "CF Venture Partners XVI, L.P.",
+   "location": "Norwalk, CT"
   }
  }
 }
