@@ -3,18 +3,50 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-24T10:37:16+00:00",
+ "collected_at": "2026-12-24T17:43:59+00:00",
  "jobs_on_board": 25,
- "new_this_run": 5,
- "total_tracked": 216,
+ "new_this_run": 4,
+ "total_tracked": 220,
  "jobs": [
+  {
+   "title": "Lakebase Associate Director Specialist-Manufacturing",
+   "org": "Databricks",
+   "location": null,
+   "detail": "Back-End Programming",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Lakebase Associate Director, Financial Services",
+   "org": "Databricks",
+   "location": null,
+   "detail": "Back-End Programming",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Editor (Contract/Temporary) - D&D Universes Beyond",
+   "org": "Hasbro",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/hasbro-sr-editor-contract-temporary-d-d-universes-beyond?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Software Engineer",
+   "org": "Sumo Logic",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
   {
    "title": "Summer Intern - Quality (Health Policy / Economics) - Remote",
    "org": "American Society of Anesthesiologists\u00ae",
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "QA/Test Engineer",
@@ -22,7 +54,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer",
@@ -30,7 +62,7 @@
    "location": null,
    "detail": "Back-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer",
@@ -46,7 +78,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Staff Machine Learning Engineer, Trust",
@@ -54,7 +86,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Staff Machine Learning Engineer, Post Training",
@@ -71,46 +103,9 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "Head of EEA Legal, Deputy General Counsel",
-   "org": "OKX",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Engineering Manager",
-   "org": "Clover Health",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Head of Compliance & MLRO - Nigeria",
-   "org": "OKX",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Litigation Paralegal",
-   "org": "Mercury",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-litigation-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-06T23:21:55+00:00",
-   "jobs": 25,
-   "new": 2
-  },
   {
    "at": "2026-12-07T08:08:45+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-24T10:37:16+00:00",
    "jobs": 25,
    "new": 5
+  },
+  {
+   "at": "2026-12-24T17:43:59+00:00",
+   "jobs": 25,
+   "new": 4
   }
  ],
  "jobs_seen": {
@@ -1690,28 +1690,28 @@
   },
   "software engineer intern|ritual|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Software Engineer Intern",
    "org": "Ritual",
    "location": null
   },
   "devops engineer (observability)|twilio|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "DevOps Engineer (Observability)",
    "org": "Twilio",
    "location": null
   },
   "senior sales engineer - ai accounts|datadog|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Senior Sales Engineer - AI Accounts",
    "org": "Datadog",
    "location": null
   },
   "senior employment counsel|zoominfo technologies llc|": {
    "first_seen": "2026-12-22T21:57:08+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Senior Employment Counsel",
    "org": "ZoomInfo Technologies LLC",
    "location": null
@@ -1753,63 +1753,63 @@
   },
   "head of compliance & mlro - nigeria|okx|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Head of Compliance & MLRO - Nigeria",
    "org": "OKX",
    "location": null
   },
   "litigation paralegal|mercury|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Litigation Paralegal",
    "org": "Mercury",
    "location": null
   },
   "validator engineer|ritual|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Validator Engineer",
    "org": "Ritual",
    "location": null
   },
   "software development engineer|beyondtrust|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Software Development Engineer",
    "org": "BeyondTrust",
    "location": null
   },
   "principal engineer, big data platform|pinterest|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Principal Engineer, Big Data Platform",
    "org": "Pinterest",
    "location": null
   },
   "principal engineer, ai platform|pinterest|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Principal Engineer, AI Platform",
    "org": "Pinterest",
    "location": null
   },
   "tee specialist|ritual|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "TEE Specialist",
    "org": "Ritual",
    "location": null
   },
   "engineering manager|clover health|": {
    "first_seen": "2026-12-23T17:16:01+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Engineering Manager",
    "org": "Clover Health",
    "location": null
   },
   "senior staff machine learning engineer, post training|airbnb|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Senior Staff Machine Learning Engineer, Post Training",
    "org": "Airbnb",
    "location": null
@@ -1823,51 +1823,79 @@
   },
   "sr. statistician, client intelligence|doximity|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Sr. Statistician, Client Intelligence",
    "org": "Doximity",
    "location": null
   },
   "head of eea legal, deputy general counsel|okx|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Head of EEA Legal, Deputy General Counsel",
    "org": "OKX",
    "location": null
   },
   "summer intern - quality (health policy / economics) - remote|american society of anesthesiologists\u00ae|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Summer Intern - Quality (Health Policy / Economics) - Remote",
    "org": "American Society of Anesthesiologists\u00ae",
    "location": null
   },
   "qa/test engineer|oddball|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "QA/Test Engineer",
    "org": "Oddball",
    "location": null
   },
   "staff software engineer|wrike|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Staff Software Engineer",
    "org": "Wrike",
    "location": null
   },
   "senior sales engineer - majors (central)|datadog|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Senior Sales Engineer - Majors (Central)",
    "org": "Datadog",
    "location": null
   },
   "senior staff machine learning engineer, trust|airbnb|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T10:37:16+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
    "title": "Senior Staff Machine Learning Engineer, Trust",
    "org": "Airbnb",
+   "location": null
+  },
+  "lakebase associate director specialist-manufacturing|databricks|": {
+   "first_seen": "2026-12-24T17:43:59+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
+   "title": "Lakebase Associate Director Specialist-Manufacturing",
+   "org": "Databricks",
+   "location": null
+  },
+  "lakebase associate director, financial services|databricks|": {
+   "first_seen": "2026-12-24T17:43:59+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
+   "title": "Lakebase Associate Director, Financial Services",
+   "org": "Databricks",
+   "location": null
+  },
+  "sr. editor (contract/temporary) - d&d universes beyond|hasbro|": {
+   "first_seen": "2026-12-24T17:43:59+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
+   "title": "Sr. Editor (Contract/Temporary) - D&D Universes Beyond",
+   "org": "Hasbro",
+   "location": null
+  },
+  "principal software engineer|sumo logic|": {
+   "first_seen": "2026-12-24T17:43:59+00:00",
+   "last_seen": "2026-12-24T17:43:59+00:00",
+   "title": "Principal Software Engineer",
+   "org": "Sumo Logic",
    "location": null
   }
  }
