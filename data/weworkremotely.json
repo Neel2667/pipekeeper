@@ -3,9 +3,9 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-24T22:53:39+00:00",
+ "collected_at": "2026-12-25T03:05:56+00:00",
  "jobs_on_board": 25,
- "new_this_run": 6,
+ "new_this_run": 0,
  "total_tracked": 226,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/brillio-project-manager-r01573664?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Compliance Manager, Card",
@@ -22,7 +22,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/affirm-compliance-manager-card-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Compliance Manager, Card",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Transcriptionist Reviewer - Telugu (Freelance)",
@@ -46,7 +46,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Country Manager, Germany",
@@ -54,7 +54,7 @@
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior AI Applied Value Architect",
@@ -62,7 +62,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/celonis-senior-ai-applied-value-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Lakebase Associate Director Specialist-Manufacturing",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-07T21:53:00+00:00",
-   "jobs": 25,
-   "new": 1
-  },
   {
    "at": "2026-12-08T07:42:22+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-24T22:53:39+00:00",
    "jobs": 25,
    "new": 6
+  },
+  {
+   "at": "2026-12-25T03:05:56+00:00",
+   "jobs": 25,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -1753,28 +1753,28 @@
   },
   "head of compliance & mlro - nigeria|okx|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Head of Compliance & MLRO - Nigeria",
    "org": "OKX",
    "location": null
   },
   "litigation paralegal|mercury|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Litigation Paralegal",
    "org": "Mercury",
    "location": null
   },
   "validator engineer|ritual|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Validator Engineer",
    "org": "Ritual",
    "location": null
   },
   "software development engineer|beyondtrust|": {
    "first_seen": "2026-12-23T09:57:57+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Software Development Engineer",
    "org": "BeyondTrust",
    "location": null
@@ -1802,14 +1802,14 @@
   },
   "engineering manager|clover health|": {
    "first_seen": "2026-12-23T17:16:01+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Engineering Manager",
    "org": "Clover Health",
    "location": null
   },
   "senior staff machine learning engineer, post training|airbnb|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Senior Staff Machine Learning Engineer, Post Training",
    "org": "Airbnb",
    "location": null
@@ -1823,119 +1823,119 @@
   },
   "sr. statistician, client intelligence|doximity|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Sr. Statistician, Client Intelligence",
    "org": "Doximity",
    "location": null
   },
   "head of eea legal, deputy general counsel|okx|": {
    "first_seen": "2026-12-23T22:55:38+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Head of EEA Legal, Deputy General Counsel",
    "org": "OKX",
    "location": null
   },
   "summer intern - quality (health policy / economics) - remote|american society of anesthesiologists\u00ae|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Summer Intern - Quality (Health Policy / Economics) - Remote",
    "org": "American Society of Anesthesiologists\u00ae",
    "location": null
   },
   "qa/test engineer|oddball|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "QA/Test Engineer",
    "org": "Oddball",
    "location": null
   },
   "staff software engineer|wrike|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Staff Software Engineer",
    "org": "Wrike",
    "location": null
   },
   "senior sales engineer - majors (central)|datadog|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Senior Sales Engineer - Majors (Central)",
    "org": "Datadog",
    "location": null
   },
   "senior staff machine learning engineer, trust|airbnb|": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Senior Staff Machine Learning Engineer, Trust",
    "org": "Airbnb",
    "location": null
   },
   "lakebase associate director specialist-manufacturing|databricks|": {
    "first_seen": "2026-12-24T17:43:59+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Lakebase Associate Director Specialist-Manufacturing",
    "org": "Databricks",
    "location": null
   },
   "lakebase associate director, financial services|databricks|": {
    "first_seen": "2026-12-24T17:43:59+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Lakebase Associate Director, Financial Services",
    "org": "Databricks",
    "location": null
   },
   "sr. editor (contract/temporary) - d&d universes beyond|hasbro|": {
    "first_seen": "2026-12-24T17:43:59+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Sr. Editor (Contract/Temporary) - D&D Universes Beyond",
    "org": "Hasbro",
    "location": null
   },
   "principal software engineer|sumo logic|": {
    "first_seen": "2026-12-24T17:43:59+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Principal Software Engineer",
    "org": "Sumo Logic",
    "location": null
   },
   "project manager - r01573664|brillio|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Project Manager - R01573664",
    "org": "Brillio",
    "location": null
   },
   "compliance manager, card|affirm|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Compliance Manager, Card",
    "org": "Affirm",
    "location": null
   },
   "regional vice president, taft-hartley & labor|maven clinic|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Regional Vice President, Taft-Hartley & Labor",
    "org": "Maven Clinic",
    "location": null
   },
   "transcriptionist reviewer - telugu (freelance)|volga partners|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Transcriptionist Reviewer - Telugu (Freelance)",
    "org": "Volga Partners",
    "location": null
   },
   "country manager, germany|bybit|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Country Manager, Germany",
    "org": "Bybit",
    "location": null
   },
   "senior ai applied value architect|celonis|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-24T22:53:39+00:00",
+   "last_seen": "2026-12-25T03:05:56+00:00",
    "title": "Senior AI Applied Value Architect",
    "org": "Celonis",
    "location": null
