@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-25T03:05:56+00:00",
+ "collected_at": "2026-12-25T10:30:12+00:00",
  "jobs_on_board": 50,
- "new_this_run": 37,
- "total_tracked": 3821,
+ "new_this_run": 43,
+ "total_tracked": 3864,
  "jobs": [
   {
-   "title": "Manager, Engineering (Football)",
-   "org": "Teamworks",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171319-manager-engineering-football",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior AI Software Engineer, Product",
-   "org": "brightwheel",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171318-senior-ai-software-engineer-product",
-   "new_this_run": true
-  },
-  {
-   "title": "Team Leader, Engineering - Financial Connections",
-   "org": "Rocket Money",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171317-team-leader-engineering-financial-connections",
-   "new_this_run": true
-  },
-  {
-   "title": "Computer and Information Systems Manager",
-   "org": "Tubi",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171316-computer-and-information-systems-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Graphic Designer",
-   "org": "Five9",
+   "title": "Backend Product Software Engineer, Product Trust",
+   "org": "Dropbox",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171313-graphic-designer-2",
+   "url": "https://jobicy.com/jobs/171447-backend-product-software-engineer-product-trust",
    "new_this_run": true
   },
   {
-   "title": "Senior Health Informatics Data Analyst",
-   "org": "Wellth",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171312-senior-health-informatics-data-analyst",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Customer Success Manager I (Enterprise, North America)",
-   "org": "Teamworks",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171311-senior-customer-success-manager-i-enterprise-north-america",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive",
-   "org": "brightwheel",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171310-account-executive-49",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Customer Success",
-   "org": "Nabla",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171309-director-customer-success-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive, SMB",
-   "org": "Boostlingo",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171308-account-executive-smb-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Producer",
-   "org": "Rocket Money",
+   "title": "Senior Field Engineer",
+   "org": "Teleport",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171307-senior-producer-2",
+   "url": "https://jobicy.com/jobs/171444-senior-field-engineer",
    "new_this_run": true
   },
   {
-   "title": "Senior Sales Systems Engineer",
-   "org": "Veeam Software",
-   "location": "Italy",
+   "title": "Customer Value Manager (SMB - Texas)",
+   "org": "Tekion",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171443-customer-value-manager-smb-texas",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer \u2013 Data Focused",
+   "org": "Attain Talent",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171306-senior-sales-systems-engineer-2",
+   "url": "https://jobicy.com/jobs/171442-senior-software-engineer-data-focused",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive, Growth",
+   "org": "Dropbox",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171441-account-executive-growth-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Design Lead, AI Underwriter (P&C)",
+   "org": "Sixfold",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171440-design-lead-ai-underwriter-p-c",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Product Manager & Software Engineer, Infrastructure Efficiency",
+   "org": "Squarespace",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171439-staff-product-manager-software-engineer-infrastructure-efficiency",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Manager, Statistical Programming",
+   "org": "Immunome, Inc.",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171438-senior-manager-statistical-programming",
+   "new_this_run": true
+  },
+  {
+   "title": "Channel Account Manager - DACH",
+   "org": "Doppel",
+   "location": "Austria, Germany, Switzerland",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171437-channel-account-manager-dach",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Account Executive - Bay Area",
+   "org": "Teleport",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171436-enterprise-account-executive-bay-area-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Sales Operations Manager - Deal Desk",
+   "org": "Tekion",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171435-sales-operations-manager-deal-desk",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Recruiter (Corporate Functions)",
+   "org": "BJAK",
+   "location": "China",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171427-senior-recruiter-corporate-functions-2",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-08T07:42:23+00:00",
-   "jobs": 50,
-   "new": 48
-  },
   {
    "at": "2026-12-08T20:26:16+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-25T03:05:56+00:00",
    "jobs": 50,
    "new": 37
+  },
+  {
+   "at": "2026-12-25T10:30:12+00:00",
+   "jobs": 50,
+   "new": 43
   }
  ],
  "jobs_seen": {
@@ -3657,7 +3657,7 @@
   },
   "manager, training and enablement|cloudbeds|latam, canada, europe, usa": {
    "first_seen": "2026-11-19T21:33:35+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Manager, Training and Enablement",
    "org": "Cloudbeds",
    "location": "LATAM, Canada, Europe, USA"
@@ -4931,7 +4931,7 @@
   },
   "operations analyst|caylent|argentina": {
    "first_seen": "2026-11-21T09:54:44+00:00",
-   "last_seen": "2026-11-21T09:54:44+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Operations Analyst",
    "org": "Caylent",
    "location": "Argentina"
@@ -5960,7 +5960,7 @@
   },
   "performance marketing lead (user acquisition)|bjak|singapore": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-22T15:16:55+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Performance Marketing Lead (User Acquisition)",
    "org": "BJAK",
    "location": "Singapore"
@@ -6184,7 +6184,7 @@
   },
   "mobile application developer|bjak|austria": {
    "first_seen": "2026-11-22T21:45:36+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Mobile Application Developer",
    "org": "BJAK",
    "location": "Austria"
@@ -6744,7 +6744,7 @@
   },
   "senior manager, revenue operations systems|karbon|philippines": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Senior Manager, Revenue Operations Systems",
    "org": "Karbon",
    "location": "Philippines"
@@ -7143,7 +7143,7 @@
   },
   "operations & strategy manager (mexico)|dandy|mexico": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Operations & Strategy Manager (Mexico)",
    "org": "Dandy",
    "location": "Mexico"
@@ -7367,7 +7367,7 @@
   },
   "regulatory and start up specialist|precision medicine group|uk": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
    "title": "Regulatory and Start Up Specialist",
    "org": "Precision Medicine Group",
    "location": "UK"
@@ -27104,6 +27104,307 @@
    "title": "Solutions Architect Lead, Japan",
    "org": "Vercel",
    "location": "Japan"
+  },
+  "backend product software engineer, product trust|dropbox|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Backend Product Software Engineer, Product Trust",
+   "org": "Dropbox",
+   "location": "USA"
+  },
+  "senior field engineer|teleport|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Field Engineer",
+   "org": "Teleport",
+   "location": "USA"
+  },
+  "customer value manager (smb - texas)|tekion|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Customer Value Manager (SMB - Texas)",
+   "org": "Tekion",
+   "location": "USA"
+  },
+  "senior software engineer \u2013 data focused|attain talent|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Software Engineer \u2013 Data Focused",
+   "org": "Attain Talent",
+   "location": "USA"
+  },
+  "account executive, growth|dropbox|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Account Executive, Growth",
+   "org": "Dropbox",
+   "location": "USA"
+  },
+  "design lead, ai underwriter (p&c)|sixfold|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Design Lead, AI Underwriter (P&C)",
+   "org": "Sixfold",
+   "location": "USA"
+  },
+  "staff product manager & software engineer, infrastructure efficiency|squarespace|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Staff Product Manager & Software Engineer, Infrastructure Efficiency",
+   "org": "Squarespace",
+   "location": "USA"
+  },
+  "senior manager, statistical programming|immunome, inc.|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Manager, Statistical Programming",
+   "org": "Immunome, Inc.",
+   "location": "USA"
+  },
+  "channel account manager - dach|doppel|austria, germany, switzerland": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Channel Account Manager - DACH",
+   "org": "Doppel",
+   "location": "Austria, Germany, Switzerland"
+  },
+  "enterprise account executive - bay area|teleport|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Enterprise Account Executive - Bay Area",
+   "org": "Teleport",
+   "location": "USA"
+  },
+  "sales operations manager - deal desk|tekion|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Sales Operations Manager - Deal Desk",
+   "org": "Tekion",
+   "location": "USA"
+  },
+  "senior recruiter (corporate functions)|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Recruiter (Corporate Functions)",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "recruiter (global hiring)|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Recruiter (Global Hiring)",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "talent acquisition partner|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Talent Acquisition Partner",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "global recruiter|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Global Recruiter",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "senior technical recruiter (global)|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Technical Recruiter (Global)",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "lead recruiter (corporate functions)|bjak|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Lead Recruiter (Corporate Functions)",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "regulatory manager / senior regulatory manager|precision medicine group|serbia": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Regulatory Manager / Senior Regulatory Manager",
+   "org": "Precision Medicine Group",
+   "location": "Serbia"
+  },
+  "senior data engineer|nearform|poland": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Data Engineer",
+   "org": "Nearform",
+   "location": "Poland"
+  },
+  "senior products portfolio & program lead - t&w|lingaro|poland": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Products Portfolio & Program Lead - T&W",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "audio engineering (freelance)|elevenlabs|poland, uk, usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Audio Engineering (Freelance)",
+   "org": "Elevenlabs",
+   "location": "Poland, UK, USA"
+  },
+  "research engineer - data infrastructure|elevenlabs|bulgaria, poland, uk, usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Research Engineer - Data Infrastructure",
+   "org": "Elevenlabs",
+   "location": "Bulgaria, Poland, UK, USA"
+  },
+  "supervising psychotherapist (uk)|limbic|uk": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Supervising Psychotherapist (UK)",
+   "org": "Limbic",
+   "location": "UK"
+  },
+  "trust & safety policy - user rights policy senior specialist (ie)|reddit|ireland": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Trust & Safety Policy - User Rights Policy Senior Specialist (IE)",
+   "org": "Reddit",
+   "location": "Ireland"
+  },
+  "account executive (emea)|litmus|italy, portugal, spain": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Account Executive (EMEA)",
+   "org": "Litmus",
+   "location": "Italy, Portugal, Spain"
+  },
+  "senior staff software engineer|cision|bulgaria, hungary": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Staff Software Engineer",
+   "org": "Cision",
+   "location": "Bulgaria, Hungary"
+  },
+  "research engineer - web crawlers|elevenlabs|bulgaria, poland, uk, usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Research Engineer - Web Crawlers",
+   "org": "Elevenlabs",
+   "location": "Bulgaria, Poland, UK, USA"
+  },
+  "gsi partner sales engineer - amer|chainguard|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "GSI Partner Sales Engineer - AMER",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "catalog engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Catalog Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "outreach specialist/care coordinator, manager - sonoma county or orange/san bernardino county|waymark|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Outreach Specialist/Care Coordinator, Manager - Sonoma County or Orange/San Bernardino County",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "field marketing manager - south|chainguard|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Field Marketing Manager - South",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "business analyst/scrum master|mks2 technologies|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Business Analyst/Scrum Master",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "federal business development representative|chainguard|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Federal Business Development Representative",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "ai ops engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "AI Ops Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "mco business development avp|waymark|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "MCO Business Development AVP",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "developer outreach lead - bay area|chainguard|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Developer Outreach Lead - Bay Area",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "ai/ml data scientist|mks2 technologies|usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "AI/ML Data Scientist",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "1209 - technical business analyst|gofasti|latam": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "1209 - Technical Business Analyst",
+   "org": "GoFasti",
+   "location": "LATAM"
+  },
+  "*scout junior quality coordinator - spanish (mexico)|welo global|mexico": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "*Scout Junior Quality Coordinator - Spanish (Mexico)",
+   "org": "Welo Global",
+   "location": "Mexico"
+  },
+  "senior manager app dev, apac|reddit|singapore": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Manager App Dev, APAC",
+   "org": "Reddit",
+   "location": "Singapore"
+  },
+  "*scout junior quality coordinator - portuguese (brazil)|welo global|brazil": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "*Scout Junior Quality Coordinator - Portuguese (Brazil)",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "growth manager (contract)|reddit|uk, usa": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Growth Manager (Contract)",
+   "org": "Reddit",
+   "location": "UK, USA"
+  },
+  "director of client engagement|cai|australia": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Director of Client Engagement",
+   "org": "CAI",
+   "location": "Australia"
   }
  }
 }

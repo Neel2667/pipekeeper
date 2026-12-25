@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-25T03:05:56+00:00",
+ "collected_at": "2026-12-25T10:30:12+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2246,
+ "total_tracked": 2266,
  "jobs": [
   {
-   "title": "Senior Regulatory Affairs Specialist - Data Management",
-   "org": "Cardinal Health",
-   "location": "United States",
-   "detail": "$68,500\u2013$88,020/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, Closing Folders",
-   "org": "iManage",
-   "location": "Canada",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Certified Travel Agent",
-   "org": "Sweetcarolinatravels",
-   "location": "Mexico",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "CONSULTOR(a) SAP ARIBA | ESPECIALISTA EM SLP",
-   "org": "Brivia",
-   "location": "Brazil",
+   "title": "Multilingual AI Data Annotator & Evaluator - German",
+   "org": "RWS Group",
+   "location": "China",
    "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior RF/mmWave Post-Silicon Validation Engineer",
-   "org": "K2 Space",
-   "location": "United States",
-   "detail": "$170,000\u2013$250,000/a",
+   "title": "Multilingual AI Data Annotator & Evaluator - Indonesian",
+   "org": "RWS Group",
+   "location": "China",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales Development Associate, Affiliate Partnerships (Contract)",
-   "org": "Updater",
-   "location": "United States",
-   "detail": "$40\u2013$50/h",
+   "title": "Multilingual AI Data Annotator & Evaluator - Portuguese",
+   "org": "RWS Group",
+   "location": "China",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "HR Generalist",
-   "org": "Jerry",
-   "location": "Canada, United States",
-   "detail": "$80,000\u2013$100,000/a",
+   "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
+   "org": "RWS Group",
+   "location": "China",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "DeVryWorks - Business Development Manager",
-   "org": "DeVry University",
+   "title": "Junior Software Developer--IMDS CDB/MSM",
+   "org": "Dine Development Corporation",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "AI Builder Junior (Engenheiro de IA) - Remoto",
-   "org": "Lyncas",
-   "location": "Brazil",
-   "detail": "Contractor",
+   "title": "Statistical Programmer II FSP",
+   "org": "Cytel",
+   "location": "India",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "60437 - QA Tester Advanced",
-   "org": "Altia",
-   "location": "Belgium",
-   "detail": "$58,000\u2013$58,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Software Engineer, Weather and Climate (AI Task Creation)",
-   "org": "G2i Inc.",
+   "title": "Senior Technology & Market Analyst - Semiconductor Materials",
+   "org": "Yole Group",
    "location": "remote",
-   "detail": "Contractor",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Environment Management Lead",
-   "org": "BMO",
+   "title": "Site Contracts Lead",
+   "org": "Parexel",
+   "location": "Argentina",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Program Manager, ZHL Field Operations",
+   "org": "Zillow",
    "location": "United States",
-   "detail": "$75,000\u2013$160,000/a",
+   "detail": "$129,800\u2013$218,300/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Engineer - Concrete Materials and Mass Concrete",
+   "org": "Terracon",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Road Transport Executive",
+   "org": "CITADEL",
+   "location": "Philippines",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "13072224 - Analista de Testes CRM Dynamics",
+   "org": "MTP M\u00e9todos e Tecnologia \u2013 Brasil",
+   "location": "Brazil",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-08T07:42:23+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-08T20:26:17+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-25T03:05:56+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-25T10:30:12+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -16079,6 +16079,146 @@
    "title": "#51677 Data Annotator / Reviewer \u2014 Aerial Drone Imagery",
    "org": "Mindy Support",
    "location": "United States"
+  },
+  "multilingual ai data annotator & evaluator - german|rws group|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Multilingual AI Data Annotator & Evaluator - German",
+   "org": "RWS Group",
+   "location": "China"
+  },
+  "multilingual ai data annotator & evaluator - indonesian|rws group|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Multilingual AI Data Annotator & Evaluator - Indonesian",
+   "org": "RWS Group",
+   "location": "China"
+  },
+  "multilingual ai data annotator & evaluator - portuguese|rws group|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Multilingual AI Data Annotator & Evaluator - Portuguese",
+   "org": "RWS Group",
+   "location": "China"
+  },
+  "multilingual ai data annotator & evaluator - egyptian arabic|rws group|china": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
+   "org": "RWS Group",
+   "location": "China"
+  },
+  "junior software developer--imds cdb/msm|dine development corporation|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Junior Software Developer--IMDS CDB/MSM",
+   "org": "Dine Development Corporation",
+   "location": "United States"
+  },
+  "statistical programmer ii fsp|cytel|india": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Statistical Programmer II FSP",
+   "org": "Cytel",
+   "location": "India"
+  },
+  "senior technology & market analyst - semiconductor materials|yole group|remote": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Technology & Market Analyst - Semiconductor Materials",
+   "org": "Yole Group",
+   "location": "remote"
+  },
+  "site contracts lead|parexel|argentina": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Site Contracts Lead",
+   "org": "Parexel",
+   "location": "Argentina"
+  },
+  "principal program manager, zhl field operations|zillow|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Principal Program Manager, ZHL Field Operations",
+   "org": "Zillow",
+   "location": "United States"
+  },
+  "senior engineer - concrete materials and mass concrete|terracon|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Engineer - Concrete Materials and Mass Concrete",
+   "org": "Terracon",
+   "location": "United States"
+  },
+  "road transport executive|citadel|philippines": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Road Transport Executive",
+   "org": "CITADEL",
+   "location": "Philippines"
+  },
+  "13072224 - analista de testes crm dynamics|mtp m\u00e9todos e tecnologia \u2013 brasil|brazil": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "13072224 - Analista de Testes CRM Dynamics",
+   "org": "MTP M\u00e9todos e Tecnologia \u2013 Brasil",
+   "location": "Brazil"
+  },
+  "senior manager, retention marketing|ehouse studio|canada, united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Manager, Retention Marketing",
+   "org": "eHouse Studio",
+   "location": "Canada, United States"
+  },
+  "client care analyst|rainfocus|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Client Care Analyst",
+   "org": "RainFocus",
+   "location": "United States"
+  },
+  "director, market access & payer strategy|zealand pharma|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Director, Market Access & Payer Strategy",
+   "org": "Zealand Pharma",
+   "location": "United States"
+  },
+  "sb-038 punjabi interpreter - fresno, ca|hanna interpreting services llc|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "SB-038 Punjabi Interpreter - Fresno, CA",
+   "org": "Hanna Interpreting Services LLC",
+   "location": "United States"
+  },
+  "senior paid media strategist|digital reach agency|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Paid Media Strategist",
+   "org": "Digital Reach Agency",
+   "location": "United States"
+  },
+  "full stack engineer - india|pixibo|india": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Full Stack Engineer - India",
+   "org": "Pixibo",
+   "location": "India"
+  },
+  "senior federal account manager - sof|curtiss-wright corporation|united states": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Senior Federal Account Manager - SOF",
+   "org": "Curtiss-Wright Corporation",
+   "location": "United States"
+  },
+  "creator community manager|centro.team|cyprus": {
+   "first_seen": "2026-12-25T10:30:12+00:00",
+   "last_seen": "2026-12-25T10:30:12+00:00",
+   "title": "Creator Community Manager",
+   "org": "Centro.team",
+   "location": "Cyprus"
   }
  }
 }
