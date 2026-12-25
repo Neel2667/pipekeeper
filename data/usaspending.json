@@ -3,7 +3,7 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-25T17:44:54+00:00",
+ "collected_at": "2026-12-25T22:54:23+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 2073,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-06T23:21:58+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-12-09T05:44:50+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-25T17:44:54+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-25T22:54:23+00:00",
+   "jobs": 100,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -500,7 +500,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|nelnet servicing llc|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "NELNET SERVICING LLC",
    "location": null
@@ -738,7 +738,7 @@
   },
   "nasa consolidated application and platform services (ncaps)|caci, inc. - federal|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
    "org": "CACI, INC. - FEDERAL",
    "location": null
@@ -752,21 +752,21 @@
   },
   "marshall space flight center pp&c ii task order|ares technical services corporation|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MARSHALL SPACE FLIGHT CENTER PP&C II TASK ORDER",
    "org": "ARES TECHNICAL SERVICES CORPORATION",
    "location": null
   },
   "msfc logistics support services ii option period 1 non-operational support services|akima global logistics, llc|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MSFC LOGISTICS SUPPORT SERVICES II OPTION PERIOD 1 NON-OPERATIONAL SUPPORT SERVICES",
    "org": "AKIMA GLOBAL LOGISTICS, LLC",
    "location": null
   },
   "lunar surface innovation initiative (lsii) under ardes ii 80msfc20d0004|the johns hopkins university applied physics laboratory llc|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "LUNAR SURFACE INNOVATION INITIATIVE (LSII) UNDER ARDES II 80MSFC20D0004",
    "org": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
    "location": null
@@ -1711,7 +1711,7 @@
   },
   "this task order provides operation maintenance and janitorial (om&j) services for the richard nixon presidential library|kroeschell engineering co. inc.|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS TASK ORDER PROVIDES OPERATION MAINTENANCE AND JANITORIAL (OM&J) SERVICES FOR THE RICHARD NIXON PRESIDENTIAL LIBRARY AND MUSEUM LOCATED IN YORBA LINDA, CALIFORNIA WITH A PERIOD OF PERFORMANCE OF APRIL 1, 2025 THROUGH MARCH 31, 2030 PLUS",
    "org": "KROESCHELL ENGINEERING CO. INC.",
    "location": null
@@ -2334,7 +2334,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|maximus education llc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "MAXIMUS EDUCATION LLC",
    "location": null
@@ -2355,7 +2355,7 @@
   },
   "portsmouth (ports) decontamination & decommissioning (d&d) - task order 3 fiscal years 2026 through 2031|southern ohio cleanup company llc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PORTSMOUTH (PORTS) DECONTAMINATION & DECOMMISSIONING (D&D) - TASK ORDER 3 FISCAL YEARS 2026 THROUGH 2031",
    "org": "SOUTHERN OHIO CLEANUP COMPANY LLC",
    "location": null
@@ -2474,7 +2474,7 @@
   },
   "ssc delivery order (do) for liquid hydrogen (lh)|air products and chemicals, inc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SSC DELIVERY ORDER (DO) FOR LIQUID HYDROGEN (LH)",
    "org": "AIR PRODUCTS AND CHEMICALS, INC",
    "location": null
@@ -2593,7 +2593,7 @@
   },
   "nasa/gsfc lisa project flight frequency reference system (frs) hardware for nasa's lisa mission, consisting of three fli|bae systems space & mission systems inc.|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NASA/GSFC LISA PROJECT FLIGHT FREQUENCY REFERENCE SYSTEM (FRS) HARDWARE FOR NASA'S LISA MISSION, CONSISTING OF THREE FLIGHT MODELS AND ONE FLIGHT SPARE WITH MINIMAL POST-DELIVERY SUPPORT.",
    "org": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
    "location": null
@@ -3209,7 +3209,7 @@
   },
   "personnel security & facility clearances support services for doe/national nuclear security administration, office of pe|tkc global solutions, llc|": {
    "first_seen": "2026-11-20T11:50:18+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PERSONNEL SECURITY & FACILITY CLEARANCES SUPPORT SERVICES FOR DOE/NATIONAL NUCLEAR SECURITY ADMINISTRATION, OFFICE OF PERSONNEL & FACILITY CLEARANCES AND CLASSIFICATION (OPFCC - NA-74), JOHN A. GORDON ALBUQUERQUE COMPLEX.",
    "org": "TKC GLOBAL SOLUTIONS, LLC",
    "location": null
@@ -3706,7 +3706,7 @@
   },
   "the purpose of this delivery order award is to add funding for fti telecommunications services. this delivery order succ|harris corporation|": {
    "first_seen": "2026-11-21T09:54:49+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE PURPOSE OF THIS DELIVERY ORDER AWARD IS TO ADD FUNDING FOR FTI TELECOMMUNICATIONS SERVICES. THIS DELIVERY ORDER SUCCEEDS DELIVERY ORDER 0004 AND DELIVERY ORDER 0015. DELIVERY ORDER 0004, DELIVERY ORDER 0015, AND THIS DELIVERY ORDER COMP",
    "org": "HARRIS CORPORATION",
    "location": null
@@ -3769,7 +3769,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|edfinancial services llc|": {
    "first_seen": "2026-11-21T09:54:49+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "EDFINANCIAL SERVICES LLC",
    "location": null
@@ -3881,7 +3881,7 @@
   },
   "technical research, engineering, and development services (treds) ii supporting the department of energy (doe) national |nevada system of higher education|": {
    "first_seen": "2026-11-21T09:54:49+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "TECHNICAL RESEARCH, ENGINEERING, AND DEVELOPMENT SERVICES (TREDS) II SUPPORTING THE DEPARTMENT OF ENERGY (DOE) NATIONAL NUCLEAR SECURITY ADMINISTRATION (NNSA) - NEVADA FIELD OFFICE (NFO)",
    "org": "NEVADA SYSTEM OF HIGHER EDUCATION",
    "location": null
@@ -3958,14 +3958,14 @@
   },
   "dcsc-24-sas-293 courtview2/integrated justice information system. option year one (1) renewal with pop 1/1/26 to 12/31/2|courtview justice solutions, inc.|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DCSC-24-SAS-293 COURTVIEW2/INTEGRATED JUSTICE INFORMATION SYSTEM. OPTION YEAR ONE (1) RENEWAL WITH POP 1/1/26 TO 12/31/26. TCV $1,318,847. PO 95C67826P0071 PARTIALLY FUNDING $110,000.00.",
    "org": "COURTVIEW JUSTICE SOLUTIONS, INC.",
    "location": null
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|missouri higher education loan authority|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
    "location": null
@@ -4091,14 +4091,14 @@
   },
   "delivery order for liquid oxygen for stennis space center (ssc) as described on kennedy space center's (ksc's) base cont|messer llc|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DELIVERY ORDER FOR LIQUID OXYGEN FOR STENNIS SPACE CENTER (SSC) AS DESCRIBED ON KENNEDY SPACE CENTER'S (KSC'S) BASE CONTRACT.",
    "org": "MESSER LLC",
    "location": null
   },
   "delivery order for liquid nitrogen for stennis space center (ssc) as described on kennedy space center's (ksc's) base co|messer llc|": {
    "first_seen": "2026-11-22T06:46:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DELIVERY ORDER FOR LIQUID NITROGEN FOR STENNIS SPACE CENTER (SSC) AS DESCRIBED ON KENNEDY SPACE CENTER'S (KSC'S) BASE CONTRACT.",
    "org": "MESSER LLC",
    "location": null
@@ -4266,7 +4266,7 @@
   },
   "hhpc2 to|kbr wyle services, llc|": {
    "first_seen": "2026-11-23T02:44:55+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "HHPC2 TO",
    "org": "KBR WYLE SERVICES, LLC",
    "location": null
@@ -4854,7 +4854,7 @@
   },
   "pas bridge task order 2026|pps infotech llc|": {
    "first_seen": "2026-11-25T14:28:45+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PAS BRIDGE TASK ORDER 2026",
    "org": "PPS INFOTECH LLC",
    "location": null
@@ -4896,7 +4896,7 @@
   },
   "information technology support services (itss) for the department of energy (doe) office of environmental management (em|accenture federal services llc|": {
    "first_seen": "2026-11-25T14:28:45+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "INFORMATION TECHNOLOGY SUPPORT SERVICES (ITSS) FOR THE DEPARTMENT OF ENERGY (DOE) OFFICE OF ENVIRONMENTAL MANAGEMENT (EM)",
    "org": "ACCENTURE FEDERAL SERVICES LLC",
    "location": null
@@ -4938,7 +4938,7 @@
   },
   "administrative office support services task order under the department of energy, national nuclear security administrati|jgms government services llc|": {
    "first_seen": "2026-11-25T14:28:45+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ADMINISTRATIVE OFFICE SUPPORT SERVICES TASK ORDER UNDER THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION (DOE/NNSA) TEPS II BPA IN SUPPORT OF THE NEVADA FIELD OFFICE, LAS VEGAS, NEVADA.",
    "org": "JGMS GOVERNMENT SERVICES LLC",
    "location": null
@@ -5155,7 +5155,7 @@
   },
   "the purpose of this contract is to acquire scientific support and related services for the giss facility in new york cit|autonomic integra llc|": {
    "first_seen": "2026-11-25T14:28:45+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE SCIENTIFIC SUPPORT AND RELATED SERVICES FOR THE GISS FACILITY IN NEW YORK CITY, NY.",
    "org": "AUTONOMIC INTEGRA LLC",
    "location": null
@@ -5386,7 +5386,7 @@
   },
   "igf::ct::igf rs-25 production restart to be undertaken by the contractor in support of providing six rs-25 engines modif|aerojet rocketdyne of de, inc|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::CT::IGF RS-25 PRODUCTION RESTART TO BE UNDERTAKEN BY THE CONTRACTOR IN SUPPORT OF PROVIDING SIX RS-25 ENGINES MODIFIED AS NECESSARY FOR THE TECHNICAL REQUIREMENTS UNDER THE SPACE LAUNCH SYSTEM, RECERTIFICATION OF PRODUCTION, IMPROVEMEN",
    "org": "AEROJET ROCKETDYNE OF DE, INC",
    "location": null
@@ -5470,7 +5470,7 @@
   },
   "battelle memorial institute/pacific northwest laboratory operating and managing contract|battelle memorial institute|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "org": "BATTELLE MEMORIAL INSTITUTE",
    "location": null
@@ -5680,7 +5680,7 @@
   },
   "advanced concepts for lunar and martian propellant production, storage, transfer, and usage|mudawar thermal systems inc|": {
    "first_seen": "2026-11-26T08:16:52+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ADVANCED CONCEPTS FOR LUNAR AND MARTIAN PROPELLANT PRODUCTION, STORAGE, TRANSFER, AND USAGE",
    "org": "MUDAWAR THERMAL SYSTEMS INC",
    "location": null
@@ -5771,7 +5771,7 @@
   },
   "space launch system (sls) stages production and evolution contract (spec)|the boeing company|": {
    "first_seen": "2026-11-27T02:10:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
    "org": "THE BOEING COMPANY",
    "location": null
@@ -5841,7 +5841,7 @@
   },
   "the contract delivers nasa-wide pp&c and programmatic sme support, including planning, analysis, scheduling, cost, evm, |ares technical services corporation|": {
    "first_seen": "2026-11-27T02:10:27+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE CONTRACT DELIVERS NASA-WIDE PP&C AND PROGRAMMATIC SME SUPPORT, INCLUDING PLANNING, ANALYSIS, SCHEDULING, COST, EVM, RISK INTEGRATION, DATA MANAGEMENT, MISSION REVIEWS, AND REQUIRED REPORTING THROUGH ISITE.",
    "org": "ARES TECHNICAL SERVICES CORPORATION",
    "location": null
@@ -6072,7 +6072,7 @@
   },
   "igf::cl,ct::igf contract award de-na0003525 to the national technology&engineering solutions of sandia, llc (ntess) for |national technology & engineering solutions of sandia, llc|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "org": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
    "location": null
@@ -6086,7 +6086,7 @@
   },
   "this performance-based management contract (pbmc) is for the management and operation of the ernest orlando lawrence ber|the regents of the university of california|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE ERNEST ORLANDO LAWRENCE BERKELEY NATIONAL LABORATORY (LBNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLISH T",
    "org": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
    "location": null
@@ -6247,7 +6247,7 @@
   },
   "laser interferometer space antenna (lisa) (71-224611)|california institute of technology|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "LASER INTERFEROMETER SPACE ANTENNA (LISA) (71-224611)",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
@@ -6268,7 +6268,7 @@
   },
   "jpl support to blue fed for human landing system base period (40-109108)|california institute of technology|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "JPL SUPPORT TO BLUE FED FOR HUMAN LANDING SYSTEM BASE PERIOD (40-109108)",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
@@ -6303,7 +6303,7 @@
   },
   "planetary science program support 40-15961|california institute of technology|": {
    "first_seen": "2026-11-28T02:40:31+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PLANETARY SCIENCE PROGRAM SUPPORT 40-15961",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
@@ -6681,7 +6681,7 @@
   },
   "igf::cl,ct::igf management and operation of the national security campus -- contract no. de-na0002839|honeywell federal manufacturing & technologies, llc|": {
    "first_seen": "2026-11-29T08:51:19+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::CL,CT::IGF MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS -- CONTRACT NO. DE-NA0002839",
    "org": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
    "location": null
@@ -6695,7 +6695,7 @@
   },
   "management and operations of the inl|battelle energy alliance, llc|": {
    "first_seen": "2026-11-29T08:51:19+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MANAGEMENT AND OPERATIONS OF THE INL",
    "org": "BATTELLE ENERGY ALLIANCE, LLC",
    "location": null
@@ -7836,7 +7836,7 @@
   },
   "mission execution support services|kbc energy solutions llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MISSION EXECUTION SUPPORT SERVICES",
    "org": "KBC ENERGY SOLUTIONS LLC",
    "location": null
@@ -8004,7 +8004,7 @@
   },
   "engineering services and development leading to the delivery of the omps protoflight model and support.|bae systems space & mission systems inc.|": {
    "first_seen": "2026-12-04T08:36:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE OMPS PROTOFLIGHT MODEL AND SUPPORT.",
    "org": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
    "location": null
@@ -8067,7 +8067,7 @@
   },
   "this award is for the national assessment of educational progress support and service center.|westat, inc.|": {
    "first_seen": "2026-12-04T08:36:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS AWARD IS FOR THE NATIONAL ASSESSMENT OF EDUCATIONAL PROGRESS SUPPORT AND SERVICE CENTER.",
    "org": "WESTAT, INC.",
    "location": null
@@ -8081,7 +8081,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|central research inc|": {
    "first_seen": "2026-12-04T08:36:50+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT.",
    "org": "CENTRAL RESEARCH INC",
    "location": null
@@ -8410,7 +8410,7 @@
   },
   "the woma requirement was issued as a full and open competitive procurement to design, analyze, develop, fabricate, integ|bae systems space & mission systems inc.|": {
    "first_seen": "2026-12-05T00:57:31+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE WOMA REQUIREMENT WAS ISSUED AS A FULL AND OPEN COMPETITIVE PROCUREMENT TO DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, AND EVALUATE THE WIDE FIELD INSTRUMENT (WFI) OPTO-MECHANICAL ASSEMBLY (WOMA) FOR THE WIDE FIELD INFRARED SUR",
    "org": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
    "location": null
@@ -9775,14 +9775,14 @@
   },
   "operations and maintenance (o&m) to for student loan servicing in accordance with the requirements of the usds contract.|edfinancial services llc|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TO FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONTRACT FOR",
    "org": "EDFINANCIAL SERVICES LLC",
    "location": null
   },
   "specialty task services (sts) task order is for image repository, decommissioned servicer data and payment support, ffel|nelnet servicing llc|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SPECIALTY TASK SERVICES (STS) TASK ORDER IS FOR IMAGE REPOSITORY, DECOMMISSIONED SERVICER DATA AND PAYMENT SUPPORT, FFEL GUARANTY AGENCY REHABILITATION LOAN PURCHASES, AND LEGACY LOAN CONSOLIDATION ORIGINATION AND DISBURSEMENT SUPPORT FUNCT",
    "org": "NELNET SERVICING LLC",
    "location": null
@@ -9817,7 +9817,7 @@
   },
   "oak ridge federal integrated communications network (orf-icn) operations and maintenance support services|mutual telecom services inc.|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OAK RIDGE FEDERAL INTEGRATED COMMUNICATIONS NETWORK (ORF-ICN) OPERATIONS AND MAINTENANCE SUPPORT SERVICES",
    "org": "MUTUAL TELECOM SERVICES INC.",
    "location": null
@@ -9887,7 +9887,7 @@
   },
   "task order 001 - facilities and operations maintenance support services ii (fomss ii) - scheduled maintenance - base per|arrows edge llc|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "TASK ORDER 001 - FACILITIES AND OPERATIONS MAINTENANCE SUPPORT SERVICES II (FOMSS II) - SCHEDULED MAINTENANCE - BASE PERIOD",
    "org": "ARROWS EDGE LLC",
    "location": null
@@ -10580,7 +10580,7 @@
   },
   "na-92 provides project and contract management of line-item construction and other projects (e.g., major items of equipm|jgms government services llc|": {
    "first_seen": "2026-12-12T11:04:52+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NA-92 PROVIDES PROJECT AND CONTRACT MANAGEMENT OF LINE-ITEM CONSTRUCTION AND OTHER PROJECTS (E.G., MAJOR ITEMS OF EQUIPMENT) MANAGED IN ACCORDANCE WITH DOE O 413.3B. OVERSEE AND MANAGE THE FEDERAL PROJECT DIRECTORS (FPD) ASSIGNED TO NNSA CA",
    "org": "JGMS GOVERNMENT SERVICES LLC",
    "location": null
@@ -10965,7 +10965,7 @@
   },
   "site security services for the department of energy (doe) / national energy technology laboratory (netl) at the morganto|vision quest solutions inc|": {
    "first_seen": "2026-12-14T07:53:09+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SITE SECURITY SERVICES FOR THE DEPARTMENT OF ENERGY (DOE) / NATIONAL ENERGY TECHNOLOGY LABORATORY (NETL) AT THE MORGANTOWN, WEST VIRGINIA; PITTSBURGH, PENNSYLVANIA; AND ALBANY, OREGON FACILITIES.",
    "org": "VISION QUEST SOLUTIONS INC",
    "location": null
@@ -11875,7 +11875,7 @@
   },
   "y-12 acquisition and project management office (apmo) technical & administrative support services - na-apm-1.3|rsi nuclear, llc|": {
    "first_seen": "2026-12-17T09:48:41+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "Y-12 ACQUISITION AND PROJECT MANAGEMENT OFFICE (APMO) TECHNICAL & ADMINISTRATIVE SUPPORT SERVICES - NA-APM-1.3",
    "org": "RSI NUCLEAR, LLC",
    "location": null
@@ -12855,7 +12855,7 @@
   },
   "this task order is for an enterprise-wide digital and customer care platforms and services solution (enterprise-wide dig|accenture federal services llc|": {
    "first_seen": "2026-12-19T07:53:47+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS TASK ORDER IS FOR AN ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE PLATFORMS AND SERVICES SOLUTION (ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE SOLUTION, AKA EWDCCPS, AKA DCC) THAT WILL ENABLE AN FSA-BRANDED OMNI-CHANNEL ENGAGEMENT APPROACH ",
    "org": "ACCENTURE FEDERAL SERVICES LLC",
    "location": null
@@ -14276,147 +14276,147 @@
   },
   "security upgrades.igf::ot::igf|krueck & sexton architects, ltd|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SECURITY UPGRADES.IGF::OT::IGF",
    "org": "KRUECK & SEXTON ARCHITECTS, LTD",
    "location": null
   },
   "project survey/schematic design. igf::ot::igf.|krueck & sexton architects, ltd|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PROJECT SURVEY/SCHEMATIC DESIGN. IGF::OT::IGF.",
    "org": "KRUECK & SEXTON ARCHITECTS, LTD",
    "location": null
   },
   "tas::80 0120::tas this procurement is for the extended mission operations support, payload operations and science data p|global atmospheric technologies and sciences, inc.|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "TAS::80 0120::TAS THIS PROCUREMENT IS FOR THE EXTENDED MISSION OPERATIONS SUPPORT, PAYLOAD OPERATIONS AND SCIENCE DATA PROCESSING AND SUPPORT BY THE CO-INVESTIGATOR OF A FLIGHT EXPERIMENT PARTICIPANT, MR. L.L. GORDLEY OF GATS INC. NEW PORT ",
    "org": "GLOBAL ATMOSPHERIC TECHNOLOGIES AND SCIENCES, INC.",
    "location": null
   },
   "igf::cl::igf requirements management support services|favor techconsulting, llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::CL::IGF REQUIREMENTS MANAGEMENT SUPPORT SERVICES",
    "org": "FAVOR TECHCONSULTING, LLC",
    "location": null
   },
   "infrastructure equipment (workstations) for the field support directorate|government acquisitions llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "INFRASTRUCTURE EQUIPMENT (WORKSTATIONS) FOR THE FIELD SUPPORT DIRECTORATE",
    "org": "GOVERNMENT ACQUISITIONS LLC",
    "location": null
   },
   "order against the dhs bpa with mythics for oracle solutions.|mythics, llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ORDER AGAINST THE DHS BPA WITH MYTHICS FOR ORACLE SOLUTIONS.",
    "org": "MYTHICS, LLC",
    "location": null
   },
   "next generation it services (ngits) engineering task order services|leidos, inc.|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NEXT GENERATION IT SERVICES (NGITS) ENGINEERING TASK ORDER SERVICES",
    "org": "LEIDOS, INC.",
    "location": null
   },
   "engineering (engineering)|noresco, llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ENGINEERING (ENGINEERING)",
    "org": "NORESCO, LLC",
    "location": null
   },
   "igf::ot::igf hcmi/cmdc sequencing and hcmi searchable catalog (moonshot)|leidos biomedical research inc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::OT::IGF HCMI/CMDC SEQUENCING AND HCMI SEARCHABLE CATALOG (MOONSHOT)",
    "org": "LEIDOS BIOMEDICAL RESEARCH INC",
    "location": null
   },
   "igf::ot::igf northrup grumman mission systems (ngms)support for rapid deployment voice switch iia (rdvs iia), enhanced t|northrop grumman systems corporation|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::OT::IGF NORTHRUP GRUMMAN MISSION SYSTEMS (NGMS)SUPPORT FOR RAPID DEPLOYMENT VOICE SWITCH IIA (RDVS IIA), ENHANCED TERMINAL VOICE SWITCH (ETVS) OR SMALL TOWER VOICE SWITCH (STVS).",
    "org": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
    "location": null
   },
   "westlaw edge legal database subscription|west publishing corporation|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "WESTLAW EDGE LEGAL DATABASE SUBSCRIPTION",
    "org": "WEST PUBLISHING CORPORATION",
    "location": null
   },
   "enterprise software development, integration, and operations follow-on procurement|dev technology group inc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ENTERPRISE SOFTWARE DEVELOPMENT, INTEGRATION, AND OPERATIONS FOLLOW-ON PROCUREMENT",
    "org": "DEV TECHNOLOGY GROUP INC",
    "location": null
   },
   "business process operations (bpo) fulfillment services (fs)|maximus federal services, inc.|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "BUSINESS PROCESS OPERATIONS (BPO) FULFILLMENT SERVICES (FS)",
    "org": "MAXIMUS FEDERAL SERVICES, INC.",
    "location": null
   },
   "aims bridge task order 2026|pps infotech llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "AIMS BRIDGE TASK ORDER 2026",
    "org": "PPS INFOTECH LLC",
    "location": null
   },
   "the purpose of this award is for application development group operation and maintenance.|koniag management solutions llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE PURPOSE OF THIS AWARD IS FOR APPLICATION DEVELOPMENT GROUP OPERATION AND MAINTENANCE.",
    "org": "KONIAG MANAGEMENT SOLUTIONS LLC",
    "location": null
   },
   "alcova-boysen thermopolis-worland tap opgw|mosark llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "ALCOVA-BOYSEN THERMOPOLIS-WORLAND TAP OPGW",
    "org": "MOSARK LLC",
    "location": null
   },
   "hanford central plateau cleanup contract (cpcc) task order 6 - manhattan project national park program (mapr) this task |central plateau cleanup company, llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "HANFORD CENTRAL PLATEAU CLEANUP CONTRACT (CPCC) TASK ORDER 6 - MANHATTAN PROJECT NATIONAL PARK PROGRAM (MAPR) THIS TASK ORDER IS ISSUED AS AN UNDEFINITIZED TASK ORDER PURSUANT TO CLAUSE H.49, TASK ORDERING PROCEDURE. NOTICE TO PROCEED AND A",
    "org": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
    "location": null
   },
   "the principal business lines of this office are as follows:|technomics inc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE PRINCIPAL BUSINESS LINES OF THIS OFFICE ARE AS FOLLOWS:",
    "org": "TECHNOMICS INC",
    "location": null
   },
   "mcgowan theater upgrade|avi-spl llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MCGOWAN THEATER UPGRADE",
    "org": "AVI-SPL LLC",
    "location": null
   },
   "new janitorial and grounds maintenance contract at the gerald r. ford presidential museum.|hope network services corporation|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NEW JANITORIAL AND GROUNDS MAINTENANCE CONTRACT AT THE GERALD R. FORD PRESIDENTIAL MUSEUM.",
    "org": "HOPE NETWORK SERVICES CORPORATION",
    "location": null
   },
   "ginnie mae enterprise project management office requires contractor support to strengthen its project management office |deloitte consulting llp|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "GINNIE MAE ENTERPRISE PROJECT MANAGEMENT OFFICE REQUIRES CONTRACTOR SUPPORT TO STRENGTHEN ITS PROJECT MANAGEMENT OFFICE OPERATIONS FUNCTION.",
    "org": "DELOITTE CONSULTING LLP",
    "location": null
@@ -14444,91 +14444,91 @@
   },
   "provide natural gas to john c. stennis space center southside. (small business set-aside)|penn oak services llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PROVIDE NATURAL GAS TO JOHN C. STENNIS SPACE CENTER SOUTHSIDE. (SMALL BUSINESS SET-ASIDE)",
    "org": "PENN OAK SERVICES LLC",
    "location": null
   },
   "sbir phase ii low vibration cooling technology for ir detectors|creare llc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SBIR PHASE II LOW VIBRATION COOLING TECHNOLOGY FOR IR DETECTORS",
    "org": "CREARE LLC",
    "location": null
   },
   "gen1 solar sail development system|opterus research and development, inc|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "GEN1 SOLAR SAIL DEVELOPMENT SYSTEM",
    "org": "OPTERUS RESEARCH AND DEVELOPMENT, INC",
    "location": null
   },
   "earth science division of the nasa science mission directorate for fiscal year 2027 competed research and analysis award|california institute of technology|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "EARTH SCIENCE DIVISION OF THE NASA SCIENCE MISSION DIRECTORATE FOR FISCAL YEAR 2027 COMPETED RESEARCH AND ANALYSIS AWARDS",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "the great observatory maturation program (gomap) (71-215312)|california institute of technology|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE GREAT OBSERVATORY MATURATION PROGRAM (GOMAP) (71-215312)",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "nasa parts consolidation program (51-710160)|california institute of technology|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "NASA PARTS CONSOLIDATION PROGRAM (51-710160)",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "mission systems and technology analysis support 15-15962|california institute of technology|": {
    "first_seen": "2026-12-24T10:37:24+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "MISSION SYSTEMS AND TECHNOLOGY ANALYSIS SUPPORT 15-15962",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "voyager interstellar mission (vim) 70-5159|california institute of technology|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "VOYAGER INTERSTELLAR MISSION (VIM) 70-5159",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "the purpose of this task order is to conduct the routine fieldwork and reporting for the semiannual groundwater level me|jacobs engineering group inc|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE PURPOSE OF THIS TASK ORDER IS TO CONDUCT THE ROUTINE FIELDWORK AND REPORTING FOR THE SEMIANNUAL GROUNDWATER LEVEL MEASUREMENTS AND GROUNDWATER SAMPLING ASSOCIATED WITH THE REVISED SITEWIDE WQSAP.",
    "org": "JACOBS ENGINEERING GROUP INC",
    "location": null
   },
   "ssfl ssfl sw pcp gw sampling je036|jacobs engineering group inc|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SSFL SSFL SW PCP GW SAMPLING JE036",
    "org": "JACOBS ENGINEERING GROUP INC",
    "location": null
   },
   "venture-class acquisition of dedicated and rideshare (vadr) umbrella task order.|blue origin, llc|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "VENTURE-CLASS ACQUISITION OF DEDICATED AND RIDESHARE (VADR) UMBRELLA TASK ORDER.",
    "org": "BLUE ORIGIN, LLC",
    "location": null
   },
   "this is for the satellite laser ranging(slr)operations/maintenance with the government furnished transportable laser ran|university of hawaii|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS IS FOR THE SATELLITE LASER RANGING(SLR)OPERATIONS/MAINTENANCE WITH THE GOVERNMENT FURNISHED TRANSPORTABLE LASER RANGING SYSTEM(TLRS-4)LOCATED IN HALEAKALA, MAUI,HI.IN SUPPORT THE SPACE GEODESY PROJECT(SGP)OF THE GEODESY AND GEOPHYSICS ",
    "org": "UNIVERSITY OF HAWAII",
    "location": null
   },
   "interstellar mapping and acceleration probe (imap) is a watershed mission that simultaneously investigates the accelerat|the trustees of princeton university|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "INTERSTELLAR MAPPING AND ACCELERATION PROBE (IMAP) IS A WATERSHED MISSION THAT SIMULTANEOUSLY INVESTIGATES THE ACCELERATION OF ENERGETIC PARTICLES AND INTERACTION OF THE SOLAR WIND WITH THE LOCAL INTERSTELLAR MEDIUM. IMAP WILL 1) ADVANCE TH",
    "org": "THE TRUSTEES OF PRINCETON UNIVERSITY",
    "location": null
@@ -14745,126 +14745,126 @@
   },
   "toumey nursery ae design|hdr gf lou cw jv|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "TOUMEY NURSERY AE DESIGN",
    "org": "HDR GF LOU CW JV",
    "location": null
   },
   "igf::ot::igf the commercial crew program (ccp) commercial crew transportation capability (cctcap) contract will provide |the boeing company|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::OT::IGF THE COMMERCIAL CREW PROGRAM (CCP) COMMERCIAL CREW TRANSPORTATION CAPABILITY (CCTCAP) CONTRACT WILL PROVIDE COMPLETION OF THE DESIGN, DEVELOPMENT, TEST, EVALUATION, AND CERTIFICATION OF AN INTEGRATED CREW TRANSPORTATION SYSTEM (",
    "org": "THE BOEING COMPANY",
    "location": null
   },
   "igf::ot::igf utility energy services contract (uesc) at the uscg academy per the investment grade audit by eversource en|eversource energy service company|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::OT::IGF UTILITY ENERGY SERVICES CONTRACT (UESC) AT THE USCG ACADEMY PER THE INVESTMENT GRADE AUDIT BY EVERSOURCE ENERGY AND AMERESCO.",
    "org": "EVERSOURCE ENERGY SERVICE COMPANY",
    "location": null
   },
   "igf::ot::igf it operations&maintenance|unissant inc.|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "IGF::OT::IGF IT OPERATIONS&MAINTENANCE",
    "org": "UNISSANT INC.",
    "location": null
   },
   "program support to financial management|ekuber ventures inc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PROGRAM SUPPORT TO FINANCIAL MANAGEMENT",
    "org": "EKUBER VENTURES INC",
    "location": null
   },
   "this is to procure gitlab saas licenses.|thundercat technology, llc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS IS TO PROCURE GITLAB SAAS LICENSES.",
    "org": "THUNDERCAT TECHNOLOGY, LLC",
    "location": null
   },
   "the contractor shall provide the appropriate resources required to support the complex and fast pace fsa, td, enterprise|jazz solutions inc.|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THE CONTRACTOR SHALL PROVIDE THE APPROPRIATE RESOURCES REQUIRED TO SUPPORT THE COMPLEX AND FAST PACE FSA, TD, ENTERPRISE CHANGE MANAGEMENT AND SOFTWARE CONFIGURATION MANAGEMENT PORTFOLIO.",
    "org": "JAZZ SOLUTIONS INC.",
    "location": null
   },
   "provide direct loan services such as call center and financial reporting - great lakes from appx 12/15/2019 through 12/1|great lakes educational loan services, inc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PROVIDE DIRECT LOAN SERVICES SUCH AS CALL CENTER AND FINANCIAL REPORTING - GREAT LAKES FROM APPX 12/15/2019 THROUGH 12/14/2020",
    "org": "GREAT LAKES EDUCATIONAL LOAN SERVICES, INC",
    "location": null
   },
   "office of systems engineering and integration (na-18) life cycle logistics management support.|vector resource inc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "OFFICE OF SYSTEMS ENGINEERING AND INTEGRATION (NA-18) LIFE CYCLE LOGISTICS MANAGEMENT SUPPORT.",
    "org": "VECTOR RESOURCE INC",
    "location": null
   },
   "devsecops implementation and software modernization|workpro llc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DEVSECOPS IMPLEMENTATION AND SOFTWARE MODERNIZATION",
    "org": "WORKPRO LLC",
    "location": null
   },
   "this award wil be used to acquire support services to assist with the strategy, planning, implementation, and oversight |design data systems inc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "THIS AWARD WIL BE USED TO ACQUIRE SUPPORT SERVICES TO ASSIST WITH THE STRATEGY, PLANNING, IMPLEMENTATION, AND OVERSIGHT OF MODERNIZING AND TRANSITIONING THE HUD INFRASTRUCTURE TO THE CLOUD PROVIDERS.",
    "org": "DESIGN DATA SYSTEMS INC",
    "location": null
   },
   "pih native advantage dme and o&m|koniag management solutions llc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "PIH NATIVE ADVANTAGE DME AND O&M",
    "org": "KONIAG MANAGEMENT SOLUTIONS LLC",
    "location": null
   },
   "eis it: task order 1 (to1): data support services in support of hud/ocio|at&t enterprises, llc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "EIS IT: TASK ORDER 1 (TO1): DATA SUPPORT SERVICES IN SUPPORT OF HUD/OCIO",
    "org": "AT&T ENTERPRISES, LLC",
    "location": null
   },
   "design-build (d-b) upgrades to ssc core administrative buildings at stennis space center (ssc), ms|drace construction corp|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DESIGN-BUILD (D-B) UPGRADES TO SSC CORE ADMINISTRATIVE BUILDINGS AT STENNIS SPACE CENTER (SSC), MS",
    "org": "DRACE CONSTRUCTION CORP",
    "location": null
   },
   "sewer system and conveyance, phase 2 at stennis space center, ms|drace construction corp|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "SEWER SYSTEM AND CONVEYANCE, PHASE 2 AT STENNIS SPACE CENTER, MS",
    "org": "DRACE CONSTRUCTION CORP",
    "location": null
   },
   "call order 9 on bpa 80nssc22aa012 for sign language interpreters.|translation excellence inc.|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "CALL ORDER 9 ON BPA 80NSSC22AA012 FOR SIGN LANGUAGE INTERPRETERS.",
    "org": "TRANSLATION EXCELLENCE INC.",
    "location": null
   },
   "research and analysis (r&a), solid earth and natural hazards sciences and applications|california institute of technology|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "RESEARCH AND ANALYSIS (R&A), SOLID EARTH AND NATURAL HAZARDS SCIENCES AND APPLICATIONS",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "dynamical neutral atmosphere-ionosphere coupling-x (daphne) phase a|the regents of the university of colorado|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-25T17:44:54+00:00",
+   "last_seen": "2026-12-25T22:54:23+00:00",
    "title": "DYNAMICAL NEUTRAL ATMOSPHERE-IONOSPHERE COUPLING-X (DAPHNE) PHASE A",
    "org": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
    "location": null

@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-25T17:44:49+00:00",
+ "collected_at": "2026-12-25T22:54:19+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2286,
+ "total_tracked": 2306,
  "jobs": [
   {
-   "title": "SAP Alliance Lead",
-   "org": "Eftsure",
+   "title": "Senior Software/Integration Engineer--FMxC2",
+   "org": "Dine Development Corporation",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Tutor",
-   "org": "Futurewhiz",
-   "location": "Netherlands",
-   "detail": "$650\u2013$780/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Director, TEVIMBRA US Marketing Brand Lead",
-   "org": "BeiGene",
+   "title": "Data & Analytics Engineer IV",
+   "org": "Banner Health",
    "location": "United States",
-   "detail": "$224,400\u2013$294,400/a",
+   "detail": "$58\u2013$97/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Customer Service & Scheduling Concierge | Remote, PH",
-   "org": "CatalyzeX",
-   "location": "Philippines",
-   "detail": "$46,000\u2013$47,000/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Consultant, Retail Planning",
-   "org": "CENTRIC SOFTWARE INC",
-   "location": "China",
+   "title": "Cornerstone HCM Implementation Consultant",
+   "org": "eSkillz Corp",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Data Analyst",
-   "org": "Tort Experts",
-   "location": "Argentina",
+   "title": "Sr Director High Net Worth Tax Planning",
+   "org": "Northwestern Mutual",
+   "location": "United States",
+   "detail": "$176,000\u2013$264,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Azure DevSecOps Engineer--IMDS",
+   "org": "Dine Development Corporation",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Network Automation Engineer, GPU Cloud Infrastructure",
-   "org": "Corvex",
-   "location": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, B",
+   "title": "Virtual - Inbound Senior Customer Account Manager Representative",
+   "org": "Comcast",
+   "location": "United States",
+   "detail": "$19\u2013$32/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Medical Scientific Liaison",
+   "org": "Bayer",
+   "location": "United Arab Emirates",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Reimbursement Specialist - Bilingual - French",
-   "org": "AmerisourceBergen",
-   "location": "Canada",
+   "title": "Staff Cybersecurity Engineer",
+   "org": "CYBERA",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "13071676 - Desenvolvedor CRM Dynamics Senior",
-   "org": "MTP M\u00e9todos e Tecnologia \u2013 Brasil",
+   "title": "Pessoa Engenheira de Ciberseguran\u00e7a J\u00fanior",
+   "org": "Ef\u00ed Bank",
    "location": "Brazil",
-   "detail": "Contractor",
+   "detail": "Part Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Serdes Characterization & Post-Silicon Validation Engineer",
-   "org": "K2 Space",
-   "location": "United States",
-   "detail": "$170,000\u2013$250,000/a",
+   "title": "Senior Threat Emulation & Exposure Consultant",
+   "org": "Crowdstrike",
+   "location": "Australia",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "RPA-CoPilot Automation Developer and Support Engineer",
-   "org": "Parexel",
+   "title": "Business Development Manager",
+   "org": "ALS Global HR",
    "location": "India",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Account Executive - Northern Germany",
-   "org": "Rapid7",
-   "location": "Germany",
-   "detail": "$57,000\u2013$77,200/a",
+   "title": "Senior Cloud Solution Architect (OCI)",
+   "org": "Arrow Electronics, Inc.",
+   "location": "United States",
+   "detail": "$138,900\u2013$200,200/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-09T05:44:48+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-09T20:56:49+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-25T17:44:49+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-25T22:54:19+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -16359,6 +16359,146 @@
    "title": "Data Scientist, Senior [full remote from EU or BR]",
    "org": "FCamara",
    "location": "Brazil, Bulgaria, Croatia, Estonia, Hungary, Latvia, Lithuania, Portugal, Romania, Slovakia"
+  },
+  "senior software/integration engineer--fmxc2|dine development corporation|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Senior Software/Integration Engineer--FMxC2",
+   "org": "Dine Development Corporation",
+   "location": "United States"
+  },
+  "data & analytics engineer iv|banner health|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Data & Analytics Engineer IV",
+   "org": "Banner Health",
+   "location": "United States"
+  },
+  "cornerstone hcm implementation consultant|eskillz corp|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Cornerstone HCM Implementation Consultant",
+   "org": "eSkillz Corp",
+   "location": "United States"
+  },
+  "sr director high net worth tax planning|northwestern mutual|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Sr Director High Net Worth Tax Planning",
+   "org": "Northwestern Mutual",
+   "location": "United States"
+  },
+  "senior azure devsecops engineer--imds|dine development corporation|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Senior Azure DevSecOps Engineer--IMDS",
+   "org": "Dine Development Corporation",
+   "location": "United States"
+  },
+  "virtual - inbound senior customer account manager representative|comcast|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Virtual - Inbound Senior Customer Account Manager Representative",
+   "org": "Comcast",
+   "location": "United States"
+  },
+  "medical scientific liaison|bayer|united arab emirates": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Medical Scientific Liaison",
+   "org": "Bayer",
+   "location": "United Arab Emirates"
+  },
+  "staff cybersecurity engineer|cybera|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Staff Cybersecurity Engineer",
+   "org": "CYBERA",
+   "location": "United States"
+  },
+  "pessoa engenheira de ciberseguran\u00e7a j\u00fanior|ef\u00ed bank|brazil": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Pessoa Engenheira de Ciberseguran\u00e7a J\u00fanior",
+   "org": "Ef\u00ed Bank",
+   "location": "Brazil"
+  },
+  "senior threat emulation & exposure consultant|crowdstrike|australia": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Senior Threat Emulation & Exposure Consultant",
+   "org": "Crowdstrike",
+   "location": "Australia"
+  },
+  "business development manager|als global hr|india": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Business Development Manager",
+   "org": "ALS Global HR",
+   "location": "India"
+  },
+  "senior cloud solution architect (oci)|arrow electronics, inc.|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Senior Cloud Solution Architect (OCI)",
+   "org": "Arrow Electronics, Inc.",
+   "location": "United States"
+  },
+  "vp, privacy & security engineering|chess.com|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "VP, Privacy & Security Engineering",
+   "org": "Chess.com",
+   "location": "United States"
+  },
+  "antarctica: transition coordinator|trinzic|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "ANTARCTICA: Transition Coordinator",
+   "org": "Trinzic",
+   "location": "United States"
+  },
+  "ai adoption lead|centric software inc|germany": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "AI Adoption Lead",
+   "org": "CENTRIC SOFTWARE INC",
+   "location": "Germany"
+  },
+  "online adjunct faculty - fin-250 - personal financial planning|southern new hampshire university|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Online Adjunct Faculty - FIN-250 - Personal Financial Planning",
+   "org": "Southern New Hampshire University",
+   "location": "United States"
+  },
+  "senior software engineer (.net / azure)|ams psr|united kingdom": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Senior Software Engineer (.NET / Azure)",
+   "org": "AMS PSR",
+   "location": "United Kingdom"
+  },
+  "solutions engineer management (india, delhi, remote)|broadcom|india": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Solutions Engineer Management (India, Delhi, Remote)",
+   "org": "Broadcom",
+   "location": "India"
+  },
+  "account executive - mid market|rsa security|united states": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Account Executive - Mid Market",
+   "org": "RSA Security",
+   "location": "United States"
+  },
+  "pessoa coordenadora de desenvolvimento de software | dados e cloud (remoto) - 46|starian|brazil": {
+   "first_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-25T22:54:19+00:00",
+   "title": "Pessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 46",
+   "org": "Starian",
+   "location": "Brazil"
   }
  }
 }
