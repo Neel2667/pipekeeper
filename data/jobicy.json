@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-26T02:59:24+00:00",
+ "collected_at": "2026-12-26T09:57:13+00:00",
  "jobs_on_board": 50,
- "new_this_run": 37,
- "total_tracked": 3988,
+ "new_this_run": 43,
+ "total_tracked": 4031,
  "jobs": [
   {
-   "title": "Creative Brand Strategist",
-   "org": "BJAK",
-   "location": "Singapore",
+   "title": "Staff Technical Writer",
+   "org": "GitLab",
+   "location": "Canada, Poland, UK, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171673-creative-brand-strategist",
+   "url": "https://jobicy.com/jobs/171763-staff-technical-writer-2",
    "new_this_run": true
   },
   {
-   "title": "Talent Acquisition Executive",
-   "org": "BJAK",
-   "location": "China",
+   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+   "org": "GitLab",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171762-staff-software-engineer-security-platform-dependency-firewall-and-build-security",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "org": "GitLab",
+   "location": "Poland",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171761-staff-software-engineer-go-security-platform-secrets-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff Product Designer, AI Models",
+   "org": "GitLab",
+   "location": "Israel, Poland, UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171672-talent-acquisition-executive",
+   "url": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
    "new_this_run": true
   },
   {
-   "title": "Talent Acquisition Specialist",
-   "org": "BJAK",
-   "location": "China",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171671-talent-acquisition-specialist",
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Engineer (Philippines)",
-   "org": "BJAK",
-   "location": "Philippines",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171670-lead-engineer-philippines",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Engineer - AI Neobank",
-   "org": "BJAK",
-   "location": "Australia",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171669-product-engineer-ai-neobank-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Principal Software Engineer",
-   "org": "BJAK",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171668-principal-software-engineer-4",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Engineer - AI Investing",
-   "org": "BJAK",
-   "location": "Australia",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171667-product-engineer-ai-investing-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Product Manager",
-   "org": "BJAK",
-   "location": "Thailand",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171666-technical-product-manager-8",
-   "new_this_run": true
-  },
-  {
-   "title": "Manager, Technical Account Teams (Europe)",
-   "org": "Socket",
+   "title": "Community Lead & Talent Acquisition Advisor - DACH",
+   "org": "Ashby",
    "location": "Europe",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171665-manager-technical-account-teams-europe-2",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171759-community-lead-talent-acquisition-advisor-dach-2",
    "new_this_run": true
   },
   {
-   "title": "Sr. Clinical Research Associate (Brazil)",
-   "org": "Alimentiv",
-   "location": "Brazil",
+   "title": "Software Engineer, Marketing AI & Automation",
+   "org": "TRM Labs",
+   "location": "Brazil, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171664-sr-clinical-research-associate-brazil-2",
+   "url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+   "org": "Datadog",
+   "location": "Denmark, Netherlands, Sweden, UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171757-senior-sales-engineer-majors-uk-nordics-netherlands-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Community Lead & Talent Acquisition Advisor - EMEA",
+   "org": "Ashby",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171756-community-lead-talent-acquisition-advisor-emea-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Engineering Manager",
+   "org": "Cloudflare, Inc.",
+   "location": "Mexico",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171755-customer-engineering-manager-2",
    "new_this_run": false
   },
   {
-   "title": "Product Manager - AI Neobank App",
-   "org": "BJAK",
-   "location": "Thailand",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171663-product-manager-ai-neobank-app-2",
+   "title": "Solutions Architect, Onchain Compliance - EMEA",
+   "org": "TRM Labs",
+   "location": "EMEA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171754-solutions-architect-onchain-compliance-emea-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Business Development Representative, Australia",
+   "org": "GitLab",
+   "location": "Australia",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171753-business-development-representative-australia-2",
    "new_this_run": true
   },
   {
-   "title": "Territory Manager (East Central Missouri)",
-   "org": "Halter",
+   "title": "Senior Sales Development Representative | LATAM",
+   "org": "Jamf",
    "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171659-territory-manager-east-central-missouri-2",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171752-senior-sales-development-representative-latam",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-10T09:36:32+00:00",
-   "jobs": 50,
-   "new": 49
-  },
   {
    "at": "2026-12-11T03:26:55+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-26T02:59:24+00:00",
    "jobs": 50,
    "new": 37
+  },
+  {
+   "at": "2026-12-26T09:57:13+00:00",
+   "jobs": 50,
+   "new": 43
   }
  ],
  "jobs_seen": {
@@ -6688,7 +6688,7 @@
   },
   "solutions architect, onchain compliance - emea|trm labs|emea": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Solutions Architect, Onchain Compliance - EMEA",
    "org": "TRM Labs",
    "location": "EMEA"
@@ -7976,14 +7976,14 @@
   },
   "strategic account executive (middle east)|ping identity|france, uk": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Strategic Account Executive (Middle East)",
    "org": "Ping Identity",
    "location": "France, UK"
   },
   "strategic account executive (belgium)|ping identity|belgium": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Strategic Account Executive (Belgium)",
    "org": "Ping Identity",
    "location": "Belgium"
@@ -8151,7 +8151,7 @@
   },
   "contract senior software engineer, firefox|mozilla|france": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Contract Senior Software Engineer, Firefox",
    "org": "Mozilla",
    "location": "France"
@@ -8179,7 +8179,7 @@
   },
   "customer engineering manager|cloudflare, inc.|mexico": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Customer Engineering Manager",
    "org": "Cloudflare, Inc.",
    "location": "Mexico"
@@ -8291,14 +8291,14 @@
   },
   "project beid - korean e-commerce product matching annotator|welo global|australia, canada, china, usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Project Beid - Korean E-commerce Product Matching Annotator",
    "org": "Welo Global",
    "location": "Australia, Canada, China, USA"
   },
   "project beid - korean e-commerce product matching annotation reviewer|welo global|australia, canada, china, usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Project Beid - Korean E-commerce Product Matching Annotation Reviewer",
    "org": "Welo Global",
    "location": "Australia, Canada, China, USA"
@@ -28273,6 +28273,307 @@
    "title": "Director of Data Science",
    "org": "Paddle",
    "location": "Ireland, Portugal, UK"
+  },
+  "staff technical writer|gitlab|canada, poland, uk, usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Staff Technical Writer",
+   "org": "GitLab",
+   "location": "Canada, Poland, UK, USA"
+  },
+  "staff software engineer, security platform: dependency firewall and build security|gitlab|poland": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+   "org": "GitLab",
+   "location": "Poland"
+  },
+  "staff software engineer (go), security platform: secrets manager|gitlab|poland": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "org": "GitLab",
+   "location": "Poland"
+  },
+  "staff product designer, ai models|gitlab|israel, poland, uk": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Staff Product Designer, AI Models",
+   "org": "GitLab",
+   "location": "Israel, Poland, UK"
+  },
+  "community lead & talent acquisition advisor - dach|ashby|europe": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Community Lead & Talent Acquisition Advisor - DACH",
+   "org": "Ashby",
+   "location": "Europe"
+  },
+  "software engineer, marketing ai & automation|trm labs|brazil, usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Software Engineer, Marketing AI & Automation",
+   "org": "TRM Labs",
+   "location": "Brazil, USA"
+  },
+  "senior sales engineer - majors (uk/nordics/netherlands)|datadog|denmark, netherlands, sweden, uk": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+   "org": "Datadog",
+   "location": "Denmark, Netherlands, Sweden, UK"
+  },
+  "community lead & talent acquisition advisor - emea|ashby|uk": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Community Lead & Talent Acquisition Advisor - EMEA",
+   "org": "Ashby",
+   "location": "UK"
+  },
+  "business development representative, australia|gitlab|australia": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Business Development Representative, Australia",
+   "org": "GitLab",
+   "location": "Australia"
+  },
+  "senior sales development representative | latam|jamf|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Senior Sales Development Representative | LATAM",
+   "org": "Jamf",
+   "location": "USA"
+  },
+  "workforce modernization architect|career team|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Workforce Modernization Architect",
+   "org": "Career Team",
+   "location": "USA"
+  },
+  "legal ai architect|eve|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Legal AI Architect",
+   "org": "Eve",
+   "location": "USA"
+  },
+  "professional services engineer i|jamf|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Professional Services Engineer I",
+   "org": "Jamf",
+   "location": "USA"
+  },
+  "integrations engineer|eve|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Integrations Engineer",
+   "org": "Eve",
+   "location": "USA"
+  },
+  "certificate authority program steward|mozilla|sweden": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Certificate Authority Program Steward",
+   "org": "Mozilla",
+   "location": "Sweden"
+  },
+  "director of sales, sales development|eve|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Director of Sales, Sales Development",
+   "org": "Eve",
+   "location": "USA"
+  },
+  "ai policy manager|mozilla|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "AI Policy Manager",
+   "org": "Mozilla",
+   "location": "USA"
+  },
+  "account executive | smb | new logo|jamf|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Account Executive | SMB | New Logo",
+   "org": "Jamf",
+   "location": "USA"
+  },
+  "studio manager, architecture - advanced projects group|ware malcomb|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Studio Manager, Architecture - Advanced Projects Group",
+   "org": "Ware Malcomb",
+   "location": "USA"
+  },
+  "quality manager|welo global|china": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Quality Manager",
+   "org": "Welo Global",
+   "location": "China"
+  },
+  "msr project - spanish (spain) quality control|welo global|spain": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "MSR Project - Spanish (Spain) Quality Control",
+   "org": "Welo Global",
+   "location": "Spain"
+  },
+  "territory manager (mid-canterbury)|halter|new zealand": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Territory Manager (Mid-Canterbury)",
+   "org": "Halter",
+   "location": "New Zealand"
+  },
+  "territory manager (bundaberg)|halter|australia": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Territory Manager (Bundaberg)",
+   "org": "Halter",
+   "location": "Australia"
+  },
+  "territory manager (charleville)|halter|australia": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Territory Manager (Charleville)",
+   "org": "Halter",
+   "location": "Australia"
+  },
+  "enterprise performance manager (beef)|halter|new zealand": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Enterprise Performance Manager (Beef)",
+   "org": "Halter",
+   "location": "New Zealand"
+  },
+  "enterprise performance manager (canterbury)|halter|new zealand": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Enterprise Performance Manager (Canterbury)",
+   "org": "Halter",
+   "location": "New Zealand"
+  },
+  "strategic sourcing lead|halter|new zealand": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Strategic Sourcing Lead",
+   "org": "Halter",
+   "location": "New Zealand"
+  },
+  "enterprise account executive|kong inc.|uae": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Kong Inc.",
+   "location": "UAE"
+  },
+  "senior full-stack software engineer|amplify|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Senior Full-Stack Software Engineer",
+   "org": "Amplify",
+   "location": "USA"
+  },
+  "territory manager - tacoma, wa|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Territory Manager - Tacoma, WA",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "senior manager, pricing|tines|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Senior Manager, Pricing",
+   "org": "Tines",
+   "location": "USA"
+  },
+  "regional business director, midwest|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Regional Business Director, Midwest",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "senior project manager|career team|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Senior Project Manager",
+   "org": "Career Team",
+   "location": "USA"
+  },
+  "content creator, floelite|flosports, inc.|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Content Creator, FloElite",
+   "org": "FloSports, Inc.",
+   "location": "USA"
+  },
+  "virtual tutor - maryland|amplify|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Virtual Tutor - Maryland",
+   "org": "Amplify",
+   "location": "USA"
+  },
+  "territory manager - port charlotte, fl|mineralys therapeutics|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Territory Manager - Port Charlotte, FL",
+   "org": "Mineralys Therapeutics",
+   "location": "USA"
+  },
+  "regional business director, mid-atlantic south|xenon pharmaceuticals inc.|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Regional Business Director, Mid-Atlantic South",
+   "org": "Xenon Pharmaceuticals Inc.",
+   "location": "USA"
+  },
+  "staff native apps engineer|flosports, inc.|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Staff Native Apps Engineer",
+   "org": "FloSports, Inc.",
+   "location": "USA"
+  },
+  "general manager, ai test & evaluation products|covar|usa": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "General Manager, AI Test & Evaluation Products",
+   "org": "CoVar",
+   "location": "USA"
+  },
+  "msr project - portuguese (brazil) quality control|welo global|brazil": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "MSR Project - Portuguese (Brazil) Quality Control",
+   "org": "Welo Global",
+   "location": "Brazil"
+  },
+  "msr project - korean quality control|welo global|south korea": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "MSR Project - Korean Quality Control",
+   "org": "Welo Global",
+   "location": "South Korea"
+  },
+  "msr project - japanese quality control|welo global|japan": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "MSR Project - Japanese Quality Control",
+   "org": "Welo Global",
+   "location": "Japan"
+  },
+  "sr professional services engagement manager|ping identity|uk": {
+   "first_seen": "2026-12-26T09:57:13+00:00",
+   "last_seen": "2026-12-26T09:57:13+00:00",
+   "title": "Sr Professional Services Engagement Manager",
+   "org": "Ping Identity",
+   "location": "UK"
   }
  }
 }
