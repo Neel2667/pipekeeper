@@ -3,9 +3,9 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-25T22:54:18+00:00",
+ "collected_at": "2026-12-26T02:59:23+00:00",
  "jobs_on_board": 25,
- "new_this_run": 6,
+ "new_this_run": 0,
  "total_tracked": 246,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "VP of Engineering",
@@ -22,7 +22,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior iOS Engineer",
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Product Partnerships Manager (Remote within USA or Canada)",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
@@ -46,7 +46,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Principal Engineer, Network Security",
@@ -54,7 +54,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Principal Engineer, Network Software (Traffic & Modeling)",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-09T20:56:48+00:00",
-   "jobs": 25,
-   "new": 1
-  },
   {
    "at": "2026-12-10T09:36:32+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-25T22:54:18+00:00",
    "jobs": 25,
    "new": 6
+  },
+  {
+   "at": "2026-12-26T02:59:23+00:00",
+   "jobs": 25,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -1900,28 +1900,28 @@
   },
   "project manager - r01573664|brillio|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Project Manager - R01573664",
    "org": "Brillio",
    "location": null
   },
   "compliance manager, card|affirm|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Compliance Manager, Card",
    "org": "Affirm",
    "location": null
   },
   "regional vice president, taft-hartley & labor|maven clinic|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Regional Vice President, Taft-Hartley & Labor",
    "org": "Maven Clinic",
    "location": null
   },
   "transcriptionist reviewer - telugu (freelance)|volga partners|": {
    "first_seen": "2026-12-24T22:53:39+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Transcriptionist Reviewer - Telugu (Freelance)",
    "org": "Volga Partners",
    "location": null
@@ -1942,140 +1942,140 @@
   },
   "senior application security engineer|paxos|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Application Security Engineer",
    "org": "Paxos",
    "location": null
   },
   "applied scientist, foundation models|one|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Applied Scientist, Foundation Models",
    "org": "ONE",
    "location": null
   },
   "engineering manager, analytics|lithic|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Engineering Manager, Analytics",
    "org": "Lithic",
    "location": null
   },
   "senior database engineer|bitwarden|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Database Engineer",
    "org": "Bitwarden",
    "location": null
   },
   "senior staff software engineer, payments|airbnb|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Staff Software Engineer, Payments",
    "org": "Airbnb",
    "location": null
   },
   "senior staff software engineer, marketing technology|airbnb|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Staff Software Engineer, Marketing Technology",
    "org": "Airbnb",
    "location": null
   },
   "senior associate, network operations|maven clinic|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Associate, Network Operations",
    "org": "Maven Clinic",
    "location": null
   },
   "deal strategist|stripe|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Deal Strategist",
    "org": "Stripe",
    "location": null
   },
   "director, ai solutions strategy & planning|instacart|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Director, AI Solutions Strategy & Planning",
    "org": "Instacart",
    "location": null
   },
   "senior sales engineer - majors (west)|datadog|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Sales Engineer - Majors (West)",
    "org": "Datadog",
    "location": null
   },
   "community manager|okx|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Community Manager",
    "org": "OKX",
    "location": null
   },
   "head of marketing compliance|okx|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Head of Marketing Compliance",
    "org": "OKX",
    "location": null
   },
   "principal engineer, network software (traffic & modeling)|vultr|": {
    "first_seen": "2026-12-25T17:44:49+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Principal Engineer, Network Software (Traffic & Modeling)",
    "org": "Vultr",
    "location": null
   },
   "qa automation engineer|sardine|": {
    "first_seen": "2026-12-25T17:44:49+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "QA Automation Engineer",
    "org": "Sardine",
    "location": null
   },
   "senior client success manager|maven clinic|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Client Success Manager",
    "org": "Maven Clinic",
    "location": null
   },
   "vp of engineering|oscilar|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "VP of Engineering",
    "org": "Oscilar",
    "location": null
   },
   "senior ios engineer|tilt|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior iOS Engineer",
    "org": "Tilt",
    "location": null
   },
   "senior product partnerships manager (remote within usa or canada)|duckduckgo|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Senior Product Partnerships Manager (Remote within USA or Canada)",
    "org": "DuckDuckGo",
    "location": null
   },
   "engineering manager - ai agents (agent platform, llms, evals)|oscilar|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
    "org": "Oscilar",
    "location": null
   },
   "principal engineer, network security|vultr|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-25T22:54:18+00:00",
+   "last_seen": "2026-12-26T02:59:23+00:00",
    "title": "Principal Engineer, Network Security",
    "org": "Vultr",
    "location": null

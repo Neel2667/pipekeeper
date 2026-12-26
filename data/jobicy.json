@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-25T22:54:19+00:00",
+ "collected_at": "2026-12-26T02:59:24+00:00",
  "jobs_on_board": 50,
- "new_this_run": 43,
- "total_tracked": 3951,
+ "new_this_run": 37,
+ "total_tracked": 3988,
  "jobs": [
   {
-   "title": "Clinical Research Associate II",
-   "org": "Precision Medicine Group",
-   "location": "Spain",
+   "title": "Creative Brand Strategist",
+   "org": "BJAK",
+   "location": "Singapore",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171673-creative-brand-strategist",
+   "new_this_run": true
+  },
+  {
+   "title": "Talent Acquisition Executive",
+   "org": "BJAK",
+   "location": "China",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171672-talent-acquisition-executive",
+   "new_this_run": true
+  },
+  {
+   "title": "Talent Acquisition Specialist",
+   "org": "BJAK",
+   "location": "China",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171671-talent-acquisition-specialist",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Engineer (Philippines)",
+   "org": "BJAK",
+   "location": "Philippines",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171670-lead-engineer-philippines",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Engineer - AI Neobank",
+   "org": "BJAK",
+   "location": "Australia",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171624-clinical-research-associate-ii-4",
+   "url": "https://jobicy.com/jobs/171669-product-engineer-ai-neobank-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Software Engineer",
+   "org": "BJAK",
+   "location": "Australia",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171668-principal-software-engineer-4",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Engineer - AI Investing",
+   "org": "BJAK",
+   "location": "Australia",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171667-product-engineer-ai-investing-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Product Manager",
+   "org": "BJAK",
+   "location": "Thailand",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171666-technical-product-manager-8",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Technical Account Teams (Europe)",
+   "org": "Socket",
+   "location": "Europe",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171665-manager-technical-account-teams-europe-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Clinical Research Associate (Brazil)",
+   "org": "Alimentiv",
+   "location": "Brazil",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171664-sr-clinical-research-associate-brazil-2",
    "new_this_run": false
   },
   {
-   "title": "VP of Engineering",
-   "org": "Atomic",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171622-vp-of-engineering-4",
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Development Representative (SDR)",
-   "org": "Popl Co",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, National Accounts (Western region)",
-   "org": "Kontakt.io",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171619-customer-success-manager-national-accounts-western-region",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Security Engineer, IT Security",
-   "org": "Flex",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171618-senior-security-engineer-it-security",
-   "new_this_run": true
-  },
-  {
-   "title": "Infrastructure Software Engineer",
-   "org": "Nebius",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171617-infrastructure-software-engineer-4",
-   "new_this_run": true
-  },
-  {
-   "title": "Business & Operational Excellence Manager",
-   "org": "Precision Medicine Group",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171616-business-operational-excellence-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Founding Engineer",
-   "org": "Atomic",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Designer",
-   "org": "Popl Co",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171613-senior-product-designer-27",
-   "new_this_run": true
-  },
-  {
-   "title": "Clinical Operations Lead",
-   "org": "Alimentiv",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171612-clinical-operations-lead-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. Project Manager (Texas)",
-   "org": "Kontakt.io",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171611-sr-project-manager-texas",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Lead - AI Neobank App",
+   "title": "Product Manager - AI Neobank App",
    "org": "BJAK",
-   "location": "Germany",
+   "location": "Thailand",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171663-product-manager-ai-neobank-app-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Territory Manager (East Central Missouri)",
+   "org": "Halter",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171610-product-lead-ai-neobank-app-2",
+   "url": "https://jobicy.com/jobs/171659-territory-manager-east-central-missouri-2",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-09T20:56:49+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-10T09:36:32+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-25T22:54:19+00:00",
    "jobs": 50,
    "new": 43
+  },
+  {
+   "at": "2026-12-26T02:59:24+00:00",
+   "jobs": 50,
+   "new": 37
   }
  ],
  "jobs_seen": {
@@ -5288,7 +5288,7 @@
   },
   "account executive, commercial - mexico|samsara|mexico": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Account Executive, Commercial - Mexico",
    "org": "Samsara",
    "location": "Mexico"
@@ -5925,7 +5925,7 @@
   },
   "customer success producer (south korea)|aghanim|south korea": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-22T15:16:55+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Customer Success Producer (South Korea)",
    "org": "Aghanim",
    "location": "South Korea"
@@ -5946,7 +5946,7 @@
   },
   "customer success producer (china)|aghanim|china": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-22T15:16:55+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Customer Success Producer (China)",
    "org": "Aghanim",
    "location": "China"
@@ -5981,7 +5981,7 @@
   },
   "customer success producer (japan)|aghanim|japan": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-11-22T15:16:55+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Customer Success Producer (Japan)",
    "org": "Aghanim",
    "location": "Japan"
@@ -6100,7 +6100,7 @@
   },
   "sr. clinical research associate (brazil)|alimentiv|brazil": {
    "first_seen": "2026-11-22T21:45:36+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Sr. Clinical Research Associate (Brazil)",
    "org": "Alimentiv",
    "location": "Brazil"
@@ -6758,7 +6758,7 @@
   },
   "senior account executive, apac|paddle|singapore": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Senior Account Executive, APAC",
    "org": "Paddle",
    "location": "Singapore"
@@ -7283,7 +7283,7 @@
   },
   "enterprise account executive - south korea|gitlab|south korea": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Enterprise Account Executive - South Korea",
    "org": "GitLab",
    "location": "South Korea"
@@ -12288,7 +12288,7 @@
   },
   "clinical research associate ii|precision medicine group|spain": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Clinical Research Associate II",
    "org": "Precision Medicine Group",
    "location": "Spain"
@@ -27716,35 +27716,35 @@
   },
   "vp of engineering|atomic|usa": {
    "first_seen": "2026-12-25T22:54:19+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "VP of Engineering",
    "org": "Atomic",
    "location": "USA"
   },
   "sales development representative (sdr)|popl co|usa": {
    "first_seen": "2026-12-25T22:54:19+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Sales Development Representative (SDR)",
    "org": "Popl Co",
    "location": "USA"
   },
   "customer success manager, national accounts (western region)|kontakt.io|usa": {
    "first_seen": "2026-12-25T22:54:19+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Customer Success Manager, National Accounts (Western region)",
    "org": "Kontakt.io",
    "location": "USA"
   },
   "senior security engineer, it security|flex|usa": {
    "first_seen": "2026-12-25T22:54:19+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Senior Security Engineer, IT Security",
    "org": "Flex",
    "location": "USA"
   },
   "infrastructure software engineer|nebius|usa": {
    "first_seen": "2026-12-25T22:54:19+00:00",
-   "last_seen": "2026-12-25T22:54:19+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
    "title": "Infrastructure Software Engineer",
    "org": "Nebius",
    "location": "USA"
@@ -28014,6 +28014,265 @@
    "title": "AI Engineer",
    "org": "ShopFully",
    "location": "Italy, Spain"
+  },
+  "creative brand strategist|bjak|singapore": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Creative Brand Strategist",
+   "org": "BJAK",
+   "location": "Singapore"
+  },
+  "talent acquisition executive|bjak|china": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Talent Acquisition Executive",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "talent acquisition specialist|bjak|china": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Talent Acquisition Specialist",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "lead engineer (philippines)|bjak|philippines": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Lead Engineer (Philippines)",
+   "org": "BJAK",
+   "location": "Philippines"
+  },
+  "product engineer - ai neobank|bjak|australia": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Product Engineer - AI Neobank",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "principal software engineer|bjak|australia": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Principal Software Engineer",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "product engineer - ai investing|bjak|australia": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Product Engineer - AI Investing",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "technical product manager|bjak|thailand": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Technical Product Manager",
+   "org": "BJAK",
+   "location": "Thailand"
+  },
+  "manager, technical account teams (europe)|socket|europe": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Manager, Technical Account Teams (Europe)",
+   "org": "Socket",
+   "location": "Europe"
+  },
+  "product manager - ai neobank app|bjak|thailand": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Product Manager - AI Neobank App",
+   "org": "BJAK",
+   "location": "Thailand"
+  },
+  "territory manager (east central missouri)|halter|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Territory Manager (East Central Missouri)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "data analyst|mks2 technologies|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Data Analyst",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "senior channel sales manager - latam|teleport|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Channel Sales Manager - LATAM",
+   "org": "Teleport",
+   "location": "USA"
+  },
+  "data analyst/ scrum master|mks2 technologies|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Data Analyst/ Scrum Master",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "pharmacy technician - ohio|waymark|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Pharmacy Technician - Ohio",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "territory manager (southwest oregon)|halter|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Territory Manager (Southwest Oregon)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "senior technical account manager|teleport|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Technical Account Manager",
+   "org": "Teleport",
+   "location": "USA"
+  },
+  "system test lead|glydways|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "System Test Lead",
+   "org": "Glydways",
+   "location": "USA"
+  },
+  "partner success associate|waymark|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Partner Success Associate",
+   "org": "Waymark",
+   "location": "USA"
+  },
+  "territory manager (nebraska)|halter|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Territory Manager (Nebraska)",
+   "org": "Halter",
+   "location": "USA"
+  },
+  "staff backend engineer - infrastructure access - us|teleport|usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Staff Backend Engineer - Infrastructure Access - US",
+   "org": "Teleport",
+   "location": "USA"
+  },
+  "staff product designer, ai automations and events|gitlab|israel, poland, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Staff Product Designer, AI Automations and Events",
+   "org": "GitLab",
+   "location": "Israel, Poland, UK"
+  },
+  "staff backend engineer (go), async|gitlab|uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Staff Backend Engineer (Go), Async",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "customer success producer (vietnam)|aghanim|vietnam": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Customer Success Producer (Vietnam)",
+   "org": "Aghanim",
+   "location": "Vietnam"
+  },
+  "senior staff sre, architecture engineering: hosted runners|gitlab|uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "senior regional marketing manager|gitlab|south korea": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Regional Marketing Manager",
+   "org": "GitLab",
+   "location": "South Korea"
+  },
+  "enterprise account executive, new business development|acceleration partners|germany, uk, usa": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Enterprise Account Executive, New Business Development",
+   "org": "Acceleration Partners",
+   "location": "Germany, UK, USA"
+  },
+  "performance marketer (remote - worldwide)|everai|china": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Performance Marketer (Remote - Worldwide)",
+   "org": "EverAI",
+   "location": "China"
+  },
+  "account executive, mid-market - dach|samsara|germany, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Account Executive, Mid-Market - DACH",
+   "org": "Samsara",
+   "location": "Germany, UK"
+  },
+  "sales-driven personal assistant (freelance)|distro|poland": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Sales-Driven Personal Assistant (Freelance)",
+   "org": "Distro",
+   "location": "Poland"
+  },
+  "immediate hire-ivalua consultant|distro|brazil": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "IMMEDIATE HIRE-Ivalua Consultant",
+   "org": "Distro",
+   "location": "Brazil"
+  },
+  "senior ai engineer|paddle|ireland, portugal, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior AI Engineer",
+   "org": "Paddle",
+   "location": "Ireland, Portugal, UK"
+  },
+  "staff data scientist|paddle|ireland, portugal, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Staff Data Scientist",
+   "org": "Paddle",
+   "location": "Ireland, Portugal, UK"
+  },
+  "engineering manager (seller risk)|paddle|ireland, portugal, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Engineering Manager (Seller Risk)",
+   "org": "Paddle",
+   "location": "Ireland, Portugal, UK"
+  },
+  "senior product manager (seller risk)|paddle|ireland, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Product Manager (Seller Risk)",
+   "org": "Paddle",
+   "location": "Ireland, UK"
+  },
+  "senior systems engineer belgium & luxembourg|veeam software|belgium": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Senior Systems Engineer Belgium & Luxembourg",
+   "org": "Veeam Software",
+   "location": "Belgium"
+  },
+  "director of data science|paddle|ireland, portugal, uk": {
+   "first_seen": "2026-12-26T02:59:24+00:00",
+   "last_seen": "2026-12-26T02:59:24+00:00",
+   "title": "Director of Data Science",
+   "org": "Paddle",
+   "location": "Ireland, Portugal, UK"
   }
  }
 }
