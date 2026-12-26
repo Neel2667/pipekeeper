@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-26T16:24:17+00:00",
+ "collected_at": "2026-12-26T20:53:04+00:00",
  "jobs_on_board": 50,
- "new_this_run": 26,
- "total_tracked": 4057,
+ "new_this_run": 37,
+ "total_tracked": 4094,
  "jobs": [
   {
-   "title": "Software Engineer - Python - Cloud - graduate level",
-   "org": "Canonical",
-   "location": "LATAM, Canada, USA",
+   "title": "Product Manager - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Hong Kong",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Insurance Product Manager, UK Market",
-   "org": "Lemonade",
-   "location": "UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171834-senior-insurance-product-manager-uk-market-3",
-   "new_this_run": false
-  },
-  {
-   "title": "Complaints Specialist, UK",
-   "org": "Lemonade",
-   "location": "UK",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171833-complaints-specialist-uk-3",
-   "new_this_run": false
-  },
-  {
-   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-   "org": "Canonical",
-   "location": "APAC, EMEA, LATAM, Canada, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "url": "https://jobicy.com/jobs/171899-product-manager-ai-stockbroking",
    "new_this_run": true
   },
   {
-   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-   "org": "Lemonade",
-   "location": "France, Netherlands",
+   "title": "Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)",
+   "org": "Lingaro",
+   "location": "Poland",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171831-claims-experience-advocate-french-market-netherlands-or-france-remote-5",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/171898-smart-manufacturing-consultant-hands-on-it-ot-cloud",
+   "new_this_run": true
   },
   {
-   "title": "People Operations Partner",
-   "org": "Playson",
-   "location": "Europe",
+   "title": "Technical Lead",
+   "org": "BJAK",
+   "location": "Thailand",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/171897-technical-lead-2",
+   "new_this_run": true
   },
   {
-   "title": "IoT Field Engineer - China & Region",
-   "org": "Canonical",
-   "location": "China",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171829-iot-field-engineer-china-region-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Actuary, UK",
-   "org": "Lemonade",
-   "location": "UK",
+   "title": "Product Manager - AI Finance",
+   "org": "BJAK",
+   "location": "Germany",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171828-actuary-uk-9",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/171895-product-manager-ai-finance-2",
+   "new_this_run": true
   },
   {
-   "title": "Major Account Executive | Remote | Netherlands",
-   "org": "Grafana Labs",
+   "title": "Product Owner, Technical - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Ireland",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171894-product-owner-technical-ai-stockbroking-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Engineer - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Australia",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171893-product-engineer-ai-stockbroking-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Solutions Architect",
+   "org": "Algolia",
+   "location": "France",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171892-solutions-architect-10",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Owner, Technical - AI Investing",
+   "org": "BJAK",
+   "location": "Hong Kong",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171889-product-owner-technical-ai-investing-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Account Executive",
+   "org": "Algolia",
    "location": "Netherlands",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171827-major-account-executive-remote-netherlands-2",
-   "new_this_run": false
-  },
-  {
-   "title": "UI Artist for Games",
-   "org": "Playson",
-   "location": "Europe",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171826-ui-artist-for-games-2",
+   "url": "https://jobicy.com/jobs/171888-enterprise-account-executive-61",
    "new_this_run": true
   },
   {
-   "title": "Staff QE, Mobile",
-   "org": "AlphaSense",
-   "location": "UK",
+   "title": "Senior Machine Learning Engineer, Ads - Quora",
+   "org": "Quora",
+   "location": "Canada, Ireland, USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171825-staff-qe-mobile-2",
+   "url": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Sales Manager (NSW)",
+   "org": "StackAdapt",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/171884-senior-sales-manager-nsw-2",
    "new_this_run": false
   },
   {
-   "title": "Senior Software Engineer (AI Tooling Platform)",
-   "org": "Nebius",
-   "location": "Europe",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
+   "title": "Clinical Administrator (Part-Time)",
+   "org": "Charlie Health",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-11T20:51:51+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-12T11:04:50+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-26T16:24:17+00:00",
    "jobs": 50,
    "new": 26
+  },
+  {
+   "at": "2026-12-26T20:53:04+00:00",
+   "jobs": 50,
+   "new": 37
   }
  ],
  "jobs_seen": {
@@ -6625,7 +6625,7 @@
   },
   "new business account executive (hebrew speaker)|twilio|ireland, spain, uk": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "New Business Account Executive (Hebrew speaker)",
    "org": "Twilio",
    "location": "Ireland, Spain, UK"
@@ -6646,28 +6646,28 @@
   },
   "system software engineer - gcc/llvm compiler, tooling, and ecosystem|canonical|latam, canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
   },
   "software engineer - ubuntu server certification|canonical|latam, canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Software Engineer - Ubuntu Server Certification",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
   },
   "software engineer (python/linux/packaging)|canonical|latam, canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Software Engineer (Python/Linux/Packaging)",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
   },
   "software engineer - python - cloud - graduate level|canonical|latam, canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Software Engineer - Python - Cloud - graduate level",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
@@ -6772,7 +6772,7 @@
   },
   "director, enhanced care management|vynca|usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Director, Enhanced Care Management",
    "org": "Vynca",
    "location": "USA"
@@ -7108,7 +7108,7 @@
   },
   "principal presales engineer, product specialist|twilio|brazil": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Principal Presales Engineer, Product Specialist",
    "org": "Twilio",
    "location": "Brazil"
@@ -7899,7 +7899,7 @@
   },
   "people operations partner|playson|europe": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "People Operations Partner",
    "org": "Playson",
    "location": "Europe"
@@ -8172,7 +8172,7 @@
   },
   "senior sales manager (nsw)|stackadapt|australia": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Senior Sales Manager (NSW)",
    "org": "StackAdapt",
    "location": "Australia"
@@ -18427,7 +18427,7 @@
   },
   "claims experience advocate, french market (netherlands or france remote)|lemonade|france, netherlands": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "org": "Lemonade",
    "location": "France, Netherlands"
@@ -20149,7 +20149,7 @@
   },
   "complaints specialist, uk|lemonade|uk": {
    "first_seen": "2026-12-15T05:06:34+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -23474,7 +23474,7 @@
   },
   "senior insurance product manager, uk market|lemonade|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Senior Insurance Product Manager, UK Market",
    "org": "Lemonade",
    "location": "UK"
@@ -28577,7 +28577,7 @@
   },
   "linux software engineer - ubuntu for next-gen silicon (multiple roles and seniority levels)|canonical|apac, emea, latam, canada, usa": {
    "first_seen": "2026-12-26T16:24:17+00:00",
-   "last_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
    "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
    "org": "Canonical",
    "location": "APAC, EMEA, LATAM, Canada, USA"
@@ -28756,6 +28756,265 @@
    "title": "Underwriter, Mortgages",
    "org": "Neo Financial",
    "location": "Canada"
+  },
+  "product manager - ai stockbroking|bjak|hong kong": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Product Manager - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "smart manufacturing consultant (hands-on it/ot + cloud)|lingaro|poland": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)",
+   "org": "Lingaro",
+   "location": "Poland"
+  },
+  "technical lead|bjak|thailand": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Technical Lead",
+   "org": "BJAK",
+   "location": "Thailand"
+  },
+  "product manager - ai finance|bjak|germany": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Product Manager - AI Finance",
+   "org": "BJAK",
+   "location": "Germany"
+  },
+  "product owner, technical - ai stockbroking|bjak|ireland": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Product Owner, Technical - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Ireland"
+  },
+  "product engineer - ai stockbroking|bjak|australia": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Product Engineer - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "solutions architect|algolia|france": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Solutions Architect",
+   "org": "Algolia",
+   "location": "France"
+  },
+  "product owner, technical - ai investing|bjak|hong kong": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Product Owner, Technical - AI Investing",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "enterprise account executive|algolia|netherlands": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Algolia",
+   "location": "Netherlands"
+  },
+  "senior machine learning engineer, ads - quora|quora|canada, ireland, usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Senior Machine Learning Engineer, Ads - Quora",
+   "org": "Quora",
+   "location": "Canada, Ireland, USA"
+  },
+  "clinical administrator (part-time)|charlie health|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Clinical Administrator (Part-Time)",
+   "org": "Charlie Health",
+   "location": "USA"
+  },
+  "senior manager \u2013 software engineering (ref# me0826)|convera|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Senior Manager \u2013 Software Engineering (REF# ME0826)",
+   "org": "Convera",
+   "location": "USA"
+  },
+  "sr people partner|vantage|canada": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Sr People Partner",
+   "org": "Vantage",
+   "location": "Canada"
+  },
+  "staff software engineer, ios|butterfly network, inc.|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Staff Software Engineer, iOS",
+   "org": "Butterfly Network, Inc.",
+   "location": "USA"
+  },
+  "community outreach specialist (evergreen)|vynca|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Community Outreach Specialist (Evergreen)",
+   "org": "Vynca",
+   "location": "USA"
+  },
+  "director, cash management and corporate liquidity|convera|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Director, Cash Management and Corporate Liquidity",
+   "org": "Convera",
+   "location": "USA"
+  },
+  "engineering manager|vantage|canada": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Engineering Manager",
+   "org": "Vantage",
+   "location": "Canada"
+  },
+  "senior sales operations analyst|sonatype|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Senior Sales Operations Analyst",
+   "org": "Sonatype",
+   "location": "USA"
+  },
+  "sdr|enumerate|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "SDR",
+   "org": "Enumerate",
+   "location": "USA"
+  },
+  "senior implementation analyst|britecore|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Senior Implementation Analyst",
+   "org": "BriteCore",
+   "location": "USA"
+  },
+  "devops engineer, edge and developer experience (remote eligible in bulgaria)|smartsheet|bulgaria": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
+   "org": "Smartsheet",
+   "location": "Bulgaria"
+  },
+  "technical support engineer, apac|jamf|australia": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Technical Support Engineer, APAC",
+   "org": "Jamf",
+   "location": "Australia"
+  },
+  "strategic pursuits account executive, uki|gitlab|uk": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Strategic Pursuits Account Executive, UKI",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "presales engineer (german speaker)|twilio|ireland, spain, uk": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Presales Engineer (German speaker)",
+   "org": "Twilio",
+   "location": "Ireland, Spain, UK"
+  },
+  "strategic pursuits account executive, dach|gitlab|germany": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Strategic Pursuits Account Executive, DACH",
+   "org": "GitLab",
+   "location": "Germany"
+  },
+  "presales architect|twilio|brazil": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Presales Architect",
+   "org": "Twilio",
+   "location": "Brazil"
+  },
+  "machine learning platform engineer|reddit|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Machine Learning Platform Engineer",
+   "org": "Reddit",
+   "location": "USA"
+  },
+  "analytics engineer|solace|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Analytics Engineer",
+   "org": "Solace",
+   "location": "USA"
+  },
+  "cloud engineering manager|canonical|anywhere": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Cloud Engineering Manager",
+   "org": "Canonical",
+   "location": "Anywhere"
+  },
+  "lead data scientist, product|descript|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Lead Data Scientist, Product",
+   "org": "Descript",
+   "location": "USA"
+  },
+  "electrical iii|cannondesign|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Electrical III",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "machine learning engineer|reddit|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Machine Learning Engineer",
+   "org": "Reddit",
+   "location": "USA"
+  },
+  "insight channel sales engineer|commvault|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Insight Channel Sales Engineer",
+   "org": "Commvault",
+   "location": "USA"
+  },
+  "head of strategic partnerships|solace|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Head of Strategic Partnerships",
+   "org": "Solace",
+   "location": "USA"
+  },
+  "alliances field engineer|canonical|anywhere": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Alliances Field Engineer",
+   "org": "Canonical",
+   "location": "Anywhere"
+  },
+  "director, revenue marketing|descript|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Director, Revenue Marketing",
+   "org": "Descript",
+   "location": "USA"
+  },
+  "architectural assessor ii|cannondesign|usa": {
+   "first_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-26T20:53:04+00:00",
+   "title": "Architectural Assessor II",
+   "org": "CannonDesign",
+   "location": "USA"
   }
  }
 }
