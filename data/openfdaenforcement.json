@@ -3,7 +3,7 @@
  "name": "openFDA \u2014 newest recalls & enforcement actions",
  "category": "government",
  "source": "https://open.fda.gov/apis/food/enforcement/",
- "collected_at": "2026-12-26T09:57:19+00:00",
+ "collected_at": "2026-12-26T16:24:22+00:00",
  "jobs_on_board": 100,
  "new_this_run": 0,
  "total_tracked": 210,
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-11T03:27:01+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-12-11T20:51:55+00:00",
    "jobs": 100,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-26T09:57:19+00:00",
+   "jobs": 100,
+   "new": 0
+  },
+  {
+   "at": "2026-12-26T16:24:22+00:00",
    "jobs": 100,
    "new": 0
   }
@@ -1060,42 +1060,42 @@
   },
   "raw milk cheddar cheese packed in vacuum sealed clear plastic with a white, red and green label which reads in part as, |family farmstead dairy, llc|worcester, ny": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Raw milk cheddar cheese packed in vacuum sealed clear plastic with a white, red and green label which reads in part as, \"FAMILY FARMSTEAD\u2026",
    "org": "Family Farmstead Dairy, LLC",
    "location": "Worcester, NY"
   },
   "starfish seafood cold smoked norwegian salmon|krasnyi oktyabr inc|brooklyn, ny": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Starfish Seafood Cold Smoked Norwegian Salmon",
    "org": "Krasnyi Oktyabr Inc",
    "location": "Brooklyn, NY"
   },
   "starfish seafood cold smoked trio salmon halibut trout|krasnyi oktyabr inc|brooklyn, ny": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Starfish Seafood Cold Smoked Trio Salmon Halibut Trout",
    "org": "Krasnyi Oktyabr Inc",
    "location": "Brooklyn, NY"
   },
   "365 whole foods market standardized + full spectrum blend ashwagandha capsules 120 count. product item number: 3006661. |vitality works, inc|albuquerque, nm": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "365 Whole Foods Market Standardized + Full Spectrum Blend Ashwagandha Capsules 120 count. Product Item Number: 3006661. 120 ct powder cap\u2026",
    "org": "Vitality Works, Inc",
    "location": "Albuquerque, NM"
   },
   "little temptations, chocolatey eyeballs (hazelnut praline chocolatey eyeballs ) spooks and spells, the product comes in |crystal temptations|north arlington, nj": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following siz\u2026",
    "org": "Crystal Temptations",
    "location": "North Arlington, NJ"
   },
   "gelatelli naturally flavored coffee & vanilla gelato with coffee sauce & cookie pieces 16fl oz (1pt) 475 ml upc 4 056489|lidl us trading|arlington, va": {
    "first_seen": "2026-11-17T03:53:10+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Gelatelli NATURALLY FLAVORED COFFEE & VANILLA GELATO WITH COFFEE SAUCE & COOKIE PIECES 16FL OZ (1PT) 475 mL UPC 4 056489 722458 DISTRIBUT\u2026",
    "org": "Lidl US TRADING",
    "location": "Arlington, VA"
@@ -1144,28 +1144,28 @@
   },
   "ground up nut butter cups filled with almond & cashew butter dark chocolate two pack. net wt. 1.9oz. each paper box cons|breath of fresh air pdx llc|portland, or": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Ground Up Nut Butter Cups filled with Almond & Cashew Butter Dark Chocolate Two Pack. Net wt. 1.9oz. Each paper box consists two cups wr\u2026",
    "org": "Breath of Fresh Air PDX LLC",
    "location": "Portland, OR"
   },
   "nagai soyeat green branded soy paper wrap; 10- 2.5oz containers in vacuumed sealed containers. upc: 0 11152 64246 8|j f c international inc|commerce, ca": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "NAGAI SOYEAT GREEN branded soy paper wrap; 10- 2.5OZ containers in vacuumed sealed containers. UPC: 0 11152 64246 8",
    "org": "J F C International Inc",
    "location": "Commerce, CA"
   },
   "brad's crunchy kale original, 2 oz (57g) bags with upc 813104021679.|snack right super foods, inc.|quakertown, pa": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Brad's Crunchy Kale Original, 2 oz (57g) bags with UPC 813104021679.",
    "org": "Snack Right Super Foods, Inc.",
    "location": "Quakertown, PA"
   },
   "brad's crunchy kale, cheeze it up, 2 oz (57g) bags with upc 813104021877.|snack right super foods, inc.|quakertown, pa": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Brad's Crunchy Kale, Cheeze It Up, 2 oz (57g) bags with UPC 813104021877.",
    "org": "Snack Right Super Foods, Inc.",
    "location": "Quakertown, PA"
@@ -1179,49 +1179,49 @@
   },
   "country creek acres alfalfa sprout seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive label and g|country creek llc|weldon spring, mo": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Country Creek Acres Alfalfa Sprout Seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive label and green, yellow and \u2026",
    "org": "Country Creek LLC",
    "location": "Weldon Spring, MO"
   },
   "brad's crunchy kale radical ranch, 2 oz (57g) bags with upc upc 813104020726.|snack right super foods, inc.|quakertown, pa": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Brad's Crunchy Kale Radical Ranch, 2 oz (57g) bags with UPC UPC 813104020726.",
    "org": "Snack Right Super Foods, Inc.",
    "location": "Quakertown, PA"
   },
   "mana bakery peperecha, 8 oz., with upc: 8-5000973405-1.|mana bakery|farmingdale, ny": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Mana Bakery Peperecha, 8 oz., with UPC: 8-5000973405-1.",
    "org": "Mana Bakery",
    "location": "Farmingdale, NY"
   },
   "cold smoked sprats, 5 lbs.|d & m smoked fish, inc.|jamaica, ny": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Cold Smoked Sprats, 5 lbs.",
    "org": "D & M Smoked Fish, Inc.",
    "location": "Jamaica, NY"
   },
   "fresh to you sausage, egg & cheese biscuit sandwich, net weight. 4.6 oz (131g). refrigerated breakfast sandwich sold to |fresh & ready foods llc|renton, wa": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Fresh To You Sausage, Egg & Cheese Biscuit Sandwich, net weight. 4.6 oz (131g). Refrigerated breakfast sandwich sold to the general popul\u2026",
    "org": "Fresh & Ready Foods LLC",
    "location": "Renton, WA"
   },
   "brad's veggie chips kale, 3 oz (85g) bags with upc upc 854615002054.|snack right super foods, inc.|quakertown, pa": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Brad's Veggie Chips Kale, 3 oz (85g) bags with UPC UPC 854615002054.",
    "org": "Snack Right Super Foods, Inc.",
    "location": "Quakertown, PA"
   },
   "alfalfa sprouts hydroponically grown. 4oz alfalfa sprouts were packaged in zip lock style bag and 1lb alfalfa sprouts we|francisco family foods|kalispell, mt": {
    "first_seen": "2026-11-25T04:12:51+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Alfalfa Sprouts hydroponically grown. 4oz Alfalfa Sprouts were packaged in zip lock style bag and 1lb Alfalfa Sprouts were packaged in gu\u2026",
    "org": "Francisco Family Foods",
    "location": "Kalispell, MT"
@@ -1242,126 +1242,126 @@
   },
   "smith teamaker wellness tea assortment. each carton consists of 30 sachets - net wt 2.57 oz (73 g) (10 sachets are lulla|smith teamaker, llc|portland, or": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 L\u2026",
    "org": "Smith Teamaker, LLC",
    "location": "Portland, OR"
   },
   "great value organic blueberries, net wt 10 oz (283 g), keep frozen. upc 78742-11213. resealable bag. distributed by: wal|frutas y hortalizas del sur s.a.|san carlos": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Be\u2026",
    "org": "Frutas y Hortalizas del Sur S.A.",
    "location": "San Carlos"
   },
   "candy power for man, organic honey, 60 pieces. packaged in factory-sealed cardboard retail box containing 60 pieces. the|eros apothecary|indio, ca": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box co\u2026",
    "org": "Eros Apothecary",
    "location": "Indio, CA"
   },
   "organic mung beans. 2lb (907g) - packed in a plastic bag. upc - 000080112600 shelf stable. packaged by vitamin cottage n|vitamin cottage natural foods market, inc|lakewood, co": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Marke\u2026",
    "org": "Vitamin Cottage Natural Foods Market, Inc",
    "location": "Lakewood, CO"
   },
   "great value organic triple berry blend. strawberries, blackberries, blueberries. net wt 10 oz (283 g), keep frozen. upc |frutas y hortalizas del sur s.a.|san carlos": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Great Value Organic Triple Berry Blend. Strawberries, Blackberries, Blueberries. Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11226. \u2026",
    "org": "Frutas y Hortalizas del Sur S.A.",
    "location": "San Carlos"
   },
   "ever fresh fruit co. salted caramel popcorn base, item fcpb1861. product is refrigerated, packaged in 5-gallon plastic p|ever fresh fruit company llc|boring, or": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LB\u2026",
    "org": "Ever Fresh Fruit Company LLC",
    "location": "Boring, OR"
   },
   "sanniu salt and pepper soda biscuits; net wt. 120g per bag (3 bags per carton) upc: 6-926664705713|shanghai sanniu food co., ltd|shanghai": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
    "org": "Shanghai Sanniu Food Co., Ltd",
    "location": "Shanghai"
   },
   "osteodenx dietary supplement capsules; \"bio-replenishment for healthy bone formation & improved joint mobility. sold in |bioquad llc|yorba linda, ca": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60\u2026",
    "org": "BioQuad LLC",
    "location": "Yorba Linda, CA"
   },
   "healthy land; salmon milt; prostar; human energy; controls prostate enlargement, help easy urinate, improve bladder & ur|tcm product, inc.|el monte, ca": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Impro\u2026",
    "org": "TCM Product, Inc.",
    "location": "El Monte, CA"
   },
   "pineapple caffeine / 2606161|rocky mountain nutrition, llc|mansfield, tx": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Pineapple Caffeine / 2606161",
    "org": "Rocky Mountain Nutrition, LLC",
    "location": "Mansfield, TX"
   },
   "tader joe's organic mixed berry blend. strawberries, blackberries, blueberries & raspberries. net wt 12 oz (340 g), keep|frutas y hortalizas del sur s.a.|san carlos": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Tader Joe's Organic Mixed Berry Blend. Strawberries, Blackberries, Blueberries & Raspberries. Net Wt 12 OZ (340 g), Keep Frozen. SKU #\u2026",
    "org": "Frutas y Hortalizas del Sur S.A.",
    "location": "San Carlos"
   },
   "duritos ruedas (wheels); net wt 8 oz (226.8g); upc: 032327008902|la fiesta food products, llc|la mirada, ca": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
    "org": "La Fiesta Food Products, LLC",
    "location": "La Mirada, CA"
   },
   "island punch caffeine / 2512293 island punch caffeine / 2607291 and 2607302|rocky mountain nutrition, llc|mansfield, tx": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302",
    "org": "Rocky Mountain Nutrition, LLC",
    "location": "Mansfield, TX"
   },
   "broccoli seeds green sprouting calabrese, packed in plastic film bags. item gs070, net 1.0 lb. upc 023077-007017. sold a|bwi companies, inc|nash, tx": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB. UPC 023077-007017. Sold as 24 (1-lb bags)\u2026",
    "org": "BWI Companies, Inc",
    "location": "Nash, TX"
   },
   "a.) niwali tejocote capsules 90 count, herbal supplement; white plastic bottle with white screw cap, blue and green labe|global mix inc.|maspeth, ny": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "a.) niwali Tejocote Capsules 90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green label bearing the \"\u2026",
    "org": "GLOBAL MIX INC.",
    "location": "Maspeth, NY"
   },
   "smith teamaker blend no. 40 lullaby organic wellness tea, net wt. 1lb. product is loose tea packaged in a 1-lb resealabl|smith teamaker, llc|portland, or": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Smith Teamaker Blend No. 40 Lullaby Organic Wellness Tea, Net Wt. 1lb. Product is loose tea packaged in a 1-lb resealable bag. UPC 850008\u2026",
    "org": "Smith Teamaker, LLC",
    "location": "Portland, OR"
   },
   "smith teamaker lullaby blend no. 40. net wt. 0.36lb. single case consists of 6 cartons/case (15 sachets per carton). upc|smith teamaker, llc|portland, or": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Smith Teamaker Lullaby Blend No. 40. Net wt. 0.36lb. Single case consists of 6 cartons/case (15 sachets per carton). UPC 10850008925365. \u2026",
    "org": "Smith Teamaker, LLC",
    "location": "Portland, OR"
   },
   "smith teamaker lullaby blend no. 40 organic wellness tea. net wt. 0.4lb. product is packed into 2 black resealable bags |smith teamaker, llc|portland, or": {
    "first_seen": "2026-11-30T22:34:09+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Net wt. 0.4lb. Product is packed into 2 black resealable bags with 50 sachets/b\u2026",
    "org": "Smith Teamaker, LLC",
    "location": "Portland, OR"
@@ -1375,455 +1375,455 @@
   },
   "organic fine date powder; bulk packaging generic brown cardboard box; white generic label; natural food ingredients inc.|natural food ingredients inc|corona, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 9287\u2026",
    "org": "NATURAL FOOD INGREDIENTS INC",
    "location": "Corona, CA"
   },
   "lipofit extreme fat burner 2.0, 60 tablets per box. label directions state: take 1 am tablet in the morning with 8 oz. o|ana salazar modela tu cuerpo|davie, fl": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM \u2026",
    "org": "Ana Salazar Modela Tu Cuerpo",
    "location": "Davie, FL"
   },
   "tortilleria salazar flour tortillas. ready-to-eat flour tortillas for human consumption. refrigerated. packaged in a fle|salazar tortilleria, llc|rifle, co": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag\u2026",
    "org": "Salazar Tortilleria, LLC",
    "location": "Rifle, CO"
   },
   "the republic of tea decaf comfort and joy holiday spice blend net weight 2.8oz, 50 teabag tin. upc 742676401100|republic of tea|nashville, il": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
    "org": "REPUBLIC OF TEA",
    "location": "Nashville, IL"
   },
   "once upon a farm tractor wheels strawberry, pumpkin & beet (5 bars; 10 bars) upc 5 bars/carton: 810003512611 upc 10 bars|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/carton: 810003512611 UPC 10 bars/carton: 8100035\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "once upon a farm tractor wheels strawberry, pumpkin & beet (10 bars) and apple, sweet potato & spinach (10 bars) and ban|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars) and Banana, Pumpkin & Ca\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "ethel's baking company pecan dandy dessert bars, 6oz., upc 850054166005, 6 retail units per case, case labeled as turtle|ethel's bakery, llc|shelby township, mi": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units per case, case labeled as Turtle Dandy",
    "org": "Ethel's Bakery, LLC",
    "location": "Shelby Township, MI"
   },
   "once upon a farm tractor wheels apple, sweet potato & spinach (5 bars; 10 bars) upc 5 bars/carton: 810003512604 upc 10 b|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Tractor Wheels Apple, Sweet Potato & Spinach (5 bars; 10 bars) UPC 5 bars/carton: 810003512604 UPC 10 bars/carton: 8100\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "once upon a farm organic baby & toddler ultimate snack sampler 15-piece 3 tractor wheels: strawberry, pumpkin & beet (5 |once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Organic Baby & Toddler Ultimate Snack Sampler 15-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sw\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "priano protein carbonara tortelloni, 9 oz. plastic unit gtin 4069366427872|aldi inc.|batavia, il": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
    "org": "ALDI INC.",
    "location": "Batavia, IL"
   },
   "ilum sex chocolate, upc 1002448578911|gear isle|west sacramento, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "ilum Sex Chocolate, UPC 1002448578911",
    "org": "Gear Isle",
    "location": "West Sacramento, CA"
   },
   "once upon a farm organic baby & toddler snack sampler 9-piece 3 tractor wheels: strawberry, pumpkin & beet (5 count) app|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Organic Baby & Toddler Snack Sampler 9-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "once upon a farm tractor wheels banana, pumpkin & cauliflower (5 bars) upc 5 bars/carton: 810003512628|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Tractor Wheels Banana, Pumpkin & Cauliflower (5 bars) UPC 5 bars/carton: 810003512628",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "once upon a farm tractor wheels strawberry, pumpkin & beet (10 bars) and apple, sweet potato & spinach (10 bars) upc 20 |once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars) UPC 20 bars/carton: 810\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "once upon a farm organic baby & toddler snack sampler 12-piece 3 tractor wheels: strawberry, pumpkin & beet (5 count) ap|once upon a farm pbc|berkeley, ca": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Once Upon A Farm Organic Baby & Toddler Snack Sampler 12-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potat\u2026",
    "org": "ONCE UPON A FARM PBC",
    "location": "Berkeley, CA"
   },
   "priano protein herb & cheese tortelloni, 9 oz. plastic unit gtin 4069366428190|aldi inc.|batavia, il": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Priano Protein Herb & Cheese Tortelloni, 9 oz. plastic unit GTIN 4069366428190",
    "org": "ALDI INC.",
    "location": "Batavia, IL"
   },
   "sanniu evergreen biscuits; net wt. 400g/bag (20 bags/carton) upc: 3010792044 (carton) upc: n/a (5kg bulk container)|shanghai sanniu food co., ltd|shanghai": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
    "org": "Shanghai Sanniu Food Co., Ltd",
    "location": "Shanghai"
   },
   "sku #20-1604, sausage cheddar biscuit sandwich, 9.7oz. product is frozen and packaged in a kraft paper bag (8 sandwiches|seattle's favorites llc|kent, wa": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwiches per box). UPC 69\u2026",
    "org": "Seattle's Favorites LLC",
    "location": "Kent, WA"
   },
   "sku #20-409, french toast bagel with sausage, bacon, egg and cheese, 9.7oz. product is frozen and packaged in a kraft pa|seattle's favorites llc|kent, wa": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "SKU #20-409, French Toast Bagel with Sausage, Bacon, Egg and Cheese, 9.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwi\u2026",
    "org": "Seattle's Favorites LLC",
    "location": "Kent, WA"
   },
   "sku # 20-706, sundried, tomato, mozzarella on croissant close faced sandwich, 5.7oz. product is frozen and packaged in a|seattle's favorites llc|kent, wa": {
    "first_seen": "2026-12-08T07:42:27+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "SKU # 20-706, Sundried, Tomato, Mozzarella on Croissant close faced sandwich, 5.7oz. Product is frozen and packaged in a kraft paper bag \u2026",
    "org": "Seattle's Favorites LLC",
    "location": "Kent, WA"
   },
   "fresh location edible peanut butter cookie dough bites, 4.75 oz cup upc 850036694694|the h.t. hackney company|indianapolis, in": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
    "org": "The H.T. Hackney Company",
    "location": "Indianapolis, IN"
   },
   "aroma joe's sausage cheddar - sausage egg and cheddar cheese on buttermilk biscuit, 24 count case of 6.25 oz. individual|sk food group|tolleson, az": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwi\u2026",
    "org": "SK Food Group",
    "location": "Tolleson, AZ"
   },
   "van lang foods bacon, egg and cheese biscuit sandwich 4.5 oz., item number #332203, 50 count case, gtin 00813945024945. |van-lang enterprises, inc.|countryside, il": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in tray\u2026",
    "org": "Van-Lang Enterprises, Inc.",
    "location": "Countryside, IL"
   },
   "simplot simple goodness whole edamame, frozen, net wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with upc: 071179003239, dist|simplot global food llc|boise, id": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. S\u2026",
    "org": "SIMPLOT GLOBAL FOOD LLC",
    "location": "Boise, ID"
   },
   "a.) family farmstead brand raw cheddar; mild; aged 3+ months; a2/a2: easier to digest; 100% grass fed; 8oz. (226g); ingr|family farmstead dairy, llc|worcester, ny": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEU\u2026",
    "org": "Family Farmstead Dairy, LLC",
    "location": "Worcester, NY"
   },
   "united nutra superior formulations pre-formance black extreme preworkout powder 390 gm, fruit smoothie, upc 725272730843|advanced nutritional supplements llc|harrisburg, pa": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
    "org": "Advanced Nutritional Supplements LLC",
    "location": "Harrisburg, PA"
   },
   "120/2.5 oz sys rdy splt btrmlk bisc baker's source (sysco) sysco ready split buttermilk biscuit 144/2.25 oz con rs clsc |pioneer frozen foods, llc|dallas, tx": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS C\u2026",
    "org": "Pioneer Frozen Foods, LLC",
    "location": "Dallas, TX"
   },
   "roasted garlic pesto ---plastic lid (primary packaging)--- armanino brand ingredients: roasted garlic, canola oil, parme|armanino foods of distinction, inc.|hayward, ca": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (paste\u2026",
    "org": "Armanino Foods of Distinction, Inc.",
    "location": "Hayward, CA"
   },
   "sausage, egg and cheese biscuit, item 97007, 24 - 6.25 oz portions, net wt. 9.38 lbs. keep frozen. for institutional use|buddy's kitchen inc|burnsville, mn": {
    "first_seen": "2026-12-15T05:06:42+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10\u2026",
    "org": "Buddy's Kitchen Inc",
    "location": "Burnsville, MN"
   },
   "yakiniku marinade sauce packaged in 1-gal jugs, keep refrigerated. affected label declares ingredient: sugar, black pepp|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powde\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "item # 010851, 1/40 ct created fresh, bulk 40 ct breakfast sandwich sausage egg best by date 03/25|freshpoint central florida, inc.|orlando, fl": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25",
    "org": "FRESHPOINT CENTRAL FLORIDA, INC.",
    "location": "Orlando, FL"
   },
   "item # 010852, 1/40 ct created fresh, bulk 40 ct breakfast sandwich bacon egg, best by date 3/25|freshpoint central florida, inc.|orlando, fl": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25",
    "org": "FRESHPOINT CENTRAL FLORIDA, INC.",
    "location": "Orlando, FL"
   },
   "spicy chicken with american cheese (sandwich on a bun), label reads in part as \"on the way cafe spicy chicken with chees|craft kitchen, llc|maryland heights, mo": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerat\u2026",
    "org": "Craft Kitchen, LLC",
    "location": "Maryland Heights, MO"
   },
   "energy & focus peppermint mints, 90-count pouch (item code nm_ef_mtb90). caffeinated peppermint mint labeled as a dietar|neurogum, inc.|las vegas, nv": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90). Caffeinated peppermint mint labeled as a dietary supplement, co\u2026",
    "org": "Neurogum, Inc.",
    "location": "Las Vegas, NV"
   },
   "huel unflavored and unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298123|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "albacore sauce packaged in 0.5 gallon jugs, keep refrigerated. affected label declares ingredient: reg. vinegar, sushi v|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Albacore Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Sushi Vinegar, Garlic P\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "yakisoba sauce packaged in 0.5 gallon jugs, keep refrigerated. affected label declares ingredient: soy sauce, tomato pur|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Yakisoba Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Tomato Puree & Ketchup, Oy\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "item #010854, 1/40 ct, created fresh, bulk 40 ct breakfast sandwich ham egg , best by date 3/25|freshpoint central florida, inc.|orlando, fl": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Item #010854, 1/40 CT, Created Fresh, Bulk 40 CT Breakfast Sandwich Ham Egg , Best by Date 3/25",
    "org": "FRESHPOINT CENTRAL FLORIDA, INC.",
    "location": "Orlando, FL"
   },
   "huel salted caramel flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298130|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Salted Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298130",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "original rhino choco vip 10x sexual enhancement chocolate for men, net weight 10g, 12 pc packages. product is packed int|usa less inc.|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard\u2026",
    "org": "USA LESS Inc.",
    "location": "Brooklyn, NY"
   },
   "huel essential vanilla flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, upc 506092529045|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Essential Vanilla Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290455",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "huel essential chocolate flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, upc 5060925290|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Essential Chocolate Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290479",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "champon soup base (soup base) packaged in 32oz plastic jug, keep refrigerated. affected label declares ingredient: hot p|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Champon Soup Base (Soup Base) packaged in 32oz Plastic Jug, keep refrigerated. Affected label declares Ingredient: Hot Pepper, Soybean O\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "tofu sauce packaged in 0.5 gallon jugs, keep refrigerated. affected label declares ingredient: soy sauce, sugar, white m|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Tofu Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Sugar, White Miso, Garlic Powd\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "huel berry flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298093|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Berry Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298093",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "huel coffee caramel flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298116|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Coffee Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298116",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "spicy chicken sandwich on a biscuit, label reads in part as \"on the way cafe spicy chicken biscuit keep refrigerated cra|craft kitchen, llc|maryland heights, mo": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Spicy chicken sandwich on a biscuit, label reads in part as \"On the Way Cafe SPICY CHICKEN BISCUIT Keep Refrigerated CRAFT KITCHENS: MARY\u2026",
    "org": "Craft Kitchen, LLC",
    "location": "Maryland Heights, MO"
   },
   "huel chocolate flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298086|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Chocolate Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298086",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "huel mint chocolate flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298109|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Mint Chocolate Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298109",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "gazab sago fryums, 14oz bag, upc 841970020267. 20, 14oz retail packages per wholesale case.|united trading inc.|des plaines, il": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale case.",
    "org": "United Trading Inc.",
    "location": "Des Plaines, IL"
   },
   "naia chocolate banana bar sorbetto net wt. 3 oz. upc: 853900003288|naia, inc.|hercules, ca": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
    "org": "Naia, Inc.",
    "location": "Hercules, CA"
   },
   "huel vanilla flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298055|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Vanilla Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298055",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "chocolate fudge, abdallah candies, net wt. 8oz (227g). upc 7 66684-00635 5. abdallah candies, apple valley, mn 55124.|abdallah incorporated|apple valley, mn": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Candies, Apple Valley, MN 55124.",
    "org": "Abdallah Incorporated",
    "location": "Apple Valley, MN"
   },
   "huel cinnamon roll flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298147|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Cinnamon Roll Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298147",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "veselka classic potato and cheese pierogies|veselka lorimer commissary llc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Veselka Classic Potato and Cheese Pierogies",
    "org": "VESELKA LORIMER COMMISSARY LLC",
    "location": "Brooklyn, NY"
   },
   "ponzu sauce packaged in 0.5 gallon jugs, keep refrigerated. affected label declares ingredient: reg. vinegar, bonito, so|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Ponzu Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Bonito, Soy Sauce, Mirin, \u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "item # 010804, 1/1 ct created fresh, breakfast sandwich homestyle chicken, best by dates 03/20, 03/29, 04/05, 04/08, 04/|freshpoint central florida, inc.|orlando, fl": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Item # 010804, 1/1 CT Created Fresh, Breakfast Sandwich Homestyle Chicken, Best by Dates 03/20, 03/29, 04/05, 04/08, 04/12, 04/19, and 04\u2026",
    "org": "FRESHPOINT CENTRAL FLORIDA, INC.",
    "location": "Orlando, FL"
   },
   "teriyaki marinade sauce packaged in 1-gallon jugs, keep refrigerated. affected label declares ingredient: sugar, soy sau|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Teriyaki Marinade Sauce packaged in 1-gallon jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Soy Sauce, Ginger Powde\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "huel banana flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298079|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Banana Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298079",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "galbi marinade sauce packaged in 0.5 gal jugs, keep refrigerated. affected label declares ingredient: sugar, black peppe|joonsung trading, inc.|portland, or": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Galbi Marinade Sauce packaged in 0.5 gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder\u2026",
    "org": "Joonsung Trading, Inc.",
    "location": "Portland, OR"
   },
   "huel original flavor nutritionally complete powdered food, 60oz bag containing 17 servings, upc 5060925298062|huel inc|brooklyn, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Huel Original Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298062",
    "org": "HUEL INC",
    "location": "Brooklyn, NY"
   },
   "community foods, white spelt flour, journey end's farm; 5 lbs; 7 pearl street, cambridge, ny 12816; upc 0467050004301|yehuda distribution llc|cambridge, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM; 5 LBS; 7 PEARL STREET, CAMBRIDGE, NY 12816; UPC 0467050004301",
    "org": "YEHUDA DISTRIBUTION LLC",
    "location": "Cambridge, NY"
   },
   "community foods brand sesame sticks, salted, 2 lbs; 7 pearl street, cambridge, ny 12816; certified organic by baystate o|yehuda distribution llc|cambridge, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Community Foods brand SESAME STICKS, SALTED, 2 LBS; 7 PEARL STREET, CAMBRIDGE, NY 12816; Certified Organic by Baystate Organic Certifiers\u2026",
    "org": "YEHUDA DISTRIBUTION LLC",
    "location": "Cambridge, NY"
   },
   "herb to body yellow dock root c/s, 4 oz.|larbi inc herb to body|valley cottage, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "Herb to Body Yellow Dock Root C/S, 4 oz.",
    "org": "LARBI INC HERB TO BODY",
    "location": "Valley Cottage, NY"
   },
   "a.) uchovane seminko farma, organic, pasta, campanelle from wholemeal spelt, 750g, ingredients: 100% organic wholemeal s|yehuda distribution llc|cambridge, ny": {
    "first_seen": "2026-12-22T01:24:31+00:00",
-   "last_seen": "2026-12-26T09:57:19+00:00",
+   "last_seen": "2026-12-26T16:24:22+00:00",
    "title": "a.) Uchovane Seminko FARMA, Organic, PASTA, CAMPANELLE From Wholemeal Spelt, 750g, Ingredients: 100% Organic wholemeal spelt flour b.) U\u2026",
    "org": "YEHUDA DISTRIBUTION LLC",
    "location": "Cambridge, NY"

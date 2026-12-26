@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-26T09:57:13+00:00",
+ "collected_at": "2026-12-26T16:24:17+00:00",
  "jobs_on_board": 50,
- "new_this_run": 43,
- "total_tracked": 4031,
+ "new_this_run": 26,
+ "total_tracked": 4057,
  "jobs": [
   {
-   "title": "Staff Technical Writer",
-   "org": "GitLab",
-   "location": "Canada, Poland, UK, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171763-staff-technical-writer-2",
-   "new_this_run": true
+   "title": "Software Engineer - Python - Cloud - graduate level",
+   "org": "Canonical",
+   "location": "LATAM, Canada, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+   "new_this_run": false
   },
   {
-   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
-   "org": "GitLab",
-   "location": "Poland",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171762-staff-software-engineer-security-platform-dependency-firewall-and-build-security",
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
-   "org": "GitLab",
-   "location": "Poland",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171761-staff-software-engineer-go-security-platform-secrets-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Staff Product Designer, AI Models",
-   "org": "GitLab",
-   "location": "Israel, Poland, UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
-   "new_this_run": true
-  },
-  {
-   "title": "Community Lead & Talent Acquisition Advisor - DACH",
-   "org": "Ashby",
-   "location": "Europe",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171759-community-lead-talent-acquisition-advisor-dach-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Software Engineer, Marketing AI & Automation",
-   "org": "TRM Labs",
-   "location": "Brazil, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-   "org": "Datadog",
-   "location": "Denmark, Netherlands, Sweden, UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171757-senior-sales-engineer-majors-uk-nordics-netherlands-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Community Lead & Talent Acquisition Advisor - EMEA",
-   "org": "Ashby",
+   "title": "Senior Insurance Product Manager, UK Market",
+   "org": "Lemonade",
    "location": "UK",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171756-community-lead-talent-acquisition-advisor-emea-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Engineering Manager",
-   "org": "Cloudflare, Inc.",
-   "location": "Mexico",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171755-customer-engineering-manager-2",
+   "url": "https://jobicy.com/jobs/171834-senior-insurance-product-manager-uk-market-3",
    "new_this_run": false
   },
   {
-   "title": "Solutions Architect, Onchain Compliance - EMEA",
-   "org": "TRM Labs",
-   "location": "EMEA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171754-solutions-architect-onchain-compliance-emea-2",
+   "title": "Complaints Specialist, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171833-complaints-specialist-uk-3",
    "new_this_run": false
   },
   {
-   "title": "Business Development Representative, Australia",
-   "org": "GitLab",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171753-business-development-representative-australia-2",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "org": "Canonical",
+   "location": "APAC, EMEA, LATAM, Canada, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
    "new_this_run": true
   },
   {
-   "title": "Senior Sales Development Representative | LATAM",
-   "org": "Jamf",
-   "location": "USA",
+   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+   "org": "Lemonade",
+   "location": "France, Netherlands",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171831-claims-experience-advocate-french-market-netherlands-or-france-remote-5",
+   "new_this_run": false
+  },
+  {
+   "title": "People Operations Partner",
+   "org": "Playson",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
+   "new_this_run": false
+  },
+  {
+   "title": "IoT Field Engineer - China & Region",
+   "org": "Canonical",
+   "location": "China",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171829-iot-field-engineer-china-region-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Actuary, UK",
+   "org": "Lemonade",
+   "location": "UK",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171828-actuary-uk-9",
+   "new_this_run": false
+  },
+  {
+   "title": "Major Account Executive | Remote | Netherlands",
+   "org": "Grafana Labs",
+   "location": "Netherlands",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171752-senior-sales-development-representative-latam",
+   "url": "https://jobicy.com/jobs/171827-major-account-executive-remote-netherlands-2",
+   "new_this_run": false
+  },
+  {
+   "title": "UI Artist for Games",
+   "org": "Playson",
+   "location": "Europe",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171826-ui-artist-for-games-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff QE, Mobile",
+   "org": "AlphaSense",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171825-staff-qe-mobile-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Senior Software Engineer (AI Tooling Platform)",
+   "org": "Nebius",
+   "location": "Europe",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-11T03:26:55+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-11T20:51:51+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-26T09:57:13+00:00",
    "jobs": 50,
    "new": 43
+  },
+  {
+   "at": "2026-12-26T16:24:17+00:00",
+   "jobs": 50,
+   "new": 26
   }
  ],
  "jobs_seen": {
@@ -2397,7 +2397,7 @@
   },
   "senior fullstack engineer|nebius|europe, israel": {
    "first_seen": "2026-11-17T22:24:01+00:00",
-   "last_seen": "2026-11-18T04:20:21+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior Fullstack Engineer",
    "org": "Nebius",
    "location": "Europe, Israel"
@@ -3195,7 +3195,7 @@
   },
   "technical account manager (mexico)|samsara|mexico": {
    "first_seen": "2026-11-19T03:27:10+00:00",
-   "last_seen": "2026-11-19T03:27:10+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Technical Account Manager (Mexico)",
    "org": "Samsara",
    "location": "Mexico"
@@ -3545,7 +3545,7 @@
   },
   "digital sales representative|twilio|uk": {
    "first_seen": "2026-11-19T13:05:35+00:00",
-   "last_seen": "2026-11-19T13:05:35+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Digital Sales Representative",
    "org": "Twilio",
    "location": "UK"
@@ -5771,7 +5771,7 @@
   },
   "actuary, uk|lemonade|uk": {
    "first_seen": "2026-11-22T15:16:55+00:00",
-   "last_seen": "2026-12-21T02:03:07+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Actuary, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -6310,7 +6310,7 @@
   },
   "major account executive | remote | netherlands|grafana labs|netherlands": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Major Account Executive | Remote | Netherlands",
    "org": "Grafana Labs",
    "location": "Netherlands"
@@ -6331,7 +6331,7 @@
   },
   "staff engineer - telematics|samsara|uk": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Staff Engineer - Telematics",
    "org": "Samsara",
    "location": "UK"
@@ -6632,7 +6632,7 @@
   },
   "new business account executive (french speaker)|twilio|ireland, spain, uk": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "New Business Account Executive (French speaker)",
    "org": "Twilio",
    "location": "Ireland, Spain, UK"
@@ -6667,7 +6667,7 @@
   },
   "software engineer - python - cloud - graduate level|canonical|latam, canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Software Engineer - Python - Cloud - graduate level",
    "org": "Canonical",
    "location": "LATAM, Canada, USA"
@@ -6723,7 +6723,7 @@
   },
   "senior customer ai engineer - token factory|nebius|singapore": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior Customer AI Engineer - Token Factory",
    "org": "Nebius",
    "location": "Singapore"
@@ -6961,7 +6961,7 @@
   },
   "data engineering intern|wurl|canada, usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Data Engineering Intern",
    "org": "Wurl",
    "location": "Canada, USA"
@@ -7010,7 +7010,7 @@
   },
   "new business account executive|twilio|japan": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "New Business Account Executive",
    "org": "Twilio",
    "location": "Japan"
@@ -7024,7 +7024,7 @@
   },
   "director, supplier relations apac|twilio|australia, japan": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Director, Supplier Relations APAC",
    "org": "Twilio",
    "location": "Australia, Japan"
@@ -7059,7 +7059,7 @@
   },
   "financial analyst|certik|usa": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Financial Analyst",
    "org": "CertiK",
    "location": "USA"
@@ -7325,21 +7325,21 @@
   },
   "senior hpc cluster engineer|nebius|europe": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior HPC Cluster Engineer",
    "org": "Nebius",
    "location": "Europe"
   },
   "senior data engineer|nebius|europe, israel": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior Data Engineer",
    "org": "Nebius",
    "location": "Europe, Israel"
   },
   "security solutions engineer|nebius|europe": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Security Solutions Engineer",
    "org": "Nebius",
    "location": "Europe"
@@ -7710,7 +7710,7 @@
   },
   "billing engineer|tailscale|usa": {
    "first_seen": "2026-11-25T04:12:46+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Billing Engineer",
    "org": "Tailscale",
    "location": "USA"
@@ -7871,7 +7871,7 @@
   },
   "iot field engineer - china & region|canonical|china": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "IoT Field Engineer - China & Region",
    "org": "Canonical",
    "location": "China"
@@ -7899,7 +7899,7 @@
   },
   "people operations partner|playson|europe": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "People Operations Partner",
    "org": "Playson",
    "location": "Europe"
@@ -8018,7 +8018,7 @@
   },
   "senior technical support engineer|zscaler|australia": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior Technical Support Engineer",
    "org": "Zscaler",
    "location": "Australia"
@@ -8340,7 +8340,7 @@
   },
   "staff qe, mobile|alphasense|uk": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Staff QE, Mobile",
    "org": "AlphaSense",
    "location": "UK"
@@ -18427,7 +18427,7 @@
   },
   "claims experience advocate, french market (netherlands or france remote)|lemonade|france, netherlands": {
    "first_seen": "2026-12-11T20:51:51+00:00",
-   "last_seen": "2026-12-21T02:03:07+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "org": "Lemonade",
    "location": "France, Netherlands"
@@ -20149,7 +20149,7 @@
   },
   "complaints specialist, uk|lemonade|uk": {
    "first_seen": "2026-12-15T05:06:34+00:00",
-   "last_seen": "2026-12-21T02:03:07+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -23474,7 +23474,7 @@
   },
   "senior insurance product manager, uk market|lemonade|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-21T02:03:07+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
    "title": "Senior Insurance Product Manager, UK Market",
    "org": "Lemonade",
    "location": "UK"
@@ -28574,6 +28574,188 @@
    "title": "Sr Professional Services Engagement Manager",
    "org": "Ping Identity",
    "location": "UK"
+  },
+  "linux software engineer - ubuntu for next-gen silicon (multiple roles and seniority levels)|canonical|apac, emea, latam, canada, usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "org": "Canonical",
+   "location": "APAC, EMEA, LATAM, Canada, USA"
+  },
+  "ui artist for games|playson|europe": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "UI Artist for Games",
+   "org": "Playson",
+   "location": "Europe"
+  },
+  "senior software engineer (ai tooling platform)|nebius|europe": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Software Engineer (AI Tooling Platform)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior software developer: inference infrastructure (token factory)|nebius|europe": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior site reliability engineer (data platform)|nebius|czechia, germany, israel, netherlands, uk": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Site Reliability Engineer (Data Platform)",
+   "org": "Nebius",
+   "location": "Czechia, Germany, Israel, Netherlands, UK"
+  },
+  "senior product analyst / data scientist|nebius|europe": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Product Analyst / Data Scientist",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "research and science editor|nebius|europe": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Research and Science Editor",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "engineering intern \u2013 gen ai for fp&a platform|drivetrain|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Engineering Intern \u2013 Gen AI for FP&A Platform",
+   "org": "Drivetrain",
+   "location": "USA"
+  },
+  "solutions engineer|infisical|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Solutions Engineer",
+   "org": "infisical",
+   "location": "USA"
+  },
+  "lead product owner, finance applications|harvey|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Lead Product Owner, Finance Applications",
+   "org": "Harvey",
+   "location": "USA"
+  },
+  "senior product analyst - tiki solitaire tripeaks|scopely|canada": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Product Analyst - Tiki Solitaire Tripeaks",
+   "org": "Scopely",
+   "location": "Canada"
+  },
+  "strategic account executive - growth|kasada|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Strategic Account Executive - Growth",
+   "org": "Kasada",
+   "location": "USA"
+  },
+  "associate director, regional access - central region|mirum pharmaceuticals|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Associate Director, Regional Access - Central Region",
+   "org": "Mirum Pharmaceuticals",
+   "location": "USA"
+  },
+  "senior cloud security engineer|wellth|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Cloud Security Engineer",
+   "org": "Wellth",
+   "location": "USA"
+  },
+  "backend engineer|drivetrain|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Backend Engineer",
+   "org": "Drivetrain",
+   "location": "USA"
+  },
+  "enterprise account executive|infisical|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "infisical",
+   "location": "USA"
+  },
+  "new business account executive (benelux)|twilio|ireland, spain, uk": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "New Business Account Executive (Benelux)",
+   "org": "Twilio",
+   "location": "Ireland, Spain, UK"
+  },
+  "director, new business sales north|twilio|uk": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Director, New Business Sales North",
+   "org": "Twilio",
+   "location": "UK"
+  },
+  "customer success manager - dutch & english speaker|instructure|hungary, uk": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Customer Success Manager - Dutch & English Speaker",
+   "org": "Instructure",
+   "location": "Hungary, UK"
+  },
+  "sales engineer, se desk- mexico|samsara|mexico": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Sales Engineer, SE Desk- Mexico",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "forward deployed engineer - curveglass|ae studio|uae": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Forward Deployed Engineer - Curveglass",
+   "org": "AE Studio",
+   "location": "UAE"
+  },
+  "curriculum developer|tailscale|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Curriculum Developer",
+   "org": "Tailscale",
+   "location": "USA"
+  },
+  "ai agent engineer - us remote|trm labs|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "AI Agent Engineer - US Remote",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "senior product manager, federal|armada|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Product Manager, Federal",
+   "org": "Armada",
+   "location": "USA"
+  },
+  "engineering manager, product engineering|trm labs|usa": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Engineering Manager, Product Engineering",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "underwriter, mortgages|neo financial|canada": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Underwriter, Mortgages",
+   "org": "Neo Financial",
+   "location": "Canada"
   }
  }
 }

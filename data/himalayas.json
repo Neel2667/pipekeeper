@@ -3,21 +3,69 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-26T09:57:13+00:00",
+ "collected_at": "2026-12-26T16:24:17+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2346,
+ "total_tracked": 2366,
  "jobs": [
   {
-   "title": "PROGRAM MANAGER, TECHNICAL ASSISTANCE (3587)",
-   "org": "OCHIN",
+   "title": "Vendedores en Medell\u00edn",
+   "org": "EMTELCO S.A.",
+   "location": "Colombia",
+   "detail": "$1,745,000\u2013$2,605,000/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Men\u2019s U16 National Team Head Coach /Entra\u00eeneur(e)-chef de l'\u00e9quipe nationale mas",
+   "org": "Canada Soccer",
+   "location": "Canada",
+   "detail": "$36,000\u2013$36,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "org": "Mindrift",
+   "location": "Peru",
+   "detail": "$5\u2013$5/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Clinical Practicum & Internship Student",
+   "org": "Virtual Peace of Mind",
+   "location": "United States",
+   "detail": "Intern",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Outbound Sales Development Representative USA",
+   "org": "TripleTen",
+   "location": "United States",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "CDA II",
+   "org": "Syneos Health India Private Limited",
+   "location": "India",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)",
+   "org": "Travoom",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Remote Assistant Sales Manager",
+   "title": "Insurance Client Services Associate - Remote",
    "org": "AO Central",
    "location": "United States",
    "detail": "Full Time",
@@ -25,92 +73,39 @@
    "new_this_run": true
   },
   {
-   "title": "Protection Services Representative - Remote",
-   "org": "AO Central",
+   "title": "Active Directory Engineer",
+   "org": "Leidos",
+   "location": "United States",
+   "detail": "$60,900\u2013$110,450/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Record POV Videos with Your Phone",
+   "org": "Mindrift",
+   "location": "Slovakia",
+   "detail": "$5\u2013$5/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "ABX Manager, Mid-Market and Experiences",
+   "org": "OfficeSpace Software",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Sales Manager AMEA",
-   "org": "Freightos",
-   "location": "China",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Platform Engineer",
-   "org": "eSimplicity",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Home-Based Member Services Representative",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Part-Time Client Relations Representative - Remote",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Remote Benefits Enrollment Advisor",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Remote Client Service Representative (Training Provided)",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Remote Benefits Sales Representative",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Inside Sales Development Representative, Simulation and 3D",
-   "org": "Blackshark.ai",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Member Care Supervisor - Work From Home",
-   "org": "AO Central",
-   "location": "United States",
-   "detail": "Full Time",
+   "title": "Vendedor Call Center // Teletrabajo // Medell\u00edn",
+   "org": "EMTELCO S.A.",
+   "location": "Colombia",
+   "detail": "$1,745,000\u2013$2,200,000/m",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-11T03:26:55+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-11T20:51:51+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-26T09:57:13+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-26T16:24:17+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -16778,6 +16778,146 @@
    "last_seen": "2026-12-26T09:57:13+00:00",
    "title": "Senior Ruby on Rails Engineer",
    "org": "Capital Technology Group",
+   "location": "United States"
+  },
+  "vendedores en medell\u00edn|emtelco s.a.|colombia": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Vendedores en Medell\u00edn",
+   "org": "EMTELCO S.A.",
+   "location": "Colombia"
+  },
+  "men\u2019s u16 national team head coach /entra\u00eeneur(e)-chef de l'\u00e9quipe nationale mas|canada soccer|canada": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Men\u2019s U16 National Team Head Coach /Entra\u00eeneur(e)-chef de l'\u00e9quipe nationale mas",
+   "org": "Canada Soccer",
+   "location": "Canada"
+  },
+  "record first-person videos of everyday tasks|mindrift|peru": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "org": "Mindrift",
+   "location": "Peru"
+  },
+  "clinical practicum & internship student|virtual peace of mind|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Clinical Practicum & Internship Student",
+   "org": "Virtual Peace of Mind",
+   "location": "United States"
+  },
+  "outbound sales development representative usa|tripleten|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Outbound Sales Development Representative USA",
+   "org": "TripleTen",
+   "location": "United States"
+  },
+  "cda ii|syneos health india private limited|india": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "CDA II",
+   "org": "Syneos Health India Private Limited",
+   "location": "India"
+  },
+  "principal blockchain & cryptocurrency exchange architect (rust / solana)|travoom|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)",
+   "org": "Travoom",
+   "location": "United States"
+  },
+  "insurance client services associate - remote|ao central|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Insurance Client Services Associate - Remote",
+   "org": "AO Central",
+   "location": "United States"
+  },
+  "active directory engineer|leidos|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Active Directory Engineer",
+   "org": "Leidos",
+   "location": "United States"
+  },
+  "record pov videos with your phone|mindrift|slovakia": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Record POV Videos with Your Phone",
+   "org": "Mindrift",
+   "location": "Slovakia"
+  },
+  "abx manager, mid-market and experiences|officespace software|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "ABX Manager, Mid-Market and Experiences",
+   "org": "OfficeSpace Software",
+   "location": "United States"
+  },
+  "vendedor call center // teletrabajo // medell\u00edn|emtelco s.a.|colombia": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Vendedor Call Center // Teletrabajo // Medell\u00edn",
+   "org": "EMTELCO S.A.",
+   "location": "Colombia"
+  },
+  "senior account manager, additives - north america (us)|clariant se|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Senior Account Manager, Additives - North America (US)",
+   "org": "Clariant SE",
+   "location": "United States"
+  },
+  "remote client relations manager|ao central|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Remote Client Relations Manager",
+   "org": "AO Central",
+   "location": "United States"
+  },
+  "record pov videos at home, flexible schedule|mindrift|georgia": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Record POV videos at home, flexible schedule",
+   "org": "Mindrift",
+   "location": "Georgia"
+  },
+  "digital construction specialist|buildots|united kingdom": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Digital Construction Specialist",
+   "org": "Buildots",
+   "location": "United Kingdom"
+  },
+  "application developer, mobile (flutter)|postmedia network inc.|canada": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Application Developer, Mobile (Flutter)",
+   "org": "Postmedia Network Inc.",
+   "location": "Canada"
+  },
+  "record first-person videos of everyday tasks|mindrift|kazakhstan": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "org": "Mindrift",
+   "location": "Kazakhstan"
+  },
+  "agente call center (catal\u00e1n o gallego) \u2013 trabajo remoto 36hrs a la semana|intelcia|colombia": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Agente Call Center (Catal\u00e1n o Gallego) \u2013 Trabajo Remoto 36hrs a la semana",
+   "org": "Intelcia",
+   "location": "Colombia"
+  },
+  "remote client benefits consultant|ao central|united states": {
+   "first_seen": "2026-12-26T16:24:17+00:00",
+   "last_seen": "2026-12-26T16:24:17+00:00",
+   "title": "Remote Client Benefits Consultant",
+   "org": "AO Central",
    "location": "United States"
   }
  }
