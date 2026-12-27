@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-27T07:14:02+00:00",
+ "collected_at": "2026-12-27T14:38:30+00:00",
  "jobs_on_board": 50,
  "new_this_run": 39,
- "total_tracked": 4177,
+ "total_tracked": 4216,
  "jobs": [
   {
-   "title": "Territory Manager (Mount Gambier)",
-   "org": "Halter",
-   "location": "Australia",
+   "title": "Mechanical II",
+   "org": "CannonDesign",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172072-territory-manager-mount-gambier-2",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/172161-mechanical-ii",
+   "new_this_run": true
   },
   {
-   "title": "Enterprise Support Engineer, APAC",
-   "org": "Jamf",
-   "location": "Australia",
+   "title": "Director of Innovation, New Ventures",
+   "org": "Bobbie",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Risk Program Manager",
+   "org": "Boulevard",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172159-risk-program-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Digital Product Design Lead",
+   "org": "Bobbie",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Personal Lines Account Manager",
+   "org": "IMA Financial Group",
+   "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/172071-enterprise-support-engineer-apac-2",
+   "url": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Firm-wide Science and Tech Market Leader",
+   "org": "CannonDesign",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Manager",
+   "org": "Orennia",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172153-account-manager-30",
+   "new_this_run": true
+  },
+  {
+   "title": "National Real Estate Practice Leader",
+   "org": "IMA Financial Group",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2",
+   "new_this_run": true
+  },
+  {
+   "title": "AI Engineer, Customer Experience",
+   "org": "Boulevard",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Executive - US, Remote",
+   "org": "Eleos Health",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172149-account-executive-us-remote-2",
    "new_this_run": false
   },
   {
-   "title": "Manager, Client Analytics Partnerships",
-   "org": "StackAdapt",
-   "location": "Singapore",
+   "title": "Technical Director UK&I",
+   "org": "Ajax Systems",
+   "location": "Ireland, UK",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/172069-manager-client-analytics-partnerships-2",
+   "url": "https://jobicy.com/jobs/172148-technical-director-uk-i",
    "new_this_run": true
   },
   {
-   "title": "Business Development Executive (Shepparton)",
-   "org": "Halter",
-   "location": "Australia",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172070-business-development-executive-shepparton-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Clinical Project Manager",
-   "org": "Precision Medicine Group",
-   "location": "China",
+   "title": "Senior Automation & Process Specialist (pooling)",
+   "org": "Thumbtack",
+   "location": "Philippines",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172068-senior-clinical-project-manager-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Junior Financial Controller",
-   "org": "Nivoda",
-   "location": "Spain, Sweden, UK",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/172067-junior-financial-controller",
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Engineer, EMEA",
-   "org": "Socket",
-   "location": "Denmark, Portugal, UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172066-sales-engineer-emea-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Clinical Research Associate",
-   "org": "Precision Medicine Group",
-   "location": "Australia",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172065-clinical-research-associate-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Manager, Fulfilment",
-   "org": "Nivoda",
-   "location": "Netherlands, UK, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172064-senior-product-manager-fulfilment-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Support Engineer I | UK",
-   "org": "ExtraHop",
-   "location": "UK",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172063-support-engineer-i-uk-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Director - Specialty Fibers",
-   "org": "Quince",
-   "location": "Italy, UK",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172061-director-specialty-fibers-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Safety Engineer (Backend Leaning)",
-   "org": "Elevenlabs",
-   "location": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-13T17:40:22+00:00",
-   "jobs": 50,
-   "new": 48
-  },
   {
    "at": "2026-12-14T07:53:04+00:00",
    "jobs": 50,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-27T07:14:02+00:00",
+   "jobs": 50,
+   "new": 39
+  },
+  {
+   "at": "2026-12-27T14:38:30+00:00",
    "jobs": 50,
    "new": 39
   }
@@ -3146,7 +3146,7 @@
   },
   "community field strategist- uk|huntress|uk": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-11-18T21:56:23+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Community Field Strategist- UK",
    "org": "Huntress",
    "location": "UK"
@@ -7549,7 +7549,7 @@
   },
   "account executive - us, remote|eleos health|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Account Executive - US, Remote",
    "org": "Eleos Health",
    "location": "USA"
@@ -7857,7 +7857,7 @@
   },
   "account executive|thinkific|canada": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Account Executive",
    "org": "Thinkific",
    "location": "Canada"
@@ -8438,7 +8438,7 @@
   },
   "strategic sales director, emea|cresta|uk": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Strategic Sales Director, EMEA",
    "org": "Cresta",
    "location": "UK"
@@ -8501,7 +8501,7 @@
   },
   "major account executive, uk public sector|gitlab|uk": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Major Account Executive, UK Public Sector",
    "org": "GitLab",
    "location": "UK"
@@ -8578,7 +8578,7 @@
   },
   "major account executive|gitlab|germany": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Major Account Executive",
    "org": "GitLab",
    "location": "Germany"
@@ -8676,7 +8676,7 @@
   },
   "strategic account executive (dach)|datadog|austria, germany, poland": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Strategic Account Executive (DACH)",
    "org": "Datadog",
    "location": "Austria, Germany, Poland"
@@ -8718,7 +8718,7 @@
   },
   "senior solutions architect (singapore)|gitlab|singapore": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Senior Solutions Architect (Singapore)",
    "org": "GitLab",
    "location": "Singapore"
@@ -8739,7 +8739,7 @@
   },
   "senior solutions architect|gitlab|south korea": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Senior Solutions Architect",
    "org": "GitLab",
    "location": "South Korea"
@@ -8753,7 +8753,7 @@
   },
   "senior professional services engineer, japan|gitlab|japan": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Senior Professional Services Engineer, Japan",
    "org": "GitLab",
    "location": "Japan"
@@ -9173,7 +9173,7 @@
   },
   "analyst - french speaking|cision|uk": {
    "first_seen": "2026-11-27T02:10:24+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
    "title": "Analyst - FRENCH speaking",
    "org": "Cision",
    "location": "UK"
@@ -29596,6 +29596,279 @@
    "title": "Growth Marketing Manager (Lifecycle)",
    "org": "Phantom",
    "location": "USA"
+  },
+  "mechanical ii|cannondesign|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Mechanical II",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "director of innovation, new ventures|bobbie|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Director of Innovation, New Ventures",
+   "org": "Bobbie",
+   "location": "USA"
+  },
+  "risk program manager|boulevard|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Risk Program Manager",
+   "org": "Boulevard",
+   "location": "USA"
+  },
+  "digital product design lead|bobbie|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Digital Product Design Lead",
+   "org": "Bobbie",
+   "location": "USA"
+  },
+  "personal lines account manager|ima financial group|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Personal Lines Account Manager",
+   "org": "IMA Financial Group",
+   "location": "USA"
+  },
+  "firm-wide science and tech market leader|cannondesign|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Firm-wide Science and Tech Market Leader",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "account manager|orennia|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Account Manager",
+   "org": "Orennia",
+   "location": "USA"
+  },
+  "national real estate practice leader|ima financial group|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "National Real Estate Practice Leader",
+   "org": "IMA Financial Group",
+   "location": "USA"
+  },
+  "ai engineer, customer experience|boulevard|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "AI Engineer, Customer Experience",
+   "org": "Boulevard",
+   "location": "USA"
+  },
+  "technical director uk&i|ajax systems|ireland, uk": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Technical Director UK&I",
+   "org": "Ajax Systems",
+   "location": "Ireland, UK"
+  },
+  "senior automation & process specialist (pooling)|thumbtack|philippines": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Senior Automation & Process Specialist (pooling)",
+   "org": "Thumbtack",
+   "location": "Philippines"
+  },
+  "strategic account executive, iberia|cresta|spain": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Strategic Account Executive, Iberia",
+   "org": "Cresta",
+   "location": "Spain"
+  },
+  "emea marketing manager|cresta|spain, uk": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "EMEA Marketing Manager",
+   "org": "Cresta",
+   "location": "Spain, UK"
+  },
+  "hr operations executive|bjak|singapore": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "HR Operations Executive",
+   "org": "BJAK",
+   "location": "Singapore"
+  },
+  "people operations coordinator|bjak|china": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "People Operations Coordinator",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "people operations associate - regional|bjak|china": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "People Operations Associate - Regional",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "people operations specialist - regional|bjak|hong kong": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "People Operations Specialist - Regional",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "customer success manager|thinkific|canada": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Customer Success Manager",
+   "org": "Thinkific",
+   "location": "Canada"
+  },
+  "member of technical staff - security eng.|prime intellect|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Member of Technical Staff - Security Eng.",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "account director|orennia|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Account Director",
+   "org": "Orennia",
+   "location": "USA"
+  },
+  "solutions engineer|neo4j|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Solutions Engineer",
+   "org": "Neo4j",
+   "location": "USA"
+  },
+  "sr. site reliability engineer|serve robotics|canada, usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Sr. Site Reliability Engineer",
+   "org": "Serve Robotics",
+   "location": "Canada, USA"
+  },
+  "lead engineer (us)|bjak|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Lead Engineer (US)",
+   "org": "BJAK",
+   "location": "USA"
+  },
+  "freelance motion designer|hush|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Freelance Motion Designer",
+   "org": "HUSH",
+   "location": "USA"
+  },
+  "strategic partnerships|abby care|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Strategic Partnerships",
+   "org": "Abby Care",
+   "location": "USA"
+  },
+  "research engineer - rl infrastructure|prime intellect|usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Research Engineer - RL Infrastructure",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "senior technical account manager (emea)|clickup|ireland, uk": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Senior Technical Account Manager (EMEA)",
+   "org": "ClickUp",
+   "location": "Ireland, UK"
+  },
+  "strategic account executive netherlands|gitlab|netherlands": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Strategic Account Executive Netherlands",
+   "org": "GitLab",
+   "location": "Netherlands"
+  },
+  "lead customer advocacy manager, apj|gitlab|australia, singapore": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Lead Customer Advocacy Manager, APJ",
+   "org": "GitLab",
+   "location": "Australia, Singapore"
+  },
+  "field cto|gitlab|australia, singapore": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Field CTO",
+   "org": "GitLab",
+   "location": "Australia, Singapore"
+  },
+  "head of finance|bjak|hong kong": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Head of Finance",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "incident escalations manager|ping identity|uk": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Incident Escalations Manager",
+   "org": "Ping Identity",
+   "location": "UK"
+  },
+  "senior technical program manager|armada|norway": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Senior Technical Program Manager",
+   "org": "Armada",
+   "location": "Norway"
+  },
+  "business unit head, vietnam|bjak|vietnam": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Business Unit Head, Vietnam",
+   "org": "BJAK",
+   "location": "Vietnam"
+  },
+  "director, sales engineering (southern europe)|ping identity|france": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Director, Sales Engineering (Southern Europe)",
+   "org": "Ping Identity",
+   "location": "France"
+  },
+  "security engineer, offensive security|dropbox|mexico": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Security Engineer, Offensive Security",
+   "org": "Dropbox",
+   "location": "Mexico"
+  },
+  "account manager (remote - mexico)|housecall pro|mexico": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Account Manager (Remote - Mexico)",
+   "org": "Housecall Pro",
+   "location": "Mexico"
+  },
+  "community field strategist - ireland|huntress|europe": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Community Field Strategist - Ireland",
+   "org": "Huntress",
+   "location": "Europe"
+  },
+  "accounting manager|customer.io|latam, canada, usa": {
+   "first_seen": "2026-12-27T14:38:30+00:00",
+   "last_seen": "2026-12-27T14:38:30+00:00",
+   "title": "Accounting Manager",
+   "org": "Customer.io",
+   "location": "LATAM, Canada, USA"
   }
  }
 }
