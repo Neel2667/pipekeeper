@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-27T00:47:20+00:00",
+ "collected_at": "2026-12-27T07:14:02+00:00",
  "jobs_on_board": 50,
- "new_this_run": 44,
- "total_tracked": 4138,
+ "new_this_run": 39,
+ "total_tracked": 4177,
  "jobs": [
   {
-   "title": "Technical Product Manager - AI Stockbroking",
-   "org": "BJAK",
-   "location": "Vietnam",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171995-technical-product-manager-ai-stockbroking",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Product Manager - AI Investing",
-   "org": "BJAK",
+   "title": "Territory Manager (Mount Gambier)",
+   "org": "Halter",
    "location": "Australia",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171994-technical-product-manager-ai-investing",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Product Manager - AI Neobank",
-   "org": "BJAK",
-   "location": "Australia",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171993-technical-product-manager-ai-neobank",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Product Lead - AI Finance",
-   "org": "BJAK",
-   "location": "Vietnam",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171992-technical-product-lead-ai-finance",
-   "new_this_run": true
+   "url": "https://jobicy.com/jobs/172072-territory-manager-mount-gambier-2",
+   "new_this_run": false
   },
   {
-   "title": "Technical Product Manager - AI Finance",
-   "org": "BJAK",
+   "title": "Enterprise Support Engineer, APAC",
+   "org": "Jamf",
    "location": "Australia",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171991-technical-product-manager-ai-finance",
+   "url": "https://jobicy.com/jobs/172071-enterprise-support-engineer-apac-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Manager, Client Analytics Partnerships",
+   "org": "StackAdapt",
+   "location": "Singapore",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172069-manager-client-analytics-partnerships-2",
    "new_this_run": true
   },
   {
-   "title": "CEO - AI Stockbroking",
-   "org": "BJAK",
+   "title": "Business Development Executive (Shepparton)",
+   "org": "Halter",
+   "location": "Australia",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172070-business-development-executive-shepparton-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Clinical Project Manager",
+   "org": "Precision Medicine Group",
    "location": "China",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171990-ceo-ai-stockbroking",
-   "new_this_run": true
-  },
-  {
-   "title": "CEO - AI Investing",
-   "org": "BJAK",
-   "location": "China",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171989-ceo-ai-investing",
-   "new_this_run": true
-  },
-  {
-   "title": "CEO - AI Neobank",
-   "org": "BJAK",
-   "location": "Hong Kong",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171988-ceo-ai-neobank",
-   "new_this_run": true
-  },
-  {
-   "title": "CEO - AI Finance",
-   "org": "BJAK",
-   "location": "Hong Kong",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171987-ceo-ai-finance",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Lead - AI Stockbroking",
-   "org": "BJAK",
-   "location": "Hong Kong",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171986-product-lead-ai-stockbroking",
+   "url": "https://jobicy.com/jobs/172068-senior-clinical-project-manager-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Junior Financial Controller",
+   "org": "Nivoda",
+   "location": "Spain, Sweden, UK",
+   "detail": "Entry-Level, Junior",
+   "url": "https://jobicy.com/jobs/172067-junior-financial-controller",
    "new_this_run": true
   },
   {
-   "title": "Staff Product Security Engineer (Security)",
-   "org": "Phantom",
-   "location": "Canada, UK, USA",
+   "title": "Sales Engineer, EMEA",
+   "org": "Socket",
+   "location": "Denmark, Portugal, UK",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
+   "url": "https://jobicy.com/jobs/172066-sales-engineer-emea-3",
    "new_this_run": true
   },
   {
-   "title": "Regional Partner Manager \u2013 Reseller, AMER",
-   "org": "LastPass",
-   "location": "USA",
+   "title": "Clinical Research Associate",
+   "org": "Precision Medicine Group",
+   "location": "Australia",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172065-clinical-research-associate-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Manager, Fulfilment",
+   "org": "Nivoda",
+   "location": "Netherlands, UK, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172064-senior-product-manager-fulfilment-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Support Engineer I | UK",
+   "org": "ExtraHop",
+   "location": "UK",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172063-support-engineer-i-uk-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Director - Specialty Fibers",
+   "org": "Quince",
+   "location": "Italy, UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172061-director-specialty-fibers-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Safety Engineer (Backend Leaning)",
+   "org": "Elevenlabs",
+   "location": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171983-regional-partner-manager-reseller-amer",
+   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-13T02:53:33+00:00",
-   "jobs": 50,
-   "new": 47
-  },
   {
    "at": "2026-12-13T17:40:22+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-27T00:47:20+00:00",
    "jobs": 50,
    "new": 44
+  },
+  {
+   "at": "2026-12-27T07:14:02+00:00",
+   "jobs": 50,
+   "new": 39
   }
  ],
  "jobs_seen": {
@@ -7066,7 +7066,7 @@
   },
   "software engineer|policyme|canada": {
    "first_seen": "2026-11-24T10:55:00+00:00",
-   "last_seen": "2026-11-24T10:55:00+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Software Engineer",
    "org": "PolicyMe",
    "location": "Canada"
@@ -7395,7 +7395,7 @@
   },
   "senior threat intelligence specialist ii (protective security)|coreweave|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Threat Intelligence Specialist II (Protective Security)",
    "org": "CoreWeave",
    "location": "USA"
@@ -8368,7 +8368,7 @@
   },
   "staff software engineer, performance- weights & biases|coreweave|usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Staff Software Engineer, Performance- Weights & Biases",
    "org": "CoreWeave",
    "location": "USA"
@@ -8403,7 +8403,7 @@
   },
   "staff business systems engineer \u2013 tax technology|coreweave|usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Staff Business Systems Engineer \u2013 Tax Technology",
    "org": "CoreWeave",
    "location": "USA"
@@ -8445,7 +8445,7 @@
   },
   "senior data analyst (customer success operations)|docplanner|spain": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Data Analyst (Customer Success Operations)",
    "org": "Docplanner",
    "location": "Spain"
@@ -8704,7 +8704,7 @@
   },
   "account director, southern europe - public sector|trm labs|italy": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Account Director, Southern Europe - Public Sector",
    "org": "TRM Labs",
    "location": "Italy"
@@ -8725,7 +8725,7 @@
   },
   "senior clinical project manager|precision medicine group|china": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Clinical Project Manager",
    "org": "Precision Medicine Group",
    "location": "China"
@@ -8844,7 +8844,7 @@
   },
   "non-executive director (cyprus)|ruby labs|cyprus": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Non-Executive Director (Cyprus)",
    "org": "Ruby Labs",
    "location": "Cyprus"
@@ -8921,7 +8921,7 @@
   },
   "enterprise support engineer, apac|jamf|australia": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Enterprise Support Engineer, APAC",
    "org": "Jamf",
    "location": "Australia"
@@ -9026,7 +9026,7 @@
   },
   "senior forward deployed engineer \u2014 full stack & ai|oowlish technology|argentina, brazil": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Forward Deployed Engineer \u2014 Full Stack & AI",
    "org": "Oowlish Technology",
    "location": "Argentina, Brazil"
@@ -9166,7 +9166,7 @@
   },
   "territory manager (mount gambier)|halter|australia": {
    "first_seen": "2026-11-27T02:10:24+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Territory Manager (Mount Gambier)",
    "org": "Halter",
    "location": "Australia"
@@ -29323,6 +29323,279 @@
    "title": "Senior/Staff Site Reliability Engineer (Server Infrastructure)",
    "org": "Nebius",
    "location": "Czechia, Finland, Germany, Netherlands, UK"
+  },
+  "manager, client analytics partnerships|stackadapt|singapore": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Manager, Client Analytics Partnerships",
+   "org": "StackAdapt",
+   "location": "Singapore"
+  },
+  "business development executive (shepparton)|halter|australia": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Business Development Executive (Shepparton)",
+   "org": "Halter",
+   "location": "Australia"
+  },
+  "junior financial controller|nivoda|spain, sweden, uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Junior Financial Controller",
+   "org": "Nivoda",
+   "location": "Spain, Sweden, UK"
+  },
+  "sales engineer, emea|socket|denmark, portugal, uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Sales Engineer, EMEA",
+   "org": "Socket",
+   "location": "Denmark, Portugal, UK"
+  },
+  "clinical research associate|precision medicine group|australia": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Clinical Research Associate",
+   "org": "Precision Medicine Group",
+   "location": "Australia"
+  },
+  "senior product manager, fulfilment|nivoda|netherlands, uk, usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Product Manager, Fulfilment",
+   "org": "Nivoda",
+   "location": "Netherlands, UK, USA"
+  },
+  "support engineer i | uk|extrahop|uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Support Engineer I | UK",
+   "org": "ExtraHop",
+   "location": "UK"
+  },
+  "director - specialty fibers|quince|italy, uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Director - Specialty Fibers",
+   "org": "Quince",
+   "location": "Italy, UK"
+  },
+  "safety engineer (backend leaning)|elevenlabs|hungary, ireland, poland, spain, switzerland, uk, usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Safety Engineer (Backend Leaning)",
+   "org": "Elevenlabs",
+   "location": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA"
+  },
+  "gtm systems architect - apac|elevenlabs|australia": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "GTM Systems Architect - APAC",
+   "org": "Elevenlabs",
+   "location": "Australia"
+  },
+  "infrastructure security engineer|elevenlabs|belgium, bulgaria, croatia, czechia, denmark, hungary, ireland, italy, netherlands, poland, portugal, spain, sweden, uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Infrastructure Security Engineer",
+   "org": "Elevenlabs",
+   "location": "Belgium, Bulgaria, Croatia, Czechia, Denmark, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Spain, Sweden, UK"
+  },
+  "full-stack engineer|elevenlabs|bulgaria, germany, ireland, netherlands, spain, uk, usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Full-Stack Engineer",
+   "org": "Elevenlabs",
+   "location": "Bulgaria, Germany, Ireland, Netherlands, Spain, UK, USA"
+  },
+  "business analyst (mexico based) - global services company|truelogic|mexico": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Business Analyst (Mexico Based) - Global Services Company",
+   "org": "Truelogic",
+   "location": "Mexico"
+  },
+  "senior business value engineer | germany | remote|grafana labs|germany": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Business Value Engineer | Germany | Remote",
+   "org": "Grafana Labs",
+   "location": "Germany"
+  },
+  "regional sales director, dach|keyfactor, inc.|germany": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Regional Sales Director, DACH",
+   "org": "Keyfactor, Inc.",
+   "location": "Germany"
+  },
+  "senior data engineer, datacraft team|bloomreach|slovakia": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Data Engineer, Datacraft team",
+   "org": "Bloomreach",
+   "location": "Slovakia"
+  },
+  "enterprise account executive|axion|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Axion",
+   "location": "USA"
+  },
+  "staff site reliability engineer|flosports, inc.|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Staff Site Reliability Engineer",
+   "org": "FloSports, Inc.",
+   "location": "USA"
+  },
+  "director of strategic finance|edb|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Director of Strategic Finance",
+   "org": "EDB",
+   "location": "USA"
+  },
+  "northwest community manager (seattle, portland, los angeles, or bay area)|mem global|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Northwest Community Manager (Seattle, Portland, Los Angeles, or Bay Area)",
+   "org": "Mem Global",
+   "location": "USA"
+  },
+  "senior it manager|policyme|canada": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior IT Manager",
+   "org": "PolicyMe",
+   "location": "Canada"
+  },
+  "technical consultant, d365 finance & operations|long view systems|canada": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Technical Consultant, D365 Finance & Operations",
+   "org": "Long View Systems",
+   "location": "Canada"
+  },
+  "design engineer - uk|ashby|uk": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Design Engineer - UK",
+   "org": "Ashby",
+   "location": "UK"
+  },
+  "senior forward deployed engineer \u2014 data engineering & ai|oowlish technology|brazil": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Forward Deployed Engineer \u2014 Data Engineering & AI",
+   "org": "Oowlish Technology",
+   "location": "Brazil"
+  },
+  "design engineer - eu|ashby|croatia, estonia, germany, ireland, italy, portugal, romania, spain, sweden, switzerland": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Design Engineer - EU",
+   "org": "Ashby",
+   "location": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland"
+  },
+  "freelance - data annotation specialist all languages (100% remote within europe)|docplanner|europe": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
+   "org": "Docplanner",
+   "location": "Europe"
+  },
+  "assistant vip relationship manager|okx|poland": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Assistant VIP Relationship Manager",
+   "org": "OKX",
+   "location": "Poland"
+  },
+  "data sales director, south korea|iceye|south korea": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Data Sales Director, South Korea",
+   "org": "ICEYE",
+   "location": "South Korea"
+  },
+  "full stack web engineer (python & react)|oowlish technology|argentina, brazil, mexico": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Full Stack Web Engineer (Python & React)",
+   "org": "Oowlish Technology",
+   "location": "Argentina, Brazil, Mexico"
+  },
+  "recruiting operations manager|chainguard|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Recruiting Operations Manager",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "staff ux researcher|phantom|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Staff UX Researcher",
+   "org": "Phantom",
+   "location": "USA"
+  },
+  "program manager, digital project|gridunity|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Program Manager, DIGITAL Project",
+   "org": "GridUnity",
+   "location": "USA"
+  },
+  "privacy counsel|instacart|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Privacy Counsel",
+   "org": "Instacart",
+   "location": "USA"
+  },
+  "public sector account executive - civilian|chainguard|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Public Sector Account Executive - Civilian",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "technical solution analyst|gridunity|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Technical Solution Analyst",
+   "org": "GridUnity",
+   "location": "USA"
+  },
+  "machine learning phd intern, economics|instacart|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Machine Learning PhD Intern, Economics",
+   "org": "Instacart",
+   "location": "USA"
+  },
+  "gtm strategy and operations, senior manager|chainguard|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "GTM Strategy and Operations, Senior Manager",
+   "org": "Chainguard",
+   "location": "USA"
+  },
+  "implementations configuration specialist - canada|autofi|canada": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Implementations Configuration Specialist - Canada",
+   "org": "AutoFi",
+   "location": "Canada"
+  },
+  "growth marketing manager (lifecycle)|phantom|usa": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Growth Marketing Manager (Lifecycle)",
+   "org": "Phantom",
+   "location": "USA"
   }
  }
 }

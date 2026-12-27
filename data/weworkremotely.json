@@ -3,11 +3,59 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-27T00:47:20+00:00",
+ "collected_at": "2026-12-27T07:14:02+00:00",
  "jobs_on_board": 25,
- "new_this_run": 0,
- "total_tracked": 254,
+ "new_this_run": 5,
+ "total_tracked": 259,
  "jobs": [
+  {
+   "title": "Senior Shopify Developer (Remote + Flexible)",
+   "org": "Storetasker",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": false
+  },
+  {
+   "title": "Senior AI Creative Innovator (Paid Ads)",
+   "org": "OKX",
+   "location": null,
+   "detail": "Front-End Programming",
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Consultant - SAP Service Delivery Manager",
+   "org": "Nagarro",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Events Lead, Product & Financial Services",
+   "org": "Stripe",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Word Press / WooCommerce Engineer",
+   "org": "HR \u00e0 la carte",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Site Reliability Engineer - FedRAMP",
+   "org": "Bitwarden",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
   {
    "title": "Staff Technical Program Manager (R14286)",
    "org": "Oportun",
@@ -55,62 +103,9 @@
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "Sr Director, Engineering",
-   "org": "BeyondTrust",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Head of Tax Information Reporting",
-   "org": "OKX",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Head of Tax Information Reporting",
-   "org": "OKX",
-   "location": null,
-   "detail": "Front-End Programming",
-   "url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Client Success Manager",
-   "org": "Maven Clinic",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "VP of Engineering",
-   "org": "Oscilar",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior iOS Engineer",
-   "org": "Tilt",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-13T02:53:33+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-12-13T17:40:21+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-27T00:47:20+00:00",
    "jobs": 25,
    "new": 0
+  },
+  {
+   "at": "2026-12-27T07:14:02+00:00",
+   "jobs": 25,
+   "new": 5
   }
  ],
  "jobs_seen": {
@@ -654,7 +654,7 @@
   },
   "senior shopify developer (remote + flexible)|storetasker|": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-11-29T01:15:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Shopify Developer (Remote + Flexible)",
    "org": "Storetasker",
    "location": null
@@ -1942,14 +1942,14 @@
   },
   "senior application security engineer|paxos|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Application Security Engineer",
    "org": "Paxos",
    "location": null
   },
   "applied scientist, foundation models|one|": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Applied Scientist, Foundation Models",
    "org": "ONE",
    "location": null
@@ -2026,114 +2026,149 @@
   },
   "principal engineer, network software (traffic & modeling)|vultr|": {
    "first_seen": "2026-12-25T17:44:49+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Principal Engineer, Network Software (Traffic & Modeling)",
    "org": "Vultr",
    "location": null
   },
   "qa automation engineer|sardine|": {
    "first_seen": "2026-12-25T17:44:49+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "QA Automation Engineer",
    "org": "Sardine",
    "location": null
   },
   "senior client success manager|maven clinic|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Client Success Manager",
    "org": "Maven Clinic",
    "location": null
   },
   "vp of engineering|oscilar|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "VP of Engineering",
    "org": "Oscilar",
    "location": null
   },
   "senior ios engineer|tilt|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior iOS Engineer",
    "org": "Tilt",
    "location": null
   },
   "senior product partnerships manager (remote within usa or canada)|duckduckgo|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Product Partnerships Manager (Remote within USA or Canada)",
    "org": "DuckDuckGo",
    "location": null
   },
   "engineering manager - ai agents (agent platform, llms, evals)|oscilar|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
    "org": "Oscilar",
    "location": null
   },
   "principal engineer, network security|vultr|": {
    "first_seen": "2026-12-25T22:54:18+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Principal Engineer, Network Security",
    "org": "Vultr",
    "location": null
   },
   "institutional relationship management|okx|": {
    "first_seen": "2026-12-26T09:57:13+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Institutional Relationship Management",
    "org": "OKX",
    "location": null
   },
   "sr director, engineering|beyondtrust|": {
    "first_seen": "2026-12-26T09:57:13+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Sr Director, Engineering",
    "org": "BeyondTrust",
    "location": null
   },
   "head of tax information reporting|okx|": {
    "first_seen": "2026-12-26T09:57:13+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Head of Tax Information Reporting",
    "org": "OKX",
    "location": null
   },
   "mlro, indonesia|okx|": {
    "first_seen": "2026-12-26T16:24:17+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "MLRO, Indonesia",
    "org": "OKX",
    "location": null
   },
   "staff technical program manager (r14286)|oportun|": {
    "first_seen": "2026-12-26T20:53:03+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Staff Technical Program Manager (R14286)",
    "org": "Oportun",
    "location": null
   },
   "software engineer ii, epd ads|pinterest|": {
    "first_seen": "2026-12-26T20:53:03+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Software Engineer II, EPD Ads",
    "org": "Pinterest",
    "location": null
   },
   "senior value engineer - public sector|celonis|": {
    "first_seen": "2026-12-26T20:53:03+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Senior Value Engineer - Public Sector",
    "org": "Celonis",
    "location": null
   },
   "software engineer ii, ai experience (remote eligible)|smartsheet|": {
    "first_seen": "2026-12-26T20:53:03+00:00",
-   "last_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
    "title": "Software Engineer II, AI Experience (Remote Eligible)",
    "org": "Smartsheet",
+   "location": null
+  },
+  "senior ai creative innovator (paid ads)|okx|": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior AI Creative Innovator (Paid Ads)",
+   "org": "OKX",
+   "location": null
+  },
+  "principal consultant - sap service delivery manager|nagarro|": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Principal Consultant - SAP Service Delivery Manager",
+   "org": "Nagarro",
+   "location": null
+  },
+  "events lead, product & financial services|stripe|": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Events Lead, Product & Financial Services",
+   "org": "Stripe",
+   "location": null
+  },
+  "senior word press / woocommerce engineer|hr \u00e0 la carte|": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Word Press / WooCommerce Engineer",
+   "org": "HR \u00e0 la carte",
+   "location": null
+  },
+  "senior site reliability engineer - fedramp|bitwarden|": {
+   "first_seen": "2026-12-27T07:14:02+00:00",
+   "last_seen": "2026-12-27T07:14:02+00:00",
+   "title": "Senior Site Reliability Engineer - FedRAMP",
+   "org": "Bitwarden",
    "location": null
   }
  }
