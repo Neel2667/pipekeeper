@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-27T14:38:30+00:00",
+ "collected_at": "2026-12-27T19:46:23+00:00",
  "jobs_on_board": 50,
- "new_this_run": 39,
- "total_tracked": 4216,
+ "new_this_run": 40,
+ "total_tracked": 4256,
  "jobs": [
   {
-   "title": "Mechanical II",
-   "org": "CannonDesign",
+   "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+   "org": "Oscar",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172161-mechanical-ii",
+   "url": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
    "new_this_run": true
   },
   {
-   "title": "Director of Innovation, New Ventures",
-   "org": "Bobbie",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Risk Program Manager",
-   "org": "Boulevard",
+   "title": "Customer Success Architect",
+   "org": "GitLab",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172159-risk-program-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Digital Product Design Lead",
-   "org": "Bobbie",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Personal Lines Account Manager",
-   "org": "IMA Financial Group",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Firm-wide Science and Tech Market Leader",
-   "org": "CannonDesign",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Manager",
-   "org": "Orennia",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172153-account-manager-30",
-   "new_this_run": true
-  },
-  {
-   "title": "National Real Estate Practice Leader",
-   "org": "IMA Financial Group",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2",
-   "new_this_run": true
-  },
-  {
-   "title": "AI Engineer, Customer Experience",
-   "org": "Boulevard",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Executive - US, Remote",
-   "org": "Eleos Health",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172149-account-executive-us-remote-2",
+   "url": "https://jobicy.com/jobs/172226-customer-success-architect-4",
    "new_this_run": false
   },
   {
-   "title": "Technical Director UK&I",
-   "org": "Ajax Systems",
-   "location": "Ireland, UK",
+   "title": "Business Operations Lead",
+   "org": "\u014cURA",
+   "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/172148-technical-director-uk-i",
+   "url": "https://jobicy.com/jobs/172225-business-operations-lead",
    "new_this_run": true
   },
   {
-   "title": "Senior Automation & Process Specialist (pooling)",
-   "org": "Thumbtack",
-   "location": "Philippines",
+   "title": "Senior Product Manager, Member Coverage & Support",
+   "org": "Oscar",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172224-senior-product-manager-member-coverage-support",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Vice President of Marketing",
+   "org": "Cobalt",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172223-senior-vice-president-of-marketing",
+   "new_this_run": true
+  },
+  {
+   "title": "Candidate Experience Specialist, Contractor (AMER)",
+   "org": "GitLab",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/172222-candidate-experience-specialist-contractor-amer",
+   "new_this_run": true
+  },
+  {
+   "title": "Business Manager, Product Pricing & Forecasting",
+   "org": "\u014cURA",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
+   "url": "https://jobicy.com/jobs/172221-business-manager-product-pricing-forecasting",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Designer, Design Systems",
+   "org": "Oscar",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Sr. Marketing Manager, Events",
+   "org": "Nex",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172219-sr-marketing-manager-events",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Accountant",
+   "org": "Eight Sleep",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172217-senior-accountant-17",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Recruiter - Specialized Eng",
+   "org": "Plaid",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172216-technical-recruiter-specialized-eng",
+   "new_this_run": true
+  },
+  {
+   "title": "Head of Sales Enablement",
+   "org": "brightwheel",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172215-head-of-sales-enablement",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T07:53:04+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-15T05:06:34+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-27T14:38:30+00:00",
    "jobs": 50,
    "new": 39
+  },
+  {
+   "at": "2026-12-27T19:46:23+00:00",
+   "jobs": 50,
+   "new": 40
   }
  ],
  "jobs_seen": {
@@ -7556,7 +7556,7 @@
   },
   "sr. contracts manager - renewable energy|sb energy|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Sr. Contracts Manager - Renewable Energy",
    "org": "SB Energy",
    "location": "USA"
@@ -8473,14 +8473,14 @@
   },
   "account executive - northern california|dutchie|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Account Executive - Northern California",
    "org": "Dutchie",
    "location": "USA"
   },
   "account executive, illinois|dutchie|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Account Executive, Illinois",
    "org": "Dutchie",
    "location": "USA"
@@ -8592,7 +8592,7 @@
   },
   "customer success architect|gitlab|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Customer Success Architect",
    "org": "GitLab",
    "location": "USA"
@@ -9012,7 +9012,7 @@
   },
   "staff software engineer - revenue intelligence|cloudbeds|europe": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Staff Software Engineer - Revenue Intelligence",
    "org": "Cloudbeds",
    "location": "Europe"
@@ -9110,7 +9110,7 @@
   },
   "account manager (northland)|halter|new zealand": {
    "first_seen": "2026-11-27T02:10:24+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Account Manager (Northland)",
    "org": "Halter",
    "location": "New Zealand"
@@ -9131,14 +9131,14 @@
   },
   "technical sales specialist (electrical market)|ajax systems|france": {
    "first_seen": "2026-11-27T02:10:24+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Technical Sales Specialist (Electrical Market)",
    "org": "Ajax Systems",
    "location": "France"
   },
   "field operations team lead|halter|australia": {
    "first_seen": "2026-11-27T02:10:24+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Field Operations Team Lead",
    "org": "Halter",
    "location": "Australia"
@@ -20149,7 +20149,7 @@
   },
   "complaints specialist, uk|lemonade|uk": {
    "first_seen": "2026-12-15T05:06:34+00:00",
-   "last_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Complaints Specialist, UK",
    "org": "Lemonade",
    "location": "UK"
@@ -23474,7 +23474,7 @@
   },
   "senior insurance product manager, uk market|lemonade|uk": {
    "first_seen": "2026-12-20T13:18:34+00:00",
-   "last_seen": "2026-12-26T20:53:04+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
    "title": "Senior Insurance Product Manager, UK Market",
    "org": "Lemonade",
    "location": "UK"
@@ -29869,6 +29869,286 @@
    "title": "Accounting Manager",
    "org": "Customer.io",
    "location": "LATAM, Canada, USA"
+  },
+  "senior software engineer, cloud infrastructure / sre|oscar|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "business operations lead|\u014dura|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Business Operations Lead",
+   "org": "\u014cURA",
+   "location": "USA"
+  },
+  "senior product manager, member coverage & support|oscar|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Product Manager, Member Coverage & Support",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "senior vice president of marketing|cobalt|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Vice President of Marketing",
+   "org": "Cobalt",
+   "location": "USA"
+  },
+  "candidate experience specialist, contractor (amer)|gitlab|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Candidate Experience Specialist, Contractor (AMER)",
+   "org": "GitLab",
+   "location": "USA"
+  },
+  "business manager, product pricing & forecasting|\u014dura|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Business Manager, Product Pricing & Forecasting",
+   "org": "\u014cURA",
+   "location": "USA"
+  },
+  "senior product designer, design systems|oscar|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Product Designer, Design Systems",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "sr. marketing manager, events|nex|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Sr. Marketing Manager, Events",
+   "org": "Nex",
+   "location": "USA"
+  },
+  "senior accountant|eight sleep|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Accountant",
+   "org": "Eight Sleep",
+   "location": "USA"
+  },
+  "technical recruiter - specialized eng|plaid|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Technical Recruiter - Specialized Eng",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "head of sales enablement|brightwheel|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Head of Sales Enablement",
+   "org": "brightwheel",
+   "location": "USA"
+  },
+  "founding engineer|3y health|canada": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Founding Engineer",
+   "org": "3Y Health",
+   "location": "Canada"
+  },
+  "hris technical administrator|cai|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "HRIS Technical Administrator",
+   "org": "CAI",
+   "location": "USA"
+  },
+  "gtm recruiter|plaid|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "GTM Recruiter",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "senior manager/director, utility relations|voltera power|canada": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Manager/Director, Utility Relations",
+   "org": "Voltera Power",
+   "location": "Canada"
+  },
+  "senior manager, finance & strategy - expansion|brightwheel|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Manager, Finance & Strategy - Expansion",
+   "org": "brightwheel",
+   "location": "USA"
+  },
+  "full stack engineer|3y health|canada": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Full Stack Engineer",
+   "org": "3Y Health",
+   "location": "Canada"
+  },
+  "director of client engagement - building commissioning|cai|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Director of Client Engagement - Building Commissioning",
+   "org": "CAI",
+   "location": "USA"
+  },
+  "account executive, commercial - nyc|zscaler|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Account Executive, Commercial - NYC",
+   "org": "Zscaler",
+   "location": "USA"
+  },
+  "general manager, communication, media, entertainment and technology|toptal|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "General Manager, Communication, Media, Entertainment and Technology",
+   "org": "Toptal",
+   "location": "USA"
+  },
+  "senior azure platform / devops engineer|makai labs|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Azure Platform / DevOps Engineer",
+   "org": "Makai Labs",
+   "location": "USA"
+  },
+  "capacity deployment lead - data center operations|anthropic|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Capacity Deployment Lead - Data Center Operations",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "account executive, commercial - heartland|zscaler|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Account Executive, Commercial - Heartland",
+   "org": "Zscaler",
+   "location": "USA"
+  },
+  "enterprise sales executive, healthcare and life sciences|toptal|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Enterprise Sales Executive, Healthcare and Life Sciences",
+   "org": "Toptal",
+   "location": "USA"
+  },
+  "customer solutions director|cloudbeds|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Customer Solutions Director",
+   "org": "Cloudbeds",
+   "location": "USA"
+  },
+  "ai engineer|makai labs|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "AI Engineer",
+   "org": "Makai Labs",
+   "location": "USA"
+  },
+  "autonomous systems security engineer|anthropic|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Autonomous Systems Security Engineer",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "account executive, commercial - chicago|zscaler|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Account Executive, Commercial - Chicago",
+   "org": "Zscaler",
+   "location": "USA"
+  },
+  "enterprise sales executive, consumer products and services|toptal|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Enterprise Sales Executive, Consumer Products and Services",
+   "org": "Toptal",
+   "location": "USA"
+  },
+  "sr manager, enterprise data platform & governance|kestra medical technologies, inc.|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Sr Manager, Enterprise Data Platform & Governance",
+   "org": "Kestra Medical Technologies, Inc.",
+   "location": "USA"
+  },
+  "enterprise sales executive, banking, financial services and insurance|toptal|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Enterprise Sales Executive, Banking, Financial Services and Insurance",
+   "org": "Toptal",
+   "location": "USA"
+  },
+  "business development manager, field service|geotab|canada": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Business Development Manager, Field Service",
+   "org": "Geotab",
+   "location": "Canada"
+  },
+  "sales area vice president (northeast)|kestra medical technologies, inc.|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Sales Area Vice President (Northeast)",
+   "org": "Kestra Medical Technologies, Inc.",
+   "location": "USA"
+  },
+  "enterprise sales development representative|toptal|usa": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Enterprise Sales Development Representative",
+   "org": "Toptal",
+   "location": "USA"
+  },
+  "senior hypervisor engineer|nebius|europe": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Hypervisor Engineer",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "technical pre-sales engineer (athens)|ajax systems|greece": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Technical Pre-Sales Engineer (Athens)",
+   "org": "Ajax Systems",
+   "location": "Greece"
+  },
+  "technical manager (north)|ajax systems|uk": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Technical Manager (North)",
+   "org": "Ajax Systems",
+   "location": "UK"
+  },
+  "business travel consultant - hebrew - portugal|tripactions|portugal": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Business Travel Consultant - Hebrew - Portugal",
+   "org": "TripActions",
+   "location": "Portugal"
+  },
+  "business travel consultant - english - remote portugal|tripactions|portugal": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Business Travel Consultant - English - Remote Portugal",
+   "org": "TripActions",
+   "location": "Portugal"
+  },
+  "accounting specialist - thailand|cloudbeds|thailand": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Accounting Specialist - Thailand",
+   "org": "Cloudbeds",
+   "location": "Thailand"
   }
  }
 }

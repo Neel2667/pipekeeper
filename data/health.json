@@ -834,9 +834,15 @@
    "failed": [
     "greenhouse"
    ]
+  },
+  {
+   "at": "2026-12-27T19:46:28+00:00",
+   "feeds": 15,
+   "ok": 15,
+   "failed": []
   }
  ],
- "last_run": "2026-12-27T14:38:34+00:00",
+ "last_run": "2026-12-27T19:46:28+00:00",
  "last_status": {
   "hosthealthcare": true,
   "remoteok": true,
@@ -845,7 +851,7 @@
   "workingnomads": true,
   "jobicy": true,
   "himalayas": true,
-  "greenhouse": false,
+  "greenhouse": true,
   "hnhiring": true,
   "edgarformd": true,
   "usaspending": true,

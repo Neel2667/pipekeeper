@@ -3,77 +3,93 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-27T14:38:30+00:00",
+ "collected_at": "2026-12-27T19:46:23+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2445,
+ "total_tracked": 2465,
  "jobs": [
   {
-   "title": "Senior Physician Adjudicator \u2013 Internal/Family Medicine",
-   "org": "micro1",
+   "title": "Senior Sales Engineer, France",
+   "org": "Samsara",
+   "location": "France",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Sales Engineer, DACH",
+   "org": "Samsara",
+   "location": "Germany",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior VP of Enterprise Sales",
+   "org": "Wintermeyer Ventures",
    "location": "United States",
-   "detail": "$80\u2013$115/h",
+   "detail": "$200,000\u2013$250,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Nurse Practitioner/Physician Assistant",
-   "org": "micro1",
+   "title": "Senior Software Engineer, System Validation - EDA Infrastructure",
+   "org": "NVIDIA",
    "location": "United States",
-   "detail": "$50\u2013$75/h",
+   "detail": "$232,500\u2013$546,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Outpatient Primary Care Physician",
-   "org": "micro1",
+   "title": "Account Development Representative - Canada",
+   "org": "Samsara",
+   "location": "Canada",
+   "detail": "$65,450\u2013$84,700/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "A/AI Machine Learning Engineering Sr",
+   "org": "Lockheed Martin Corporation",
    "location": "United States",
-   "detail": "$70\u2013$100/h",
+   "detail": "$110,300\u2013$204,900/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Primary Care Physician",
-   "org": "micro1",
+   "title": "UM Compliance Coordinator",
+   "org": "Humana",
    "location": "United States",
-   "detail": "$40\u2013$80/h",
+   "detail": "$43,000\u2013$56,200/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Neurologist",
-   "org": "micro1",
+   "title": "E-commerce Marketplace Manager \u2013 Growth & Operations",
+   "org": "Resourceful Talent Group",
+   "location": "Argentina, Brazil, Chile, Colombia, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Panama, Peru, Philippines, Uruguay",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Commercial Insurance Product Specialist- Remote",
+   "org": "NIIC National Interstate Insurance Company",
    "location": "United States",
-   "detail": "$100\u2013$150/h",
+   "detail": "$100,000\u2013$110,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Dermatologist",
-   "org": "micro1",
-   "location": "United States",
-   "detail": "$100\u2013$150/h",
+   "title": "Aprendiz de Comunicaciones / Remoto",
+   "org": "Siigo",
+   "location": "Colombia",
+   "detail": "$1,750,905\u2013$1,750,905/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Business Development Representative - ANZ (AU)",
-   "org": "The Descartes",
-   "location": "Australia, New Zealand",
-   "detail": "$60,000\u2013$70,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "F-35 Senior Systems Analyst | Active Secret clearance",
-   "org": "General Dynamics Information Technology",
-   "location": "United States",
-   "detail": "$126,589\u2013$149,500/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Remote Life Insurance Agent | Mobile",
+   "title": "Work-From-Home Life Insurance Agent | Overland Park",
    "org": "Kimbrell Agency",
    "location": "United States",
    "detail": "$50,000\u2013$100,000/a",
@@ -81,36 +97,15 @@
    "new_this_run": true
   },
   {
-   "title": "Export Account Manager (APAC)",
-   "org": "Elfab Limited",
-   "location": "Malaysia",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Temporary Reporter-Researcher",
-   "org": "The New Republic",
-   "location": "United States",
-   "detail": "$35\u2013$35/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Cyber Security Analyst | Upto $2150 Part-time",
-   "org": "Mercor",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia,",
-   "detail": "Full Time",
+   "title": "Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados",
+   "org": "Partner Service SAC",
+   "location": "Peru",
+   "detail": "$1,230\u2013$2,500/m",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T07:53:04+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-15T05:06:34+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-27T14:38:30+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-27T19:46:23+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -17472,6 +17472,146 @@
    "title": "Sr. Manager Process Engineering",
    "org": "Lonza",
    "location": "United States"
+  },
+  "senior sales engineer, france|samsara|france": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Sales Engineer, France",
+   "org": "Samsara",
+   "location": "France"
+  },
+  "senior sales engineer, dach|samsara|germany": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Sales Engineer, DACH",
+   "org": "Samsara",
+   "location": "Germany"
+  },
+  "senior vp of enterprise sales|wintermeyer ventures|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior VP of Enterprise Sales",
+   "org": "Wintermeyer Ventures",
+   "location": "United States"
+  },
+  "senior software engineer, system validation - eda infrastructure|nvidia|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Senior Software Engineer, System Validation - EDA Infrastructure",
+   "org": "NVIDIA",
+   "location": "United States"
+  },
+  "account development representative - canada|samsara|canada": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Account Development Representative - Canada",
+   "org": "Samsara",
+   "location": "Canada"
+  },
+  "a/ai machine learning engineering sr|lockheed martin corporation|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "A/AI Machine Learning Engineering Sr",
+   "org": "Lockheed Martin Corporation",
+   "location": "United States"
+  },
+  "um compliance coordinator|humana|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "UM Compliance Coordinator",
+   "org": "Humana",
+   "location": "United States"
+  },
+  "e-commerce marketplace manager \u2013 growth & operations|resourceful talent group|argentina, brazil, chile, colombia, costa rica, cuba, ecuador, el salvador, guatemala, honduras, mexico, panama, peru, p": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "E-commerce Marketplace Manager \u2013 Growth & Operations",
+   "org": "Resourceful Talent Group",
+   "location": "Argentina, Brazil, Chile, Colombia, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Panama, Peru, Philippines, Uruguay"
+  },
+  "commercial insurance product specialist- remote|niic national interstate insurance company|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Commercial Insurance Product Specialist- Remote",
+   "org": "NIIC National Interstate Insurance Company",
+   "location": "United States"
+  },
+  "aprendiz de comunicaciones / remoto|siigo|colombia": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Aprendiz de Comunicaciones / Remoto",
+   "org": "Siigo",
+   "location": "Colombia"
+  },
+  "work-from-home life insurance agent | overland park|kimbrell agency|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Work-From-Home Life Insurance Agent | Overland Park",
+   "org": "Kimbrell Agency",
+   "location": "United States"
+  },
+  "asesor financiero/ alfin banco / trabajo remoto - descansa domingo y feriados|partner service sac|peru": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados",
+   "org": "Partner Service SAC",
+   "location": "Peru"
+  },
+  "associate director, network support|humana|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Associate Director, Network Support",
+   "org": "Humana",
+   "location": "United States"
+  },
+  "data managment software engineer|general dynamics information technology|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Data Managment Software Engineer",
+   "org": "General Dynamics Information Technology",
+   "location": "United States"
+  },
+  "trabaja desde casa/asesor cross selling /full time/exccelentes comisiones - lima|mdy|peru": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima",
+   "org": "MDY",
+   "location": "Peru"
+  },
+  "sr staff applied ai research engineer|cisco|united states": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Sr Staff Applied AI Research Engineer",
+   "org": "Cisco",
+   "location": "United States"
+  },
+  "coding expert, ai trainer|wintermeyer ventures|romania": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Coding Expert, AI Trainer",
+   "org": "Wintermeyer Ventures",
+   "location": "Romania"
+  },
+  "analista junior de entrenamiento y contenidos pcd / remoto|siigo|colombia": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "Analista Junior de Entrenamiento y Contenidos PCD / Remoto",
+   "org": "Siigo",
+   "location": "Colombia"
+  },
+  "b2b outbound operator & client lead|scalify|moldova, ukraine": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "B2B Outbound Operator & Client Lead",
+   "org": "Scalify",
+   "location": "Moldova, Ukraine"
+  },
+  "b2b cold email & linkedin specialist|scalify|philippines": {
+   "first_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T19:46:23+00:00",
+   "title": "B2B Cold Email & LinkedIn Specialist",
+   "org": "Scalify",
+   "location": "Philippines"
   }
  }
 }
