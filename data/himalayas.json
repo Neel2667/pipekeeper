@@ -3,47 +3,87 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-26T20:53:04+00:00",
+ "collected_at": "2026-12-27T00:47:20+00:00",
  "jobs_on_board": 20,
- "new_this_run": 19,
- "total_tracked": 2385,
+ "new_this_run": 20,
+ "total_tracked": 2405,
  "jobs": [
   {
-   "title": "Sales and Catering Mgr. Skill Advisor - Past Hotel Sales Experience only",
-   "org": "Hospitality Softnet Inc.",
-   "location": "United States",
-   "detail": "$6,000\u2013$12,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Global Senior Manager, Business Development",
-   "org": "Dot Compliance",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "org": "Mindrift",
-   "location": "Hungary",
-   "detail": "$5\u2013$5/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Airline Account Manager",
-   "org": "Freightos",
+   "title": "Enterprise Account Executive",
+   "org": "Qualtrics",
    "location": "India",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Record POV videos at home, flexible schedule",
+   "title": "Remote POV video recording, choose your own hours",
    "org": "Mindrift",
-   "location": "Chile",
+   "location": "Serbia",
+   "detail": "$5\u2013$5/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Cloud Platform Engineer 3",
+   "org": "Gormat",
+   "location": "United States",
+   "detail": "$165,400\u2013$180,400/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Vice President of Finance (India)",
+   "org": "Flosum",
+   "location": "India",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Appointment Setter",
+   "org": "Cresilon, Inc.",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Clasificador Aduanero Eventual GBA CABA",
+   "org": "Grupo Ceta",
+   "location": "Argentina",
+   "detail": "Temporary",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Part-Time Remote Insurance Representative",
+   "org": "AO Central",
+   "location": "United States",
+   "detail": "Part Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Sales Manager AMEA",
+   "org": "Freightos",
+   "location": "Taiwan",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Mid-Level FOIA Specialist",
+   "org": "Aretum",
+   "location": "United States",
+   "detail": "$80,000\u2013$105,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Graba videos POV desde casa - Freelance remoto",
+   "org": "Mindrift",
+   "location": "Bolivia",
    "detail": "$5\u2013$5/h",
    "url": null,
    "new_this_run": true
@@ -51,66 +91,21 @@
   {
    "title": "Record First-Person Videos of Everyday Tasks",
    "org": "Mindrift",
-   "location": "Turkey",
+   "location": "Dominican Republic",
    "detail": "$5\u2013$5/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Talent & Workforce Industry & Process Advisor Manager, Health Industry",
-   "org": "Accenture",
-   "location": "United States",
-   "detail": "$80,400\u2013$293,800/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Manager",
-   "org": "Applaudo",
-   "location": "Guatemala",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Pre-Sales Account Manager, West Coast",
-   "org": "Locala",
-   "location": "United States",
-   "detail": "$70,000\u2013$80,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Record POV videos at home, flexible schedule",
-   "org": "Mindrift",
-   "location": "Spain",
-   "detail": "$5\u2013$5/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Account Manager - South Germany (Based Munich or Stuttgart)",
-   "org": "Neat",
-   "location": "Germany",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Territory Account Manager, Malaysia",
-   "org": "Neat",
-   "location": "Malaysia",
+   "title": "Ruby on Rails Engineer",
+   "org": "Quikchex",
+   "location": "India",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-12T11:04:50+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-13T02:53:33+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-26T20:53:04+00:00",
    "jobs": 20,
    "new": 19
+  },
+  {
+   "at": "2026-12-27T00:47:20+00:00",
+   "jobs": 20,
+   "new": 20
   }
  ],
  "jobs_seen": {
@@ -17052,6 +17052,146 @@
    "title": "Social Media Manager",
    "org": "doola",
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, F"
+  },
+  "enterprise account executive|qualtrics|india": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Qualtrics",
+   "location": "India"
+  },
+  "remote pov video recording, choose your own hours|mindrift|serbia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Remote POV video recording, choose your own hours",
+   "org": "Mindrift",
+   "location": "Serbia"
+  },
+  "cloud platform engineer 3|gormat|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Cloud Platform Engineer 3",
+   "org": "Gormat",
+   "location": "United States"
+  },
+  "vice president of finance (india)|flosum|india": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Vice President of Finance (India)",
+   "org": "Flosum",
+   "location": "India"
+  },
+  "appointment setter|cresilon, inc.|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Appointment Setter",
+   "org": "Cresilon, Inc.",
+   "location": "United States"
+  },
+  "clasificador aduanero eventual gba caba|grupo ceta|argentina": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Clasificador Aduanero Eventual GBA CABA",
+   "org": "Grupo Ceta",
+   "location": "Argentina"
+  },
+  "part-time remote insurance representative|ao central|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Part-Time Remote Insurance Representative",
+   "org": "AO Central",
+   "location": "United States"
+  },
+  "senior sales manager amea|freightos|taiwan": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior Sales Manager AMEA",
+   "org": "Freightos",
+   "location": "Taiwan"
+  },
+  "mid-level foia specialist|aretum|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Mid-Level FOIA Specialist",
+   "org": "Aretum",
+   "location": "United States"
+  },
+  "graba videos pov desde casa - freelance remoto|mindrift|bolivia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Graba videos POV desde casa - Freelance remoto",
+   "org": "Mindrift",
+   "location": "Bolivia"
+  },
+  "record first-person videos of everyday tasks|mindrift|dominican republic": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "org": "Mindrift",
+   "location": "Dominican Republic"
+  },
+  "ruby on rails engineer|quikchex|india": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Ruby on Rails Engineer",
+   "org": "Quikchex",
+   "location": "India"
+  },
+  "record pov videos with your phone|mindrift|chile": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Record POV Videos with Your Phone",
+   "org": "Mindrift",
+   "location": "Chile"
+  },
+  "specialist, building controls|walmart - internal|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Specialist, Building Controls",
+   "org": "Walmart - Internal",
+   "location": "United States"
+  },
+  "cdm technology manager|gilead sciences|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "CDM Technology Manager",
+   "org": "Gilead Sciences",
+   "location": "United States"
+  },
+  "remote coverage specialist|ao central|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Remote Coverage Specialist",
+   "org": "AO Central",
+   "location": "United States"
+  },
+  "record first-person videos of everyday tasks|mindrift|serbia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "org": "Mindrift",
+   "location": "Serbia"
+  },
+  "health lab report documents - freelance ai data contributor|mindrift|brazil, canada, germany, indonesia, ireland, israel, norway, poland, portugal, spain, switzerland, turkey, united arab e": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Health Lab Report Documents - Freelance AI Data Contributor",
+   "org": "Mindrift",
+   "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom"
+  },
+  "customer success manager|dealercopilot|united states": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Customer Success Manager",
+   "org": "DealerCopilot",
+   "location": "United States"
+  },
+  "airline account manager|freightos|philippines": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Airline Account Manager",
+   "org": "Freightos",
+   "location": "Philippines"
   }
  }
 }

@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-26T20:53:04+00:00",
+ "collected_at": "2026-12-27T00:47:20+00:00",
  "jobs_on_board": 50,
- "new_this_run": 37,
- "total_tracked": 4094,
+ "new_this_run": 44,
+ "total_tracked": 4138,
  "jobs": [
   {
-   "title": "Product Manager - AI Stockbroking",
+   "title": "Technical Product Manager - AI Stockbroking",
    "org": "BJAK",
-   "location": "Hong Kong",
+   "location": "Vietnam",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171899-product-manager-ai-stockbroking",
+   "url": "https://jobicy.com/jobs/171995-technical-product-manager-ai-stockbroking",
    "new_this_run": true
   },
   {
-   "title": "Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)",
-   "org": "Lingaro",
-   "location": "Poland",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171898-smart-manufacturing-consultant-hands-on-it-ot-cloud",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Lead",
-   "org": "BJAK",
-   "location": "Thailand",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171897-technical-lead-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Manager - AI Finance",
-   "org": "BJAK",
-   "location": "Germany",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171895-product-manager-ai-finance-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Owner, Technical - AI Stockbroking",
-   "org": "BJAK",
-   "location": "Ireland",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/171894-product-owner-technical-ai-stockbroking-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Engineer - AI Stockbroking",
+   "title": "Technical Product Manager - AI Investing",
    "org": "BJAK",
    "location": "Australia",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171893-product-engineer-ai-stockbroking-2",
+   "url": "https://jobicy.com/jobs/171994-technical-product-manager-ai-investing",
    "new_this_run": true
   },
   {
-   "title": "Solutions Architect",
-   "org": "Algolia",
-   "location": "France",
+   "title": "Technical Product Manager - AI Neobank",
+   "org": "BJAK",
+   "location": "Australia",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171993-technical-product-manager-ai-neobank",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Product Lead - AI Finance",
+   "org": "BJAK",
+   "location": "Vietnam",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171892-solutions-architect-10",
+   "url": "https://jobicy.com/jobs/171992-technical-product-lead-ai-finance",
    "new_this_run": true
   },
   {
-   "title": "Product Owner, Technical - AI Investing",
+   "title": "Technical Product Manager - AI Finance",
+   "org": "BJAK",
+   "location": "Australia",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171991-technical-product-manager-ai-finance",
+   "new_this_run": true
+  },
+  {
+   "title": "CEO - AI Stockbroking",
+   "org": "BJAK",
+   "location": "China",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171990-ceo-ai-stockbroking",
+   "new_this_run": true
+  },
+  {
+   "title": "CEO - AI Investing",
+   "org": "BJAK",
+   "location": "China",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171989-ceo-ai-investing",
+   "new_this_run": true
+  },
+  {
+   "title": "CEO - AI Neobank",
    "org": "BJAK",
    "location": "Hong Kong",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171889-product-owner-technical-ai-investing-2",
+   "url": "https://jobicy.com/jobs/171988-ceo-ai-neobank",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Account Executive",
-   "org": "Algolia",
-   "location": "Netherlands",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171888-enterprise-account-executive-61",
+   "title": "CEO - AI Finance",
+   "org": "BJAK",
+   "location": "Hong Kong",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/171987-ceo-ai-finance",
    "new_this_run": true
   },
   {
-   "title": "Senior Machine Learning Engineer, Ads - Quora",
-   "org": "Quora",
-   "location": "Canada, Ireland, USA",
+   "title": "Product Lead - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Hong Kong",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+   "url": "https://jobicy.com/jobs/171986-product-lead-ai-stockbroking",
    "new_this_run": true
   },
   {
-   "title": "Senior Sales Manager (NSW)",
-   "org": "StackAdapt",
-   "location": "Australia",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/171884-senior-sales-manager-nsw-2",
-   "new_this_run": false
+   "title": "Staff Product Security Engineer (Security)",
+   "org": "Phantom",
+   "location": "Canada, UK, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
+   "new_this_run": true
   },
   {
-   "title": "Clinical Administrator (Part-Time)",
-   "org": "Charlie Health",
+   "title": "Regional Partner Manager \u2013 Reseller, AMER",
+   "org": "LastPass",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
+   "url": "https://jobicy.com/jobs/171983-regional-partner-manager-reseller-amer",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-12T11:04:50+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-13T02:53:33+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-26T20:53:04+00:00",
    "jobs": 50,
    "new": 37
+  },
+  {
+   "at": "2026-12-27T00:47:20+00:00",
+   "jobs": 50,
+   "new": 44
   }
  ],
  "jobs_seen": {
@@ -2243,7 +2243,7 @@
   },
   "client sales enterprise account executive|wellhub|usa": {
    "first_seen": "2026-11-17T22:24:01+00:00",
-   "last_seen": "2026-11-18T04:20:21+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Client Sales Enterprise Account Executive",
    "org": "Wellhub",
    "location": "USA"
@@ -5337,7 +5337,7 @@
   },
   "senior technical project manager - vpc|nebius|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Senior Technical Project Manager - VPC",
    "org": "Nebius",
    "location": "Europe"
@@ -5351,7 +5351,7 @@
   },
   "senior technical project manager - token factory|nebius|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-22T06:46:25+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Senior Technical Project Manager - Token Factory",
    "org": "Nebius",
    "location": "Europe"
@@ -5561,14 +5561,14 @@
   },
   "senior technical project manager (base infra)|nebius|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Senior Technical Project Manager (Base Infra)",
    "org": "Nebius",
    "location": "Europe"
   },
   "senior system engineer (virtual private cloud team)|nebius|europe": {
    "first_seen": "2026-11-21T17:31:40+00:00",
-   "last_seen": "2026-11-21T17:31:40+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Senior System Engineer (Virtual Private Cloud Team)",
    "org": "Nebius",
    "location": "Europe"
@@ -6247,7 +6247,7 @@
   },
   "senior software engineer|episode six|usa": {
    "first_seen": "2026-11-22T21:45:36+00:00",
-   "last_seen": "2026-11-23T02:44:53+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
    "title": "Senior Software Engineer",
    "org": "Episode Six",
    "location": "USA"
@@ -29015,6 +29015,314 @@
    "title": "Architectural Assessor II",
    "org": "CannonDesign",
    "location": "USA"
+  },
+  "technical product manager - ai stockbroking|bjak|vietnam": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Product Manager - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Vietnam"
+  },
+  "technical product manager - ai investing|bjak|australia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Product Manager - AI Investing",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "technical product manager - ai neobank|bjak|australia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Product Manager - AI Neobank",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "technical product lead - ai finance|bjak|vietnam": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Product Lead - AI Finance",
+   "org": "BJAK",
+   "location": "Vietnam"
+  },
+  "technical product manager - ai finance|bjak|australia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Product Manager - AI Finance",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "ceo - ai stockbroking|bjak|china": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "CEO - AI Stockbroking",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "ceo - ai investing|bjak|china": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "CEO - AI Investing",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "ceo - ai neobank|bjak|hong kong": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "CEO - AI Neobank",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "ceo - ai finance|bjak|hong kong": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "CEO - AI Finance",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "product lead - ai stockbroking|bjak|hong kong": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Product Lead - AI Stockbroking",
+   "org": "BJAK",
+   "location": "Hong Kong"
+  },
+  "staff product security engineer (security)|phantom|canada, uk, usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Staff Product Security Engineer (Security)",
+   "org": "Phantom",
+   "location": "Canada, UK, USA"
+  },
+  "regional partner manager \u2013 reseller, amer|lastpass|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Regional Partner Manager \u2013 Reseller, AMER",
+   "org": "LastPass",
+   "location": "USA"
+  },
+  "account executive, enterprise - east|motive|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Account Executive, Enterprise - East",
+   "org": "Motive",
+   "location": "USA"
+  },
+  "paid media specialist|reunion marketing|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Paid Media Specialist",
+   "org": "Reunion Marketing",
+   "location": "USA"
+  },
+  "content syndication specialist|launch potato|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Content Syndication Specialist",
+   "org": "Launch Potato",
+   "location": "USA"
+  },
+  "director of b2b growth|deleteme|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Director of B2B Growth",
+   "org": "DeleteMe",
+   "location": "USA"
+  },
+  "staff applied ai engineer|playlab|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Staff Applied AI Engineer",
+   "org": "Playlab",
+   "location": "USA"
+  },
+  "inside sales representative - provo, utah|sila services|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Inside Sales Representative - Provo, Utah",
+   "org": "Sila Services",
+   "location": "USA"
+  },
+  "senior clinical research scientist|anteris technologies|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior Clinical Research Scientist",
+   "org": "Anteris Technologies",
+   "location": "USA"
+  },
+  "engineering lead|bjak|china": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Engineering Lead",
+   "org": "BJAK",
+   "location": "China"
+  },
+  "product manager - ai investing|bjak|australia": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Product Manager - AI Investing",
+   "org": "BJAK",
+   "location": "Australia"
+  },
+  "technical project manager (major maintenances)|nebius|europe, israel": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Project Manager (Major Maintenances)",
+   "org": "Nebius",
+   "location": "Europe, Israel"
+  },
+  "technical project manager (hardware)|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Project Manager (Hardware)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "technical program manager - ip backbone|nebius|europe, usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Program Manager - IP Backbone",
+   "org": "Nebius",
+   "location": "Europe, USA"
+  },
+  "technical program manager, data centers|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Technical Program Manager, Data Centers",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "system engineer (token factory)|nebius|europe, usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "System Engineer (Token Factory)",
+   "org": "Nebius",
+   "location": "Europe, USA"
+  },
+  "software engineer in network infrastructure|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Software Engineer in Network Infrastructure",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "site selection manager, emea|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Site Selection Manager, EMEA",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior solution engineer (presales) - atlassian ecosystem|appfire|bulgaria": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior Solution Engineer (Presales) - Atlassian Ecosystem",
+   "org": "Appfire",
+   "location": "Bulgaria"
+  },
+  "senior manager, network optimization|oscar|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior Manager, Network Optimization",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "manager, service transformation|oscar|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Manager, Service Transformation",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "group product manager, lucie platform|oscar|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Group Product Manager, Lucie Platform",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "associate, strategic finance|oscar|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Associate, Strategic Finance",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "psychotherapist|athena|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Psychotherapist",
+   "org": "Athena",
+   "location": "USA"
+  },
+  "sr. director of global tax reporting & compliance|wellhub|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Sr. Director of Global Tax Reporting & Compliance",
+   "org": "Wellhub",
+   "location": "USA"
+  },
+  "part-time psychotherapist (saturday & sunday)|athena|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Part-Time Psychotherapist (Saturday & Sunday)",
+   "org": "Athena",
+   "location": "USA"
+  },
+  "senior smb & mid-market account executive|wellhub|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior SMB & Mid-Market Account Executive",
+   "org": "Wellhub",
+   "location": "USA"
+  },
+  "evening part-time psychotherapist (5-9pm)|athena|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Evening Part-Time Psychotherapist (5-9pm)",
+   "org": "Athena",
+   "location": "USA"
+  },
+  "clinical compliance intern|athena|usa": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Clinical Compliance Intern",
+   "org": "Athena",
+   "location": "USA"
+  },
+  "site reliability engineer in network infrastructure|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Site Reliability Engineer in Network Infrastructure",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "site reliability engineer - gpu cluster qualification & performance|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "service desk technician tier 1|nebius|singapore": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Service Desk Technician Tier 1",
+   "org": "Nebius",
+   "location": "Singapore"
+  },
+  "senior system engineer (storage virtualization team)|nebius|europe": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior System Engineer (Storage Virtualization Team)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior/staff site reliability engineer (server infrastructure)|nebius|czechia, finland, germany, netherlands, uk": {
+   "first_seen": "2026-12-27T00:47:20+00:00",
+   "last_seen": "2026-12-27T00:47:20+00:00",
+   "title": "Senior/Staff Site Reliability Engineer (Server Infrastructure)",
+   "org": "Nebius",
+   "location": "Czechia, Finland, Germany, Netherlands, UK"
   }
  }
 }
