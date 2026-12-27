@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-27T19:46:23+00:00",
+ "collected_at": "2026-12-27T23:52:18+00:00",
  "jobs_on_board": 50,
- "new_this_run": 40,
- "total_tracked": 4256,
+ "new_this_run": 28,
+ "total_tracked": 4284,
  "jobs": [
   {
-   "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
-   "org": "Oscar",
+   "title": "Senior IT Engineer",
+   "org": "Ro",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
+   "url": "https://jobicy.com/jobs/172268-senior-it-engineer-2",
    "new_this_run": true
   },
   {
-   "title": "Customer Success Architect",
-   "org": "GitLab",
+   "title": "Senior Brand Designer",
+   "org": "Boulevard",
+   "location": "Canada, USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172265-senior-brand-designer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Regulatory Affairs - Advertising & Promotion",
+   "org": "Ro",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/172264-manager-regulatory-affairs-advertising-promotion",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success Manager, East",
+   "org": "Algolia",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172262-customer-success-manager-east-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Payroll & Benefits Operations Manager",
+   "org": "GOAT Group",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/172261-payroll-benefits-operations-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Sales Development Representative",
+   "org": "Boulevard",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172260-sales-development-representative-31",
+   "new_this_run": true
+  },
+  {
+   "title": "Interim Communications Director",
+   "org": "Bobbie",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172258-interim-communications-director",
+   "new_this_run": true
+  },
+  {
+   "title": "Product Manager - Growth (technical or ex-product engineer)",
+   "org": "Kovo",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/172257-product-manager-growth-technical-or-ex-product-engineer-2",
+   "new_this_run": true
+  },
+  {
+   "title": "AMER: Senior Analyst Relations Manager",
+   "org": "Algolia",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172255-amer-senior-analyst-relations-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "ERP Product Manager",
+   "org": "Element Solutions Inc.",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172254-erp-product-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Project Manager, Clinical Trials",
+   "org": "Cogstate",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172226-customer-success-architect-4",
+   "url": "https://jobicy.com/jobs/172253-senior-project-manager-clinical-trials-2",
    "new_this_run": false
   },
   {
-   "title": "Business Operations Lead",
-   "org": "\u014cURA",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172225-business-operations-lead",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Manager, Member Coverage & Support",
-   "org": "Oscar",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172224-senior-product-manager-member-coverage-support",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Vice President of Marketing",
-   "org": "Cobalt",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172223-senior-vice-president-of-marketing",
-   "new_this_run": true
-  },
-  {
-   "title": "Candidate Experience Specialist, Contractor (AMER)",
-   "org": "GitLab",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172222-candidate-experience-specialist-contractor-amer",
-   "new_this_run": true
-  },
-  {
-   "title": "Business Manager, Product Pricing & Forecasting",
-   "org": "\u014cURA",
+   "title": "Personal Injury Case Manager - Portuguese Speaking",
+   "org": "Finch",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172221-business-manager-product-pricing-forecasting",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product Designer, Design Systems",
-   "org": "Oscar",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Sr. Marketing Manager, Events",
-   "org": "Nex",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172219-sr-marketing-manager-events",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Accountant",
-   "org": "Eight Sleep",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172217-senior-accountant-17",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Recruiter - Specialized Eng",
-   "org": "Plaid",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172216-technical-recruiter-specialized-eng",
-   "new_this_run": true
-  },
-  {
-   "title": "Head of Sales Enablement",
-   "org": "brightwheel",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172215-head-of-sales-enablement",
+   "url": "https://jobicy.com/jobs/172252-personal-injury-case-manager-portuguese-speaking",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T05:06:34+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-16T01:10:49+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-27T19:46:23+00:00",
    "jobs": 50,
    "new": 40
+  },
+  {
+   "at": "2026-12-27T23:52:18+00:00",
+   "jobs": 50,
+   "new": 28
   }
  ],
  "jobs_seen": {
@@ -7556,7 +7556,7 @@
   },
   "sr. contracts manager - renewable energy|sb energy|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Sr. Contracts Manager - Renewable Energy",
    "org": "SB Energy",
    "location": "USA"
@@ -7612,7 +7612,7 @@
   },
   "senior project manager, clinical trials|cogstate|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-24T21:11:15+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Project Manager, Clinical Trials",
    "org": "Cogstate",
    "location": "USA"
@@ -7647,7 +7647,7 @@
   },
   "vice president, storytelling & communications|6sense|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-24T21:11:15+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Vice President, Storytelling & Communications",
    "org": "6sense",
    "location": "USA"
@@ -8592,7 +8592,7 @@
   },
   "customer success architect|gitlab|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Customer Success Architect",
    "org": "GitLab",
    "location": "USA"
@@ -29872,126 +29872,126 @@
   },
   "senior software engineer, cloud infrastructure / sre|oscar|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
    "org": "Oscar",
    "location": "USA"
   },
   "business operations lead|\u014dura|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Business Operations Lead",
    "org": "\u014cURA",
    "location": "USA"
   },
   "senior product manager, member coverage & support|oscar|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Product Manager, Member Coverage & Support",
    "org": "Oscar",
    "location": "USA"
   },
   "senior vice president of marketing|cobalt|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Vice President of Marketing",
    "org": "Cobalt",
    "location": "USA"
   },
   "candidate experience specialist, contractor (amer)|gitlab|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Candidate Experience Specialist, Contractor (AMER)",
    "org": "GitLab",
    "location": "USA"
   },
   "business manager, product pricing & forecasting|\u014dura|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Business Manager, Product Pricing & Forecasting",
    "org": "\u014cURA",
    "location": "USA"
   },
   "senior product designer, design systems|oscar|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Product Designer, Design Systems",
    "org": "Oscar",
    "location": "USA"
   },
   "sr. marketing manager, events|nex|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Sr. Marketing Manager, Events",
    "org": "Nex",
    "location": "USA"
   },
   "senior accountant|eight sleep|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Accountant",
    "org": "Eight Sleep",
    "location": "USA"
   },
   "technical recruiter - specialized eng|plaid|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Technical Recruiter - Specialized Eng",
    "org": "Plaid",
    "location": "USA"
   },
   "head of sales enablement|brightwheel|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Head of Sales Enablement",
    "org": "brightwheel",
    "location": "USA"
   },
   "founding engineer|3y health|canada": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Founding Engineer",
    "org": "3Y Health",
    "location": "Canada"
   },
   "hris technical administrator|cai|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "HRIS Technical Administrator",
    "org": "CAI",
    "location": "USA"
   },
   "gtm recruiter|plaid|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "GTM Recruiter",
    "org": "Plaid",
    "location": "USA"
   },
   "senior manager/director, utility relations|voltera power|canada": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Manager/Director, Utility Relations",
    "org": "Voltera Power",
    "location": "Canada"
   },
   "senior manager, finance & strategy - expansion|brightwheel|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Senior Manager, Finance & Strategy - Expansion",
    "org": "brightwheel",
    "location": "USA"
   },
   "full stack engineer|3y health|canada": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Full Stack Engineer",
    "org": "3Y Health",
    "location": "Canada"
   },
   "director of client engagement - building commissioning|cai|usa": {
    "first_seen": "2026-12-27T19:46:23+00:00",
-   "last_seen": "2026-12-27T19:46:23+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
    "title": "Director of Client Engagement - Building Commissioning",
    "org": "CAI",
    "location": "USA"
@@ -30149,6 +30149,202 @@
    "title": "Accounting Specialist - Thailand",
    "org": "Cloudbeds",
    "location": "Thailand"
+  },
+  "senior it engineer|ro|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Senior IT Engineer",
+   "org": "Ro",
+   "location": "USA"
+  },
+  "senior brand designer|boulevard|canada, usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Senior Brand Designer",
+   "org": "Boulevard",
+   "location": "Canada, USA"
+  },
+  "manager, regulatory affairs - advertising & promotion|ro|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Manager, Regulatory Affairs - Advertising & Promotion",
+   "org": "Ro",
+   "location": "USA"
+  },
+  "customer success manager, east|algolia|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Customer Success Manager, East",
+   "org": "Algolia",
+   "location": "USA"
+  },
+  "payroll & benefits operations manager|goat group|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Payroll & Benefits Operations Manager",
+   "org": "GOAT Group",
+   "location": "USA"
+  },
+  "sales development representative|boulevard|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Sales Development Representative",
+   "org": "Boulevard",
+   "location": "USA"
+  },
+  "interim communications director|bobbie|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Interim Communications Director",
+   "org": "Bobbie",
+   "location": "USA"
+  },
+  "product manager - growth (technical or ex-product engineer)|kovo|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Product Manager - Growth (technical or ex-product engineer)",
+   "org": "Kovo",
+   "location": "USA"
+  },
+  "amer: senior analyst relations manager|algolia|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "AMER: Senior Analyst Relations Manager",
+   "org": "Algolia",
+   "location": "USA"
+  },
+  "erp product manager|element solutions inc.|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "ERP Product Manager",
+   "org": "Element Solutions Inc.",
+   "location": "USA"
+  },
+  "personal injury case manager - portuguese speaking|finch|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Personal Injury Case Manager - Portuguese Speaking",
+   "org": "Finch",
+   "location": "USA"
+  },
+  "commercial account manager | west|plasmidsaurus|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Commercial Account Manager | West",
+   "org": "Plasmidsaurus",
+   "location": "USA"
+  },
+  "manager, rater services|cogstate|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Manager, Rater Services",
+   "org": "Cogstate",
+   "location": "USA"
+  },
+  "personal injury case manager - utah|finch|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Personal Injury Case Manager - Utah",
+   "org": "Finch",
+   "location": "USA"
+  },
+  "event manager - contract|walkme|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Event Manager - Contract",
+   "org": "WalkMe",
+   "location": "USA"
+  },
+  "commercial account manager | east|plasmidsaurus|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Commercial Account Manager | East",
+   "org": "Plasmidsaurus",
+   "location": "USA"
+  },
+  "director, clinical science, psychiatry|cogstate|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Director, Clinical Science, Psychiatry",
+   "org": "Cogstate",
+   "location": "USA"
+  },
+  "vp, software quality engineering|grant street group|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "VP, Software Quality Engineering",
+   "org": "Grant Street Group",
+   "location": "USA"
+  },
+  "enterprise account executive|cradle|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Cradle",
+   "location": "USA"
+  },
+  "clinical admissions therapist (colorado)|charlie health|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Clinical Admissions Therapist (Colorado)",
+   "org": "Charlie Health",
+   "location": "USA"
+  },
+  "principal technical lead manager - ai data applications|motional|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Principal Technical Lead Manager - AI Data Applications",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "sr. marketing designer|imprint|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Sr. Marketing Designer",
+   "org": "Imprint",
+   "location": "USA"
+  },
+  "clinical admissions therapist (california)|charlie health|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Clinical Admissions Therapist (California)",
+   "org": "Charlie Health",
+   "location": "USA"
+  },
+  "contract staff software engineer \u2013 bug burndown, firefox|mozilla|canada": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Contract Staff Software Engineer \u2013 Bug Burndown, Firefox",
+   "org": "Mozilla",
+   "location": "Canada"
+  },
+  "principal software engineer, team lead - perception platforms|motional|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Principal Software Engineer, Team Lead - Perception Platforms",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "senior manager of cx enablement|imprint|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Senior Manager of CX Enablement",
+   "org": "Imprint",
+   "location": "USA"
+  },
+  "clinical admissions therapist (arizona)|charlie health|usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Clinical Admissions Therapist (Arizona)",
+   "org": "Charlie Health",
+   "location": "USA"
+  },
+  "technical recruiter - engineering|trm labs|brazil, usa": {
+   "first_seen": "2026-12-27T23:52:18+00:00",
+   "last_seen": "2026-12-27T23:52:18+00:00",
+   "title": "Technical Recruiter - Engineering",
+   "org": "TRM Labs",
+   "location": "Brazil, USA"
   }
  }
 }
