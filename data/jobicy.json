@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-27T23:52:18+00:00",
+ "collected_at": "2026-12-28T06:30:18+00:00",
  "jobs_on_board": 50,
- "new_this_run": 28,
- "total_tracked": 4284,
+ "new_this_run": 42,
+ "total_tracked": 4326,
  "jobs": [
   {
-   "title": "Senior IT Engineer",
-   "org": "Ro",
+   "title": "Key Account, Life Sales Development \u2013 Bilingual (English/Spanish)",
+   "org": "National Life Insurance Company",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172268-senior-it-engineer-2",
+   "url": "https://jobicy.com/jobs/172356-key-account-life-sales-development-bilingual-english-spanish",
    "new_this_run": true
   },
   {
-   "title": "Senior Brand Designer",
-   "org": "Boulevard",
-   "location": "Canada, USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172265-senior-brand-designer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Manager, Regulatory Affairs - Advertising & Promotion",
-   "org": "Ro",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172264-manager-regulatory-affairs-advertising-promotion",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, East",
-   "org": "Algolia",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172262-customer-success-manager-east-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Payroll & Benefits Operations Manager",
-   "org": "GOAT Group",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172261-payroll-benefits-operations-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Development Representative",
-   "org": "Boulevard",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172260-sales-development-representative-31",
-   "new_this_run": true
-  },
-  {
-   "title": "Interim Communications Director",
-   "org": "Bobbie",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172258-interim-communications-director",
-   "new_this_run": true
-  },
-  {
-   "title": "Product Manager - Growth (technical or ex-product engineer)",
-   "org": "Kovo",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172257-product-manager-growth-technical-or-ex-product-engineer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "AMER: Senior Analyst Relations Manager",
-   "org": "Algolia",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172255-amer-senior-analyst-relations-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "ERP Product Manager",
-   "org": "Element Solutions Inc.",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172254-erp-product-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Project Manager, Clinical Trials",
-   "org": "Cogstate",
+   "title": "Senior Software Engineer, Product Engineering (Full Stack)",
+   "org": "ClassDojo",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172253-senior-project-manager-clinical-trials-2",
+   "url": "https://jobicy.com/jobs/172355-senior-software-engineer-product-engineering-full-stack",
+   "new_this_run": true
+  },
+  {
+   "title": "Technical Product Marketing Director (Cybersecurity & Identity)",
+   "org": "Yubico",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172354-technical-product-marketing-director-cybersecurity-identity",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Technical Support Engineer(Singapore; 12pm-9pm shift)",
+   "org": "Semgrep",
+   "location": "Singapore",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172353-senior-technical-support-engineer-singapore-12pm-9pm-shift",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Manager - Michigan",
+   "org": "ParetoHealth",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172352-account-manager-michigan",
+   "new_this_run": true
+  },
+  {
+   "title": "Business Operations Manager",
+   "org": "Motive",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172351-business-operations-manager-5",
    "new_this_run": false
   },
   {
-   "title": "Personal Injury Case Manager - Portuguese Speaking",
-   "org": "Finch",
+   "title": "Regional Marketing Manager, ANZ",
+   "org": "Cloudbeds",
+   "location": "Australia, New Zealand",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172350-regional-marketing-manager-anz-2",
+   "new_this_run": false
+  },
+  {
+   "title": "AVP, UW Innovation",
+   "org": "National Life Insurance Company",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172348-avp-uw-innovation",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Developer Experience & AI Platform team",
+   "org": "ClassDojo",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172252-personal-injury-case-manager-portuguese-speaking",
+   "url": "https://jobicy.com/jobs/172347-senior-software-engineer-developer-experience-ai-platform-team-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Mid Market Account Executive",
+   "org": "Yubico",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172346-mid-market-account-executive-15",
+   "new_this_run": true
+  },
+  {
+   "title": "Inside Sales Representative, Germany (m/f/d)",
+   "org": "Plasmidsaurus",
+   "location": "Germany",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/172345-inside-sales-representative-germany-m-f-d-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Senior Customer Success Manager - EMEA",
+   "org": "Chainguard",
+   "location": "UK",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/172344-senior-customer-success-manager-emea-3",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16T01:10:49+00:00",
-   "jobs": 50,
-   "new": 49
-  },
   {
    "at": "2026-12-16T12:24:55+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-27T23:52:18+00:00",
    "jobs": 50,
    "new": 28
+  },
+  {
+   "at": "2026-12-28T06:30:18+00:00",
+   "jobs": 50,
+   "new": 42
   }
  ],
  "jobs_seen": {
@@ -556,7 +556,7 @@
   },
   "business operations manager|motive|usa": {
    "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Business Operations Manager",
    "org": "Motive",
    "location": "USA"
@@ -2334,7 +2334,7 @@
   },
   "bioinformatics scientist ii|veracyte|usa": {
    "first_seen": "2026-11-17T22:24:01+00:00",
-   "last_seen": "2026-11-18T04:20:21+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Bioinformatics Scientist II",
    "org": "Veracyte",
    "location": "USA"
@@ -6520,7 +6520,7 @@
   },
   "senior software engineer, developer experience & ai platform team|classdojo|usa": {
    "first_seen": "2026-11-23T12:38:19+00:00",
-   "last_seen": "2026-11-23T12:38:19+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Senior Software Engineer, Developer Experience & AI Platform team",
    "org": "ClassDojo",
    "location": "USA"
@@ -8613,7 +8613,7 @@
   },
   "enterprise account executive, (san francisco bay area remote)|astronomer|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Enterprise Account Executive, (San Francisco Bay Area remote)",
    "org": "Astronomer",
    "location": "USA"
@@ -9299,7 +9299,7 @@
   },
   "regional marketing manager, anz|cloudbeds|australia, new zealand": {
    "first_seen": "2026-11-27T10:51:51+00:00",
-   "last_seen": "2026-11-27T10:51:51+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Regional Marketing Manager, ANZ",
    "org": "Cloudbeds",
    "location": "Australia, New Zealand"
@@ -9523,14 +9523,14 @@
   },
   "principal product security engineer|chainguard|uk": {
    "first_seen": "2026-11-27T10:51:51+00:00",
-   "last_seen": "2026-11-27T10:51:51+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Principal Product Security Engineer",
    "org": "Chainguard",
    "location": "UK"
   },
   "country manager, japan|upguard|japan": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Country Manager, Japan",
    "org": "UpGuard",
    "location": "Japan"
@@ -9656,7 +9656,7 @@
   },
   "inside sales representative, germany (m/f/d)|plasmidsaurus|germany": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Inside Sales Representative, Germany (m/f/d)",
    "org": "Plasmidsaurus",
    "location": "Germany"
@@ -30345,6 +30345,300 @@
    "title": "Technical Recruiter - Engineering",
    "org": "TRM Labs",
    "location": "Brazil, USA"
+  },
+  "key account, life sales development \u2013 bilingual (english/spanish)|national life insurance company|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Key Account, Life Sales Development \u2013 Bilingual (English/Spanish)",
+   "org": "National Life Insurance Company",
+   "location": "USA"
+  },
+  "senior software engineer, product engineering (full stack)|classdojo|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Software Engineer, Product Engineering (Full Stack)",
+   "org": "ClassDojo",
+   "location": "USA"
+  },
+  "technical product marketing director (cybersecurity & identity)|yubico|canada": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Technical Product Marketing Director (Cybersecurity & Identity)",
+   "org": "Yubico",
+   "location": "Canada"
+  },
+  "senior technical support engineer(singapore; 12pm-9pm shift)|semgrep|singapore": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Technical Support Engineer(Singapore; 12pm-9pm shift)",
+   "org": "Semgrep",
+   "location": "Singapore"
+  },
+  "account manager - michigan|paretohealth|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Account Manager - Michigan",
+   "org": "ParetoHealth",
+   "location": "USA"
+  },
+  "avp, uw innovation|national life insurance company|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "AVP, UW Innovation",
+   "org": "National Life Insurance Company",
+   "location": "USA"
+  },
+  "mid market account executive|yubico|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Mid Market Account Executive",
+   "org": "Yubico",
+   "location": "USA"
+  },
+  "senior customer success manager - emea|chainguard|uk": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Customer Success Manager - EMEA",
+   "org": "Chainguard",
+   "location": "UK"
+  },
+  "enterprise sales engineer - uk|chainguard|uk": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Enterprise Sales Engineer - UK",
+   "org": "Chainguard",
+   "location": "UK"
+  },
+  "field marketing and events manager|rithum|uk": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Field Marketing and Events Manager",
+   "org": "Rithum",
+   "location": "UK"
+  },
+  "business development representative, middle east|chainguard|uae": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Business Development Representative, Middle East",
+   "org": "Chainguard",
+   "location": "UAE"
+  },
+  "senior clinical product lead | 100% remote within europe|docplanner|poland, spain, uk": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Clinical Product Lead | 100% Remote within Europe",
+   "org": "Docplanner",
+   "location": "Poland, Spain, UK"
+  },
+  "general manager, latam (sales & partners)|amplitude|brazil": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "General Manager, LATAM (Sales & Partners)",
+   "org": "Amplitude",
+   "location": "Brazil"
+  },
+  "sales engineer (french) smb|1password|uk": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Sales Engineer (French) SMB",
+   "org": "1Password",
+   "location": "UK"
+  },
+  "senior legal counsel, advertising & claims|ro|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Legal Counsel, Advertising & Claims",
+   "org": "Ro",
+   "location": "USA"
+  },
+  "government partnership lead|scout space|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Government Partnership Lead",
+   "org": "Scout Space",
+   "location": "USA"
+  },
+  "software engineer, security observability|openai|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Software Engineer, Security Observability",
+   "org": "OpenAI",
+   "location": "USA"
+  },
+  "founding account executive, chicago|flowhub|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Founding Account Executive, Chicago",
+   "org": "Flowhub",
+   "location": "USA"
+  },
+  "senior technical program manager - security|openai|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Technical Program Manager - Security",
+   "org": "OpenAI",
+   "location": "USA"
+  },
+  "balance sheet strategy analyst|pathward|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Balance Sheet Strategy Analyst",
+   "org": "Pathward",
+   "location": "USA"
+  },
+  "corporate & securities paralegal|upwork|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Corporate & Securities Paralegal",
+   "org": "Upwork",
+   "location": "USA"
+  },
+  "solution architect - us|stardog|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Solution Architect - US",
+   "org": "Stardog",
+   "location": "USA"
+  },
+  "founding account executive, dallas|flowhub|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Founding Account Executive, Dallas",
+   "org": "Flowhub",
+   "location": "USA"
+  },
+  "medical writing fellow \u2013 value-based care|eastwood &#038; cleef|canada": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Medical Writing Fellow \u2013 Value-Based Care",
+   "org": "Eastwood &#038; Cleef",
+   "location": "Canada"
+  },
+  "staff platform engineer|ifit|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Staff Platform Engineer",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "group copy supervisor - healthcare advertising|precision medicine group|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Group Copy Supervisor - Healthcare Advertising",
+   "org": "Precision Medicine Group",
+   "location": "USA"
+  },
+  "senior software engineer|datagrail|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Software Engineer",
+   "org": "DataGrail",
+   "location": "USA"
+  },
+  "staff grc analyst|tines|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Staff GRC Analyst",
+   "org": "Tines",
+   "location": "USA"
+  },
+  "sr. manager, supply planning|ifit|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Sr. Manager, Supply Planning",
+   "org": "iFIT",
+   "location": "USA"
+  },
+  "group account supervisor - market access marketing|precision medicine group|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Group Account Supervisor - Market Access Marketing",
+   "org": "Precision Medicine Group",
+   "location": "USA"
+  },
+  "senior product marketing manager|datagrail|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Product Marketing Manager",
+   "org": "DataGrail",
+   "location": "USA"
+  },
+  "grc & privacy consultant (part-time)|firework|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "GRC & Privacy Consultant (Part-Time)",
+   "org": "Firework",
+   "location": "USA"
+  },
+  "senior partner marketing manager|tines|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Partner Marketing Manager",
+   "org": "Tines",
+   "location": "USA"
+  },
+  "senior enterprise account executive|archive|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Senior Enterprise Account Executive",
+   "org": "Archive",
+   "location": "USA"
+  },
+  "member of technical staff - product engineering|prime intellect|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Member of Technical Staff - Product Engineering",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "arkansas remote online notary (ron) - digital reporter|filevine|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Arkansas Remote Online Notary (RON) - Digital Reporter",
+   "org": "Filevine",
+   "location": "USA"
+  },
+  "director of program management|newsweek|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Director of Program Management",
+   "org": "Newsweek",
+   "location": "USA"
+  },
+  "account executive|upguard|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Account Executive",
+   "org": "UpGuard",
+   "location": "USA"
+  },
+  "head of marketing|archive|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Head of Marketing",
+   "org": "Archive",
+   "location": "USA"
+  },
+  "head of product|prime intellect|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Head of Product",
+   "org": "Prime Intellect",
+   "location": "USA"
+  },
+  "alaska notary public - digital reporter|filevine|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Alaska Notary Public - Digital Reporter",
+   "org": "Filevine",
+   "location": "USA"
+  },
+  "analyst relations manager | united states | remote|grafana labs|usa": {
+   "first_seen": "2026-12-28T06:30:18+00:00",
+   "last_seen": "2026-12-28T06:30:18+00:00",
+   "title": "Analyst Relations Manager | United States | Remote",
+   "org": "Grafana Labs",
+   "location": "USA"
   }
  }
 }
