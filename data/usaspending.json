@@ -3,9 +3,9 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-28T06:30:36+00:00",
+ "collected_at": "2026-12-28T17:48:25+00:00",
  "jobs_on_board": 5,
- "new_this_run": 4,
+ "new_this_run": 0,
  "total_tracked": 2143,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "$4,776,805 \u00b7 Department of Homeland Security \u00b7 start 2026-12-29",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FB8027F00000015_7022_70FA3021A00000006_7022",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "TECHNICAL ASSISTANCE AND SUPPORT FOR PROGRAMS UNDER THE INDIVIDUAL ASSISTANCE (IA) SYSTEM PREVIOUSLY KNOWN AS NATIONAL EMERGENCY MANAGEMENT INFORMATION SYSTEM-INDIVIDUAL ASSISTANCE (NEMIS-IA).",
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "$390,701,847 \u00b7 Department of Homeland Security \u00b7 start 2025-09-25",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C25F00001151_7014_70B01C23D00000009_7014",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "OPERATIONS AND MAINTENANCE SUPPORT SERVICES FOR THE U.S. EPA OFFICE LOCATED IN EDISON, NJ.",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "$2,176,795 \u00b7 Environmental Protection Agency \u00b7 start 2026-08-31",
    "url": "https://www.usaspending.gov/award/CONT_AWD_68HE0226C0003_6800_-NONE-_-NONE-",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "VISN 19 HEMATOLOGY COST PER REPORTABLE RESULT OPTION 2 FUNDING",
@@ -46,15 +46,10 @@
    "location": null,
    "detail": "$1,562,744 \u00b7 Department of Veterans Affairs \u00b7 start 2027-01-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_36C25927N0113_3600_36C25925A0008_3600",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16T12:25:00+00:00",
-   "jobs": 100,
-   "new": 87
-  },
   {
    "at": "2026-12-16T21:43:38+00:00",
    "jobs": 100,
@@ -299,6 +294,11 @@
    "at": "2026-12-28T06:30:36+00:00",
    "jobs": 5,
    "new": 4
+  },
+  {
+   "at": "2026-12-28T17:48:25+00:00",
+   "jobs": 5,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -15270,35 +15270,35 @@
   },
   "technical assistance and support for programs under the individual assistance (ia) system previously known as national e|appddictionstudio limited liability company|": {
    "first_seen": "2026-12-27T07:14:05+00:00",
-   "last_seen": "2026-12-28T06:30:36+00:00",
+   "last_seen": "2026-12-28T17:48:25+00:00",
    "title": "TECHNICAL ASSISTANCE AND SUPPORT FOR PROGRAMS UNDER THE INDIVIDUAL ASSISTANCE (IA) SYSTEM PREVIOUSLY KNOWN AS NATIONAL EMERGENCY MANAGEMENT INFORMATION SYSTEM-INDIVIDUAL ASSISTANCE (NEMIS-IA).",
    "org": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
    "location": null
   },
   "fema applicant case tracker (fac-trax) program technical assistance and system sustainment support|appddictionstudio limited liability company|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-28T06:30:36+00:00",
+   "last_seen": "2026-12-28T17:48:25+00:00",
    "title": "FEMA APPLICANT CASE TRACKER (FAC-TRAX) PROGRAM TECHNICAL ASSISTANCE AND SYSTEM SUSTAINMENT SUPPORT",
    "org": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
    "location": null
   },
   "construct border barrier|bccg a joint venture|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-28T06:30:36+00:00",
+   "last_seen": "2026-12-28T17:48:25+00:00",
    "title": "CONSTRUCT BORDER BARRIER",
    "org": "BCCG A JOINT VENTURE",
    "location": null
   },
   "operations and maintenance support services for the u.s. epa office located in edison, nj.|ajanta consulting llc|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-28T06:30:36+00:00",
+   "last_seen": "2026-12-28T17:48:25+00:00",
    "title": "OPERATIONS AND MAINTENANCE SUPPORT SERVICES FOR THE U.S. EPA OFFICE LOCATED IN EDISON, NJ.",
    "org": "AJANTA CONSULTING LLC",
    "location": null
   },
   "visn 19 hematology cost per reportable result option 2 funding|sysmex america, inc|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-28T06:30:36+00:00",
+   "last_seen": "2026-12-28T17:48:25+00:00",
    "title": "VISN 19 HEMATOLOGY COST PER REPORTABLE RESULT OPTION 2 FUNDING",
    "org": "SYSMEX AMERICA, INC",
    "location": null

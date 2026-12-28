@@ -3,10 +3,10 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-28T06:30:17+00:00",
+ "collected_at": "2026-12-28T17:48:14+00:00",
  "jobs_on_board": 25,
- "new_this_run": 7,
- "total_tracked": 279,
+ "new_this_run": 1,
+ "total_tracked": 280,
  "jobs": [
   {
    "title": "Senior Shopify Developer (Remote + Flexible)",
@@ -17,12 +17,20 @@
    "new_this_run": false
   },
   {
+   "title": "Manager, Licensing and Credentialing",
+   "org": "Galileo",
+   "location": null,
+   "detail": "Full-Stack Programming",
+   "url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "new_this_run": true
+  },
+  {
    "title": "Senior Software Engineer, Backend Engineering",
    "org": "Maven Clinic",
    "location": null,
    "detail": "Back-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Inbound Specialist II, Premium & Wealth",
@@ -30,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Site Reliability Engineer",
@@ -38,7 +46,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Backend Software Engineer, Personal Loans",
@@ -46,7 +54,7 @@
    "location": null,
    "detail": "Back-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Corporate Development Director",
@@ -54,7 +62,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/gitlab-corporate-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Compliance Manager, Derivatives Trade Reporting",
@@ -62,7 +70,7 @@
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Compliance Analyst",
@@ -70,7 +78,7 @@
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Sr Software Development Engineer",
@@ -95,22 +103,9 @@
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "new_this_run": false
-  },
-  {
-   "title": "BIOS Senior/Lead Software Engineer",
-   "org": "Arista Networks",
-   "location": null,
-   "detail": "Full-Stack Programming",
-   "url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16T12:24:54+00:00",
-   "jobs": 25,
-   "new": 0
-  },
   {
    "at": "2026-12-16T21:43:32+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-28T06:30:17+00:00",
    "jobs": 25,
    "new": 7
+  },
+  {
+   "at": "2026-12-28T17:48:14+00:00",
+   "jobs": 25,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -654,7 +654,7 @@
   },
   "senior shopify developer (remote + flexible)|storetasker|": {
    "first_seen": "2026-11-18T21:56:23+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Shopify Developer (Remote + Flexible)",
    "org": "Storetasker",
    "location": null
@@ -2138,21 +2138,21 @@
   },
   "senior ai creative innovator (paid ads)|okx|": {
    "first_seen": "2026-12-27T07:14:02+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior AI Creative Innovator (Paid Ads)",
    "org": "OKX",
    "location": null
   },
   "principal consultant - sap service delivery manager|nagarro|": {
    "first_seen": "2026-12-27T07:14:02+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Principal Consultant - SAP Service Delivery Manager",
    "org": "Nagarro",
    "location": null
   },
   "events lead, product & financial services|stripe|": {
    "first_seen": "2026-12-27T07:14:02+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Events Lead, Product & Financial Services",
    "org": "Stripe",
    "location": null
@@ -2173,142 +2173,149 @@
   },
   "senior/lead software engineer (packet forwarding engines)|arista networks|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
    "org": "Arista Networks",
    "location": null
   },
   "head of machine learning|playlab|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Head of Machine Learning",
    "org": "Playlab",
    "location": null
   },
   "platform security engineer|glean|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Platform Security Engineer",
    "org": "Glean",
    "location": null
   },
   "staff software engineer, cloud infrastructure|airbnb|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Staff Software Engineer, Cloud Infrastructure",
    "org": "Airbnb",
    "location": null
   },
   "staff data scientist - martech platform (ml/algos)|airbnb|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
    "org": "Airbnb",
    "location": null
   },
   "solutions architect - banking and capital markets (fins)|databricks|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Solutions Architect - Banking and Capital Markets (FINS)",
    "org": "Databricks",
    "location": null
   },
   "machine learning engineer (l3)|twilio|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Machine Learning Engineer (L3)",
    "org": "Twilio",
    "location": null
   },
   "services engineering leader, professional services|rubrik job board|": {
    "first_seen": "2026-12-27T14:38:30+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Services Engineering Leader, Professional Services",
    "org": "Rubrik Job Board",
    "location": null
   },
   "sr software development engineer|beyondtrust|": {
    "first_seen": "2026-12-27T19:46:22+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Sr Software Development Engineer",
    "org": "BeyondTrust",
    "location": null
   },
   "senior data scientist|clover health|": {
    "first_seen": "2026-12-27T19:46:22+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Data Scientist",
    "org": "Clover Health",
    "location": null
   },
   "senior applied scientist|upstart|": {
    "first_seen": "2026-12-27T19:46:22+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Applied Scientist",
    "org": "Upstart",
    "location": null
   },
   "bios senior/lead software engineer|arista networks|": {
    "first_seen": "2026-12-27T19:46:22+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "BIOS Senior/Lead Software Engineer",
    "org": "Arista Networks",
    "location": null
   },
   "expert/principal software engineer|arista networks|": {
    "first_seen": "2026-12-27T19:46:22+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Expert/Principal Software Engineer",
    "org": "Arista Networks",
    "location": null
   },
   "senior software engineer, backend engineering|maven clinic|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Software Engineer, Backend Engineering",
    "org": "Maven Clinic",
    "location": null
   },
   "inbound specialist ii, premium & wealth|coinbase|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Inbound Specialist II, Premium & Wealth",
    "org": "Coinbase",
    "location": null
   },
   "staff site reliability engineer|beyondtrust|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Staff Site Reliability Engineer",
    "org": "BeyondTrust",
    "location": null
   },
   "senior backend software engineer, personal loans|upstart|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Backend Software Engineer, Personal Loans",
    "org": "Upstart",
    "location": null
   },
   "corporate development director|gitlab|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Corporate Development Director",
    "org": "GitLab",
    "location": null
   },
   "senior compliance manager, derivatives trade reporting|okx|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Compliance Manager, Derivatives Trade Reporting",
    "org": "OKX",
    "location": null
   },
   "senior compliance analyst|okx|": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-28T06:30:17+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
    "title": "Senior Compliance Analyst",
    "org": "OKX",
+   "location": null
+  },
+  "manager, licensing and credentialing|galileo|": {
+   "first_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-28T17:48:14+00:00",
+   "title": "Manager, Licensing and Credentialing",
+   "org": "Galileo",
    "location": null
   }
  }
