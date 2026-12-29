@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-28T17:48:15+00:00",
+ "collected_at": "2026-12-29T01:53:39+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 2524,
+ "new_this_run": 19,
+ "total_tracked": 2543,
  "jobs": [
   {
-   "title": "Formateur - Masseur-kin\u00e9sith\u00e9rapeute - \u00c9paule",
-   "org": "Walter Learning",
-   "location": "France",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Formateur - Bilan de Soins Infirmiers (BSI)",
-   "org": "Walter Learning",
-   "location": "France",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Jury d'examen - Intelligence Artificielle G\u00e9n\u00e9rative",
-   "org": "Walter Learning",
-   "location": "France",
+   "title": "Especialista de Governan\u00e7a e Qualidade de Informa\u00e7\u00f5es Regulat\u00f3rias",
+   "org": "Asaas",
+   "location": "Brazil",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "SAP Public Cloud Consultant (w/m/d) - intern",
-   "org": "SPIRIT/21",
-   "location": "Germany",
-   "detail": "Intern",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior SAP Projektleiter (w/m/d) \u2013 S/4HANA Transformation & Public Cloud - inter",
-   "org": "SPIRIT/21",
-   "location": "Germany",
+   "title": "T\u00e9cnico(a) de Suporte",
+   "org": "SoftExpert",
+   "location": "Brazil",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Business Development Representative, Provider",
-   "org": "Garner Health",
+   "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
+   "org": "Natera",
    "location": "United States",
-   "detail": "$70,000\u2013$75,000/a",
+   "detail": "Temporary",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Senior Software Engineer (Mexico)",
+   "org": "Sezzle",
+   "location": "Mexico",
+   "detail": "$5,000\u2013$9,500/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Social Media Manager",
-   "org": "Binance",
-   "location": "Australia, Hong Kong, Malaysia, Singapore, United Arab Emirates",
-   "detail": "Full Time",
+   "title": "Senior Software Engineer (Colombia)",
+   "org": "Sezzle",
+   "location": "Colombia",
+   "detail": "$5,000\u2013$9,500/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Real Estate Data Entry Operator",
-   "org": "Better Homes and Gardens Real Estate Advantage Realty",
+   "title": "Senior Software Engineer (Chile)",
+   "org": "Sezzle",
+   "location": "Chile",
+   "detail": "$5,000\u2013$9,500/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer (Brazil)",
+   "org": "Sezzle",
+   "location": "Brazil",
+   "detail": "$5,000\u2013$9,500/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer (Argentina)",
+   "org": "Sezzle",
+   "location": "Argentina",
+   "detail": "$5,000\u2013$9,500/m",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Work From Home Life Insurance Agent - Fort Lauderdale",
+   "org": "Kimbrell Agency",
    "location": "United States",
-   "detail": "$27\u2013$29/h",
+   "detail": "$50,000\u2013$100,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Head of Operations - DTC",
-   "org": "BRD Holding",
+   "title": "Network Engineer-Senior | Division of Information Systems",
+   "org": "University of Mississippi Medical Center",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Chirurgien-Dentiste Formateur (Dermatologie buccale)",
-   "org": "Walter Learning",
-   "location": "France",
-   "detail": "Part Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Data Engineer",
-   "org": "BRD Holding",
-   "location": "United Arab Emirates",
+   "title": "Support Account Manager",
+   "org": "Motive",
+   "location": "Pakistan",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Sales Development Manager (w/m/d) - intern",
-   "org": "SPIRIT/21",
-   "location": "Germany",
-   "detail": "Intern",
+   "title": "Talent Acquisition Coordinator",
+   "org": "Epoch AI",
+   "location": "United States",
+   "detail": "$78,000\u2013$95,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16T21:43:33+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-17T02:24:25+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-28T17:48:15+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2026-12-29T01:53:39+00:00",
+   "jobs": 20,
+   "new": 19
   }
  ],
  "jobs_seen": {
@@ -15431,7 +15431,7 @@
   },
   "regional customer support specialist - temp-to-hire opportunity|natera|united states": {
    "first_seen": "2026-12-24T03:15:09+00:00",
-   "last_seen": "2026-12-24T03:15:09+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
    "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
    "org": "Natera",
    "location": "United States"
@@ -18025,6 +18025,139 @@
    "title": "Senior / Principal Product Manager (m/f/d) - US Marketplace Experience",
    "org": "Chrono24",
    "location": "United Kingdom"
+  },
+  "especialista de governan\u00e7a e qualidade de informa\u00e7\u00f5es regulat\u00f3rias|asaas|brazil": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Especialista de Governan\u00e7a e Qualidade de Informa\u00e7\u00f5es Regulat\u00f3rias",
+   "org": "Asaas",
+   "location": "Brazil"
+  },
+  "t\u00e9cnico(a) de suporte|softexpert|brazil": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "T\u00e9cnico(a) de Suporte",
+   "org": "SoftExpert",
+   "location": "Brazil"
+  },
+  "senior software engineer (mexico)|sezzle|mexico": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Senior Software Engineer (Mexico)",
+   "org": "Sezzle",
+   "location": "Mexico"
+  },
+  "senior software engineer (colombia)|sezzle|colombia": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Senior Software Engineer (Colombia)",
+   "org": "Sezzle",
+   "location": "Colombia"
+  },
+  "senior software engineer (chile)|sezzle|chile": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Senior Software Engineer (Chile)",
+   "org": "Sezzle",
+   "location": "Chile"
+  },
+  "senior software engineer (brazil)|sezzle|brazil": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Senior Software Engineer (Brazil)",
+   "org": "Sezzle",
+   "location": "Brazil"
+  },
+  "senior software engineer (argentina)|sezzle|argentina": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Senior Software Engineer (Argentina)",
+   "org": "Sezzle",
+   "location": "Argentina"
+  },
+  "work from home life insurance agent - fort lauderdale|kimbrell agency|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Work From Home Life Insurance Agent - Fort Lauderdale",
+   "org": "Kimbrell Agency",
+   "location": "United States"
+  },
+  "network engineer-senior | division of information systems|university of mississippi medical center|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Network Engineer-Senior | Division of Information Systems",
+   "org": "University of Mississippi Medical Center",
+   "location": "United States"
+  },
+  "support account manager|motive|pakistan": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Support Account Manager",
+   "org": "Motive",
+   "location": "Pakistan"
+  },
+  "talent acquisition coordinator|epoch ai|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Talent Acquisition Coordinator",
+   "org": "Epoch AI",
+   "location": "United States"
+  },
+  "account executive \u2013 services (greece)|lifted (an upwork company)|greece": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Account Executive \u2013 Services (Greece)",
+   "org": "Lifted (an Upwork Company)",
+   "location": "Greece"
+  },
+  "[job - 33172] senior sdet (full stack & salesforce), brazil|ci&t|brazil": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "[Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil",
+   "org": "CI&T",
+   "location": "Brazil"
+  },
+  "ai security engineer|techfund|remote": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "AI Security Engineer",
+   "org": "TECHFUND",
+   "location": "remote"
+  },
+  "technical artist|keywords studios plc|japan": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Technical Artist",
+   "org": "Keywords Studios Plc",
+   "location": "Japan"
+  },
+  "managed soc analyst (tier 1) - english - managed cloud services - fully remote (|supersub|cyprus, greece": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Managed SOC Analyst (Tier 1) - English - Managed Cloud Services - Fully Remote (",
+   "org": "Supersub",
+   "location": "Cyprus, Greece"
+  },
+  "channel partner manager iii - southeast region|sinch|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Channel Partner Manager III - Southeast Region",
+   "org": "Sinch",
+   "location": "United States"
+  },
+  "sr. data governance product manager|crowdstrike|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Sr. Data Governance Product Manager",
+   "org": "Crowdstrike",
+   "location": "United States"
+  },
+  "remote licensed insurance specialist|assurant|united states": {
+   "first_seen": "2026-12-29T01:53:39+00:00",
+   "last_seen": "2026-12-29T01:53:39+00:00",
+   "title": "Remote Licensed Insurance Specialist",
+   "org": "Assurant",
+   "location": "United States"
   }
  }
 }

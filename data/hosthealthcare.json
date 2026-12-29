@@ -1,9 +1,9 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-28T17:48:14+00:00",
+ "collected_at": "2026-12-29T01:53:37+00:00",
  "jobs_on_board": 15,
  "new_this_run": 1,
- "total_tracked": 49,
+ "total_tracked": 50,
  "jobs": [
   {
    "title": "CRNA",
@@ -19,7 +19,7 @@
    "location": "Moreno Valley, CA",
    "pay_amount": "83.0",
    "pay_unit": "hour",
-   "weeks": 13,
+   "weeks": 6,
    "kind": "local",
    "new_this_run": false
   },
@@ -28,7 +28,7 @@
    "location": "Moreno Valley, CA",
    "pay_amount": "4,643.4",
    "pay_unit": "week",
-   "weeks": 13,
+   "weeks": 6,
    "kind": "travel",
    "new_this_run": false
   },
@@ -39,7 +39,7 @@
    "pay_unit": "hour",
    "weeks": 14,
    "kind": "local",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - NICU",
@@ -51,21 +51,21 @@
    "new_this_run": false
   },
   {
-   "title": "RN - Allied",
-   "location": "Brattleboro, VT",
-   "pay_amount": "89.3",
-   "pay_unit": "hour",
-   "weeks": 13,
-   "kind": "local",
-   "new_this_run": false
-  },
-  {
-   "title": "RN - Allied",
+   "title": "Allied Interim OBGYN director",
    "location": "Brattleboro, VT",
    "pay_amount": "4,065.5",
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
+   "new_this_run": true
+  },
+  {
+   "title": "Allied Interim OBGYN director",
+   "location": "Brattleboro, VT",
+   "pay_amount": "89.3",
+   "pay_unit": "hour",
+   "weeks": 13,
+   "kind": "local",
    "new_this_run": false
   },
   {
@@ -105,15 +105,6 @@
    "new_this_run": false
   },
   {
-   "title": "RN - LDRP",
-   "location": "East Machias, ME",
-   "pay_amount": "3,915.0",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
-  },
-  {
    "title": "RN - Infection Control",
    "location": "Grand Junction, CO",
    "pay_amount": "3,915.0",
@@ -139,14 +130,18 @@
    "weeks": 13,
    "kind": "local",
    "new_this_run": false
+  },
+  {
+   "title": "RN - OR-First Assist",
+   "location": "Templeton, CA",
+   "pay_amount": "82.4",
+   "pay_unit": "hour",
+   "weeks": 13,
+   "kind": "local",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16T21:43:31+00:00",
-   "jobs": 15,
-   "new": 1
-  },
   {
    "at": "2026-12-17T02:24:23+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-28T17:48:14+00:00",
    "jobs": 15,
    "new": 1
+  },
+  {
+   "at": "2026-12-29T01:53:37+00:00",
+   "jobs": 15,
+   "new": 1
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -456,7 +456,7 @@
   },
   "rn - nurse manager|bronx, ny": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY"
   },
@@ -582,7 +582,7 @@
   },
   "rn - or-first assist|templeton, ca": {
    "first_seen": "2026-12-09T20:56:47+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - OR-First Assist",
    "location": "Templeton, CA"
   },
@@ -660,33 +660,39 @@
   },
   "rn - nurse manager - er|washington, dc": {
    "first_seen": "2026-12-22T01:24:25+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - Nurse Manager - ER",
    "location": "Washington, DC"
   },
   "rn - picu|albuquerque, nm": {
    "first_seen": "2026-12-23T02:19:30+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - PICU",
    "location": "Albuquerque, NM"
   },
   "rn - emergency room|moreno valley, ca": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - Emergency Room",
    "location": "Moreno Valley, CA"
   },
   "rn - infection control|grand junction, co": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - Infection Control",
    "location": "Grand Junction, CO"
   },
   "rn - nicu|los angeles, ca": {
    "first_seen": "2026-12-28T17:48:14+00:00",
-   "last_seen": "2026-12-28T17:48:14+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
    "title": "RN - NICU",
    "location": "Los Angeles, CA"
+  },
+  "allied interim obgyn director|brattleboro, vt": {
+   "first_seen": "2026-12-29T01:53:37+00:00",
+   "last_seen": "2026-12-29T01:53:37+00:00",
+   "title": "Allied Interim OBGYN director",
+   "location": "Brattleboro, VT"
   }
  }
 }
