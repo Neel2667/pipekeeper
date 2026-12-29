@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-29T01:53:39+00:00",
+ "collected_at": "2026-12-29T09:34:29+00:00",
  "jobs_on_board": 20,
- "new_this_run": 19,
- "total_tracked": 2543,
+ "new_this_run": 20,
+ "total_tracked": 2563,
  "jobs": [
   {
-   "title": "Especialista de Governan\u00e7a e Qualidade de Informa\u00e7\u00f5es Regulat\u00f3rias",
-   "org": "Asaas",
-   "location": "Brazil",
+   "title": "Principal Leader, EVA Health Economics (Remote - US or Canada)",
+   "org": "Cytel",
+   "location": "Canada, United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "T\u00e9cnico(a) de Suporte",
-   "org": "SoftExpert",
-   "location": "Brazil",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
-   "org": "Natera",
-   "location": "United States",
-   "detail": "Temporary",
-   "url": null,
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Software Engineer (Mexico)",
-   "org": "Sezzle",
+   "title": "Senior DevOps Engineer",
+   "org": "Smile Train",
    "location": "Mexico",
-   "detail": "$5,000\u2013$9,500/m",
+   "detail": "$4,500\u2013$5,500/m",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Software Engineer (Colombia)",
-   "org": "Sezzle",
-   "location": "Colombia",
-   "detail": "$5,000\u2013$9,500/m",
+   "title": "Strategy Manager, Life Sciences R&D",
+   "org": "Accenture",
+   "location": "United States",
+   "detail": "$87,400\u2013$253,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Software Engineer (Chile)",
-   "org": "Sezzle",
-   "location": "Chile",
-   "detail": "$5,000\u2013$9,500/m",
+   "title": "Senior Project Analyst - Project Execution - Contract",
+   "org": "Transocean",
+   "location": "United States",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Software Engineer (Brazil)",
-   "org": "Sezzle",
+   "title": "Security Engineer",
+   "org": "WRS Health",
    "location": "Brazil",
-   "detail": "$5,000\u2013$9,500/m",
+   "detail": "Contractor",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Software Engineer (Argentina)",
-   "org": "Sezzle",
-   "location": "Argentina",
-   "detail": "$5,000\u2013$9,500/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Work From Home Life Insurance Agent - Fort Lauderdale",
-   "org": "Kimbrell Agency",
-   "location": "United States",
-   "detail": "$50,000\u2013$100,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Network Engineer-Senior | Division of Information Systems",
-   "org": "University of Mississippi Medical Center",
+   "title": "Corporate Paralegal",
+   "org": "Integral Consulting Inc.",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Support Account Manager",
-   "org": "Motive",
-   "location": "Pakistan",
+   "title": "Senior iOS developer",
+   "org": "Tangem AG",
+   "location": "Switzerland",
+   "detail": "Contractor",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "R.E.M.O.T.O Asesor de Cross Selling y ATC /Full Time/Comisiones ilimitadas - Lim",
+   "org": "MDY",
+   "location": "Peru",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Talent Acquisition Coordinator",
-   "org": "Epoch AI",
+   "title": "Vice President, Strategic Advisory Services",
+   "org": "CorroHealth",
    "location": "United States",
-   "detail": "$78,000\u2013$95,000/a",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Case/Contract Management Services Associate IV",
+   "org": "Conduent",
+   "location": "United States",
+   "detail": "$45,360\u2013$56,700/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Productivity & Performance Consultant",
+   "org": "Accenture",
+   "location": "United States",
+   "detail": "$59,100\u2013$188,100/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Coder - Surgical",
+   "org": "Providence",
+   "location": "United States",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T02:24:25+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-17T09:48:37+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-29T01:53:39+00:00",
    "jobs": 20,
    "new": 19
+  },
+  {
+   "at": "2026-12-29T09:34:29+00:00",
+   "jobs": 20,
+   "new": 20
   }
  ],
  "jobs_seen": {
@@ -18157,6 +18157,146 @@
    "last_seen": "2026-12-29T01:53:39+00:00",
    "title": "Remote Licensed Insurance Specialist",
    "org": "Assurant",
+   "location": "United States"
+  },
+  "principal leader, eva health economics (remote - us or canada)|cytel|canada, united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Principal Leader, EVA Health Economics (Remote - US or Canada)",
+   "org": "Cytel",
+   "location": "Canada, United States"
+  },
+  "senior devops engineer|smile train|mexico": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior DevOps Engineer",
+   "org": "Smile Train",
+   "location": "Mexico"
+  },
+  "strategy manager, life sciences r&d|accenture|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Strategy Manager, Life Sciences R&D",
+   "org": "Accenture",
+   "location": "United States"
+  },
+  "senior project analyst - project execution - contract|transocean|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Project Analyst - Project Execution - Contract",
+   "org": "Transocean",
+   "location": "United States"
+  },
+  "security engineer|wrs health|brazil": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Security Engineer",
+   "org": "WRS Health",
+   "location": "Brazil"
+  },
+  "corporate paralegal|integral consulting inc.|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Corporate Paralegal",
+   "org": "Integral Consulting Inc.",
+   "location": "United States"
+  },
+  "senior ios developer|tangem ag|switzerland": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior iOS developer",
+   "org": "Tangem AG",
+   "location": "Switzerland"
+  },
+  "r.e.m.o.t.o asesor de cross selling y atc /full time/comisiones ilimitadas - lim|mdy|peru": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "R.E.M.O.T.O Asesor de Cross Selling y ATC /Full Time/Comisiones ilimitadas - Lim",
+   "org": "MDY",
+   "location": "Peru"
+  },
+  "vice president, strategic advisory services|corrohealth|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Vice President, Strategic Advisory Services",
+   "org": "CorroHealth",
+   "location": "United States"
+  },
+  "case/contract management services associate iv|conduent|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Case/Contract Management Services Associate IV",
+   "org": "Conduent",
+   "location": "United States"
+  },
+  "enterprise productivity & performance consultant|accenture|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Enterprise Productivity & Performance Consultant",
+   "org": "Accenture",
+   "location": "United States"
+  },
+  "senior coder - surgical|providence|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Coder - Surgical",
+   "org": "Providence",
+   "location": "United States"
+  },
+  "pessoa engenheira de solu\u00e7\u00f5es braze | ingl\u00eas fluente|pmweb|brazil": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Pessoa Engenheira de Solu\u00e7\u00f5es Braze | Ingl\u00eas Fluente",
+   "org": "Pmweb",
+   "location": "Brazil"
+  },
+  "engenheiro de dados i - estrat\u00e9gia de dados | grupo autoglass|grupo autoglass engenharia|brazil": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Engenheiro de Dados I - Estrat\u00e9gia de Dados | Grupo Autoglass",
+   "org": "Grupo Autoglass Engenharia",
+   "location": "Brazil"
+  },
+  "r e m o t o ! / claro crosseling / turno tarde /gana s/1830 - trabaja desde casa|mdy|peru": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa",
+   "org": "MDY",
+   "location": "Peru"
+  },
+  "ig data support analyst|opensity solutions|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "IG Data Support Analyst",
+   "org": "Opensity solutions",
+   "location": "United States"
+  },
+  "staff software engineer - backend|agiloft|canada": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Staff Software Engineer - Backend",
+   "org": "Agiloft",
+   "location": "Canada"
+  },
+  "abm & demand generation manager|drips|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "ABM & Demand Generation Manager",
+   "org": "Drips",
+   "location": "United States"
+  },
+  "senior ai product manager|madison reed hair color bar|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior AI Product Manager",
+   "org": "Madison Reed Hair Color Bar",
+   "location": "United States"
+  },
+  "marketing strategy & operations consultant|opensity solutions|united states": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Marketing Strategy & Operations Consultant",
+   "org": "Opensity solutions",
    "location": "United States"
   }
  }

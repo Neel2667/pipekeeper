@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-29T01:53:39+00:00",
+ "collected_at": "2026-12-29T09:34:29+00:00",
  "jobs_on_board": 50,
- "new_this_run": 48,
- "total_tracked": 4419,
+ "new_this_run": 36,
+ "total_tracked": 4455,
  "jobs": [
   {
-   "title": "Director, Actuarial - Risk Adjustment",
+   "title": "Senior Motion Planning Engineer",
+   "org": "Motional",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173028-senior-motion-planning-engineer",
+   "new_this_run": true
+  },
+  {
+   "title": "Growth Lead, Nino",
+   "org": "CoinTracker",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173027-growth-lead-nino",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Engineer",
+   "org": "Motional",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173025-senior-engineer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Regional Vice President, Biddable",
+   "org": "Doximity",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173020-regional-vice-president-biddable-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Campaign Management, Auction",
+   "org": "Doximity",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173018-director-campaign-management-auction",
+   "new_this_run": true
+  },
+  {
+   "title": "KA and Business Development Leader",
+   "org": "Ajax Systems",
+   "location": "France",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173017-ka-and-business-development-leader-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Country Manager - France",
+   "org": "Ajax Systems",
+   "location": "France",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173013-country-manager-france-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Supply Lead",
+   "org": "Reka",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173011-supply-lead-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Client Success Manager, Enterprise",
+   "org": "Doximity",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173010-client-success-manager-enterprise",
+   "new_this_run": true
+  },
+  {
+   "title": "Member of Sales Staff",
+   "org": "Reka",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173006-member-of-sales-staff-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Campaign Manager, Biddable",
+   "org": "Doximity",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173005-campaign-manager-biddable",
+   "new_this_run": true
+  },
+  {
+   "title": "Market Medical Officer, Atlantic",
    "org": "Oscar",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/171937-director-actuarial-risk-adjustment",
-   "new_this_run": true
-  },
-  {
-   "title": "Insurance Producer - Alexandria, LA",
-   "org": "Horace Mann Educators Corporation",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172889-insurance-producer-alexandria-la",
-   "new_this_run": true
-  },
-  {
-   "title": "Vice President of Engineering | US",
-   "org": "Neuron7.ai",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172888-vice-president-of-engineering-us",
-   "new_this_run": true
-  },
-  {
-   "title": "Arizona Full-Time - Psychiatric Mental Health Nurse Practitioner \u2013 PMHNP \u2013 Telehealth Addiction & Mental Health Care",
-   "org": "Affect",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172887-arizona-full-time-psychiatric-mental-health-nurse-practitioner-pmhnp-telehealth-addiction-mental-health-care",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Solutions Engineer",
-   "org": "Redox",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172886-senior-solutions-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Insurance Agent -Princeton, WV",
-   "org": "Horace Mann Educators Corporation",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172885-insurance-agent-princeton-wv",
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Manager \u2013 Customer Success (AI Field Services | AI & ML) | USA",
-   "org": "Neuron7.ai",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172884-technical-manager-customer-success-ai-field-services-ai-ml-usa",
-   "new_this_run": true
-  },
-  {
-   "title": "Alaska | Psychiatric Mental Health Nurse Practitioner \u2013 PMHNP \u2013 Telehealth Addiction & Mental Health Care",
-   "org": "Affect",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172883-alaska-psychiatric-mental-health-nurse-practitioner-pmhnp-telehealth-addiction-mental-health-care",
-   "new_this_run": true
-  },
-  {
-   "title": "Regional Vice President (RVP) of Sales - US",
-   "org": "Quantum Metric",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/172882-regional-vice-president-rvp-of-sales-us",
-   "new_this_run": true
-  },
-  {
-   "title": "Networks and Compliance Advisor",
-   "org": "Redox",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172881-networks-and-compliance-advisor",
-   "new_this_run": true
-  },
-  {
-   "title": "Insurance Agent - Baldwin Park, CA",
-   "org": "Horace Mann Educators Corporation",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/172880-insurance-agent-baldwin-park-ca-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Solution Architect \u2013 AI / GenAI (Salesforce / ServiceNow)",
-   "org": "Neuron7.ai",
-   "location": "APAC, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow",
+   "url": "https://jobicy.com/jobs/171945-market-medical-officer-atlantic",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T02:24:25+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-12-17T09:48:36+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-29T01:53:39+00:00",
    "jobs": 50,
    "new": 48
+  },
+  {
+   "at": "2026-12-29T09:34:29+00:00",
+   "jobs": 50,
+   "new": 36
   }
  ],
  "jobs_seen": {
@@ -10013,14 +10013,14 @@
   },
   "enterprise account executive, cee|horizon3.ai|poland": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-11-28T11:43:55+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Enterprise Account Executive, CEE",
    "org": "Horizon3.ai",
    "location": "Poland"
   },
   "sr. customer success manager|firework|bulgaria, romania": {
    "first_seen": "2026-11-28T11:43:55+00:00",
-   "last_seen": "2026-11-28T11:43:55+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Sr. Customer Success Manager",
    "org": "Firework",
    "location": "Bulgaria, Romania"
@@ -10377,7 +10377,7 @@
   },
   "ka and business development leader|ajax systems|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "KA and Business Development Leader",
    "org": "Ajax Systems",
    "location": "France"
@@ -10391,21 +10391,21 @@
   },
   "candidate experience specialist, contractor (aus)|gitlab|australia": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Candidate Experience Specialist, Contractor (AUS)",
    "org": "GitLab",
    "location": "Australia"
   },
   "country manager - france|ajax systems|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Country Manager - France",
    "org": "Ajax Systems",
    "location": "France"
   },
   "senior sales engineer - uk|samsara|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Senior Sales Engineer - UK",
    "org": "Samsara",
    "location": "UK"
@@ -10419,7 +10419,7 @@
   },
   "mid-market account executive - mexico|samsara|mexico": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Mid-Market Account Executive - Mexico",
    "org": "Samsara",
    "location": "Mexico"
@@ -10475,7 +10475,7 @@
   },
   "enterprise core sales engineer - france|samsara|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Enterprise Core Sales Engineer - France",
    "org": "Samsara",
    "location": "France"
@@ -10573,7 +10573,7 @@
   },
   "clinical research associate ii/ senior clinical research associate|precision medicine group|france": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Clinical Research Associate II/ Senior Clinical Research Associate",
    "org": "Precision Medicine Group",
    "location": "France"
@@ -10601,14 +10601,14 @@
   },
   "data engineer, ai & analytics (remote - contractor)|masabi|poland": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
    "org": "Masabi",
    "location": "Poland"
   },
   "ai engineer (remote - contractor)|masabi|romania": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "AI Engineer (Remote - Contractor)",
    "org": "Masabi",
    "location": "Romania"
@@ -10622,7 +10622,7 @@
   },
   "data engineer, ai & analytics (ftc)|masabi|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Data Engineer, AI & Analytics (FTC)",
    "org": "Masabi",
    "location": "UK"
@@ -10636,7 +10636,7 @@
   },
   "ai engineer (ftc)|masabi|uk": {
    "first_seen": "2026-11-28T20:01:36+00:00",
-   "last_seen": "2026-11-28T20:01:36+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "AI Engineer (FTC)",
    "org": "Masabi",
    "location": "UK"
@@ -10650,7 +10650,7 @@
   },
   "sales development representative (permanent work from home)|lightspeed commerce|philippines": {
    "first_seen": "2026-11-29T01:15:21+00:00",
-   "last_seen": "2026-11-29T01:15:21+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
    "title": "Sales Development Representative (Permanent work from home)",
    "org": "Lightspeed Commerce",
    "location": "Philippines"
@@ -31290,6 +31290,258 @@
    "title": "Binance Accelerator Program - Growth Marketing (Vietnam)",
    "org": "Binance",
    "location": "Vietnam"
+  },
+  "senior motion planning engineer|motional|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Motion Planning Engineer",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "growth lead, nino|cointracker|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Growth Lead, Nino",
+   "org": "CoinTracker",
+   "location": "USA"
+  },
+  "senior engineer|motional|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Engineer",
+   "org": "Motional",
+   "location": "USA"
+  },
+  "regional vice president, biddable|doximity|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Regional Vice President, Biddable",
+   "org": "Doximity",
+   "location": "USA"
+  },
+  "director, campaign management, auction|doximity|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Director, Campaign Management, Auction",
+   "org": "Doximity",
+   "location": "USA"
+  },
+  "supply lead|reka|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Supply Lead",
+   "org": "Reka",
+   "location": "USA"
+  },
+  "client success manager, enterprise|doximity|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Client Success Manager, Enterprise",
+   "org": "Doximity",
+   "location": "USA"
+  },
+  "member of sales staff|reka|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Member of Sales Staff",
+   "org": "Reka",
+   "location": "USA"
+  },
+  "campaign manager, biddable|doximity|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Campaign Manager, Biddable",
+   "org": "Doximity",
+   "location": "USA"
+  },
+  "market medical officer, atlantic|oscar|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Market Medical Officer, Atlantic",
+   "org": "Oscar",
+   "location": "USA"
+  },
+  "senior platform engineer (100% remote within t\u00fcrkiye)|docplanner|t\u00fcrkiye": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Platform Engineer (100% Remote within T\u00fcrkiye)",
+   "org": "Docplanner",
+   "location": "T\u00fcrkiye"
+  },
+  "senior sales engineer - enterprise uk&i|samsara|uk": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Sales Engineer - Enterprise UK&I",
+   "org": "Samsara",
+   "location": "UK"
+  },
+  "principal/senior clinical data scientist|precision medicine group|hungary, poland, romania, serbia, slovakia, spain, uk": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Principal/Senior Clinical Data Scientist",
+   "org": "Precision Medicine Group",
+   "location": "Hungary, Poland, Romania, Serbia, Slovakia, Spain, UK"
+  },
+  "principal biostatistician|precision medicine group|hungary, poland, romania, serbia, slovakia, uk": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Principal Biostatistician",
+   "org": "Precision Medicine Group",
+   "location": "Hungary, Poland, Romania, Serbia, Slovakia, UK"
+  },
+  "technical account manager|hackerone|emea": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Technical Account Manager",
+   "org": "HackerOne",
+   "location": "EMEA"
+  },
+  "accounting superheroes - associates, managers, senior managers|van den boom &#038; associates|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Accounting Superheroes - Associates, Managers, Senior Managers",
+   "org": "van den Boom &#038; Associates",
+   "location": "USA"
+  },
+  "implementation support specialist|smithrx|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Implementation Support Specialist",
+   "org": "SmithRx",
+   "location": "USA"
+  },
+  "affirm bank treasury manager|affirm|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Affirm Bank Treasury Manager",
+   "org": "Affirm",
+   "location": "USA"
+  },
+  "customer success manager|assetwatch|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Customer Success Manager",
+   "org": "AssetWatch",
+   "location": "USA"
+  },
+  "affirm bank strategic finance lead|affirm|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Affirm Bank Strategic Finance Lead",
+   "org": "Affirm",
+   "location": "USA"
+  },
+  "business development representative|assetwatch|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Business Development Representative",
+   "org": "AssetWatch",
+   "location": "USA"
+  },
+  "social media contractor, participant community|dscout|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Social Media Contractor, Participant Community",
+   "org": "dscout",
+   "location": "USA"
+  },
+  "affirm bank enterprise risk management manager|affirm|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Affirm Bank Enterprise Risk Management Manager",
+   "org": "Affirm",
+   "location": "USA"
+  },
+  "senior paid search manager|launch potato|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Paid Search Manager",
+   "org": "Launch Potato",
+   "location": "USA"
+  },
+  "b2b growth marketing manager \u2013 industrial/saas|assetwatch|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "B2B Growth Marketing Manager \u2013 Industrial/SaaS",
+   "org": "AssetWatch",
+   "location": "USA"
+  },
+  "sr. associate business development director i|icon plc|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Sr. Associate Business Development Director I",
+   "org": "ICON plc",
+   "location": "USA"
+  },
+  "senior collections specialist|dscout|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Collections Specialist",
+   "org": "dscout",
+   "location": "USA"
+  },
+  "affirm bank accounting lead|affirm|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Affirm Bank Accounting Lead",
+   "org": "Affirm",
+   "location": "USA"
+  },
+  "dispatch specialist|solari, inc.|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Dispatch Specialist",
+   "org": "Solari, Inc.",
+   "location": "USA"
+  },
+  "electrical assessor ii|cannondesign|usa": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Electrical Assessor II",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "data scientist, enterprise analytics|gitlab|uk": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Data Scientist, Enterprise Analytics",
+   "org": "GitLab",
+   "location": "UK"
+  },
+  "head of business development, latam|openai|brazil": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Head of Business Development, LATAM",
+   "org": "OpenAI",
+   "location": "Brazil"
+  },
+  "enterprise core sales engineer - dach|samsara|germany": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Enterprise Core Sales Engineer - DACH",
+   "org": "Samsara",
+   "location": "Germany"
+  },
+  "manager, business development - poland|banyan software|poland": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Manager, Business Development - Poland",
+   "org": "Banyan Software",
+   "location": "Poland"
+  },
+  "senior data engineer|woo x|apac": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Senior Data Engineer",
+   "org": "WOO X",
+   "location": "APAC"
+  },
+  "support engineer (apac - weekends)|supabase|apac": {
+   "first_seen": "2026-12-29T09:34:29+00:00",
+   "last_seen": "2026-12-29T09:34:29+00:00",
+   "title": "Support Engineer (APAC - Weekends)",
+   "org": "Supabase",
+   "location": "APAC"
   }
  }
 }
