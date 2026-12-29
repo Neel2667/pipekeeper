@@ -3,9 +3,9 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-29T09:34:37+00:00",
+ "collected_at": "2026-12-29T17:59:47+00:00",
  "jobs_on_board": 8,
- "new_this_run": 4,
+ "new_this_run": 0,
  "total_tracked": 2147,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "$32,887,096 \u00b7 Department of Homeland Security \u00b7 start 2025-09-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70US0925F2GSA2206_7009_47QTCA23D0013_4732",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "FEMA APPLICANT CASE TRACKER (FAC-TRAX) PROGRAM TECHNICAL ASSISTANCE AND SYSTEM SUSTAINMENT SUPPORT",
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "$59,493,644 \u00b7 Department of Homeland Security \u00b7 start 2026-08-06",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000107_7012_70CDCR20D00000012_7012",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "CONSTRUCT BORDER BARRIER",
@@ -62,7 +62,7 @@
    "location": null,
    "detail": "$8,592,990 \u00b7 Department of the Treasury \u00b7 start 2023-12-29",
    "url": "https://www.usaspending.gov/award/CONT_AWD_2031JW24F00034_2046_NNG15SD38B_8000",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "MODERNIZATION PROCESS AND GOV EFFICIENCIES",
@@ -70,15 +70,10 @@
    "location": null,
    "detail": "$4,540,170 \u00b7 Department of the Interior \u00b7 start 2026-09-25",
    "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F1272_1406_140D0426A0024_1406",
-   "new_this_run": true
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T02:24:28+00:00",
-   "jobs": 100,
-   "new": 1
-  },
   {
    "at": "2026-12-17T09:48:41+00:00",
    "jobs": 100,
@@ -323,6 +318,11 @@
    "at": "2026-12-29T09:34:37+00:00",
    "jobs": 8,
    "new": 4
+  },
+  {
+   "at": "2026-12-29T17:59:47+00:00",
+   "jobs": 8,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -15301,56 +15301,56 @@
   },
   "fema applicant case tracker (fac-trax) program technical assistance and system sustainment support|appddictionstudio limited liability company|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "FEMA APPLICANT CASE TRACKER (FAC-TRAX) PROGRAM TECHNICAL ASSISTANCE AND SYSTEM SUSTAINMENT SUPPORT",
    "org": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
    "location": null
   },
   "construct border barrier|bccg a joint venture|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "CONSTRUCT BORDER BARRIER",
    "org": "BCCG A JOINT VENTURE",
    "location": null
   },
   "operations and maintenance support services for the u.s. epa office located in edison, nj.|ajanta consulting llc|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "OPERATIONS AND MAINTENANCE SUPPORT SERVICES FOR THE U.S. EPA OFFICE LOCATED IN EDISON, NJ.",
    "org": "AJANTA CONSULTING LLC",
    "location": null
   },
   "visn 19 hematology cost per reportable result option 2 funding|sysmex america, inc|": {
    "first_seen": "2026-12-28T06:30:36+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "VISN 19 HEMATOLOGY COST PER REPORTABLE RESULT OPTION 2 FUNDING",
    "org": "SYSMEX AMERICA, INC",
    "location": null
   },
   "criminal investigative technologies|halliemorgan technologies, llc.|": {
    "first_seen": "2026-12-29T09:34:37+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "CRIMINAL INVESTIGATIVE TECHNOLOGIES",
    "org": "HALLIEMORGAN TECHNOLOGIES, LLC.",
    "location": null
   },
   "this task order provides detention and transportation services at the south texas ice immigration processing center|the geo group, inc.|": {
    "first_seen": "2026-12-29T09:34:37+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "THIS TASK ORDER PROVIDES DETENTION AND TRANSPORTATION SERVICES AT THE SOUTH TEXAS ICE IMMIGRATION PROCESSING CENTER",
    "org": "THE GEO GROUP, INC.",
    "location": null
   },
   "appian platform cloud migration|redhawk it solutions, llc|": {
    "first_seen": "2026-12-29T09:34:37+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "APPIAN PLATFORM CLOUD MIGRATION",
    "org": "REDHAWK IT SOLUTIONS, LLC",
    "location": null
   },
   "modernization process and gov efficiencies|management solutions, llc|": {
    "first_seen": "2026-12-29T09:34:37+00:00",
-   "last_seen": "2026-12-29T09:34:37+00:00",
+   "last_seen": "2026-12-29T17:59:47+00:00",
    "title": "MODERNIZATION PROCESS AND GOV EFFICIENCIES",
    "org": "MANAGEMENT SOLUTIONS, LLC",
    "location": null

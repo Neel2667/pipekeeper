@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-29T09:34:29+00:00",
+ "collected_at": "2026-12-29T17:59:43+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2563,
+ "total_tracked": 2583,
  "jobs": [
   {
-   "title": "Principal Leader, EVA Health Economics (Remote - US or Canada)",
-   "org": "Cytel",
-   "location": "Canada, United States",
+   "title": "Remote Life Insurance Agent | Chattanooga",
+   "org": "Kimbrell Agency",
+   "location": "United States",
+   "detail": "$50,000\u2013$100,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Agent Onboarding - Remote",
+   "org": "Working Solutions",
+   "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior DevOps Engineer",
-   "org": "Smile Train",
+   "title": "Senior Security Data Engineer",
+   "org": "Doordash",
+   "location": "United States",
+   "detail": "$159,800\u2013$235,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Actuarial Analyst Intern",
+   "org": "Coalition",
+   "location": "Canada",
+   "detail": "Intern",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": ".NET Developer\u2013 React Experience Required",
+   "org": "Concentrix",
    "location": "Mexico",
-   "detail": "$4,500\u2013$5,500/m",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Strategy Manager, Life Sciences R&D",
-   "org": "Accenture",
+   "title": "Business Processes Senior Consultant (multiple positions available)",
+   "org": "SAP",
    "location": "United States",
-   "detail": "$87,400\u2013$253,000/a",
+   "detail": "$127,525\u2013$196,010/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Project Analyst - Project Execution - Contract",
-   "org": "Transocean",
+   "title": "Compliance Manager",
+   "org": "Papa",
    "location": "United States",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Security Engineer",
-   "org": "WRS Health",
-   "location": "Brazil",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Corporate Paralegal",
-   "org": "Integral Consulting Inc.",
+   "title": "National Dental Leasing Network and Provider Account Management Professional",
+   "org": "Humana",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$65,000\u2013$88,600/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior iOS developer",
-   "org": "Tangem AG",
-   "location": "Switzerland",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "R.E.M.O.T.O Asesor de Cross Selling y ATC /Full Time/Comisiones ilimitadas - Lim",
-   "org": "MDY",
-   "location": "Peru",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Vice President, Strategic Advisory Services",
-   "org": "CorroHealth",
+   "title": "Data Integration Senior Associate",
+   "org": "Lyra Health",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$85,000\u2013$115,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Case/Contract Management Services Associate IV",
-   "org": "Conduent",
+   "title": "ServiceNow Developer III",
+   "org": "QHR",
    "location": "United States",
-   "detail": "$45,360\u2013$56,700/a",
+   "detail": "$119,273\u2013$178,910/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Enterprise Productivity & Performance Consultant",
-   "org": "Accenture",
+   "title": "Principal Security Architect",
+   "org": "Engine",
    "location": "United States",
-   "detail": "$59,100\u2013$188,100/a",
+   "detail": "$210,800\u2013$248,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Coder - Surgical",
-   "org": "Providence",
+   "title": "Senior Database / ETL Specialist (Fully Remote)",
+   "org": "Citizant",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$110,000\u2013$130,000/a",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T09:48:37+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-17T16:34:08+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2026-12-29T09:34:29+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2026-12-29T17:59:43+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -18298,6 +18298,146 @@
    "title": "Marketing Strategy & Operations Consultant",
    "org": "Opensity solutions",
    "location": "United States"
+  },
+  "remote life insurance agent | chattanooga|kimbrell agency|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Remote Life Insurance Agent | Chattanooga",
+   "org": "Kimbrell Agency",
+   "location": "United States"
+  },
+  "manager, agent onboarding - remote|working solutions|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Manager, Agent Onboarding - Remote",
+   "org": "Working Solutions",
+   "location": "United States"
+  },
+  "senior security data engineer|doordash|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Senior Security Data Engineer",
+   "org": "Doordash",
+   "location": "United States"
+  },
+  "actuarial analyst intern|coalition|canada": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Actuarial Analyst Intern",
+   "org": "Coalition",
+   "location": "Canada"
+  },
+  ".net developer\u2013 react experience required|concentrix|mexico": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": ".NET Developer\u2013 React Experience Required",
+   "org": "Concentrix",
+   "location": "Mexico"
+  },
+  "business processes senior consultant (multiple positions available)|sap|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Business Processes Senior Consultant (multiple positions available)",
+   "org": "SAP",
+   "location": "United States"
+  },
+  "compliance manager|papa|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Compliance Manager",
+   "org": "Papa",
+   "location": "United States"
+  },
+  "national dental leasing network and provider account management professional|humana|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "National Dental Leasing Network and Provider Account Management Professional",
+   "org": "Humana",
+   "location": "United States"
+  },
+  "data integration senior associate|lyra health|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Data Integration Senior Associate",
+   "org": "Lyra Health",
+   "location": "United States"
+  },
+  "servicenow developer iii|qhr|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "ServiceNow Developer III",
+   "org": "QHR",
+   "location": "United States"
+  },
+  "principal security architect|engine|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Principal Security Architect",
+   "org": "Engine",
+   "location": "United States"
+  },
+  "senior database / etl specialist (fully remote)|citizant|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Senior Database / ETL Specialist (Fully Remote)",
+   "org": "Citizant",
+   "location": "United States"
+  },
+  "claims examiner, commercial auto | bodily injury | remote | litigation required|sedgwick|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Claims Examiner, Commercial Auto | Bodily Injury | Remote | Litigation Required",
+   "org": "Sedgwick",
+   "location": "United States"
+  },
+  "senior director, workforce management|centene corporation|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Senior Director, Workforce Management",
+   "org": "Centene Corporation",
+   "location": "United States"
+  },
+  "manager e-commerce|acosta|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Manager E-Commerce",
+   "org": "Acosta",
+   "location": "United States"
+  },
+  "periodontist needed for peer reviews (must be actively practicing)|commence, llc|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Periodontist needed for Peer Reviews (must be actively practicing)",
+   "org": "Commence, LLC",
+   "location": "United States"
+  },
+  "lawgent: business developer|nordic investin group|sweden": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Lawgent: Business Developer",
+   "org": "Nordic Investin Group",
+   "location": "Sweden"
+  },
+  "data center ai and software development intern|cologix, inc.|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Data Center AI and Software Development Intern",
+   "org": "Cologix, Inc.",
+   "location": "United States"
+  },
+  "senior ii user experience designer|akamai technologies|united states": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "Senior II User Experience Designer",
+   "org": "Akamai Technologies",
+   "location": "United States"
+  },
+  "ats executive relations manager|consultport|germany": {
+   "first_seen": "2026-12-29T17:59:43+00:00",
+   "last_seen": "2026-12-29T17:59:43+00:00",
+   "title": "ATS Executive Relations Manager",
+   "org": "Consultport",
+   "location": "Germany"
   }
  }
 }
