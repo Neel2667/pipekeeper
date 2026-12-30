@@ -3,114 +3,109 @@
  "name": "Federal Register \u2014 newest federal documents",
  "category": "government",
  "source": "https://www.federalregister.gov",
- "collected_at": "2026-12-29T23:37:46+00:00",
+ "collected_at": "2026-12-30T06:24:24+00:00",
  "jobs_on_board": 100,
- "new_this_run": 0,
- "total_tracked": 2038,
+ "new_this_run": 41,
+ "total_tracked": 2079,
  "jobs": [
   {
-   "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+   "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+   "org": "Treasury Department, Internal Revenue Service",
+   "location": null,
+   "detail": "Rule \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
+   "new_this_run": true
+  },
+  {
+   "title": "Transition Rule for Applying Section 951(a)(2)(B)",
+   "org": "Treasury Department, Internal Revenue Service",
+   "location": null,
+   "detail": "Rule \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b",
+   "new_this_run": true
+  },
+  {
+   "title": "Notice of Removal of Designated Chinese Military Company",
+   "org": "Defense Department,",
+   "location": null,
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company",
+   "new_this_run": false
+  },
+  {
+   "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
    "org": "Federal Communications Commission",
    "location": null,
-   "detail": "Proposed Rule \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
-   "new_this_run": false
+   "detail": "Proposed Rule \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the",
+   "new_this_run": true
   },
   {
-   "title": "Agency Information Collection Activities: Proposed Collection Renewal; Comment Request",
-   "org": "Federal Deposit Insurance Corporation",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests",
+   "org": "Treasury Department",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26379/agency-information-collection-activities-proposed-collection-renewal-comment-request",
-   "new_this_run": false
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
+   "new_this_run": true
   },
   {
-   "title": "Streamlined Option Rulemaking-Mid-Market-Non-Published Rates Negotiated Service Agreements",
-   "org": "Postal Regulatory Commission",
+   "title": "Assistance to States for the Education of Children With Disabilities",
+   "org": "Education Department",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26366/streamlined-option-rulemaking-mid-market-non-published-rates-negotiated-service-agreements",
-   "new_this_run": false
+   "detail": "Proposed Rule \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities",
+   "new_this_run": true
   },
   {
-   "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-   "org": "Social Security Administration",
-   "location": null,
-   "detail": "Proposed Rule \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge",
-   "new_this_run": false
-  },
-  {
-   "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+   "title": "Cut-to-Length Carbon Steel Plate From China, Russia, and Ukraine; Determinations",
    "org": "International Trade Commission",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26489/cut-to-length-carbon-steel-plate-from-china-russia-and-ukraine-determinations",
+   "new_this_run": true
+  },
+  {
+   "title": "Columbia Gas Transmission, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed Central Virginia Capacity Project",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null,
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26488/columbia-gas-transmission-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues",
+   "new_this_run": true
+  },
+  {
+   "title": "Combined Notice of Filings",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null,
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26487/combined-notice-of-filings",
    "new_this_run": false
   },
   {
-   "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
-   "org": "International Trade Commission",
+   "title": "Combined Notice of Filings #1",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26486/combined-notice-of-filings-1",
    "new_this_run": false
   },
   {
-   "title": "Agency Information Collection Activities: Proposed Collection; Comment Request; Disaster Assistance Registration",
-   "org": ", Federal Emergency Management Agency",
+   "title": "Dominion Energy South Carolina, Inc.; Notice of Reasonable Period of Time for Water Quality Certification Application",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26362/agency-information-collection-activities-proposed-collection-comment-request-disaster-assistance",
-   "new_this_run": false
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26485/dominion-energy-south-carolina-inc-notice-of-reasonable-period-of-time-for-water-quality",
+   "new_this_run": true
   },
   {
-   "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Atlantic Coastal Fisheries Cooperative Management Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits",
-   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
+   "title": "General Index; Notice of Filing",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries",
-   "new_this_run": false
-  },
-  {
-   "title": "South Atlantic Fishery Management Council-Public Meetings",
-   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
-   "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26360/south-atlantic-fishery-management-council-public-meetings",
-   "new_this_run": false
-  },
-  {
-   "title": "Pacific Fishery Management Council; Public Meeting",
-   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
-   "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26359/pacific-fishery-management-council-public-meeting",
-   "new_this_run": false
-  },
-  {
-   "title": "South Atlantic Fishery Management Council-Public Meetings",
-   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
-   "location": null,
-   "detail": "Notice \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26358/south-atlantic-fishery-management-council-public-meetings",
-   "new_this_run": false
-  },
-  {
-   "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction",
-   "org": "Federal Communications Commission",
-   "location": null,
-   "detail": "Proposed Rule \u00b7 published 2026-12-28",
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction",
-   "new_this_run": false
+   "detail": "Notice \u00b7 published 2026-12-29",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26484/general-index-notice-of-filing",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T21:12:46+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-12-18T00:39:24+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-29T23:37:46+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2026-12-30T06:24:24+00:00",
+   "jobs": 100,
+   "new": 41
   }
  ],
  "jobs_seen": {
@@ -500,7 +500,7 @@
   },
   "combined notice of filings|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Combined Notice of Filings",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -514,7 +514,7 @@
   },
   "combined notice of filings #1|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Combined Notice of Filings #1",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -724,7 +724,7 @@
   },
   "new postal products|postal regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-24T10:37:26+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "New Postal Products",
    "org": "Postal Regulatory Commission",
    "location": null
@@ -773,14 +773,14 @@
   },
   "formations of, acquisitions by, and mergers of bank holding companies|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
    "org": "Federal Reserve System",
    "location": null
   },
   "change in bank control notices; acquisitions of shares of a bank or bank holding company|federal reserve system|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-24T10:37:26+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
    "org": "Federal Reserve System",
    "location": null
@@ -829,7 +829,7 @@
   },
   "sunshine act meetings|nuclear regulatory commission|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-22T08:53:32+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Sunshine Act Meetings",
    "org": "Nuclear Regulatory Commission",
    "location": null
@@ -1011,7 +1011,7 @@
   },
   "notice of ofac sanctions actions|treasury department, foreign assets control office|": {
    "first_seen": "2026-11-15T10:14:08+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Notice of OFAC Sanctions Actions",
    "org": "Treasury Department, Foreign Assets Control Office",
    "location": null
@@ -1438,28 +1438,28 @@
   },
   "self-regulatory organizations; nasdaq texas, llc; notice of filing and immediate effectiveness of proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq Texas, LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule General 8 Regarding Fees for Interfirm Cabinet Connectivity",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; the nasdaq stock market llc; notice of filing and immediate effectiveness of proposed rul|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-24T10:37:26+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule General 8 Regarding Fees for Interfirm Cabinet Connectivity",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; financial industry regulatory authority, inc.; notice of filing and immediate effectivene|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-24T10:37:26+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend FINRA Rule 6121.02 Concerning the Resumption of Trading Following a Level 3 Market-W",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; 24x national exchange llc; notice of filing and immediate effectiveness of proposed rule |securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-18T06:34:48+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the Warrant Performance Incentive Program",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -1494,42 +1494,42 @@
   },
   "self-regulatory organizations; miax sapphire, llc; notice of filing and immediate effectiveness of a proposed rule chang|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; MIAX Sapphire, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Sapphire Options Exchange Fee Schedule To Exclude Options Volume Executed During Extended Trading Ho",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; miax emerald, llc; notice of filing and immediate effectiveness of a proposed rule change|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; MIAX Emerald, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Emerald Options Exchange Fee Schedule To Exclude Options Volume Executed During Extended Trading Hour",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; miax pearl, llc; notice of filing and immediate effectiveness of a proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; MIAX PEARL, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Pearl Options Exchange Fee Schedule To Exclude Options Volume Executed During Extended Trading Hours Fr",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; miami international securities exchange, llc; notice of filing and immediate effectivenes|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Fee Schedule To Exclude Options Volume Executed During Extended Trading Hours F",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; nasdaq ise, llc; notice of filing and immediate effectiveness of proposed rule change to |securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the Exchange's Rules at Options 7, Section 6 (Other Options Fees and Rebates)",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; cboe c2 exchange, inc.; notice of filing and immediate effectiveness of a proposed rule c|securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fees Schedule To Clarify That Fee Codes BC, BM, BN and BO Apply to the Russell 2000 Index (\u201cRUT\u201d)",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -1543,7 +1543,7 @@
   },
   "self-regulatory organizations; nasdaq phlx llc; notice of filing and immediate effectiveness of proposed rule change to |securities and exchange commission|": {
    "first_seen": "2026-11-17T13:26:15+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq PHLX LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule General 8 Regarding Fees for Interfirm Cabinet Connectivity",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -1956,7 +1956,7 @@
   },
   "submission for omb review; comment request|defense department,|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-16T01:10:53+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Submission for OMB Review; Comment Request",
    "org": "Defense Department,",
    "location": null
@@ -2208,7 +2208,7 @@
   },
   "self-regulatory organizations; nyse arca, inc.; notice of filing and immediate effectiveness of proposed rule change to |securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Its Rules its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2229,7 +2229,7 @@
   },
   "self-regulatory organizations; cboe exchange, inc.; notice of filing and immediate effectiveness of a proposed rule chan|securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fees Schedule",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2243,7 +2243,7 @@
   },
   "self-regulatory organizations; nyse american llc; notice of filing and immediate effectiveness of a proposed rule change|securities and exchange commission|": {
    "first_seen": "2026-11-18T13:57:54+00:00",
-   "last_seen": "2026-12-17T09:48:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the NYSE American Options Fee Schedule To Lower Certain Initiating Participant Rebates in Customer Best Execut",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -2663,7 +2663,7 @@
   },
   "self-regulatory organizations; cboe bzx exchange, inc.; notice of filing and immediate effectiveness of a proposed rule |securities and exchange commission|": {
    "first_seen": "2026-11-19T13:05:40+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Invesco Galaxy Bitcoin ETF and the Invesco Galaxy Ethereum ETF",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -3055,7 +3055,7 @@
   },
   "airworthiness directives; airbus sas airplanes|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-15T05:06:42+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Airworthiness Directives; Airbus SAS Airplanes",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -3286,7 +3286,7 @@
   },
   "self-regulatory organizations; memx llc; notice of filing and immediate effectiveness of a proposed rule change to amend|securities and exchange commission|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-15T05:06:42+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -3300,7 +3300,7 @@
   },
   "self-regulatory organizations; cboe edgx exchange, inc.; notice of filing and immediate effectiveness of a proposed rule|securities and exchange commission|": {
    "first_seen": "2026-11-20T11:50:20+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Rules 21.6(b) and 21.7(b)(1) and (c) for the Queuing Period, Order and Quote Entry, and Opening Auction",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -3580,7 +3580,7 @@
   },
   "agency information collection activities: requests for comments; clearance of a renewed approval of information collecti|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-21T09:54:51+00:00",
-   "last_seen": "2026-11-24T00:50:47+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Agency Information Collection Activities: Requests for Comments; Clearance of a Renewed Approval of Information Collection: Federal Aviation Regulation Part 119-Certification: Air Carriers and Commercial Operators",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -3986,7 +3986,7 @@
   },
   "proposed collection; comment request|defense department,|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-12-17T09:48:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Proposed Collection; Comment Request",
    "org": "Defense Department,",
    "location": null
@@ -4056,7 +4056,7 @@
   },
   "submission for omb review; comment request|defense department, navy department|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-11-25T04:12:51+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Submission for OMB Review; Comment Request",
    "org": "Defense Department, Navy Department",
    "location": null
@@ -4070,7 +4070,7 @@
   },
   "proposed collection; comment request|defense department, air force department|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-11-25T04:12:51+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Proposed Collection; Comment Request",
    "org": "Defense Department, Air Force Department",
    "location": null
@@ -4126,7 +4126,7 @@
   },
   "bonneville power administration; notice of filing|energy department, federal energy regulatory commission|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-12-16T01:10:53+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Bonneville Power Administration; Notice of Filing",
    "org": "Energy Department, Federal Energy Regulatory Commission",
    "location": null
@@ -4182,7 +4182,7 @@
   },
   "airworthiness directives; bell textron canada limited helicopters|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-24T10:55:06+00:00",
-   "last_seen": "2026-12-11T03:27:01+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -4756,7 +4756,7 @@
   },
   "self-regulatory organizations; nyse arca, inc.; notice of filing and immediate effectiveness of a proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-11-25T14:28:47+00:00",
-   "last_seen": "2026-12-17T09:48:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the Exchange's Options Trading Permit Fees",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -4770,7 +4770,7 @@
   },
   "self-regulatory organizations; nyse national, inc.; notice of filing and immediate effectiveness of proposed rule change|securities and exchange commission|": {
    "first_seen": "2026-11-25T14:28:47+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Adopt a New Rule Within Section 6, Harmonized Conduct Rules",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -5477,7 +5477,7 @@
   },
   "self-regulatory organizations; nyse texas, inc.; notice of filing and immediate effectiveness of proposed rule change to|securities and exchange commission|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-09T20:56:56+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -5806,7 +5806,7 @@
   },
   "standard instrument approach procedures, and takeoff minimums and obstacle departure procedures; miscellaneous amendment|transportation department, federal aviation administration|": {
    "first_seen": "2026-11-28T11:44:00+00:00",
-   "last_seen": "2026-12-09T20:56:56+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
    "org": "Transportation Department, Federal Aviation Administration",
    "location": null
@@ -5904,7 +5904,7 @@
   },
   "agency information collection activities; submission to the office of management and budget for review and approval; com|export-import bank|": {
    "first_seen": "2026-12-01T11:50:31+00:00",
-   "last_seen": "2026-12-02T10:52:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; EIB 00-02, Annual Competitiveness Report Survey of Exporters and Lenders",
    "org": "Export-Import Bank",
    "location": null
@@ -6856,14 +6856,14 @@
   },
   "self-regulatory organizations; nasdaq gemx, llc; notice of filing and immediate effectiveness of proposed rule change to|securities and exchange commission|": {
    "first_seen": "2026-12-03T13:24:18+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq GEMX, LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend SQF Port and SQF Purge Port Pricing",
    "org": "Securities and Exchange Commission",
    "location": null
   },
   "self-regulatory organizations; nasdaq mrx, llc; notice of filing and immediate effectiveness of proposed rule change to |securities and exchange commission|": {
    "first_seen": "2026-12-03T13:24:18+00:00",
-   "last_seen": "2026-12-23T09:58:05+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Nasdaq MRX, LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend SQF Port and SQF Purge Port Pricing",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -7801,7 +7801,7 @@
   },
   "self-regulatory organizations; nyse american llc; notice of filing and immediate effectiveness of proposed rule change t|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-09T20:56:56+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18E Trading Halts",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -7822,7 +7822,7 @@
   },
   "self-regulatory organizations; cboe bzx exchange, inc.; notice of filing and immediate effectiveness of proposed rule ch|securities and exchange commission|": {
    "first_seen": "2026-12-05T09:03:54+00:00",
-   "last_seen": "2026-12-18T06:34:48+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend BZX Rule 11.18 To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty-Seventh ",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -11476,7 +11476,7 @@
   },
   "notice of request for public comments on section 232 national security investigation of imports of batteries and their d|commerce department, industry and security bureau|": {
    "first_seen": "2026-12-16T12:25:02+00:00",
-   "last_seen": "2026-12-17T09:48:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
    "org": "Commerce Department, Industry and Security Bureau",
    "location": null
@@ -11539,7 +11539,7 @@
   },
   "notice of removal of designated chinese military company|defense department,|": {
    "first_seen": "2026-12-16T12:25:02+00:00",
-   "last_seen": "2026-12-17T09:48:43+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Notice of Removal of Designated Chinese Military Company",
    "org": "Defense Department,",
    "location": null
@@ -12092,7 +12092,7 @@
   },
   "self-regulatory organizations; cboe byx exchange, inc.; notice of filing and immediate effectiveness of a proposed rule |securities and exchange commission|": {
    "first_seen": "2026-12-17T16:34:18+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Self-Regulatory Organizations; Cboe BYX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Exchange's Fee Schedule",
    "org": "Securities and Exchange Commission",
    "location": null
@@ -13758,7 +13758,7 @@
   },
   "massachusetts bay transportation authority's request to amend its positive train control safety plan and positive train |transportation department, federal railroad administration|": {
    "first_seen": "2026-12-23T17:16:15+00:00",
-   "last_seen": "2026-12-24T10:37:26+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Massachusetts Bay Transportation Authority's Request To Amend Its Positive Train Control Safety Plan and Positive Train Control System",
    "org": "Transportation Department, Federal Railroad Administration",
    "location": null
@@ -14402,7 +14402,7 @@
   },
   "promoting the integrity and security of telecommunications certification bodies, measurement facilities, and the equipme|federal communications commission|": {
    "first_seen": "2026-12-24T17:44:09+00:00",
-   "last_seen": "2026-12-29T23:37:46+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
    "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
    "org": "Federal Communications Commission",
    "location": null
@@ -14622,6 +14622,293 @@
    "last_seen": "2026-12-29T23:37:46+00:00",
    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Prevention of Significant Deterioration and Nonattainment New Source Review (Renewal)",
    "org": "Environmental Protection Agency",
+   "location": null
+  },
+  "section 898(c) transition rule for allocating foreign taxes and section 960(d)(4) foreign tax credit disallowance|treasury department, internal revenue service|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+   "org": "Treasury Department, Internal Revenue Service",
+   "location": null
+  },
+  "transition rule for applying section 951(a)(2)(b)|treasury department, internal revenue service|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Transition Rule for Applying Section 951(a)(2)(B)",
+   "org": "Treasury Department, Internal Revenue Service",
+   "location": null
+  },
+  "wireless telecommunications bureau refreshes the record on potential nhpa reforms following the enactment of bipartisan |federal communications commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+   "org": "Federal Communications Commission",
+   "location": null
+  },
+  "agency information collection activities; submission for omb review; comment request; multiple departmental offices info|treasury department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests",
+   "org": "Treasury Department",
+   "location": null
+  },
+  "assistance to states for the education of children with disabilities|education department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Assistance to States for the Education of Children With Disabilities",
+   "org": "Education Department",
+   "location": null
+  },
+  "cut-to-length carbon steel plate from china, russia, and ukraine; determinations|international trade commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Cut-to-Length Carbon Steel Plate From China, Russia, and Ukraine; Determinations",
+   "org": "International Trade Commission",
+   "location": null
+  },
+  "columbia gas transmission, llc; notice of scoping period requesting comments on environmental issues for the proposed ce|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Columbia Gas Transmission, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed Central Virginia Capacity Project",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "dominion energy south carolina, inc.; notice of reasonable period of time for water quality certification application|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Dominion Energy South Carolina, Inc.; Notice of Reasonable Period of Time for Water Quality Certification Application",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "general index; notice of filing|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "General Index; Notice of Filing",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "city of oswego, new york; notice of intent to file license application, filing of pre-application document, approving us|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "City of Oswego, New York; Notice of Intent To File License Application, Filing of Pre-Application Document, Approving Use of the Traditional Licensing Process",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "ktz hydro, llc; notice of intent to file license application, filing of pre-application document, and approving use of t|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "KTZ Hydro, LLC; Notice of Intent To File License Application, Filing of Pre-Application Document, and Approving Use of the Traditional Licensing Process",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "green mountain power corporation; notice of settlement agreement and soliciting comments|energy department, federal energy regulatory commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Green Mountain Power Corporation; Notice of Settlement Agreement and Soliciting Comments",
+   "org": "Energy Department, Federal Energy Regulatory Commission",
+   "location": null
+  },
+  "agency information collection activities; submission for omb review; comment request; multiple bureau of the fiscal serv|treasury department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Bureau of the Fiscal Service Information Collection Requests",
+   "org": "Treasury Department",
+   "location": null
+  },
+  "wireless telecommunications bureau seeks comment on whether proposed upper c-band clearinghouse selectee satisfies selec|federal communications commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Wireless Telecommunications Bureau Seeks Comment on Whether Proposed Upper C-band Clearinghouse Selectee Satisfies Selection Criteria",
+   "org": "Federal Communications Commission",
+   "location": null
+  },
+  "numbering policies for modern communications|federal communications commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Numbering Policies for Modern Communications",
+   "org": "Federal Communications Commission",
+   "location": null
+  },
+  "revising central nonprofit agencies' requirements to charge fees and clarifying the permissibility of subcontracting wit|committee for purchase from people who are blind or severely disabled|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
+   "org": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+   "location": null
+  },
+  "joint employer status under the fair labor standards act, family and medical leave act, and migrant and seasonal agricul|labor department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "org": "Labor Department",
+   "location": null
+  },
+  "transparency in property broker transactions; correction|transportation department, federal motor carrier safety administration|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Transparency in Property Broker Transactions; Correction",
+   "org": "Transportation Department, Federal Motor Carrier Safety Administration",
+   "location": null
+  },
+  "export health certificate request forms; notice of request for extension and revision of a currently approved informatio|agriculture department, agricultural marketing service|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Export Health Certificate Request Forms; Notice of Request for Extension and Revision of a Currently Approved Information Collection",
+   "org": "Agriculture Department, Agricultural Marketing Service",
+   "location": null
+  },
+  "office of government-wide policy; high performance building advisory committee; notification of upcoming public meetings|general services administration|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Office of Government-Wide Policy; High Performance Building Advisory Committee; Notification of Upcoming Public Meetings",
+   "org": "General Services Administration",
+   "location": null
+  },
+  "agency information collection activities; submission for omb review; comment request; extension: rule 15c2-7|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Rule 15c2-7",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "renewal of agency information collection of a previously approved collection; request for comments|national credit union administration|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Renewal of Agency Information Collection of a Previously Approved Collection; Request for Comments",
+   "org": "National Credit Union Administration",
+   "location": null
+  },
+  "amendments and nonconformance penalties for model year 2027 and later heavy-duty highway engines and amendments to induc|environmental protection agency|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+   "org": "Environmental Protection Agency",
+   "location": null
+  },
+  "fisheries of the exclusive economic zone off alaska; north pacific observer program standard ex-vessel prices|commerce department, national oceanic and atmospheric administration|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; North Pacific Observer Program Standard Ex-Vessel Prices",
+   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
+   "location": null
+  },
+  "securing the united states bulk-power system|energy department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Securing the United States Bulk-Power System",
+   "org": "Energy Department",
+   "location": null
+  },
+  "takes of marine mammals incidental to specified activities; taking marine mammals incidental to the king pile markers pr|commerce department, national oceanic and atmospheric administration|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the King Pile Markers Project",
+   "org": "Commerce Department, National Oceanic and Atmospheric Administration",
+   "location": null
+  },
+  "agency information collection activity under omb review: foreign air carrier application for statement of authorization,|transportation department,|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Agency Information Collection Activity Under OMB Review: Foreign Air Carrier Application for Statement of Authorization, ICR-2106-0035",
+   "org": "Transportation Department,",
+   "location": null
+  },
+  "self-regulatory organizations; cboe exchange, inc.; notice of filing and immediate effectiveness of proposed rule change|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan Gove",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; cboe c2 exchange, inc.; notice of filing and immediate effectiveness of proposed rule cha|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan G",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; cboe byx exchange, inc.; notice of filing and immediate effectiveness of proposed rule ch|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Cboe BYX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan ",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; texas stock exchange llc; notice of filing of a proposed rule change to amend rule 11.009|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 11.009 To Introduce a Shared Price Improvement Mechanism",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; cboe edga exchange, inc.; notice of filing and immediate effectiveness of proposed rule c|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Cboe EDGA Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; the depository trust company; order instituting proceedings to determine whether to appro|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; The Depository Trust Company; Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Establish and Implement AnnounceDirect for the Submission of Corporate Action",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "notice of federal advisory committee meeting: defense policy board|defense department,|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Notice of Federal Advisory Committee Meeting: Defense Policy Board",
+   "org": "Defense Department,",
+   "location": null
+  },
+  "proposed collection; comment request|defense department, army department|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Proposed Collection; Comment Request",
+   "org": "Defense Department, Army Department",
+   "location": null
+  },
+  "self-regulatory organizations; nyse national, inc.; notice of filing and immediate effectiveness of a proposed rule chan|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Partial Cabinet Solution Bundles in the Connectivity Fee Schedule",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; texas stock exchange llc; notice of filing of a proposed rule change to amend its rules t|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Its Rules To Adopt Listing Standards Specific to Interval Funds",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; cboe exchange, inc.; notice of filing of a proposed rule change to adopt rule 8.23|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Adopt Rule 8.23",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; nyse texas, inc.; notice of filing and immediate effectiveness of a proposed rule change |securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Partial Cabinet Solution Bundles in the Connectivity Fee Schedule",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "self-regulatory organizations; new york stock exchange llc; notice of filing and immediate effectiveness of a proposed r|securities and exchange commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Partial Cabinet Solution Bundles in the Connectivity Fee Schedule",
+   "org": "Securities and Exchange Commission",
+   "location": null
+  },
+  "sunshine act meeting|consumer product safety commission|": {
+   "first_seen": "2026-12-30T06:24:24+00:00",
+   "last_seen": "2026-12-30T06:24:24+00:00",
+   "title": "Sunshine Act Meeting",
+   "org": "Consumer Product Safety Commission",
    "location": null
   }
  }

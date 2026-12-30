@@ -1,8 +1,8 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-29T23:37:34+00:00",
+ "collected_at": "2026-12-30T06:24:16+00:00",
  "jobs_on_board": 15,
- "new_this_run": 2,
+ "new_this_run": 0,
  "total_tracked": 52,
  "jobs": [
   {
@@ -21,7 +21,7 @@
    "pay_unit": "hour",
    "weeks": 13,
    "kind": "local",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - OR-First Assist",
@@ -39,7 +39,7 @@
    "pay_unit": "hour",
    "weeks": 13,
    "kind": "local",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "CVOR Certified Surgical First Assistant",
@@ -142,11 +142,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T21:12:38+00:00",
-   "jobs": 15,
-   "new": 1
-  },
   {
    "at": "2026-12-18T00:39:17+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-29T23:37:34+00:00",
    "jobs": 15,
    "new": 2
+  },
+  {
+   "at": "2026-12-30T06:24:16+00:00",
+   "jobs": 15,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -456,7 +456,7 @@
   },
   "rn - nurse manager|bronx, ny": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - Nurse Manager",
    "location": "Bronx, NY"
   },
@@ -552,7 +552,7 @@
   },
   "rn - cvor|minneapolis, mn": {
    "first_seen": "2026-12-03T13:24:12+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - CVOR",
    "location": "Minneapolis, MN"
   },
@@ -660,13 +660,13 @@
   },
   "rn - nurse manager - er|washington, dc": {
    "first_seen": "2026-12-22T01:24:25+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - Nurse Manager - ER",
    "location": "Washington, DC"
   },
   "rn - picu|albuquerque, nm": {
    "first_seen": "2026-12-23T02:19:30+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - PICU",
    "location": "Albuquerque, NM"
   },
@@ -678,31 +678,31 @@
   },
   "rn - infection control|grand junction, co": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - Infection Control",
    "location": "Grand Junction, CO"
   },
   "rn - nicu|los angeles, ca": {
    "first_seen": "2026-12-28T17:48:14+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - NICU",
    "location": "Los Angeles, CA"
   },
   "allied interim obgyn director|brattleboro, vt": {
    "first_seen": "2026-12-29T01:53:37+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "Allied Interim OBGYN director",
    "location": "Brattleboro, VT"
   },
   "rn - or-first assist|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "RN - OR-First Assist",
    "location": "Kalamazoo, MI"
   },
   "cvor certified surgical first assistant|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-29T23:37:34+00:00",
+   "last_seen": "2026-12-30T06:24:16+00:00",
    "title": "CVOR Certified Surgical First Assistant",
    "location": "Kalamazoo, MI"
   }
