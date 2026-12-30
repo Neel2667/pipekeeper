@@ -3,10 +3,10 @@
  "name": "SEC EDGAR \u2014 new private funding rounds (Form D, 7 days)",
  "category": "funding",
  "source": "https://efts.sec.gov/LATEST/search-index",
- "collected_at": "2026-12-30T06:24:19+00:00",
- "jobs_on_board": 22,
- "new_this_run": 0,
- "total_tracked": 97,
+ "collected_at": "2026-12-30T21:23:07+00:00",
+ "jobs_on_board": 24,
+ "new_this_run": 2,
+ "total_tracked": 99,
  "jobs": [
   {
    "title": "Aniai, Inc. raised (Form D)",
@@ -15,6 +15,14 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-29",
    "url": "https://www.sec.gov/Archives/edgar/data/2170528/000217052826000001/0002170528-26-000001-index.htm",
    "new_this_run": false
+  },
+  {
+   "title": "Medsense Health, Inc. raised (Form D)",
+   "org": "Medsense Health, Inc.",
+   "location": "Tacoma, WA",
+   "detail": "SEC Form D \u00b7 filed 2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957109/000195710926000001/0001957109-26-000001-index.htm",
+   "new_this_run": true
   },
   {
    "title": "Bauplan, Inc. raised (Form D)",
@@ -47,6 +55,14 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-29",
    "url": "https://www.sec.gov/Archives/edgar/data/2150597/000215059726000003/0002150597-26-000003-index.htm",
    "new_this_run": false
+  },
+  {
+   "title": "ConverSight.ai, Inc. raised (Form D)",
+   "org": "ConverSight.ai, Inc.",
+   "location": "Carmel, IN",
+   "detail": "SEC Form D \u00b7 filed 2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777613/000177761326000003/0001777613-26-000003-index.htm",
+   "new_this_run": true
   },
   {
    "title": "IDG Venture Capital Fund VIII-A L.P. raised (Form D)",
@@ -87,30 +103,9 @@
    "detail": "SEC Form D \u00b7 filed 2026-12-29",
    "url": "https://www.sec.gov/Archives/edgar/data/2095877/000209587726000001/0002095877-26-000001-index.htm",
    "new_this_run": false
-  },
-  {
-   "title": "Ironleaf Capital Fund I-A, L.P. raised (Form D)",
-   "org": "Ironleaf Capital Fund I-A, L.P.",
-   "location": "New York, NY",
-   "detail": "SEC Form D \u00b7 filed 2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/2095149/000209514926000002/0002095149-26-000002-index.htm",
-   "new_this_run": false
-  },
-  {
-   "title": "Horizon MH Communities Fund III, L.P. raised (Form D)",
-   "org": "Horizon MH Communities Fund III, L.P.",
-   "location": "Crofton, MD",
-   "detail": "SEC Form D \u00b7 filed 2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/2099560/000209956026000002/0002099560-26-000002-index.htm",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T05:06:36+00:00",
-   "jobs": 12,
-   "new": 0
-  },
   {
    "at": "2026-12-16T01:10:51+00:00",
    "jobs": 13,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T06:24:19+00:00",
    "jobs": 22,
    "new": 0
+  },
+  {
+   "at": "2026-12-30T21:23:07+00:00",
+   "jobs": 24,
+   "new": 2
   }
  ],
  "jobs_seen": {
@@ -885,157 +885,171 @@
   },
   "anchorage credit opportunities onshore fund x, l.p. raised (form d)|anchorage credit opportunities onshore fund x, l.p.|new york, ny": {
    "first_seen": "2026-12-23T17:16:07+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Anchorage Credit Opportunities Onshore Fund X, L.P. raised (Form D)",
    "org": "Anchorage Credit Opportunities Onshore Fund X, L.P.",
    "location": "New York, NY"
   },
   "bauplan, inc. raised (form d)|bauplan, inc.|new york, ny": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Bauplan, Inc. raised (Form D)",
    "org": "Bauplan, Inc.",
    "location": "New York, NY"
   },
   "ex vinea llc raised (form d)|ex vinea llc|napanoch, ny": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Ex Vinea LLC raised (Form D)",
    "org": "Ex Vinea LLC",
    "location": "Napanoch, NY"
   },
   "kayak therapeutics, inc. raised (form d)|kayak therapeutics, inc.|austin, tx": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Kayak Therapeutics, Inc. raised (Form D)",
    "org": "Kayak Therapeutics, Inc.",
    "location": "Austin, TX"
   },
   "horizon mh communities fund iii, l.p. raised (form d)|horizon mh communities fund iii, l.p.|crofton, md": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Horizon MH Communities Fund III, L.P. raised (Form D)",
    "org": "Horizon MH Communities Fund III, L.P.",
    "location": "Crofton, MD"
   },
   "anchorage credit opportunities onshore fund x (te), l.p. raised (form d)|anchorage credit opportunities onshore fund x (te), l.p.|new york, ny": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P. raised (Form D)",
    "org": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
    "location": "New York, NY"
   },
   "anchorage credit opportunities offshore fund x (de), l.p. raised (form d)|anchorage credit opportunities offshore fund x (de), l.p.|new york, ny": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Anchorage Credit Opportunities Offshore Fund X (DE), L.P. raised (Form D)",
    "org": "Anchorage Credit Opportunities Offshore Fund X (DE), L.P.",
    "location": "New York, NY"
   },
   "cf venture partners xvi, l.p. raised (form d)|cf venture partners xvi, l.p.|norwalk, ct": {
    "first_seen": "2026-12-24T22:53:42+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "CF Venture Partners XVI, L.P. raised (Form D)",
    "org": "CF Venture Partners XVI, L.P.",
    "location": "Norwalk, CT"
   },
   "idg venture capital fund viii l.p. raised (form d)|idg venture capital fund viii l.p.|hong kong": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "IDG Venture Capital Fund VIII L.P. raised (Form D)",
    "org": "IDG Venture Capital Fund VIII L.P.",
    "location": "Hong Kong"
   },
   "idg venture capital fund viii-a l.p. raised (form d)|idg venture capital fund viii-a l.p.|hong kong": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "IDG Venture Capital Fund VIII-A L.P. raised (Form D)",
    "org": "IDG Venture Capital Fund VIII-A L.P.",
    "location": "Hong Kong"
   },
   "ironleaf capital fund i-a, l.p. raised (form d)|ironleaf capital fund i-a, l.p.|new york, ny": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Ironleaf Capital Fund I-A, L.P. raised (Form D)",
    "org": "Ironleaf Capital Fund I-A, L.P.",
    "location": "New York, NY"
   },
   "trinity hunt partners viii-a, l.p. raised (form d)|trinity hunt partners viii-a, l.p.|dallas, tx": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Trinity Hunt Partners VIII-A, L.P. raised (Form D)",
    "org": "Trinity Hunt Partners VIII-A, L.P.",
    "location": "Dallas, TX"
   },
   "ironleaf capital fund i, l.p. raised (form d)|ironleaf capital fund i, l.p.|new york, ny": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Ironleaf Capital Fund I, L.P. raised (Form D)",
    "org": "Ironleaf Capital Fund I, L.P.",
    "location": "New York, NY"
   },
   "purdue alumni fund i - roll tack llc raised (form d)|purdue alumni fund i - roll tack llc|indianapolis, in": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "PURDUE ALUMNI FUND I - ROLL TACK LLC raised (Form D)",
    "org": "PURDUE ALUMNI FUND I - ROLL TACK LLC",
    "location": "Indianapolis, IN"
   },
   "trinity hunt partners viii, l.p. raised (form d)|trinity hunt partners viii, l.p.|dallas, tx": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Trinity Hunt Partners VIII, L.P. raised (Form D)",
    "org": "Trinity Hunt Partners VIII, L.P.",
    "location": "Dallas, TX"
   },
   "pomona capital xi, l.p. raised (form d)|pomona capital xi, l.p.|new york, ny": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Pomona Capital XI, L.P. raised (Form D)",
    "org": "Pomona Capital XI, L.P.",
    "location": "New York, NY"
   },
   "pomona capital xi (offshore), l.p. raised (form d)|pomona capital xi (offshore), l.p.|new york, ny": {
    "first_seen": "2026-12-29T01:53:41+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Pomona Capital XI (Offshore), L.P. raised (Form D)",
    "org": "Pomona Capital XI (Offshore), L.P.",
    "location": "New York, NY"
   },
   "advanced magnet lab inc raised (form d)|advanced magnet lab inc|palm bay, fl": {
    "first_seen": "2026-12-29T17:59:45+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Advanced Magnet Lab Inc raised (Form D)",
    "org": "Advanced Magnet Lab Inc",
    "location": "Palm Bay, FL"
   },
   "ramrod b.v. raised (form d)|ramrod b.v.|hamburg": {
    "first_seen": "2026-12-29T17:59:45+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Ramrod B.V. raised (Form D)",
    "org": "Ramrod B.V.",
    "location": "Hamburg"
   },
   "aniai, inc. raised (form d)|aniai, inc.|new york, ny": {
    "first_seen": "2026-12-29T23:37:39+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "Aniai, Inc. raised (Form D)",
    "org": "Aniai, Inc.",
    "location": "New York, NY"
   },
   "vim warehousing fund lp raised (form d)|vim warehousing fund lp|ridgewood, nj": {
    "first_seen": "2026-12-29T23:37:39+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "VIM Warehousing Fund LP raised (Form D)",
    "org": "VIM Warehousing Fund LP",
    "location": "Ridgewood, NJ"
   },
   "i-qu us venture manager iii, l.p. raised (form d)|i-qu us venture manager iii, l.p.|chicago, il": {
    "first_seen": "2026-12-29T23:37:39+00:00",
-   "last_seen": "2026-12-30T06:24:19+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
    "title": "i-Qu US Venture Manager III, L.P. raised (Form D)",
    "org": "i-Qu US Venture Manager III, L.P.",
    "location": "Chicago, IL"
+  },
+  "medsense health, inc. raised (form d)|medsense health, inc.|tacoma, wa": {
+   "first_seen": "2026-12-30T21:23:07+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
+   "title": "Medsense Health, Inc. raised (Form D)",
+   "org": "Medsense Health, Inc.",
+   "location": "Tacoma, WA"
+  },
+  "conversight.ai, inc. raised (form d)|conversight.ai, inc.|carmel, in": {
+   "first_seen": "2026-12-30T21:23:07+00:00",
+   "last_seen": "2026-12-30T21:23:07+00:00",
+   "title": "ConverSight.ai, Inc. raised (Form D)",
+   "org": "ConverSight.ai, Inc.",
+   "location": "Carmel, IN"
   }
  }
 }

@@ -3,18 +3,66 @@
  "name": "RemoteOK \u2014 remote tech jobs",
  "category": "jobs",
  "source": "https://remoteok.com/api",
- "collected_at": "2026-12-30T15:09:03+00:00",
+ "collected_at": "2026-12-30T21:22:59+00:00",
  "jobs_on_board": 100,
- "new_this_run": 1,
- "total_tracked": 1202,
+ "new_this_run": 6,
+ "total_tracked": 1208,
  "jobs": [
+  {
+   "title": "Principal Enterprise Strategist - Services Engagement",
+   "org": "CDW",
+   "location": "US Only",
+   "detail": "devops",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+   "new_this_run": true
+  },
+  {
+   "title": "Founding Software Engineer",
+   "org": "Neuroscale AI",
+   "location": "remote",
+   "detail": "$150,000\u2013$200,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "new_this_run": true
+  },
+  {
+   "title": "Staff DevOps Eng",
+   "org": "Ad Hoc",
+   "location": "Mc Lean",
+   "detail": "$110,000\u2013$165,000",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "org": "NVIDIA",
+   "location": "US Only",
+   "detail": "devops",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Compliance & Risk Advisor, EMEA",
+   "org": "Fiserv",
+   "location": "UK Only",
+   "detail": "other",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+   "new_this_run": true
+  },
+  {
+   "title": "System Software Engineer",
+   "org": "NVIDIA",
+   "location": "US Only",
+   "detail": "programming",
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+   "new_this_run": true
+  },
   {
    "title": "Accountant- Netsuite",
    "org": "Uvation",
    "location": "Asia",
    "detail": "finance",
    "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Marketing Analytics Manager",
@@ -55,62 +103,9 @@
    "detail": "devops",
    "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
    "new_this_run": false
-  },
-  {
-   "title": "Cloud Services Software Engineer",
-   "org": "NVIDIA",
-   "location": "US Only",
-   "detail": "devops",
-   "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior HPC Networking Engineer",
-   "org": "Mirantis",
-   "location": "US Only",
-   "detail": "customer support",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
-   "new_this_run": false
-  },
-  {
-   "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
-   "org": "Zscaler",
-   "location": "US Only",
-   "detail": "customer support",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
-   "new_this_run": false
-  },
-  {
-   "title": "Customer Experience Manager",
-   "org": "Protective Life",
-   "location": "US Only",
-   "detail": "$61,000\u2013$80,000",
-   "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Manager of Public Sector, Professional Services",
-   "org": "GitLab",
-   "location": "US Only",
-   "detail": "customer support",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Director of Engineering, Security Solutions (AI-First)",
-   "org": "PDI Technologies",
-   "location": "US Only",
-   "detail": "programming",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T06:34:43+00:00",
-   "jobs": 100,
-   "new": 6
-  },
   {
    "at": "2026-12-18T13:52:10+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T15:09:03+00:00",
    "jobs": 100,
    "new": 1
+  },
+  {
+   "at": "2026-12-30T21:22:59+00:00",
+   "jobs": 100,
+   "new": 6
   }
  ],
  "jobs_seen": {
@@ -8039,7 +8039,7 @@
   },
   "paid search associate planner|eversana|us only": {
    "first_seen": "2026-12-23T17:16:01+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Paid Search Associate Planner",
    "org": "EVERSANA",
    "location": "US Only"
@@ -8053,14 +8053,14 @@
   },
   "solutions architect - israel|clickhouse|emea": {
    "first_seen": "2026-12-23T17:16:01+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Solutions Architect - Israel",
    "org": "ClickHouse",
    "location": "EMEA"
   },
   "video editor|awe inspired|remote": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Video Editor",
    "org": "Awe Inspired",
    "location": "remote"
@@ -8074,7 +8074,7 @@
   },
   "sr. product marketing manager|super dispatch|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Sr. Product Marketing Manager",
    "org": "Super Dispatch",
    "location": "US Only"
@@ -8088,28 +8088,28 @@
   },
   "audit/accounting ai solutions specialist|thomson reuters|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Audit/Accounting AI Solutions Specialist",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "monitoring engineer|unisys|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Monitoring Engineer",
    "org": "Unisys",
    "location": "US Only"
   },
   "gcp cloud administrator|rackspace|asia": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "GCP Cloud Administrator",
    "org": "Rackspace",
    "location": "Asia"
   },
   "job profile name dir transition mgmt|unisys|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Job Profile Name Dir Transition Mgmt",
    "org": "Unisys",
    "location": "US Only"
@@ -8123,63 +8123,63 @@
   },
   "talent acquisition specialist (fixed term contract 12 months) - based in germany|syneos health|europe": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany",
    "org": "Syneos Health",
    "location": "Europe"
   },
   "associate creative director, market access|eversana|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Associate Creative Director, Market Access",
    "org": "EVERSANA",
    "location": "US Only"
   },
   "manager, ai implementation (firm library & integrations)|thomson reuters|us only": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Manager, AI Implementation (Firm Library & Integrations)",
    "org": "Thomson Reuters",
    "location": "US Only"
   },
   "tech solutions specialist|ebay|europe": {
    "first_seen": "2026-12-23T22:55:37+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Tech Solutions Specialist",
    "org": "eBay",
    "location": "Europe"
   },
   "senior staff software engineer (r14418)|oportun|asia": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Staff Software Engineer (R14418)",
    "org": "Oportun",
    "location": "Asia"
   },
   "new business account executive - west|gitlab|us only": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "New Business Account Executive - West",
    "org": "GitLab",
    "location": "US Only"
   },
   "regional sales manager, enterprise install base (remote, east)|glean|us only": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
    "org": "Glean",
    "location": "US Only"
   },
   "staff software engineer - backend|agiloft|us only": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Staff Software Engineer - Backend",
    "org": "agiloft",
    "location": "US Only"
   },
   "director, corporate strategy|lyra health|us only": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Director, Corporate Strategy",
    "org": "Lyra Health",
    "location": "US Only"
@@ -8193,63 +8193,63 @@
   },
   "solutions engineer management (india, bangalore, remote)|broadcom|asia": {
    "first_seen": "2026-12-24T03:15:08+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
    "org": "Broadcom",
    "location": "Asia"
   },
   "system software integration and ci engineer|nvidia|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "System Software Integration and CI Engineer",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "senior contract lifecycle management administrator|nvidia|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Contract Lifecycle Management Administrator",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "vp, ai safety|crowdstrike|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "VP, AI Safety",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "implementation engineer - identity threat detection & response (remote, ind)|crowdstrike|asia": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
    "org": "CrowdStrike",
    "location": "Asia"
   },
   "senior forward deployed engineer|vultr|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Forward Deployed Engineer",
    "org": "Vultr",
    "location": "US Only"
   },
   "principal software engineer cloud networking|vultr|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Principal Software Engineer Cloud Networking",
    "org": "Vultr",
    "location": "US Only"
   },
   "fraud ops analyst|sardine|us only": {
    "first_seen": "2026-12-24T10:37:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Fraud Ops Analyst",
    "org": "Sardine",
    "location": "US Only"
   },
   "sr. sales commission analyst|sailpoint|north america": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Sr. Sales Commission Analyst",
    "org": "SailPoint",
    "location": "North America"
@@ -8277,49 +8277,49 @@
   },
   "trust & safety legal operations specialist - us remote|hugging face|us only": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Trust & Safety Legal Operations Specialist - US Remote",
    "org": "Hugging Face",
    "location": "US Only"
   },
   "it & security lead|opsmill|remote": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "IT & Security Lead",
    "org": "OpsMill",
    "location": "remote"
   },
   "information technology services support specialist|petvet care centers|memphis": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Information Technology Services Support Specialist",
    "org": "PetVet Care Centers",
    "location": "Memphis"
   },
   "corporate account executive|red hat|us only": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Corporate Account Executive",
    "org": "Red Hat",
    "location": "US Only"
   },
   "head of cx sales, apac|zoom|oceania": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Head of CX Sales, APAC",
    "org": "Zoom",
    "location": "Oceania"
   },
   "pr statistical programmer(sdtm, adam, tlf)|syneos health|asia": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
    "org": "Syneos Health",
    "location": "Asia"
   },
   "coordinator - casino lifecycle, crm|hard rock digital|us only": {
    "first_seen": "2026-12-24T17:43:58+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Coordinator - Casino Lifecycle, CRM",
    "org": "Hard Rock Digital",
    "location": "US Only"
@@ -8333,63 +8333,63 @@
   },
   "senior linux security engineer|ebay|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Linux Security Engineer",
    "org": "eBay",
    "location": "US Only"
   },
   "senior employee relations partner|guidewire|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Employee Relations Partner",
    "org": "Guidewire",
    "location": "US Only"
   },
   "ibm z/os systems administrator|unisys|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "IBM z/OS Systems Administrator",
    "org": "Unisys",
    "location": "US Only"
   },
   "associate systems admin|unisys|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Associate Systems Admin",
    "org": "Unisys",
    "location": "US Only"
   },
   "head of product and technology finance|zoom|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Head of Product and Technology Finance",
    "org": "Zoom",
    "location": "US Only"
   },
   "associate technical program manager|browserstack|asia": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Associate Technical Program Manager",
    "org": "BrowserStack",
    "location": "Asia"
   },
   "senior research analyst|nielseniq|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Research Analyst",
    "org": "NielsenIQ",
    "location": "US Only"
   },
   "principal solutions engineer, amazon connect|cdw|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Principal Solutions Engineer, Amazon Connect",
    "org": "CDW",
    "location": "US Only"
   },
   "senior people operations specialist|model n|us only": {
    "first_seen": "2026-12-24T22:53:38+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior People Operations Specialist",
    "org": "Model N",
    "location": "US Only"
@@ -8403,203 +8403,203 @@
   },
   "resident network engineer|vultr|us only": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Resident Network Engineer",
    "org": "Vultr",
    "location": "US Only"
   },
   "senior account executive|mixpanel|us only": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Account Executive",
    "org": "Mixpanel",
    "location": "US Only"
   },
   "account executive|mixpanel|us only": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Account Executive",
    "org": "Mixpanel",
    "location": "US Only"
   },
   "head of product marketing|lattice|worldwide": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Head of Product Marketing",
    "org": "Lattice",
    "location": "Worldwide"
   },
   "creative director|lattice|worldwide": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Creative Director",
    "org": "Lattice",
    "location": "Worldwide"
   },
   "senior security engineer|think ahead|us only": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Security Engineer",
    "org": "Think Ahead",
    "location": "US Only"
   },
   "solution architect - us|stardog|us only": {
    "first_seen": "2026-12-25T03:05:55+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Solution Architect - US",
    "org": "Stardog",
    "location": "US Only"
   },
   "ai/ml engineer|solvative|asia": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "AI/ML Engineer",
    "org": "Solvative",
    "location": "Asia"
   },
   "cuda python technical product manager|nvidia|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "CUDA Python Technical Product Manager",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "senior incident response technical program manager|nvidia|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Incident Response Technical Program Manager",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "associate general counsel, global trade|nvidia|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Associate General Counsel, Global Trade",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "security advisor ii, falcon complete (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Security Advisor II, Falcon Complete (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "sr. intel public relations specialist (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Sr. Intel Public Relations Specialist (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "order operations analyst|juniper square|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Order Operations Analyst",
    "org": "Juniper Square",
    "location": "US Only"
   },
   "customer reliability engineer|vultr|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Customer Reliability Engineer",
    "org": "Vultr",
    "location": "US Only"
   },
   "outdoor data operations contractor|alltrails|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Outdoor Data Operations Contractor",
    "org": "AllTrails",
    "location": "US Only"
   },
   "senior customer reliability engineer|vultr|us only": {
    "first_seen": "2026-12-25T10:30:11+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Customer Reliability Engineer",
    "org": "Vultr",
    "location": "US Only"
   },
   "director, account management - digital partnerships & fintech|mastercard|us only": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Director, Account Management - Digital Partnerships & Fintech",
    "org": "Mastercard",
    "location": "US Only"
   },
   "principal biostatistician - biomarker - anywhere in europe|syneos health|europe": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
    "org": "Syneos Health",
    "location": "Europe"
   },
   "director - sportsbook crm|hard rock digital|us only": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Director - Sportsbook CRM",
    "org": "Hard Rock Digital",
    "location": "US Only"
   },
   "manager - conversion rate optimization|hard rock digital|us only": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Manager - Conversion Rate Optimization",
    "org": "Hard Rock Digital",
    "location": "US Only"
   },
   "manager - casino brand marketing|hard rock digital|us only": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Manager - Casino Brand Marketing",
    "org": "Hard Rock Digital",
    "location": "US Only"
   },
   "program manager, shop builder|xsolla|uk only": {
    "first_seen": "2026-12-25T17:44:48+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Program Manager, Shop Builder",
    "org": "Xsolla",
    "location": "UK Only"
   },
   "platform professional services architect (remote, mex)|crowdstrike|north america": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Platform Professional Services Architect (Remote, MEX)",
    "org": "CrowdStrike",
    "location": "North America"
   },
   "subcontractor manager - incident response services (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Subcontractor Manager - Incident Response Services (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "senior product strategist (freelance | mat leave)|current|us only": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Product Strategist (Freelance | Mat Leave)",
    "org": "Current",
    "location": "US Only"
   },
   "senior revenue analytics analyst|gitlab|us only": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Revenue Analytics Analyst",
    "org": "GitLab",
    "location": "US Only"
   },
   "engineering manager, trigger and catalogue|gitlab|uk only": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Engineering Manager, Trigger and Catalogue",
    "org": "GitLab",
    "location": "UK Only"
   },
   "new business account executive - dach|gitlab|europe": {
    "first_seen": "2026-12-26T02:59:23+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "New Business Account Executive - DACH",
    "org": "GitLab",
    "location": "Europe"
@@ -8613,164 +8613,206 @@
   },
   "cda ii|syneos health|asia": {
    "first_seen": "2026-12-26T16:24:16+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "CDA II",
    "org": "Syneos Health",
    "location": "Asia"
   },
   "senior marketing orchestration manager|ping identity|us only": {
    "first_seen": "2026-12-27T00:47:19+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Marketing Orchestration Manager",
    "org": "Ping Identity",
    "location": "US Only"
   },
   "staff machine learning scientist (r14406)|oportun|worldwide": {
    "first_seen": "2026-12-27T00:47:19+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Staff Machine Learning Scientist (R14406)",
    "org": "Oportun",
    "location": "Worldwide"
   },
   "full stack software engineer|skycell ag|remote": {
    "first_seen": "2026-12-27T00:47:19+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Full Stack Software Engineer",
    "org": "SkyCell AG",
    "location": "remote"
   },
   "director, federal pps & partner delivery (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-27T07:14:01+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Director, Federal PPS & Partner Delivery (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "professional services associate project manager (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-27T07:14:01+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Professional Services Associate Project Manager (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "professional services technical operations engineer- agentic ai (remote)|crowdstrike|us only": {
    "first_seen": "2026-12-27T07:14:01+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
    "org": "CrowdStrike",
    "location": "US Only"
   },
   "content orchestrator|mission inbox|remote": {
    "first_seen": "2026-12-28T06:30:17+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Content Orchestrator",
    "org": "Mission Inbox",
    "location": "remote"
   },
   "$6k monthly customer service agent|labottega usa|remote": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "$6K Monthly Customer Service Agent",
    "org": "LaBottega USA",
    "location": "remote"
   },
   "senior hpc networking engineer|mirantis|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior HPC Networking Engineer",
    "org": "Mirantis",
    "location": "US Only"
   },
   "principal specialist sales engineer, zero trust branch - south/east majors|zscaler|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
    "org": "Zscaler",
    "location": "US Only"
   },
   "customer experience manager|protective life|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Customer Experience Manager",
    "org": "Protective Life",
    "location": "US Only"
   },
   "senior manager of public sector, professional services|gitlab|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Manager of Public Sector, Professional Services",
    "org": "GitLab",
    "location": "US Only"
   },
   "senior director of engineering, security solutions (ai-first)|pdi technologies|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Director of Engineering, Security Solutions (AI-First)",
    "org": "PDI Technologies",
    "location": "US Only"
   },
   "senior technical support representative|entrata|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Technical Support Representative",
    "org": "Entrata",
    "location": "US Only"
   },
   "senior network success manager|salsify|us only": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Senior Network Success Manager",
    "org": "Salsify",
    "location": "US Only"
   },
   "specialist adoption architect|red hat|us only": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Specialist Adoption Architect",
    "org": "Red Hat",
    "location": "US Only"
   },
   "cloud services software engineer|nvidia|us only": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Cloud Services Software Engineer",
    "org": "NVIDIA",
    "location": "US Only"
   },
   "marketing analytics manager|keeper security|us only": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Marketing Analytics Manager",
    "org": "Keeper Security",
    "location": "US Only"
   },
   "analyst relations manager|rubrik job board|us only": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Analyst Relations Manager",
    "org": "Rubrik Job Board",
    "location": "US Only"
   },
   "product manager - ai inference & model serving|mirantis|us only": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Product Manager - AI Inference & Model Serving",
    "org": "Mirantis",
    "location": "US Only"
   },
   "product manager, ai inference infrastructure|mirantis|us only": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Product Manager, AI Inference Infrastructure",
    "org": "Mirantis",
    "location": "US Only"
   },
   "accountant- netsuite|uvation|asia": {
    "first_seen": "2026-12-30T15:09:03+00:00",
-   "last_seen": "2026-12-30T15:09:03+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
    "title": "Accountant- Netsuite",
    "org": "Uvation",
    "location": "Asia"
+  },
+  "principal enterprise strategist - services engagement|cdw|us only": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "Principal Enterprise Strategist - Services Engagement",
+   "org": "CDW",
+   "location": "US Only"
+  },
+  "founding software engineer|neuroscale ai|remote": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "Founding Software Engineer",
+   "org": "Neuroscale AI",
+   "location": "remote"
+  },
+  "staff devops eng|ad hoc|mc lean": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "Staff DevOps Eng",
+   "org": "Ad Hoc",
+   "location": "Mc Lean"
+  },
+  "senior software engineer - distributed systems engineer, eda infrastructure|nvidia|us only": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "org": "NVIDIA",
+   "location": "US Only"
+  },
+  "senior compliance & risk advisor, emea|fiserv|uk only": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "Senior Compliance & Risk Advisor, EMEA",
+   "org": "Fiserv",
+   "location": "UK Only"
+  },
+  "system software engineer|nvidia|us only": {
+   "first_seen": "2026-12-30T21:22:59+00:00",
+   "last_seen": "2026-12-30T21:22:59+00:00",
+   "title": "System Software Engineer",
+   "org": "NVIDIA",
+   "location": "US Only"
   }
  }
 }

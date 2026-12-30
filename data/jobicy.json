@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-30T15:09:04+00:00",
+ "collected_at": "2026-12-30T21:23:00+00:00",
  "jobs_on_board": 50,
- "new_this_run": 32,
- "total_tracked": 4610,
+ "new_this_run": 41,
+ "total_tracked": 4651,
  "jobs": [
   {
-   "title": "Product Counsel",
-   "org": "YipitData",
+   "title": "GTM Systems Engineer",
+   "org": "Roboflow",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173463-product-counsel",
-   "new_this_run": true
-  },
-  {
-   "title": "Software Engineer II, Risk Engineering",
-   "org": "Flex",
-   "location": "Anywhere",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-   "new_this_run": true
-  },
-  {
-   "title": "Organic Growth Manager, SEO & AEO",
-   "org": "YipitData",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2",
+   "url": "https://jobicy.com/jobs/173542-gtm-systems-engineer-2",
    "new_this_run": false
   },
   {
-   "title": "Data Engineer",
-   "org": "WIN Home Inspection",
-   "location": "APAC",
+   "title": "Senior Client Success Manager, Navan Premier",
+   "org": "TripActions",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173541-senior-client-success-manager-navan-premier",
+   "new_this_run": true
+  },
+  {
+   "title": "Manager, Technical Enablement",
+   "org": "Fivetran",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173540-manager-technical-enablement-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Inside Sales Advisor (Remote/Mountain Time)",
+   "org": "A Place For Mom",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173538-senior-inside-sales-advisor-remote-mountain-time",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product-Led Growth Marketing Manager",
+   "org": "WorkWave",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173537-senior-product-led-growth-marketing-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Full Stack Engineer",
+   "org": "Roboflow",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173536-full-stack-engineer-4",
+   "new_this_run": true
+  },
+  {
+   "title": "Premier Corporate Travel Consultant, Fashion & Executive Travel",
+   "org": "TripActions",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173535-premier-corporate-travel-consultant-fashion-executive-travel",
+   "new_this_run": true
+  },
+  {
+   "title": "Lead Technical Instructor",
+   "org": "Fivetran",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173534-lead-technical-instructor-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Inside Sales Advisor (Remote/Pacific Time)",
+   "org": "A Place For Mom",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173532-senior-inside-sales-advisor-remote-pacific-time",
+   "new_this_run": true
+  },
+  {
+   "title": "Developer Advocate",
+   "org": "Roboflow",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173531-developer-advocate-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Solutions Architect",
+   "org": "TripActions",
+   "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173452-data-engineer-2",
+   "url": "https://jobicy.com/jobs/173530-enterprise-solutions-architect-2",
    "new_this_run": true
   },
   {
-   "title": "Insights Associate - Retail",
-   "org": "YipitData",
-   "location": "USA",
+   "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
+   "org": "Welo Global",
+   "location": "Spain",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173457-insights-associate-retail-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Software Engineer, Automation and Integrations (Legal Technology)",
-   "org": "BetterUp",
-   "location": "Canada",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Director, New Vertical Sales- Mortgage",
-   "org": "Flex",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173454-senior-director-new-vertical-sales-mortgage-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Head of Data Feeds",
-   "org": "YipitData",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173453-head-of-data-feeds-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Senior Security Operations Engineer",
-   "org": "BetterUp",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, New Vertical Sales - Auto Loans",
-   "org": "Flex",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173448-director-new-vertical-sales-auto-loans-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Associate Demand Generation Manager",
-   "org": "YipitData",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173447-associate-demand-generation-manager-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, Customer Success",
-   "org": "Twilio",
-   "location": "Australia",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
+   "url": "https://jobicy.com/jobs/173529-sterrennacht-catalan-audio-transcription-adjudicator-2",
    "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T06:34:43+00:00",
-   "jobs": 50,
-   "new": 30
-  },
   {
    "at": "2026-12-18T13:52:11+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T15:09:04+00:00",
    "jobs": 50,
    "new": 32
+  },
+  {
+   "at": "2026-12-30T21:23:00+00:00",
+   "jobs": 50,
+   "new": 41
   }
  ],
  "jobs_seen": {
@@ -6877,7 +6877,7 @@
   },
   "gtm systems engineer|roboflow|usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "GTM Systems Engineer",
    "org": "Roboflow",
    "location": "USA"
@@ -9901,7 +9901,7 @@
   },
   "account manager, majors|axon|usa": {
    "first_seen": "2026-11-28T02:40:28+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Account Manager, Majors",
    "org": "Axon",
    "location": "USA"
@@ -11133,14 +11133,14 @@
   },
   "sterrennacht catalan - audio transcription adjudicator|welo global|spain": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
    "org": "Welo Global",
    "location": "Spain"
   },
   "senior german patent linguist|welo global|france, germany, greece, ireland, italy, romania, spain, uk": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior German Patent Linguist",
    "org": "Welo Global",
    "location": "France, Germany, Greece, Ireland, Italy, Romania, Spain, UK"
@@ -11336,7 +11336,7 @@
   },
   "senior technical product manager - ai compute platform|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior Technical Product Manager - AI Compute Platform",
    "org": "Nebius",
    "location": "Europe"
@@ -11350,7 +11350,7 @@
   },
   "senior systems hpc engineer|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior Systems HPC Engineer",
    "org": "Nebius",
    "location": "Europe"
@@ -11364,7 +11364,7 @@
   },
   "senior system engineer (cloudgate)|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior System Engineer (CloudGate)",
    "org": "Nebius",
    "location": "Europe"
@@ -11378,7 +11378,7 @@
   },
   "senior software engineer (ydb team)|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior Software Engineer (YDB Team)",
    "org": "Nebius",
    "location": "Europe"
@@ -11392,7 +11392,7 @@
   },
   "senior software engineer (agentic search) \u2013 web rendering (chromium)|nebius|europe, israel": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
    "title": "Senior Software Engineer (Agentic Search) \u2013 Web Rendering (Chromium)",
    "org": "Nebius",
    "location": "Europe, Israel"
@@ -32627,6 +32627,293 @@
    "title": "Solutions Architect",
    "org": "Smartsheet",
    "location": "USA"
+  },
+  "senior client success manager, navan premier|tripactions|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Client Success Manager, Navan Premier",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "manager, technical enablement|fivetran|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Manager, Technical Enablement",
+   "org": "Fivetran",
+   "location": "USA"
+  },
+  "senior inside sales advisor (remote/mountain time)|a place for mom|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Inside Sales Advisor (Remote/Mountain Time)",
+   "org": "A Place For Mom",
+   "location": "USA"
+  },
+  "senior product-led growth marketing manager|workwave|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Product-Led Growth Marketing Manager",
+   "org": "WorkWave",
+   "location": "USA"
+  },
+  "full stack engineer|roboflow|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Full Stack Engineer",
+   "org": "Roboflow",
+   "location": "USA"
+  },
+  "premier corporate travel consultant, fashion & executive travel|tripactions|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Premier Corporate Travel Consultant, Fashion & Executive Travel",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "lead technical instructor|fivetran|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Lead Technical Instructor",
+   "org": "Fivetran",
+   "location": "USA"
+  },
+  "senior inside sales advisor (remote/pacific time)|a place for mom|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Inside Sales Advisor (Remote/Pacific Time)",
+   "org": "A Place For Mom",
+   "location": "USA"
+  },
+  "developer advocate|roboflow|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Developer Advocate",
+   "org": "Roboflow",
+   "location": "USA"
+  },
+  "enterprise solutions architect|tripactions|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Enterprise Solutions Architect",
+   "org": "TripActions",
+   "location": "USA"
+  },
+  "german language quality manager|welo global|germany": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "German Language Quality Manager",
+   "org": "Welo Global",
+   "location": "Germany"
+  },
+  "senior site reliability engineer \u2014 token factory (inference platform)|nebius|europe": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Site Reliability Engineer \u2014 Token Factory (Inference Platform)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "alpheratz - finnish (finland) translation quality rater|welo global|finland": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Alpheratz - Finnish (Finland) Translation Quality Rater",
+   "org": "Welo Global",
+   "location": "Finland"
+  },
+  "director of risk operations|paddle|canada, ireland, netherlands, portugal, uk": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Director of Risk Operations",
+   "org": "Paddle",
+   "location": "Canada, Ireland, Netherlands, Portugal, UK"
+  },
+  "account executive - enterprise - consumer brands|elevenlabs|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Account Executive - Enterprise - Consumer Brands",
+   "org": "Elevenlabs",
+   "location": "USA"
+  },
+  "senior site reliability engineer|rise8|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Site Reliability Engineer",
+   "org": "Rise8",
+   "location": "USA"
+  },
+  "account executive - enterprise - financial services|elevenlabs|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Account Executive - Enterprise - Financial Services",
+   "org": "Elevenlabs",
+   "location": "USA"
+  },
+  "senior security engineer|rise8|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Security Engineer",
+   "org": "Rise8",
+   "location": "USA"
+  },
+  "deployment strategist - south korea|elevenlabs|south korea": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Deployment Strategist - South Korea",
+   "org": "Elevenlabs",
+   "location": "South Korea"
+  },
+  "principal technical director, veterans affairs|rise8|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Principal Technical Director, Veterans Affairs",
+   "org": "Rise8",
+   "location": "USA"
+  },
+  "commercial counsel - us|elevenlabs|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Commercial Counsel - US",
+   "org": "Elevenlabs",
+   "location": "USA"
+  },
+  "channel account manager, global|manifest cyber|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Channel Account Manager, Global",
+   "org": "Manifest Cyber",
+   "location": "USA"
+  },
+  "principal program director, veterans affairs|rise8|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Principal Program Director, Veterans Affairs",
+   "org": "Rise8",
+   "location": "USA"
+  },
+  "corporate development|elevenlabs|uk, usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Corporate Development",
+   "org": "Elevenlabs",
+   "location": "UK, USA"
+  },
+  "senior site reliability engineer (sre, compute node team)|nebius|europe": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Site Reliability Engineer (SRE, Compute Node Team)",
+   "org": "Nebius",
+   "location": "Europe"
+  },
+  "senior site reliability engineer (sre)|nebius|europe, israel": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Site Reliability Engineer (SRE)",
+   "org": "Nebius",
+   "location": "Europe, Israel"
+  },
+  "senior fullstack data analyst (growth intelligence)|pleo|denmark, portugal, spain, uk": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
+   "org": "Pleo",
+   "location": "Denmark, Portugal, Spain, UK"
+  },
+  "senior data engineer (growth intelligence)|pleo|denmark, portugal, spain, uk": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Data Engineer (Growth Intelligence)",
+   "org": "Pleo",
+   "location": "Denmark, Portugal, Spain, UK"
+  },
+  "senior designer, horizons & creators|cookunity|argentina": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Designer, Horizons & Creators",
+   "org": "CookUnity",
+   "location": "Argentina"
+  },
+  "fraud analyst|pleo|denmark, portugal, spain, uk": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Fraud Analyst",
+   "org": "Pleo",
+   "location": "Denmark, Portugal, Spain, UK"
+  },
+  "enterprise customer success manager|proof|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Enterprise Customer Success Manager",
+   "org": "Proof",
+   "location": "USA"
+  },
+  "senior counsel - product|dailypay|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Counsel - Product",
+   "org": "DailyPay",
+   "location": "USA"
+  },
+  "senior staff ai security engineer, ai platform (ai native)|life360|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Staff AI Security Engineer, AI Platform (AI Native)",
+   "org": "Life360",
+   "location": "USA"
+  },
+  "sr. software engineer ii, ai experience (remote eligible)|smartsheet|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+   "org": "Smartsheet",
+   "location": "USA"
+  },
+  "senior manager, ai transformation (hr & operations)|1password|canada, usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Manager, AI Transformation (HR & Operations)",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "director of product marketing|proof|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Director of Product Marketing",
+   "org": "Proof",
+   "location": "USA"
+  },
+  "account executive, sme|dailypay|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Account Executive, SME",
+   "org": "DailyPay",
+   "location": "USA"
+  },
+  "sr. software engineer i, agent engineering (remote eligible)|smartsheet|usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+   "org": "Smartsheet",
+   "location": "USA"
+  },
+  "director, channel operations|1password|canada, usa": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Director, Channel Operations",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "senior site reliability engineer (devtools)|nebius|europe, israel": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior Site Reliability Engineer (DevTools)",
+   "org": "Nebius",
+   "location": "Europe, Israel"
+  },
+  "senior ml engineer (agentic search)|nebius|europe": {
+   "first_seen": "2026-12-30T21:23:00+00:00",
+   "last_seen": "2026-12-30T21:23:00+00:00",
+   "title": "Senior ML Engineer (Agentic Search)",
+   "org": "Nebius",
+   "location": "Europe"
   }
  }
 }
