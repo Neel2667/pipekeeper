@@ -3,9 +3,9 @@
  "name": "We Work Remotely \u2014 programming jobs",
  "category": "jobs",
  "source": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
- "collected_at": "2026-12-30T06:24:17+00:00",
+ "collected_at": "2026-12-30T15:09:03+00:00",
  "jobs_on_board": 25,
- "new_this_run": 10,
+ "new_this_run": 0,
  "total_tracked": 310,
  "jobs": [
   {
@@ -14,7 +14,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Data Scientist - Growth",
@@ -22,7 +22,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Software Engineer, Agentic AI",
@@ -30,7 +30,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Solutions Architect - Digital Native Business (DNB)",
@@ -38,7 +38,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-dnb?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Solutions Architect - Consumer Packaged Goods (CPG)",
@@ -46,7 +46,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-consumer-packaged-goods-cpg?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Client Value Partner, Electrical & Industrial Manufacturing",
@@ -54,7 +54,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-electrical-industrial-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "TradFi Solution Expert",
@@ -62,7 +62,7 @@
    "location": null,
    "detail": "Front-End Programming",
    "url": "https://weworkremotely.com/remote-jobs/bybit-tradfi-solution-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Senior Data Scientist - Credit and Lending ML",
@@ -70,7 +70,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Privacy Manager",
@@ -78,7 +78,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/sezzle-privacy-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "International Expansion Operations Associate",
@@ -86,7 +86,7 @@
    "location": null,
    "detail": "Full-Stack Programming",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "Staff Software Engineer, Identity Platform",
@@ -106,11 +106,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T00:39:18+00:00",
-   "jobs": 25,
-   "new": 1
-  },
   {
    "at": "2026-12-18T06:34:43+00:00",
    "jobs": 25,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T06:24:17+00:00",
    "jobs": 25,
    "new": 10
+  },
+  {
+   "at": "2026-12-30T15:09:03+00:00",
+   "jobs": 25,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -2334,42 +2334,42 @@
   },
   "senior software developer, agentic ai - canada|clover health|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Software Developer, Agentic AI - Canada",
    "org": "Clover Health",
    "location": null
   },
   "staff software engineer, ai/ml|maven clinic|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Staff Software Engineer, AI/ML",
    "org": "Maven Clinic",
    "location": null
   },
   "director, credit risk, heloc|upgrade|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Director, Credit Risk, HELOC",
    "org": "Upgrade",
    "location": null
   },
   "internal audit senior associate, operations & compliance|coinbase|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Internal Audit Senior Associate, Operations & Compliance",
    "org": "Coinbase",
    "location": null
   },
   "associate principal engineer - sap fico consultant|nagarro|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Associate Principal Engineer - SAP FICO Consultant",
    "org": "Nagarro",
    "location": null
   },
   "email marketing operations assistant - salesforce marketing cloud experience required - no 3rd party candidates|eversana|": {
    "first_seen": "2026-12-29T09:34:28+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
    "org": "EVERSANA",
    "location": null
@@ -2397,133 +2397,133 @@
   },
   "staff developer advocate \u2013 content|livekit|": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Staff Developer Advocate \u2013 Content",
    "org": "LiveKit",
    "location": null
   },
   "staff software development engineer - windows endpoint|beyondtrust|": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Staff Software Development Engineer - Windows Endpoint",
    "org": "BeyondTrust",
    "location": null
   },
   "senior software developer - canada|clover health|": {
    "first_seen": "2026-12-29T17:59:42+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Software Developer - Canada",
    "org": "Clover Health",
    "location": null
   },
   "staff software engineer, identity platform|maven clinic|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Staff Software Engineer, Identity Platform",
    "org": "Maven Clinic",
    "location": null
   },
   "staff software engineer, backend engineering|maven clinic|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Staff Software Engineer, Backend Engineering",
    "org": "Maven Clinic",
    "location": null
   },
   "engineering manager, brand safety & verification|reddit|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Engineering Manager, Brand Safety & Verification",
    "org": "Reddit",
    "location": null
   },
   "general manager, southeast asia|okx|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "General Manager, Southeast Asia",
    "org": "OKX",
    "location": null
   },
   "senior software engineer|clover health|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Software Engineer",
    "org": "Clover Health",
    "location": null
   },
   "senior software developer (r&d) - canada|clover health|": {
    "first_seen": "2026-12-29T23:37:35+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Software Developer (R&D) - Canada",
    "org": "Clover Health",
    "location": null
   },
   "manager, sec reporting|coinbase|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Manager, SEC Reporting",
    "org": "Coinbase",
    "location": null
   },
   "senior data scientist - growth|mercury|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Data Scientist - Growth",
    "org": "Mercury",
    "location": null
   },
   "senior software engineer, agentic ai|clover health|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Software Engineer, Agentic AI",
    "org": "Clover Health",
    "location": null
   },
   "solutions architect - digital native business (dnb)|databricks|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Solutions Architect - Digital Native Business (DNB)",
    "org": "Databricks",
    "location": null
   },
   "solutions architect - consumer packaged goods (cpg)|databricks|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Solutions Architect - Consumer Packaged Goods (CPG)",
    "org": "Databricks",
    "location": null
   },
   "client value partner, electrical & industrial manufacturing|celonis|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Client Value Partner, Electrical & Industrial Manufacturing",
    "org": "Celonis",
    "location": null
   },
   "tradfi solution expert|bybit|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "TradFi Solution Expert",
    "org": "Bybit",
    "location": null
   },
   "senior data scientist - credit and lending ml|mercury|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Senior Data Scientist - Credit and Lending ML",
    "org": "Mercury",
    "location": null
   },
   "privacy manager|sezzle|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "Privacy Manager",
    "org": "Sezzle",
    "location": null
   },
   "international expansion operations associate|coinbase|": {
    "first_seen": "2026-12-30T06:24:17+00:00",
-   "last_seen": "2026-12-30T06:24:17+00:00",
+   "last_seen": "2026-12-30T15:09:03+00:00",
    "title": "International Expansion Operations Associate",
    "org": "Coinbase",
    "location": null

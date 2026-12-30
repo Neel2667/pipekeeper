@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2026-12-30T06:24:17+00:00",
+ "collected_at": "2026-12-30T15:09:04+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 2623,
+ "new_this_run": 19,
+ "total_tracked": 2642,
  "jobs": [
   {
-   "title": "Data Analyst - Secondary Marketing",
-   "org": "Newbold Advisors",
-   "location": "United States",
-   "detail": "$60\u2013$70/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Project Administrator",
-   "org": "The Midtown Group",
-   "location": "United States",
-   "detail": "$21\u2013$21/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Contract Accounting Manager",
-   "org": "Customer.io",
-   "location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Cura\u00e7ao, Dominica, Dominican Republic, El Salvador, Greenland, Grenada, Guadeloupe, Guatem",
-   "detail": "$75\u2013$90/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Launch Operations Program Manager",
-   "org": "SEOPS Space",
-   "location": "United States",
+   "title": "Centre / Operations Manager (Remote / Cantonese Speaking)",
+   "org": "Write Edge",
+   "location": "Hong Kong",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Legal Counsel (m/w/d)",
-   "org": "JUWI GmbH",
-   "location": "Germany",
-   "detail": "Temporary",
+   "title": "T\u00e9cnico/a Electromec\u00e1nico Industrial \u2013 Tratamiento de aguas",
+   "org": "Ecolab Inc.",
+   "location": "Spain",
+   "detail": "$28,000\u2013$38,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Recovery Agent",
-   "org": "wex",
+   "title": "NetSuite Techno-Functional Consultant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Associate Director, FP&A",
+   "org": "vTv Therapeutics",
    "location": "United States",
-   "detail": "$18\u2013$20/h",
+   "detail": "$165,000\u2013$195,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Construction Estimator & Project Coordinator",
-   "org": "Outsourcing Advantage",
-   "location": "Dominican Republic",
-   "detail": "Full Time",
+   "title": "Operations & Student Experience Assistant (Remote, Part-Time)",
+   "org": "Write Edge",
+   "location": "Indonesia",
+   "detail": "Part Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Desenvolvedor Backend Sr",
-   "org": "TotalPass",
-   "location": "Brazil",
-   "detail": "Full Time",
+   "title": "Remote POV video recording, choose your own hours",
+   "org": "Mindrift",
+   "location": "Guatemala",
+   "detail": "$5\u2013$5/h",
    "url": null,
-   "new_this_run": true
+   "new_this_run": false
   },
   {
-   "title": "Sales Development Representative",
-   "org": "Outsourcing Advantage",
-   "location": "Dominican Republic",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "CRM Business Configuration Analyst",
-   "org": "Keen360, Inc.",
+   "title": "Revenue Cycle Coverage and Claims Associate II",
+   "org": "Abbott",
    "location": "United States",
+   "detail": "$17\u2013$34/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Accounts Receivable / Billing Specialist",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Wedding Concierge",
-   "org": "Minted",
-   "location": "United States",
-   "detail": "$20\u2013$20/h",
+   "title": "Revenue Generating Marketing Manager",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Analista de Suporte T\u00e9cnico | Escala 12x36 | Remoto",
-   "org": "FAST2 MINE TECNOLOGIA E DESENVOLVIMENTO DE SISTEMAS LTDA",
-   "location": "Brazil",
+   "title": "SAP SuccessFactors Employee Central Consultant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
    "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Brand Manager",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "NetSuite Functional Consultant (Part-time)",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "detail": "Part Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T00:39:19+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-18T06:34:44+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T06:24:17+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2026-12-30T15:09:04+00:00",
+   "jobs": 20,
+   "new": 19
   }
  ],
  "jobs_seen": {
@@ -14094,7 +14094,7 @@
   },
   "remote pov video recording, choose your own hours|mindrift|guatemala": {
    "first_seen": "2026-12-21T08:52:59+00:00",
-   "last_seen": "2026-12-21T08:52:59+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
    "title": "Remote POV video recording, choose your own hours",
    "org": "Mindrift",
    "location": "Guatemala"
@@ -18718,6 +18718,139 @@
    "title": "Enterprise Account Executive",
    "org": "Commence, LLC",
    "location": "United States"
+  },
+  "centre / operations manager (remote / cantonese speaking)|write edge|hong kong": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Centre / Operations Manager (Remote / Cantonese Speaking)",
+   "org": "Write Edge",
+   "location": "Hong Kong"
+  },
+  "t\u00e9cnico/a electromec\u00e1nico industrial \u2013 tratamiento de aguas|ecolab inc.|spain": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "T\u00e9cnico/a Electromec\u00e1nico Industrial \u2013 Tratamiento de aguas",
+   "org": "Ecolab Inc.",
+   "location": "Spain"
+  },
+  "netsuite techno-functional consultant|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "NetSuite Techno-Functional Consultant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "associate director, fp&a|vtv therapeutics|united states": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Associate Director, FP&A",
+   "org": "vTv Therapeutics",
+   "location": "United States"
+  },
+  "operations & student experience assistant (remote, part-time)|write edge|indonesia": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Operations & Student Experience Assistant (Remote, Part-Time)",
+   "org": "Write Edge",
+   "location": "Indonesia"
+  },
+  "revenue cycle coverage and claims associate ii|abbott|united states": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Revenue Cycle Coverage and Claims Associate II",
+   "org": "Abbott",
+   "location": "United States"
+  },
+  "accounts receivable / billing specialist|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Accounts Receivable / Billing Specialist",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "revenue generating marketing manager|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Revenue Generating Marketing Manager",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "sap successfactors employee central consultant|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "SAP SuccessFactors Employee Central Consultant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "brand manager|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Brand Manager",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "netsuite functional consultant (part-time)|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "NetSuite Functional Consultant (Part-time)",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "medical director - oncology , sponsor dedicated (home-based)|iqvia|poland": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Medical Director - Oncology , Sponsor Dedicated (Home-Based)",
+   "org": "IQVIA",
+   "location": "Poland"
+  },
+  "customer support specialist|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Customer Support Specialist",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "senior netsuite accountant|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Senior NetSuite Accountant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "finance executive (kl / full time / remote)|write edge|malaysia": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Finance Executive (KL / Full Time / Remote)",
+   "org": "Write Edge",
+   "location": "Malaysia"
+  },
+  "director claims payment integrity|bluecross blueshield of tennessee|united states": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Director Claims Payment Integrity",
+   "org": "BlueCross BlueShield of Tennessee",
+   "location": "United States"
+  },
+  "netsuite technical consultant|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "NetSuite Technical Consultant",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "content lead|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Content Lead",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
+  },
+  "developer & technical architect (sap abap)|atticus advisory solutions inc.|philippines": {
+   "first_seen": "2026-12-30T15:09:04+00:00",
+   "last_seen": "2026-12-30T15:09:04+00:00",
+   "title": "Developer & Technical Architect (SAP ABAP)",
+   "org": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines"
   }
  }
 }
