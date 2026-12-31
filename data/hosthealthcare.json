@@ -1,9 +1,9 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-31T10:53:22+00:00",
+ "collected_at": "2026-12-31T18:44:27+00:00",
  "jobs_on_board": 15,
- "new_this_run": 0,
- "total_tracked": 55,
+ "new_this_run": 2,
+ "total_tracked": 57,
  "jobs": [
   {
    "title": "CRNA",
@@ -15,13 +15,13 @@
    "new_this_run": false
   },
   {
-   "title": "RN - CVICU",
+   "title": "RN - ICU",
    "location": "La Mesa, CA",
    "pay_amount": "4,643.4",
    "pay_unit": "week",
    "weeks": 8,
    "kind": "travel",
-   "new_this_run": false
+   "new_this_run": true
   },
   {
    "title": "RN - Emergency Room",
@@ -51,7 +51,7 @@
    "new_this_run": false
   },
   {
-   "title": "RN - CVICU",
+   "title": "RN - ICU",
    "location": "La Mesa, CA",
    "pay_amount": "4,643.4",
    "pay_unit": "week",
@@ -102,6 +102,24 @@
    "pay_unit": "week",
    "weeks": 13,
    "kind": "travel",
+   "new_this_run": false
+  },
+  {
+   "title": "CT Technologist",
+   "location": "Berlin, VT",
+   "pay_amount": "4,325.5",
+   "pay_unit": "week",
+   "weeks": 5,
+   "kind": "travel",
+   "new_this_run": true
+  },
+  {
+   "title": "CT Technologist",
+   "location": "Berlin, VT",
+   "pay_amount": "95.0",
+   "pay_unit": "hour",
+   "weeks": 5,
+   "kind": "local",
    "new_this_run": false
   },
   {
@@ -121,32 +139,9 @@
    "weeks": 14,
    "kind": "travel",
    "new_this_run": false
-  },
-  {
-   "title": "RN - Allied",
-   "location": "Brattleboro, VT",
-   "pay_amount": "4,065.5",
-   "pay_unit": "week",
-   "weeks": 13,
-   "kind": "travel",
-   "new_this_run": false
-  },
-  {
-   "title": "RN - Allied",
-   "location": "Brattleboro, VT",
-   "pay_amount": "89.3",
-   "pay_unit": "hour",
-   "weeks": 13,
-   "kind": "local",
-   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T22:46:59+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-12-19T02:09:15+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-31T10:53:22+00:00",
    "jobs": 15,
    "new": 0
+  },
+  {
+   "at": "2026-12-31T18:44:27+00:00",
+   "jobs": 15,
+   "new": 2
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -684,7 +684,7 @@
   },
   "rn - nicu|los angeles, ca": {
    "first_seen": "2026-12-28T17:48:14+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "RN - NICU",
    "location": "Los Angeles, CA"
   },
@@ -696,13 +696,13 @@
   },
   "rn - or-first assist|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "RN - OR-First Assist",
    "location": "Kalamazoo, MI"
   },
   "cvor certified surgical first assistant|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "CVOR Certified Surgical First Assistant",
    "location": "Kalamazoo, MI"
   },
@@ -714,15 +714,27 @@
   },
   "rn - emergency room|la mesa, ca": {
    "first_seen": "2026-12-31T02:41:38+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "RN - Emergency Room",
    "location": "La Mesa, CA"
   },
   "rn - pcu|la mesa, ca": {
    "first_seen": "2026-12-31T02:41:38+00:00",
-   "last_seen": "2026-12-31T10:53:22+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
    "title": "RN - PCU",
    "location": "La Mesa, CA"
+  },
+  "rn - icu|la mesa, ca": {
+   "first_seen": "2026-12-31T18:44:27+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
+   "title": "RN - ICU",
+   "location": "La Mesa, CA"
+  },
+  "ct technologist|berlin, vt": {
+   "first_seen": "2026-12-31T18:44:27+00:00",
+   "last_seen": "2026-12-31T18:44:27+00:00",
+   "title": "CT Technologist",
+   "location": "Berlin, VT"
   }
  }
 }

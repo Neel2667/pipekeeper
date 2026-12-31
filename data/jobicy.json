@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-31T10:53:24+00:00",
+ "collected_at": "2026-12-31T18:44:29+00:00",
  "jobs_on_board": 50,
- "new_this_run": 43,
- "total_tracked": 4739,
+ "new_this_run": 44,
+ "total_tracked": 4783,
  "jobs": [
   {
-   "title": "VP Global Total Rewards and Analytics",
-   "org": "KnowBe4, Inc.",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173780-vp-global-total-rewards-and-analytics",
-   "new_this_run": true
-  },
-  {
-   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation (Bilingual Spanish Speaking)",
-   "org": "Lyra Health",
+   "title": "Certified Recovery Coach: App Moderator",
+   "org": "Marigold Health",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173778-behavioral-health-clinician-crisis-assessment-care-navigation-bilingual-spanish-speaking-2",
+   "url": "https://jobicy.com/jobs/173891-certified-recovery-coach-app-moderator-2",
    "new_this_run": true
   },
   {
-   "title": "Web Integrations Support Engineer",
-   "org": "Smartling",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Staff Site Reliability Engineer",
-   "org": "KnowBe4, Inc.",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173773-staff-site-reliability-engineer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation",
-   "org": "Lyra Health",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/173770-behavioral-health-clinician-crisis-assessment-care-navigation-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Solution Architect",
-   "org": "Smartling",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173765-solution-architect",
-   "new_this_run": false
-  },
-  {
-   "title": "Snr. Talent Management Program Manager",
-   "org": "KnowBe4, Inc.",
+   "title": "Senior Financial Analyst, Financial Planning & Analysis",
+   "org": "OLLY",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173764-snr-talent-management-program-manager",
+   "url": "https://jobicy.com/jobs/173890-senior-financial-analyst-financial-planning-analysis",
    "new_this_run": true
   },
   {
-   "title": "Enterprise Customer Success Manager",
-   "org": "BlastPoint",
+   "title": "Account Executive, Commercial - Ohio",
+   "org": "Zscaler",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173763-enterprise-customer-success-manager-2",
+   "url": "https://jobicy.com/jobs/173889-account-executive-commercial-ohio",
    "new_this_run": true
   },
   {
-   "title": "Strategic Alliances Partnership Manager - United States",
-   "org": "JumpCloud",
+   "title": "Product Manager",
+   "org": "Sapio Sciences",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173760-strategic-alliances-partnership-manager-united-states",
+   "url": "https://jobicy.com/jobs/173888-product-manager",
    "new_this_run": true
   },
   {
-   "title": "Customer Success - Team Manager",
+   "title": "Staff Product Marketing Manager (PMM), Provider Growth",
+   "org": "Headway.co",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173886-staff-product-marketing-manager-pmm-provider-growth-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior HR Generalist - APAC",
    "org": "Canonical",
    "location": "APAC",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173759-customer-success-team-manager-2",
+   "url": "https://jobicy.com/jobs/173885-senior-hr-generalist-apac",
    "new_this_run": true
   },
   {
-   "title": "Strategic Account Manager, Firefox Enterprise (DACH)",
-   "org": "Mozilla",
+   "title": "Senior Project Manager - Life Sciences",
+   "org": "Welo Global",
+   "location": "Argentina, Mexico",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173884-senior-project-manager-life-sciences",
+   "new_this_run": true
+  },
+  {
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean",
+   "org": "Welo Global",
+   "location": "South Korea",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173883-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese",
+   "org": "Welo Global",
+   "location": "Japan",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173882-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German",
+   "org": "Welo Global",
    "location": "Germany",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173758-strategic-account-manager-firefox-enterprise-dach-2",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173881-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german-2",
    "new_this_run": true
   },
   {
-   "title": "Strategic Account Manager, Firefox Enterprise",
-   "org": "Mozilla",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French",
+   "org": "Welo Global",
    "location": "France",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173757-strategic-account-manager-firefox-enterprise-2",
+   "url": "https://jobicy.com/jobs/173880-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Provider Operations Manager",
+   "org": "Maven Clinic",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173875-senior-provider-operations-manager",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T22:47:01+00:00",
-   "jobs": 50,
-   "new": 19
-  },
   {
    "at": "2026-12-19T02:09:17+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-31T10:53:24+00:00",
    "jobs": 50,
    "new": 43
+  },
+  {
+   "at": "2026-12-31T18:44:29+00:00",
+   "jobs": 50,
+   "new": 44
   }
  ],
  "jobs_seen": {
@@ -8487,7 +8487,7 @@
   },
   "director, paid marketing - subscription (us remote)|duckduckgo|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Director, Paid Marketing - Subscription (US Remote)",
    "org": "DuckDuckGo",
    "location": "USA"
@@ -10706,7 +10706,7 @@
   },
   "collaborating physician|vynca|usa": {
    "first_seen": "2026-11-29T08:51:17+00:00",
-   "last_seen": "2026-11-29T08:51:17+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Collaborating Physician",
    "org": "Vynca",
    "location": "USA"
@@ -10720,14 +10720,14 @@
   },
   "account executive, mid market (tola)|samsara|usa": {
    "first_seen": "2026-11-29T08:51:17+00:00",
-   "last_seen": "2026-11-29T08:51:17+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Account Executive, Mid Market (TOLA)",
    "org": "Samsara",
    "location": "USA"
   },
   "nurse practitioner (ca license)|vynca|usa": {
    "first_seen": "2026-11-29T08:51:17+00:00",
-   "last_seen": "2026-11-29T08:51:17+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Nurse Practitioner (CA License)",
    "org": "Vynca",
    "location": "USA"
@@ -10748,7 +10748,7 @@
   },
   "account development representative - canada|samsara|canada": {
    "first_seen": "2026-11-29T08:51:17+00:00",
-   "last_seen": "2026-11-29T08:51:17+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Account Development Representative - Canada",
    "org": "Samsara",
    "location": "Canada"
@@ -11882,7 +11882,7 @@
   },
   "sales executive - marine|lightspeed dms|usa": {
    "first_seen": "2026-11-30T22:34:04+00:00",
-   "last_seen": "2026-11-30T22:34:04+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
    "title": "Sales Executive - Marine",
    "org": "Lightspeed DMS",
    "location": "USA"
@@ -33529,6 +33529,314 @@
    "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Staff Data Center Engineer",
    "org": "PathAI",
+   "location": "USA"
+  },
+  "certified recovery coach: app moderator|marigold health|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Certified Recovery Coach: App Moderator",
+   "org": "Marigold Health",
+   "location": "USA"
+  },
+  "senior financial analyst, financial planning & analysis|olly|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Financial Analyst, Financial Planning & Analysis",
+   "org": "OLLY",
+   "location": "USA"
+  },
+  "account executive, commercial - ohio|zscaler|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Account Executive, Commercial - Ohio",
+   "org": "Zscaler",
+   "location": "USA"
+  },
+  "product manager|sapio sciences|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Product Manager",
+   "org": "Sapio Sciences",
+   "location": "USA"
+  },
+  "staff product marketing manager (pmm), provider growth|headway.co|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Staff Product Marketing Manager (PMM), Provider Growth",
+   "org": "Headway.co",
+   "location": "USA"
+  },
+  "senior hr generalist - apac|canonical|apac": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior HR Generalist - APAC",
+   "org": "Canonical",
+   "location": "APAC"
+  },
+  "senior project manager - life sciences|welo global|argentina, mexico": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Project Manager - Life Sciences",
+   "org": "Welo Global",
+   "location": "Argentina, Mexico"
+  },
+  "project sceptrum - multilingual ai coding evaluation specialist - korean|welo global|south korea": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean",
+   "org": "Welo Global",
+   "location": "South Korea"
+  },
+  "project sceptrum - multilingual ai coding evaluation specialist - japanese|welo global|japan": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese",
+   "org": "Welo Global",
+   "location": "Japan"
+  },
+  "project sceptrum - multilingual ai coding evaluation specialist - german|welo global|germany": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German",
+   "org": "Welo Global",
+   "location": "Germany"
+  },
+  "project sceptrum - multilingual ai coding evaluation specialist - french|welo global|france": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French",
+   "org": "Welo Global",
+   "location": "France"
+  },
+  "senior provider operations manager|maven clinic|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Provider Operations Manager",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "customer growth account executive - columbus, oh|toast|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Customer Growth Account Executive - Columbus, OH",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "controller, techncial accounting|duckduckgo|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Controller, Techncial Accounting",
+   "org": "DuckDuckGo",
+   "location": "USA"
+  },
+  "senior product manager|maven clinic|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Product Manager",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "customer growth account executive - chattanooga, tn|toast|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Customer Growth Account Executive - Chattanooga, TN",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "senior engineering manager, infrastructure|maven clinic|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Engineering Manager, Infrastructure",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "customer growth account executive - charleston, wv|toast|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Customer Growth Account Executive - Charleston, WV",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "senior director, member growth strategy & analytics|maven clinic|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Director, Member Growth Strategy & Analytics",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "customer growth account executive - burlington, vt|toast|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Customer Growth Account Executive - Burlington, VT",
+   "org": "Toast",
+   "location": "USA"
+  },
+  "senior client success manager|maven clinic|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Client Success Manager",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "business sox compliance manager|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Business SOX Compliance Manager",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "avp, federal sales|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "AVP, Federal Sales",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "applied scientist, safety ai|samsara|canada": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Applied Scientist, Safety AI",
+   "org": "Samsara",
+   "location": "Canada"
+  },
+  "applied product manager, ai agents|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Applied Product Manager, AI Agents",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "account executive, mid market (southeast)|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Account Executive, Mid Market (Southeast)",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "strategic account director, agency partnerships|higgsfield|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Strategic Account Director, Agency Partnerships",
+   "org": "Higgsfield",
+   "location": "USA"
+  },
+  "account executive, mid market (northeast)|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Account Executive, Mid Market (Northeast)",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "account executive, mid market (midwest)|samsara|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Account Executive, Mid Market (Midwest)",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "senior enterprise account executive|freshpaint|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Enterprise Account Executive",
+   "org": "Freshpaint",
+   "location": "USA"
+  },
+  "senior integration specialist|caredx, inc.|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Integration Specialist",
+   "org": "CareDx, Inc.",
+   "location": "USA"
+  },
+  "medical content specialist (contract)|everlywell|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Medical Content Specialist (Contract)",
+   "org": "Everlywell",
+   "location": "USA"
+  },
+  "senior developer, enterprise tenants and policies|1password|canada, usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Developer, Enterprise Tenants and Policies",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "medical science liaison - cell therapy & transplant|caredx, inc.|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Medical Science Liaison - Cell Therapy & Transplant",
+   "org": "CareDx, Inc.",
+   "location": "USA"
+  },
+  "genetic counselors (contract)|everlywell|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Genetic Counselors (Contract)",
+   "org": "Everlywell",
+   "location": "USA"
+  },
+  "security engineer, threat intelligence|1password|canada, usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Security Engineer, Threat Intelligence",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "clinical liaison, specialty oncology - mn/wi|caredx, inc.|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Clinical Liaison, Specialty Oncology - MN/WI",
+   "org": "CareDx, Inc.",
+   "location": "USA"
+  },
+  "enterprise account executive|deepgram|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Deepgram",
+   "location": "USA"
+  },
+  "functional medicine practitioner (md/do or np) contractor|everlywell|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Functional Medicine Practitioner (MD/DO or NP) Contractor",
+   "org": "Everlywell",
+   "location": "USA"
+  },
+  "senior manager, gtm strategy & planning (15-month contract)|1password|canada, usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Senior Manager, GTM Strategy & Planning (15-Month Contract)",
+   "org": "1Password",
+   "location": "Canada, USA"
+  },
+  "clinical liaison, specialty oncology - ma/pa|caredx, inc.|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Clinical Liaison, Specialty Oncology - MA/PA",
+   "org": "CareDx, Inc.",
+   "location": "USA"
+  },
+  "clinical outreach specialist|vynca|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Clinical Outreach Specialist",
+   "org": "Vynca",
+   "location": "USA"
+  },
+  "strategic account executive - chicago|tines|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Strategic Account Executive - Chicago",
+   "org": "Tines",
+   "location": "USA"
+  },
+  "regional vice president of sales - commercial west|tines|usa": {
+   "first_seen": "2026-12-31T18:44:29+00:00",
+   "last_seen": "2026-12-31T18:44:29+00:00",
+   "title": "Regional Vice President of Sales - Commercial West",
+   "org": "Tines",
    "location": "USA"
   }
  }
