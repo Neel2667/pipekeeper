@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-30T21:23:00+00:00",
+ "collected_at": "2026-12-31T02:41:40+00:00",
  "jobs_on_board": 50,
- "new_this_run": 41,
- "total_tracked": 4651,
+ "new_this_run": 45,
+ "total_tracked": 4696,
  "jobs": [
   {
-   "title": "GTM Systems Engineer",
-   "org": "Roboflow",
+   "title": "Junior DataOps Engineer",
+   "org": "MKS2 Technologies",
    "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173542-gtm-systems-engineer-2",
-   "new_this_run": false
+   "detail": "Entry-Level, Junior",
+   "url": "https://jobicy.com/jobs/173634-junior-dataops-engineer",
+   "new_this_run": true
   },
   {
-   "title": "Senior Client Success Manager, Navan Premier",
-   "org": "TripActions",
+   "title": "Director, SEO",
+   "org": "Wpromote",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173541-senior-client-success-manager-navan-premier",
+   "url": "https://jobicy.com/jobs/173632-director-seo",
    "new_this_run": true
   },
   {
-   "title": "Manager, Technical Enablement",
-   "org": "Fivetran",
+   "title": "Director, Client Strategy (Media Strategy)",
+   "org": "Wpromote",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173540-manager-technical-enablement-2",
+   "url": "https://jobicy.com/jobs/173629-director-client-strategy-media-strategy",
    "new_this_run": true
   },
   {
-   "title": "Senior Inside Sales Advisor (Remote/Mountain Time)",
-   "org": "A Place For Mom",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173538-senior-inside-sales-advisor-remote-mountain-time",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Product-Led Growth Marketing Manager",
-   "org": "WorkWave",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173537-senior-product-led-growth-marketing-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Full Stack Engineer",
-   "org": "Roboflow",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173536-full-stack-engineer-4",
-   "new_this_run": true
-  },
-  {
-   "title": "Premier Corporate Travel Consultant, Fashion & Executive Travel",
-   "org": "TripActions",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173535-premier-corporate-travel-consultant-fashion-executive-travel",
-   "new_this_run": true
-  },
-  {
-   "title": "Lead Technical Instructor",
-   "org": "Fivetran",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173534-lead-technical-instructor-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Inside Sales Advisor (Remote/Pacific Time)",
-   "org": "A Place For Mom",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173532-senior-inside-sales-advisor-remote-pacific-time",
-   "new_this_run": true
-  },
-  {
-   "title": "Developer Advocate",
-   "org": "Roboflow",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173531-developer-advocate-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Enterprise Solutions Architect",
-   "org": "TripActions",
+   "title": "Graph Engineer",
+   "org": "MKS2 Technologies",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173530-enterprise-solutions-architect-2",
+   "url": "https://jobicy.com/jobs/173625-graph-engineer",
    "new_this_run": true
   },
   {
-   "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
-   "org": "Welo Global",
-   "location": "Spain",
+   "title": "Data Ops Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173621-data-ops-engineer",
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Earned and Owned Strategy (SEO and Content)",
+   "org": "Wpromote",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173626-director-earned-and-owned-strategy-seo-and-content",
+   "new_this_run": true
+  },
+  {
+   "title": "B2B Account Director (ABM Focus)",
+   "org": "Wpromote",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173622-b2b-account-director-abm-focus-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Associate Director, Performance Creative",
+   "org": "Wpromote",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173617-associate-director-performance-creative",
+   "new_this_run": true
+  },
+  {
+   "title": "Data Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173616-data-engineer-3",
+   "new_this_run": true
+  },
+  {
+   "title": "Associate Director, Paid Social",
+   "org": "Wpromote",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173612-associate-director-paid-social",
+   "new_this_run": true
+  },
+  {
+   "title": "Database Administrator (Snowflake)",
+   "org": "MKS2 Technologies",
+   "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173529-sterrennacht-catalan-audio-transcription-adjudicator-2",
-   "new_this_run": false
+   "url": "https://jobicy.com/jobs/173611-database-administrator-snowflake",
+   "new_this_run": true
+  },
+  {
+   "title": "Insurance Sales Representative (Base Salary + Monthly Incentives)",
+   "org": "Kin Insurance",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173609-insurance-sales-representative-base-salary-monthly-incentives",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T13:52:11+00:00",
-   "jobs": 50,
-   "new": 48
-  },
   {
    "at": "2026-12-18T18:54:32+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-30T21:23:00+00:00",
    "jobs": 50,
    "new": 41
+  },
+  {
+   "at": "2026-12-31T02:41:40+00:00",
+   "jobs": 50,
+   "new": 45
   }
  ],
  "jobs_seen": {
@@ -3461,7 +3461,7 @@
   },
   "director, gtm operations & architecture|maven clinic|usa": {
    "first_seen": "2026-11-19T13:05:35+00:00",
-   "last_seen": "2026-11-19T13:05:35+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
    "title": "Director, GTM Operations & Architecture",
    "org": "Maven Clinic",
    "location": "USA"
@@ -7843,7 +7843,7 @@
   },
   "senior software engineer|cyware|usa": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
    "title": "Senior Software Engineer",
    "org": "Cyware",
    "location": "USA"
@@ -11294,7 +11294,7 @@
   },
   "site reliability engineer in hardware infrastructure|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
    "title": "Site Reliability Engineer in Hardware Infrastructure",
    "org": "Nebius",
    "location": "Europe"
@@ -11308,7 +11308,7 @@
   },
   "senior technical program manager - new data center launches|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
    "title": "Senior Technical Program Manager - New Data Center Launches",
    "org": "Nebius",
    "location": "Europe"
@@ -11322,7 +11322,7 @@
   },
   "senior technical product manager - inference platform|nebius|europe": {
    "first_seen": "2026-11-29T17:50:35+00:00",
-   "last_seen": "2026-11-30T00:13:59+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
    "title": "Senior Technical Product Manager - Inference Platform",
    "org": "Nebius",
    "location": "Europe"
@@ -32914,6 +32914,321 @@
    "title": "Senior ML Engineer (Agentic Search)",
    "org": "Nebius",
    "location": "Europe"
+  },
+  "junior dataops engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Junior DataOps Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "director, seo|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Director, SEO",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "director, client strategy (media strategy)|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Director, Client Strategy (Media Strategy)",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "graph engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Graph Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "data ops engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Data Ops Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "director, earned and owned strategy (seo and content)|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Director, Earned and Owned Strategy (SEO and Content)",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "b2b account director (abm focus)|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "B2B Account Director (ABM Focus)",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "associate director, performance creative|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Associate Director, Performance Creative",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "data engineer|mks2 technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Data Engineer",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "associate director, paid social|wpromote|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Associate Director, Paid Social",
+   "org": "Wpromote",
+   "location": "USA"
+  },
+  "database administrator (snowflake)|mks2 technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Database Administrator (Snowflake)",
+   "org": "MKS2 Technologies",
+   "location": "USA"
+  },
+  "insurance sales representative (base salary + monthly incentives)|kin insurance|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Insurance Sales Representative (Base Salary + Monthly Incentives)",
+   "org": "Kin Insurance",
+   "location": "USA"
+  },
+  "staff software engineer|signifyd|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Staff Software Engineer",
+   "org": "Signifyd",
+   "location": "USA"
+  },
+  "national director of principal gifts - 2025728|world relief|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "National Director of Principal Gifts - 2025728",
+   "org": "World Relief",
+   "location": "USA"
+  },
+  "lead data scientist|paretohealth|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Lead Data Scientist",
+   "org": "ParetoHealth",
+   "location": "USA"
+  },
+  "senior software engineer, back-end focus|kin insurance|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Senior Software Engineer, Back-End Focus",
+   "org": "Kin Insurance",
+   "location": "USA"
+  },
+  "enterprise sales director - southeast|five9|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Enterprise Sales Director - Southeast",
+   "org": "Five9",
+   "location": "USA"
+  },
+  "sr. business development representative - enterprise|signifyd|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Sr. Business Development Representative - Enterprise",
+   "org": "Signifyd",
+   "location": "USA"
+  },
+  "employee relations investigator - 2025951|world relief|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Employee Relations Investigator - 2025951",
+   "org": "World Relief",
+   "location": "USA"
+  },
+  "software engineer, back-end focus|kin insurance|canada, usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Software Engineer, Back-End Focus",
+   "org": "Kin Insurance",
+   "location": "Canada, USA"
+  },
+  "enterprise sales director - northeast|five9|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Enterprise Sales Director - Northeast",
+   "org": "Five9",
+   "location": "USA"
+  },
+  "senior technical program manager|signifyd|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Senior Technical Program Manager",
+   "org": "Signifyd",
+   "location": "USA"
+  },
+  "engineering manager, experimentation|launchdarkly|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Engineering Manager, Experimentation",
+   "org": "LaunchDarkly",
+   "location": "USA"
+  },
+  "director, customer success|highlightta|canada": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Director, Customer Success",
+   "org": "HighlightTA",
+   "location": "Canada"
+  },
+  "director, gtm finance|launchdarkly|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Director, GTM Finance",
+   "org": "LaunchDarkly",
+   "location": "USA"
+  },
+  "customer support specialist|highlightta|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Customer Support Specialist",
+   "org": "HighlightTA",
+   "location": "USA"
+  },
+  "staff security engineer|redox|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Staff Security Engineer",
+   "org": "Redox",
+   "location": "USA"
+  },
+  "compliance manager|maven clinic|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Compliance Manager",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "demo engineer|launchdarkly|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Demo Engineer",
+   "org": "LaunchDarkly",
+   "location": "USA"
+  },
+  "field marketing manager|highlightta|canada": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Field Marketing Manager",
+   "org": "HighlightTA",
+   "location": "Canada"
+  },
+  "revenue strategy & operations senior manager \u2013 planning & analytics|dandy|spain": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Revenue Strategy & Operations Senior Manager \u2013 Planning & Analytics",
+   "org": "Dandy",
+   "location": "Spain"
+  },
+  "sterrennacht catalan - audio transcription generalist|welo global|france, italy, spain": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Sterrennacht Catalan - Audio Transcription Generalist",
+   "org": "Welo Global",
+   "location": "France, Italy, Spain"
+  },
+  "cloud field engineering manager|canonical|emea, latam, canada, usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Cloud Field Engineering Manager",
+   "org": "Canonical",
+   "location": "EMEA, LATAM, Canada, USA"
+  },
+  "technical advisor \u2013 airframe & engine|jet support services, inc.|canada": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Technical Advisor \u2013 Airframe & Engine",
+   "org": "Jet Support Services, Inc.",
+   "location": "Canada"
+  },
+  "senior solutions engineer - central|obsidian security|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Senior Solutions Engineer - Central",
+   "org": "Obsidian Security",
+   "location": "USA"
+  },
+  "security engineer, detection & response|brain co.|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Security Engineer, Detection & Response",
+   "org": "Brain Co.",
+   "location": "USA"
+  },
+  "solutions engineer, federal|serval|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Solutions Engineer, Federal",
+   "org": "Serval",
+   "location": "USA"
+  },
+  "account executive|incode technologies|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Account Executive",
+   "org": "Incode Technologies",
+   "location": "USA"
+  },
+  "cloud field engineer|canonical|anywhere": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Cloud Field Engineer",
+   "org": "Canonical",
+   "location": "Anywhere"
+  },
+  "head of alliances and channel|cyware|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Head of Alliances and Channel",
+   "org": "Cyware",
+   "location": "USA"
+  },
+  "engine technical advisor|jet support services, inc.|canada": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Engine Technical Advisor",
+   "org": "Jet Support Services, Inc.",
+   "location": "Canada"
+  },
+  "enterprise account executive - san francisco bay area|obsidian security|usa": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Enterprise Account Executive - San Francisco Bay Area",
+   "org": "Obsidian Security",
+   "location": "USA"
+  },
+  "mid-market solutions consultant|five9|uk": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Mid-Market Solutions Consultant",
+   "org": "Five9",
+   "location": "UK"
+  },
+  "mid-market account director|five9|uk": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Mid-Market Account Director",
+   "org": "Five9",
+   "location": "UK"
+  },
+  "customer service representative ( french & english)|binance|portugal, t\u00fcrkiye": {
+   "first_seen": "2026-12-31T02:41:40+00:00",
+   "last_seen": "2026-12-31T02:41:40+00:00",
+   "title": "Customer Service Representative ( French & English)",
+   "org": "Binance",
+   "location": "Portugal, T\u00fcrkiye"
   }
  }
 }
