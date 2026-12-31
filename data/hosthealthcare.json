@@ -1,8 +1,8 @@
 {
  "source": "https://www.hosthealthcare.com/jobs/",
- "collected_at": "2026-12-31T02:41:38+00:00",
+ "collected_at": "2026-12-31T10:53:22+00:00",
  "jobs_on_board": 15,
- "new_this_run": 3,
+ "new_this_run": 0,
  "total_tracked": 55,
  "jobs": [
   {
@@ -21,7 +21,7 @@
    "pay_unit": "week",
    "weeks": 8,
    "kind": "travel",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - Emergency Room",
@@ -30,7 +30,7 @@
    "pay_unit": "week",
    "weeks": 8,
    "kind": "travel",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - Emergency Room",
@@ -48,7 +48,7 @@
    "pay_unit": "week",
    "weeks": 8,
    "kind": "travel",
-   "new_this_run": true
+   "new_this_run": false
   },
   {
    "title": "RN - CVICU",
@@ -142,11 +142,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T18:54:31+00:00",
-   "jobs": 15,
-   "new": 0
-  },
   {
    "at": "2026-12-18T22:46:59+00:00",
    "jobs": 15,
@@ -391,6 +386,11 @@
    "at": "2026-12-31T02:41:38+00:00",
    "jobs": 15,
    "new": 3
+  },
+  {
+   "at": "2026-12-31T10:53:22+00:00",
+   "jobs": 15,
+   "new": 0
   }
  ],
  "jobs_seen": {
@@ -402,7 +402,7 @@
   },
   "crna|bigfork, mn": {
    "first_seen": "2026-11-15T09:21:04+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "CRNA",
    "location": "Bigfork, MN"
   },
@@ -570,7 +570,7 @@
   },
   "rn - allied|brattleboro, vt": {
    "first_seen": "2026-12-07T21:52:59+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - Allied",
    "location": "Brattleboro, VT"
   },
@@ -684,7 +684,7 @@
   },
   "rn - nicu|los angeles, ca": {
    "first_seen": "2026-12-28T17:48:14+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - NICU",
    "location": "Los Angeles, CA"
   },
@@ -696,31 +696,31 @@
   },
   "rn - or-first assist|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - OR-First Assist",
    "location": "Kalamazoo, MI"
   },
   "cvor certified surgical first assistant|kalamazoo, mi": {
    "first_seen": "2026-12-29T23:37:34+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "CVOR Certified Surgical First Assistant",
    "location": "Kalamazoo, MI"
   },
   "rn - cvicu|la mesa, ca": {
    "first_seen": "2026-12-31T02:41:38+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - CVICU",
    "location": "La Mesa, CA"
   },
   "rn - emergency room|la mesa, ca": {
    "first_seen": "2026-12-31T02:41:38+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - Emergency Room",
    "location": "La Mesa, CA"
   },
   "rn - pcu|la mesa, ca": {
    "first_seen": "2026-12-31T02:41:38+00:00",
-   "last_seen": "2026-12-31T02:41:38+00:00",
+   "last_seen": "2026-12-31T10:53:22+00:00",
    "title": "RN - PCU",
    "location": "La Mesa, CA"
   }

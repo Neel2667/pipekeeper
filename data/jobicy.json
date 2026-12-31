@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2026-12-31T02:41:40+00:00",
+ "collected_at": "2026-12-31T10:53:24+00:00",
  "jobs_on_board": 50,
- "new_this_run": 45,
- "total_tracked": 4696,
+ "new_this_run": 43,
+ "total_tracked": 4739,
  "jobs": [
   {
-   "title": "Junior DataOps Engineer",
-   "org": "MKS2 Technologies",
-   "location": "USA",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/173634-junior-dataops-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Director, SEO",
-   "org": "Wpromote",
+   "title": "VP Global Total Rewards and Analytics",
+   "org": "KnowBe4, Inc.",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/173632-director-seo",
+   "url": "https://jobicy.com/jobs/173780-vp-global-total-rewards-and-analytics",
    "new_this_run": true
   },
   {
-   "title": "Director, Client Strategy (Media Strategy)",
-   "org": "Wpromote",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173629-director-client-strategy-media-strategy",
-   "new_this_run": true
-  },
-  {
-   "title": "Graph Engineer",
-   "org": "MKS2 Technologies",
+   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation (Bilingual Spanish Speaking)",
+   "org": "Lyra Health",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173625-graph-engineer",
+   "url": "https://jobicy.com/jobs/173778-behavioral-health-clinician-crisis-assessment-care-navigation-bilingual-spanish-speaking-2",
    "new_this_run": true
   },
   {
-   "title": "Data Ops Engineer",
-   "org": "MKS2 Technologies",
+   "title": "Web Integrations Support Engineer",
+   "org": "Smartling",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173621-data-ops-engineer",
-   "new_this_run": true
+   "url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
+   "new_this_run": false
   },
   {
-   "title": "Director, Earned and Owned Strategy (SEO and Content)",
-   "org": "Wpromote",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173626-director-earned-and-owned-strategy-seo-and-content",
-   "new_this_run": true
-  },
-  {
-   "title": "B2B Account Director (ABM Focus)",
-   "org": "Wpromote",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173622-b2b-account-director-abm-focus-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Associate Director, Performance Creative",
-   "org": "Wpromote",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173617-associate-director-performance-creative",
-   "new_this_run": true
-  },
-  {
-   "title": "Data Engineer",
-   "org": "MKS2 Technologies",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/173616-data-engineer-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Associate Director, Paid Social",
-   "org": "Wpromote",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/173612-associate-director-paid-social",
-   "new_this_run": true
-  },
-  {
-   "title": "Database Administrator (Snowflake)",
-   "org": "MKS2 Technologies",
+   "title": "Staff Site Reliability Engineer",
+   "org": "KnowBe4, Inc.",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/173611-database-administrator-snowflake",
+   "url": "https://jobicy.com/jobs/173773-staff-site-reliability-engineer-3",
    "new_this_run": true
   },
   {
-   "title": "Insurance Sales Representative (Base Salary + Monthly Incentives)",
-   "org": "Kin Insurance",
+   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation",
+   "org": "Lyra Health",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/173609-insurance-sales-representative-base-salary-monthly-incentives",
+   "url": "https://jobicy.com/jobs/173770-behavioral-health-clinician-crisis-assessment-care-navigation-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Solution Architect",
+   "org": "Smartling",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173765-solution-architect",
+   "new_this_run": false
+  },
+  {
+   "title": "Snr. Talent Management Program Manager",
+   "org": "KnowBe4, Inc.",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173764-snr-talent-management-program-manager",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Customer Success Manager",
+   "org": "BlastPoint",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173763-enterprise-customer-success-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Strategic Alliances Partnership Manager - United States",
+   "org": "JumpCloud",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173760-strategic-alliances-partnership-manager-united-states",
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Success - Team Manager",
+   "org": "Canonical",
+   "location": "APAC",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/173759-customer-success-team-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Strategic Account Manager, Firefox Enterprise (DACH)",
+   "org": "Mozilla",
+   "location": "Germany",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/173758-strategic-account-manager-firefox-enterprise-dach-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Strategic Account Manager, Firefox Enterprise",
+   "org": "Mozilla",
+   "location": "France",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/173757-strategic-account-manager-firefox-enterprise-2",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T18:54:32+00:00",
-   "jobs": 50,
-   "new": 50
-  },
   {
    "at": "2026-12-18T22:47:01+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2026-12-31T02:41:40+00:00",
    "jobs": 50,
    "new": 45
+  },
+  {
+   "at": "2026-12-31T10:53:24+00:00",
+   "jobs": 50,
+   "new": 43
   }
  ],
  "jobs_seen": {
@@ -7920,7 +7920,7 @@
   },
   "solution architect|smartling|usa": {
    "first_seen": "2026-11-25T14:28:37+00:00",
-   "last_seen": "2026-11-25T14:28:37+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Solution Architect",
    "org": "Smartling",
    "location": "USA"
@@ -8634,7 +8634,7 @@
   },
   "web integrations support engineer|smartling|usa": {
    "first_seen": "2026-11-26T08:16:49+00:00",
-   "last_seen": "2026-11-26T08:16:49+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Web Integrations Support Engineer",
    "org": "Smartling",
    "location": "USA"
@@ -11469,7 +11469,7 @@
   },
   "event coordinator - stuttgart|fever|germany": {
    "first_seen": "2026-11-30T08:35:08+00:00",
-   "last_seen": "2026-11-30T08:35:08+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Event Coordinator - Stuttgart",
    "org": "Fever",
    "location": "Germany"
@@ -11490,7 +11490,7 @@
   },
   "event coordinator - nuremberg|fever|germany": {
    "first_seen": "2026-11-30T08:35:08+00:00",
-   "last_seen": "2026-11-30T08:35:08+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Event Coordinator - Nuremberg",
    "org": "Fever",
    "location": "Germany"
@@ -11616,7 +11616,7 @@
   },
   "senior kafka/aws integration engineer|oowlish technology|argentina, brazil, mexico": {
    "first_seen": "2026-11-30T08:35:08+00:00",
-   "last_seen": "2026-11-30T08:35:08+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Senior Kafka/AWS Integration Engineer",
    "org": "Oowlish Technology",
    "location": "Argentina, Brazil, Mexico"
@@ -11770,7 +11770,7 @@
   },
   "sales development representative|levelup|philippines": {
    "first_seen": "2026-11-30T22:34:04+00:00",
-   "last_seen": "2026-11-30T22:34:04+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Sales Development Representative",
    "org": "LevelUp",
    "location": "Philippines"
@@ -12057,7 +12057,7 @@
   },
   "solutions architect (pre-sales) - kansai region|databricks|japan": {
    "first_seen": "2026-11-30T22:34:04+00:00",
-   "last_seen": "2026-11-30T22:34:04+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
    "title": "Solutions Architect (Pre-sales) - Kansai Region",
    "org": "Databricks",
    "location": "Japan"
@@ -33229,6 +33229,307 @@
    "title": "Customer Service Representative ( French & English)",
    "org": "Binance",
    "location": "Portugal, T\u00fcrkiye"
+  },
+  "vp global total rewards and analytics|knowbe4, inc.|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "VP Global Total Rewards and Analytics",
+   "org": "KnowBe4, Inc.",
+   "location": "USA"
+  },
+  "behavioral health clinician \u2013 crisis assessment & care navigation (bilingual spanish speaking)|lyra health|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation (Bilingual Spanish Speaking)",
+   "org": "Lyra Health",
+   "location": "USA"
+  },
+  "staff site reliability engineer|knowbe4, inc.|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Site Reliability Engineer",
+   "org": "KnowBe4, Inc.",
+   "location": "USA"
+  },
+  "behavioral health clinician \u2013 crisis assessment & care navigation|lyra health|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Behavioral Health Clinician \u2013 Crisis Assessment & Care Navigation",
+   "org": "Lyra Health",
+   "location": "USA"
+  },
+  "snr. talent management program manager|knowbe4, inc.|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Snr. Talent Management Program Manager",
+   "org": "KnowBe4, Inc.",
+   "location": "USA"
+  },
+  "enterprise customer success manager|blastpoint|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Enterprise Customer Success Manager",
+   "org": "BlastPoint",
+   "location": "USA"
+  },
+  "strategic alliances partnership manager - united states|jumpcloud|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Strategic Alliances Partnership Manager - United States",
+   "org": "JumpCloud",
+   "location": "USA"
+  },
+  "customer success - team manager|canonical|apac": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Customer Success - Team Manager",
+   "org": "Canonical",
+   "location": "APAC"
+  },
+  "strategic account manager, firefox enterprise (dach)|mozilla|germany": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Strategic Account Manager, Firefox Enterprise (DACH)",
+   "org": "Mozilla",
+   "location": "Germany"
+  },
+  "strategic account manager, firefox enterprise|mozilla|france": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Strategic Account Manager, Firefox Enterprise",
+   "org": "Mozilla",
+   "location": "France"
+  },
+  "staff solutions engineer|mozilla|germany": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Solutions Engineer",
+   "org": "Mozilla",
+   "location": "Germany"
+  },
+  "senior solutions engineer (dach), firefox enterprise|mozilla|germany": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Solutions Engineer (DACH), Firefox Enterprise",
+   "org": "Mozilla",
+   "location": "Germany"
+  },
+  "senior software engineer, privacy|mozilla|finland": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Software Engineer, Privacy",
+   "org": "Mozilla",
+   "location": "Finland"
+  },
+  "ads quality rater - thai (thailand)|welo global|thailand": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Ads Quality Rater - Thai (Thailand)",
+   "org": "Welo Global",
+   "location": "Thailand"
+  },
+  "ads quality rater - malay (malaysia)|welo global|malaysia": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Ads Quality Rater - Malay (Malaysia)",
+   "org": "Welo Global",
+   "location": "Malaysia"
+  },
+  "ads quality rater - korean|welo global|south korea": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Ads Quality Rater - Korean",
+   "org": "Welo Global",
+   "location": "South Korea"
+  },
+  "business development manager - residential fire|ajax systems|uk": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Business Development Manager - Residential Fire",
+   "org": "Ajax Systems",
+   "location": "UK"
+  },
+  "operations coordinator|upchurch|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Operations Coordinator",
+   "org": "Upchurch",
+   "location": "USA"
+  },
+  "senior product learning expert - automotive retail/crm training|tekion|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Product Learning Expert - Automotive Retail/CRM training",
+   "org": "Tekion",
+   "location": "USA"
+  },
+  "business development executive, data center markets|upchurch|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Business Development Executive, Data Center Markets",
+   "org": "Upchurch",
+   "location": "USA"
+  },
+  "senior product learning expert - accounting training|tekion|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Product Learning Expert - Accounting training",
+   "org": "Tekion",
+   "location": "USA"
+  },
+  "vice president, data center markets|upchurch|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Vice President, Data Center Markets",
+   "org": "Upchurch",
+   "location": "USA"
+  },
+  "member of trading operations|anchorage digital|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Member of Trading Operations",
+   "org": "Anchorage Digital",
+   "location": "USA"
+  },
+  "senior manager, value creation (north america)|valdera|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Manager, Value Creation (North America)",
+   "org": "Valdera",
+   "location": "USA"
+  },
+  "senior project manager - product & tech|convera|canada": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Senior Project Manager - Product & Tech",
+   "org": "Convera",
+   "location": "Canada"
+  },
+  "account solutions architect i|tekion|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Account Solutions Architect I",
+   "org": "Tekion",
+   "location": "USA"
+  },
+  "engineering manager - mission critical systems integration|upchurch|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Engineering Manager - Mission Critical Systems Integration",
+   "org": "Upchurch",
+   "location": "USA"
+  },
+  "member of technical staff, security engineering - cryptography|anchorage digital|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Member of Technical Staff, Security Engineering - Cryptography",
+   "org": "Anchorage Digital",
+   "location": "USA"
+  },
+  "head of gtm, research services | ai-native research (remote us/eu)|maze|uk, usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Head of GTM, Research Services | AI-Native Research (Remote US/EU)",
+   "org": "Maze",
+   "location": "UK, USA"
+  },
+  "account manager (f/m/d)|apaleo|germany": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Account Manager (f/m/d)",
+   "org": "Apaleo",
+   "location": "Germany"
+  },
+  "credit model validation manager (machine learning & npv models)|monzo|uk": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Credit Model Validation Manager (Machine Learning & NPV Models)",
+   "org": "Monzo",
+   "location": "UK"
+  },
+  "customer success manager- apps (m/f/d)|kayzen|emea": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Customer Success Manager- Apps (m/f/d)",
+   "org": "Kayzen",
+   "location": "EMEA"
+  },
+  "regional sales director, nordics (sweden)|kong inc.|sweden": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Regional Sales Director, Nordics (Sweden)",
+   "org": "Kong Inc.",
+   "location": "Sweden"
+  },
+  "staff design engineer - uk|ashby|uk": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Design Engineer - UK",
+   "org": "Ashby",
+   "location": "UK"
+  },
+  "staff design engineer - eu|ashby|croatia, estonia, germany, ireland, italy, portugal, romania, spain, sweden, switzerland": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Design Engineer - EU",
+   "org": "Ashby",
+   "location": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland"
+  },
+  "executive assistant, product and marketing|gitlab|canada, usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Executive Assistant, Product and Marketing",
+   "org": "GitLab",
+   "location": "Canada, USA"
+  },
+  "executive assistant, office of the cto|gitlab|canada, usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Executive Assistant, Office of the CTO",
+   "org": "GitLab",
+   "location": "Canada, USA"
+  },
+  "enterprise account executive, canada|gitlab|canada": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Enterprise Account Executive, Canada",
+   "org": "GitLab",
+   "location": "Canada"
+  },
+  "staff site reliability engineer|pathai|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Site Reliability Engineer",
+   "org": "PathAI",
+   "location": "USA"
+  },
+  "staff product manager, biopharma platforms|pathai|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Product Manager, BioPharma Platforms",
+   "org": "PathAI",
+   "location": "USA"
+  },
+  "ecosystem sales manager, scale|gitlab|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Ecosystem Sales Manager, Scale",
+   "org": "GitLab",
+   "location": "USA"
+  },
+  "staff product manager, ai product|pathai|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Product Manager, AI Product",
+   "org": "PathAI",
+   "location": "USA"
+  },
+  "staff data center engineer|pathai|usa": {
+   "first_seen": "2026-12-31T10:53:24+00:00",
+   "last_seen": "2026-12-31T10:53:24+00:00",
+   "title": "Staff Data Center Engineer",
+   "org": "PathAI",
+   "location": "USA"
   }
  }
 }
