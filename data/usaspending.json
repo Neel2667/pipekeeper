@@ -3,19 +3,11 @@
  "name": "Federal contracts \u2014 awards >$1M (last 3 days)",
  "category": "funding",
  "source": "https://www.usaspending.gov",
- "collected_at": "2026-12-31T18:44:33+00:00",
+ "collected_at": "2027-01-01T00:34:15+00:00",
  "jobs_on_board": 100,
- "new_this_run": 0,
- "total_tracked": 2276,
+ "new_this_run": 32,
+ "total_tracked": 2308,
  "jobs": [
-  {
-   "title": "INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF",
-   "org": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
-   "location": null,
-   "detail": "$456,930,556 \u00b7 Securities and Exchange Commission \u00b7 start 2016-02-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_SECHQ116C0032_5000_-NONE-_-NONE-",
-   "new_this_run": false
-  },
   {
    "title": "IGF::OT::IGF UPGRADE AND RETROFIT MAIN INTERIOR BUILDING TO PROVIDE ENERGY SAVINGS AND WORK TOWARD BEING A NET ZERO BUILDING.",
    "org": "AMERESCO INC",
@@ -57,14 +49,6 @@
    "new_this_run": false
   },
   {
-   "title": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION SUPPORT AND TEST SERVICES LLC (MSTS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY NATIONAL NUCLEAR SECURITY ADMINISTRATION'S NEVADA NATIONAL SECURITY SITE.",
-   "org": "MISSION SUPPORT & TEST SERVICES LLC",
-   "location": null,
-   "detail": "$8,006,362,751 \u00b7 Department of Energy \u00b7 start 2017-08-01",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_DENA0003624_8900_-NONE-_-NONE-",
-   "new_this_run": false
-  },
-  {
    "title": "IGF::CL,CT::IGF MANAGEMENT AND OPERATING CONTRACT FOR Y-12 NATIONAL SECURITY COMPLEX, PANTEX PLANT, WITH AN OPTION FOR SAVANNAH RIVER TRITIUM OPERATIONS",
    "org": "CONSOLIDATED NUCLEAR SECURITY, LLC",
    "location": null,
@@ -78,14 +62,6 @@
    "location": null,
    "detail": "$23,862,077 \u00b7 Department of Energy \u00b7 start 2014-10-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_DEDT0008328_8900_DENA0001745_8900",
-   "new_this_run": false
-  },
-  {
-   "title": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLI",
-   "org": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-   "location": null,
-   "detail": "$42,302,314,859 \u00b7 Department of Energy \u00b7 start 2007-05-09",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
    "new_this_run": false
   },
   {
@@ -103,14 +79,33 @@
    "detail": "$13,163,301 \u00b7 Corporation for National and Community Service \u00b7 start 2025-07-01",
    "url": "https://www.usaspending.gov/award/CONT_AWD_95332A26F00004_9577_GS35F281DA_4732",
    "new_this_run": false
+  },
+  {
+   "title": "AWS CLOUD HOSTING",
+   "org": "FCN, INC.",
+   "location": null,
+   "detail": "$10,487,582 \u00b7 Consumer Financial Protection Bureau \u00b7 start 2025-03-11",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_9531CB25F0037_955F_NNG15SC71B_8000",
+   "new_this_run": false
+  },
+  {
+   "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) SOUTHWEST PROGRAM CYCLE 2027-2031.",
+   "org": "WESTAT, INC.",
+   "location": null,
+   "detail": "$5,692,570 \u00b7 Department of Education \u00b7 start 2027-01-03",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91990027F0029_9100_91990027D0009_9100",
+   "new_this_run": false
+  },
+  {
+   "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) SOUTHEAST PROGRAM CYCLE 2027-2031.",
+   "org": "FAMILY HEALTH INTERNATIONAL",
+   "location": null,
+   "detail": "$5,744,150 \u00b7 Department of Education \u00b7 start 2027-01-03",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91990027F0028_9100_91990027D0008_9100",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T22:47:04+00:00",
-   "jobs": 100,
-   "new": 0
-  },
   {
    "at": "2026-12-19T02:09:41+00:00",
    "jobs": 100,
@@ -355,6 +350,11 @@
    "at": "2026-12-31T18:44:33+00:00",
    "jobs": 100,
    "new": 0
+  },
+  {
+   "at": "2027-01-01T00:34:15+00:00",
+   "jobs": 100,
+   "new": 32
   }
  ],
  "jobs_seen": {
@@ -696,14 +696,14 @@
   },
   "this task order provides security guards support services for the clinton library located in little rock, for the pop 9/|culpepper & associates security services inc|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THIS TASK ORDER PROVIDES SECURITY GUARDS SUPPORT SERVICES FOR THE CLINTON LIBRARY LOCATED IN LITTLE ROCK, FOR THE POP 9/1/2025-8/31/2030",
    "org": "CULPEPPER & ASSOCIATES SECURITY SERVICES INC",
    "location": null
   },
   "this task order provides cfm services for the clinton library located in little rock, ar iaw the incorporated pws and ra|raven services corp|": {
    "first_seen": "2026-11-15T10:13:50+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THIS TASK ORDER PROVIDES CFM SERVICES FOR THE CLINTON LIBRARY LOCATED IN LITTLE ROCK, AR IAW THE INCORPORATED PWS AND RAVEN SERVICES CORPORATION'S QUOTE DATED 7/16/2025 FOR THE POP 8/1/2025-7/31/2030",
    "org": "RAVEN SERVICES CORP",
    "location": null
@@ -1648,7 +1648,7 @@
   },
   "establishment of a blanket purchase agreement (bpa) order for chief information officer (cio) business operations suppor|accenture federal services llc|": {
    "first_seen": "2026-11-18T13:57:52+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "ESTABLISHMENT OF A BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ARCHITECTURE, ENGINEERING, TECHNOLOGY & INNOVATION",
    "org": "ACCENTURE FEDERAL SERVICES LLC",
    "location": null
@@ -2306,7 +2306,7 @@
   },
   "management and operating contract for the savannah river site.|savannah river nuclear solutions llc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "MANAGEMENT AND OPERATING CONTRACT FOR THE SAVANNAH RIVER SITE.",
    "org": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
    "location": null
@@ -2334,7 +2334,7 @@
   },
   "operations and maintenance (o&m) task order for student loan servicing in accordance with the requirements of the usds c|maximus education llc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONT",
    "org": "MAXIMUS EDUCATION LLC",
    "location": null
@@ -2628,7 +2628,7 @@
   },
   "nsroc iv contractor shall design, fabricate, integrate, & perform flight qualification testing of sub-orbital payloads, |peraton inc.|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "NSROC IV CONTRACTOR SHALL DESIGN, FABRICATE, INTEGRATE, & PERFORM FLIGHT QUALIFICATION TESTING OF SUB-ORBITAL PAYLOADS, PROVIDE LAUNCH VEHICLES & ASSOCIATED HARDWARE, & PROVIDE VARIOUS ACTIVITIES ASSOCIATED WITH SUBSEQUENT MISSION LAUNCH OP",
    "org": "PERATON INC.",
    "location": null
@@ -2642,7 +2642,7 @@
   },
   "space and earth sciences data analysis (sesda v)|adnet systems inc|": {
    "first_seen": "2026-11-19T13:05:38+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "SPACE AND EARTH SCIENCES DATA ANALYSIS (SESDA V)",
    "org": "ADNET SYSTEMS INC",
    "location": null
@@ -3853,7 +3853,7 @@
   },
   "contract 89233224cna000004 for the management and operation of the pantex plant|pantexas deterrence, llc|": {
    "first_seen": "2026-11-21T09:54:49+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "CONTRACT 89233224CNA000004 FOR THE MANAGEMENT AND OPERATION OF THE PANTEX PLANT",
    "org": "PANTEXAS DETERRENCE, LLC",
    "location": null
@@ -4217,7 +4217,7 @@
   },
   "marshall engineering technicians and trades support (metts iii) covers a wide range of engineering technicians and trade|rsi-quantitech jv llc|": {
    "first_seen": "2026-11-23T02:44:55+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "MARSHALL ENGINEERING TECHNICIANS AND TRADES SUPPORT (METTS III) COVERS A WIDE RANGE OF ENGINEERING TECHNICIANS AND TRADE SKILLS TO PERFORM TESTING GROUND AND SPACE BASED RESEARCH TEST OPERATIONS DATA ANALYSIS INSTRUMENTATION CALIBRATION",
    "org": "RSI-QUANTITECH JV LLC",
    "location": null
@@ -6079,7 +6079,7 @@
   },
   "igf::cl,ct::igf management and operating contract for y-12 national security complex, pantex plant, with an option for s|consolidated nuclear security, llc|": {
    "first_seen": "2026-11-27T10:51:54+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::CL,CT::IGF MANAGEMENT AND OPERATING CONTRACT FOR Y-12 NATIONAL SECURITY COMPLEX, PANTEX PLANT, WITH AN OPTION FOR SAVANNAH RIVER TRITIUM OPERATIONS",
    "org": "CONSOLIDATED NUCLEAR SECURITY, LLC",
    "location": null
@@ -6471,7 +6471,7 @@
   },
   "to exercise bpa call oy4 november 1, 2026, thru october 31, 2027.|xpect solutions llc|": {
    "first_seen": "2026-11-28T02:40:31+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "TO EXERCISE BPA CALL OY4 NOVEMBER 1, 2026, THRU OCTOBER 31, 2027.",
    "org": "XPECT SOLUTIONS LLC",
    "location": null
@@ -7486,7 +7486,7 @@
   },
   "professional support services|ntt data services federal government, llc|": {
    "first_seen": "2026-12-02T10:52:40+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "PROFESSIONAL SUPPORT SERVICES",
    "org": "NTT DATA SERVICES FEDERAL GOVERNMENT, LLC",
    "location": null
@@ -7801,7 +7801,7 @@
   },
   "blanket purchase agreement (bpa) order issued under policy, strategy, and governance support services (psgss) 2.0 bpa # |autonomic integra llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "BLANKET PURCHASE AGREEMENT (BPA) ORDER ISSUED UNDER POLICY, STRATEGY, AND GOVERNANCE SUPPORT SERVICES (PSGSS) 2.0 BPA # 89303025AIM000022 ESTABLISHED UNDER GENERAL SERVICES ADMINISTRATION (GSA) MULTIPLE AWARD SCHEDULE (MAS) CONTRACT 47QTCA2",
    "org": "AUTONOMIC INTEGRA LLC",
    "location": null
@@ -7836,7 +7836,7 @@
   },
   "mission execution support services|kbc energy solutions llc|": {
    "first_seen": "2026-12-03T13:24:16+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "MISSION EXECUTION SUPPORT SERVICES",
    "org": "KBC ENERGY SOLUTIONS LLC",
    "location": null
@@ -8298,7 +8298,7 @@
   },
   "ehp integrated testing and communications engineering|the johns hopkins university applied physics laboratory llc|": {
    "first_seen": "2026-12-05T00:57:31+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "EHP INTEGRATED TESTING AND COMMUNICATIONS ENGINEERING",
    "org": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
    "location": null
@@ -8620,7 +8620,7 @@
   },
   "igf::ot::igf upgrade and retrofit main interior building to provide energy savings and work toward being a net zero buil|ameresco inc|": {
    "first_seen": "2026-12-06T17:08:11+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::OT::IGF UPGRADE AND RETROFIT MAIN INTERIOR BUILDING TO PROVIDE ENERGY SAVINGS AND WORK TOWARD BEING A NET ZERO BUILDING.",
    "org": "AMERESCO INC",
    "location": null
@@ -9292,7 +9292,7 @@
   },
   "this is for a new security guard services at the ronald reagan presidential library and museum.|inter-con security systems, inc.|": {
    "first_seen": "2026-12-09T05:44:50+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THIS IS FOR A NEW SECURITY GUARD SERVICES AT THE RONALD REAGAN PRESIDENTIAL LIBRARY AND MUSEUM.",
    "org": "INTER-CON SECURITY SYSTEMS, INC.",
    "location": null
@@ -9845,7 +9845,7 @@
   },
   "new contract at the gw bush presidential library and museum.|kroeschell engineering co. inc.|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "NEW CONTRACT AT THE GW BUSH PRESIDENTIAL LIBRARY AND MUSEUM.",
    "org": "KROESCHELL ENGINEERING CO. INC.",
    "location": null
@@ -9887,7 +9887,7 @@
   },
   "task order 001 - facilities and operations maintenance support services ii (fomss ii) - scheduled maintenance - base per|arrows edge llc|": {
    "first_seen": "2026-12-10T09:36:36+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "TASK ORDER 001 - FACILITIES AND OPERATIONS MAINTENANCE SUPPORT SERVICES II (FOMSS II) - SCHEDULED MAINTENANCE - BASE PERIOD",
    "org": "ARROWS EDGE LLC",
    "location": null
@@ -10615,7 +10615,7 @@
   },
   "management and operation of the naval nuclear laboratory and naval nuclear propulsion program support|fluor marine propulsion, llc|": {
    "first_seen": "2026-12-13T02:53:37+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND NAVAL NUCLEAR PROPULSION PROGRAM SUPPORT",
    "org": "FLUOR MARINE PROPULSION, LLC",
    "location": null
@@ -10825,7 +10825,7 @@
   },
   "momentum follow-on licensing, software, and support services|cgi federal inc.|": {
    "first_seen": "2026-12-13T17:40:24+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "MOMENTUM FOLLOW-ON LICENSING, SOFTWARE, AND SUPPORT SERVICES",
    "org": "CGI FEDERAL INC.",
    "location": null
@@ -12183,7 +12183,7 @@
   },
   "the purpose of this task order is to obtain the services of a qualified contractor to implement and monitor the testing |westat, inc.|": {
    "first_seen": "2026-12-18T00:39:22+00:00",
-   "last_seen": "2026-12-18T06:34:46+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN THE SERVICES OF A QUALIFIED CONTRACTOR TO IMPLEMENT AND MONITOR THE TESTING OF A 6-YEAR MODEL FOCUSED ON REDUCING FRAUD, WASTE (INCLUDING LOW-VALUE CARE), AND ABUSE IN MEDICARE FEE-FOR-SERVICE (FF",
    "org": "WESTAT, INC.",
    "location": null
@@ -14710,7 +14710,7 @@
   },
   "laundry and dry-cleaning services|elite laundry company|": {
    "first_seen": "2026-12-25T03:06:04+00:00",
-   "last_seen": "2026-12-25T03:06:04+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "LAUNDRY AND DRY-CLEANING SERVICES",
    "org": "ELITE LAUNDRY COMPANY",
    "location": null
@@ -14780,7 +14780,7 @@
   },
   "this is to procure gitlab saas licenses.|thundercat technology, llc|": {
    "first_seen": "2026-12-25T10:30:28+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THIS IS TO PROCURE GITLAB SAAS LICENSES.",
    "org": "THUNDERCAT TECHNOLOGY, LLC",
    "location": null
@@ -15473,7 +15473,7 @@
   },
   "professional, technical, and administrative services|booz allen hamilton inc|": {
    "first_seen": "2026-12-30T06:24:23+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "PROFESSIONAL, TECHNICAL, AND ADMINISTRATIVE SERVICES",
    "org": "BOOZ ALLEN HAMILTON INC",
    "location": null
@@ -15634,7 +15634,7 @@
   },
   "cgc hamilton fy26 heavy depot maintenance drydock|detyens shipyards inc|": {
    "first_seen": "2026-12-30T06:24:23+00:00",
-   "last_seen": "2026-12-31T02:41:43+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "CGC HAMILTON FY26 HEAVY DEPOT MAINTENANCE DRYDOCK",
    "org": "DETYENS SHIPYARDS INC",
    "location": null
@@ -15984,175 +15984,175 @@
   },
   "igf::ot::igf logistical and administrative support services for peer review of the hhs acl nidilrr|lmci group, llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::OT::IGF LOGISTICAL AND ADMINISTRATIVE SUPPORT SERVICES FOR PEER REVIEW OF THE HHS ACL NIDILRR",
    "org": "LMCI GROUP, LLC",
    "location": null
   },
   "igf::cl::igf r&d studies to evaluate the potential for environmental&therapeutic agents to induce immunotoxicity|burleson research technologies, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::CL::IGF R&D STUDIES TO EVALUATE THE POTENTIAL FOR ENVIRONMENTAL&THERAPEUTIC AGENTS TO INDUCE IMMUNOTOXICITY",
    "org": "BURLESON RESEARCH TECHNOLOGIES, INC.",
    "location": null
   },
   "igf::ot::igf unified program integrity contract (upic) western jurisdiction task order|qlarant integrity solutions llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::OT::IGF UNIFIED PROGRAM INTEGRITY CONTRACT (UPIC) WESTERN JURISDICTION TASK ORDER",
    "org": "QLARANT INTEGRITY SOLUTIONS LLC",
    "location": null
   },
   "igf::cl,ct::igf mode 5 atcbi-6m upgrade|raytheon company|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::CL,CT::IGF MODE 5 ATCBI-6M UPGRADE",
    "org": "RAYTHEON COMPANY",
    "location": null
   },
   "igf::ot::igf funding to assure continuity of services for vehicle maintenance for the office of secure transportation fo|skookum educational programs|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "IGF::OT::IGF FUNDING TO ASSURE CONTINUITY OF SERVICES FOR VEHICLE MAINTENANCE FOR THE OFFICE OF SECURE TRANSPORTATION FOR OFFICE OF SECURE TRANSPORTATION - NA-15.",
    "org": "SKOOKUM EDUCATIONAL PROGRAMS",
    "location": null
   },
   "aws cloud hosting|fcn, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "AWS CLOUD HOSTING",
    "org": "FCN, INC.",
    "location": null
   },
   "the requirement is to obtain contractor support and technical expertise for the regional educational laboratory (rel) so|westat, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) SOUTHWEST PROGRAM CYCLE 2027-2031.",
    "org": "WESTAT, INC.",
    "location": null
   },
   "the requirement is to obtain contractor support and technical expertise for the regional educational laboratory (rel) so|family health international|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) SOUTHEAST PROGRAM CYCLE 2027-2031.",
    "org": "FAMILY HEALTH INTERNATIONAL",
    "location": null
   },
   "regional educational laboratory (rel) pacific|the manhattan strategy group llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "REGIONAL EDUCATIONAL LABORATORY (REL) PACIFIC",
    "org": "THE MANHATTAN STRATEGY GROUP LLC",
    "location": null
   },
   "the requirement is to obtain contractor support and technical expertise for the regional educational laboratory (rel) no|education northwest|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) NORTHWEST PROGRAM CYCLE 2027-2031.",
    "org": "EDUCATION NORTHWEST",
    "location": null
   },
   "the requirement is to obtain contractor support and technical expertise for the regional educational laboratory (rel) we|wested|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) WEST REGION PROGRAM CYCLE 2027-2031.",
    "org": "WESTED",
    "location": null
   },
   "regional educational laboratory (rel) northeast and islands|education development center, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "REGIONAL EDUCATIONAL LABORATORY (REL) NORTHEAST AND ISLANDS",
    "org": "EDUCATION DEVELOPMENT CENTER, INC.",
    "location": null
   },
   "the requirement is to obtain contractor support and technical expertise for the regional educational laboratory (rel) mi|american institutes for research in the behavioral sciences|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE REQUIREMENT IS TO OBTAIN CONTRACTOR SUPPORT AND TECHNICAL EXPERTISE FOR THE REGIONAL EDUCATIONAL LABORATORY (REL) MIDWEST PROGRAM CYCLE 2027-2031.",
    "org": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
    "location": null
   },
   "regional educational laboratory (rel) mid-atlantic|mathematica inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "REGIONAL EDUCATIONAL LABORATORY (REL) MID-ATLANTIC",
    "org": "MATHEMATICA INC.",
    "location": null
   },
   "regional educational laboratory (rel) central|research triangle institute|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "REGIONAL EDUCATIONAL LABORATORY (REL) CENTRAL",
    "org": "RESEARCH TRIANGLE INSTITUTE",
    "location": null
   },
   "regional educational laboratory (rel) appalachia|sri international|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "REGIONAL EDUCATIONAL LABORATORY (REL) APPALACHIA",
    "org": "SRI INTERNATIONAL",
    "location": null
   },
   "the purpose of this contract is to award the enterprise infrastructure solutions (eis) for the acquisition and transitio|verizon business network services llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE PURPOSE OF THIS CONTRACT IS TO AWARD THE ENTERPRISE INFRASTRUCTURE SOLUTIONS (EIS) FOR THE ACQUISITION AND TRANSITION OF FSA'S DATA AND VOICE TELECOMMUNICATIONS SERVICES. FSA EIS WILL BE RESPONSIBLE FOR PROVIDING EIS MANAGED NETWORK SER",
    "org": "VERIZON BUSINESS NETWORK SERVICES LLC",
    "location": null
   },
   "compliance monitor for midship pipeline|accent compliance, llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "COMPLIANCE MONITOR FOR MIDSHIP PIPELINE",
    "org": "ACCENT COMPLIANCE, LLC",
    "location": null
   },
   "hanford cpcc task order 8 - navy reactor compartment program task order award, notice to proceed and not to exceed.|central plateau cleanup company, llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "HANFORD CPCC TASK ORDER 8 - NAVY REACTOR COMPARTMENT PROGRAM TASK ORDER AWARD, NOTICE TO PROCEED AND NOT TO EXCEED.",
    "org": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
    "location": null
   },
   "facilities, operations and maintenance support services|management solutions, llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "FACILITIES, OPERATIONS AND MAINTENANCE SUPPORT SERVICES",
    "org": "MANAGEMENT SOLUTIONS, LLC",
    "location": null
   },
   "tier 3 external disaster recovery colocation (edrc) data center|peraton inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "TIER 3 EXTERNAL DISASTER RECOVERY COLOCATION (EDRC) DATA CENTER",
    "org": "PERATON INC.",
    "location": null
   },
   "purchase of fire ladder/tower unit vehicles for one (1) stennis space center and one (1) ames research center.|kalmikov enterprises,inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "PURCHASE OF FIRE LADDER/TOWER UNIT VEHICLES FOR ONE (1) STENNIS SPACE CENTER AND ONE (1) AMES RESEARCH CENTER.",
    "org": "KALMIKOV ENTERPRISES,INC.",
    "location": null
   },
   "phase ii-seq 2025 - castable inorganic composite potting material for high-temperature electromagnets|hifunda llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "PHASE II-SEQ 2025 - CASTABLE INORGANIC COMPOSITE POTTING MATERIAL FOR HIGH-TEMPERATURE ELECTROMAGNETS",
    "org": "HIFUNDA LLC",
    "location": null
   },
   "earth science division of the nasa science mission directorate (smd) for fiscal year 2027|california institute of technology|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "EARTH SCIENCE DIVISION OF THE NASA SCIENCE MISSION DIRECTORATE (SMD) FOR FISCAL YEAR 2027",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
   },
   "jpl support for injected smoke and pyrocumulonimbus experiment (inspyre) (87-223772)|california institute of technology|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "JPL SUPPORT FOR INJECTED SMOKE AND PYROCUMULONIMBUS EXPERIMENT (INSPYRE) (87-223772)",
    "org": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "location": null
@@ -16166,14 +16166,14 @@
   },
   "design of modify vab hb-3 platforms for artemis iv, project control number (pcn): 100606, kennedy space center, fl. serv|merrick-imeg joint venture, llp|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "DESIGN OF MODIFY VAB HB-3 PLATFORMS FOR ARTEMIS IV, PROJECT CONTROL NUMBER (PCN): 100606, KENNEDY SPACE CENTER, FL. SERVICES SHALL BE PERFORMED IN ACCORDANCE WITH THE ATTACHED STATEMENT OF WORK, DATED SEPTEMBER 28, 2026.",
    "org": "MERRICK-IMEG JOINT VENTURE, LLP",
    "location": null
   },
   "engineering services during the construction (esdc) of interior renovations at the booster fabrication facility (bff), k|nelson engineering co.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "ENGINEERING SERVICES DURING THE CONSTRUCTION (ESDC) OF INTERIOR RENOVATIONS AT THE BOOSTER FABRICATION FACILITY (BFF), KSC, FL",
    "org": "NELSON ENGINEERING CO.",
    "location": null
@@ -16187,107 +16187,331 @@
   },
   "organ procurement and transplantation network|united network for organ sharing|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "ORGAN PROCUREMENT AND TRANSPLANTATION NETWORK",
    "org": "UNITED NETWORK FOR ORGAN SHARING",
    "location": null
   },
   "learning management system content library|skillsoft (us) llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "LEARNING MANAGEMENT SYSTEM CONTENT LIBRARY",
    "org": "SKILLSOFT (US) LLC",
    "location": null
   },
   "the purpose of this contract is to obtain contractor support to provide customer service and processing of all financial|itegrity inc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THE PURPOSE OF THIS CONTRACT IS TO OBTAIN CONTRACTOR SUPPORT TO PROVIDE CUSTOMER SERVICE AND PROCESSING OF ALL FINANCIAL ACTIVITIES.",
    "org": "ITEGRITY INC",
    "location": null
   },
   "this order is to provide funding for snow removal for possible upcoming snow in the winter of 2027|chenega reliable services llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "THIS ORDER IS TO PROVIDE FUNDING FOR SNOW REMOVAL FOR POSSIBLE UPCOMING SNOW IN THE WINTER OF 2027",
    "org": "CHENEGA RELIABLE SERVICES LLC",
    "location": null
   },
   "c102231 design-build services, construct addition to bldg 101 called niehs clinical and computational and science buildi|m. a. mortenson company|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "C102231 DESIGN-BUILD SERVICES, CONSTRUCT ADDITION TO BLDG 101 CALLED NIEHS CLINICAL AND COMPUTATIONAL AND SCIENCE BUILDING (CCSB), RTP, KYLE ASKINS",
    "org": "M. A. MORTENSON COMPANY",
    "location": null
   },
   "c201447 - bldg 40 rm b418 niaid - ahu 4 and 5 replacement - design build services .|new age development group, llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "C201447 - BLDG 40 RM B418 NIAID - AHU 4 AND 5 REPLACEMENT - DESIGN BUILD SERVICES .",
    "org": "NEW AGE DEVELOPMENT GROUP, LLC",
    "location": null
   },
   "c116213 - replacement of reheat water piping|global engineering solutions, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "C116213 - REPLACEMENT OF REHEAT WATER PIPING",
    "org": "GLOBAL ENGINEERING SOLUTIONS, INC.",
    "location": null
   },
   "c116213 orf building 50 replace reheat piping|pbci-pks jv llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "C116213 ORF BUILDING 50 REPLACE REHEAT PIPING",
    "org": "PBCI-PKS JV LLC",
    "location": null
   },
   "5-year ffp contract for janitorial services, rtp|melgar facility maintenance llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "5-YEAR FFP CONTRACT FOR JANITORIAL SERVICES, RTP",
    "org": "MELGAR FACILITY MAINTENANCE LLC",
    "location": null
   },
   "title: zero trust architecture (zta) support services|etelligent group llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "TITLE: ZERO TRUST ARCHITECTURE (ZTA) SUPPORT SERVICES",
    "org": "ETELLIGENT GROUP LLC",
    "location": null
   },
   "national institutes of health (nih) mobile device services (mds)|turning point global solutions llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "NATIONAL INSTITUTES OF HEALTH (NIH) MOBILE DEVICE SERVICES (MDS)",
    "org": "TURNING POINT GLOBAL SOLUTIONS LLC",
    "location": null
   },
   "nida infrastructure and end user it support services. 01/01/2025 - 12/31/2025.|lcg systems llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "NIDA INFRASTRUCTURE AND END USER IT SUPPORT SERVICES. 01/01/2025 - 12/31/2025.",
    "org": "LCG SYSTEMS LLC",
    "location": null
   },
   "a phase 1 trial to evaluate an orally ingested probiotic yeast genetically modified to express a tetra-specific anti-tox|icon government and public health solutions, inc.|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "A PHASE 1 TRIAL TO EVALUATE AN ORALLY INGESTED PROBIOTIC YEAST GENETICALLY MODIFIED TO EXPRESS A TETRA-SPECIFIC ANTI-TOXIN FOR CLOSTRIDIOIDES DIFFICILE",
    "org": "ICON GOVERNMENT AND PUBLIC HEALTH SOLUTIONS, INC.",
    "location": null
   },
   "bpa order titled \"external engagements and partnerships in support of the nhlbi mission\" against the nhlbi communication|fors marsh group llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "BPA ORDER TITLED \"EXTERNAL ENGAGEMENTS AND PARTNERSHIPS IN SUPPORT OF THE NHLBI MISSION\" AGAINST THE NHLBI COMMUNICATIONS, ENGAGEMENT, AND EDUCATION SUPPORT SERVICES BPA II.",
    "org": "FORS MARSH GROUP LLC",
    "location": null
   },
   "niams information technology support services (itss)|lcg systems llc|": {
    "first_seen": "2026-12-31T10:53:30+00:00",
-   "last_seen": "2026-12-31T18:44:33+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
    "title": "NIAMS INFORMATION TECHNOLOGY SUPPORT SERVICES (ITSS)",
    "org": "LCG SYSTEMS LLC",
+   "location": null
+  },
+  "eo 14402 (1) er physician at cchcf|sequoyah staffing agency, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "EO 14402 (1) ER PHYSICIAN AT CCHCF",
+   "org": "SEQUOYAH STAFFING AGENCY, LLC",
+   "location": null
+  },
+  "nnmc_non-psc_anesthesiology_apn_pcn_3054-06|chenega government mission solutions, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "NNMC_NON-PSC_ANESTHESIOLOGY_APN_PCN_3054-06",
+   "org": "CHENEGA GOVERNMENT MISSION SOLUTIONS, LLC",
+   "location": null
+  },
+  "contractor shall provide emergency physician services to the kayenta healthcare center in kayenta, az.|sequoyah staffing agency, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "CONTRACTOR SHALL PROVIDE EMERGENCY PHYSICIAN SERVICES TO THE KAYENTA HEALTHCARE CENTER IN KAYENTA, AZ.",
+   "org": "SEQUOYAH STAFFING AGENCY, LLC",
+   "location": null
+  },
+  "non-personal healthcare services for registered nursing services at the gallup indian medical center|techsensus, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSING SERVICES AT THE GALLUP INDIAN MEDICAL CENTER",
+   "org": "TECHSENSUS, LLC",
+   "location": null
+  },
+  "surgeon - vista|vista staffing solutions, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "SURGEON - VISTA",
+   "org": "VISTA STAFFING SOLUTIONS, INC.",
+   "location": null
+  },
+  "hospitalist physician services|sequoyah staffing agency, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "HOSPITALIST PHYSICIAN SERVICES",
+   "org": "SEQUOYAH STAFFING AGENCY, LLC",
+   "location": null
+  },
+  "contractor shall provide hospitalist physician services.|vista staffing solutions, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "CONTRACTOR SHALL PROVIDE HOSPITALIST PHYSICIAN SERVICES.",
+   "org": "VISTA STAFFING SOLUTIONS, INC.",
+   "location": null
+  },
+  "ihhc outpatient physician services|ab staffing solutions llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "IHHC OUTPATIENT PHYSICIAN SERVICES",
+   "org": "AB STAFFING SOLUTIONS LLC",
+   "location": null
+  },
+  "khc radiology requesting for non-personal service contract - ct tech (pcn 2550-11). base year.|anders group llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "KHC RADIOLOGY REQUESTING FOR NON-PERSONAL SERVICE CONTRACT - CT TECH (PCN 2550-11). BASE YEAR.",
+   "org": "ANDERS GROUP LLC",
+   "location": null
+  },
+  "khc radiology requesting for non-personal service contract - ct tech (pcn 2550-08). base year.|anders group llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "KHC RADIOLOGY REQUESTING FOR NON-PERSONAL SERVICE CONTRACT - CT TECH (PCN 2550-08). BASE YEAR.",
+   "org": "ANDERS GROUP LLC",
+   "location": null
+  },
+  "khc radiology requesting for non-personal service contract - ct tech (pcn 2550-07). base year.|anders group llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "KHC RADIOLOGY REQUESTING FOR NON-PERSONAL SERVICE CONTRACT - CT TECH (PCN 2550-07). BASE YEAR.",
+   "org": "ANDERS GROUP LLC",
+   "location": null
+  },
+  "medical assistant services - asu|prairie band health services inc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "MEDICAL ASSISTANT SERVICES - ASU",
+   "org": "PRAIRIE BAND HEALTH SERVICES INC",
+   "location": null
+  },
+  "snahc-health 2026 base plus 4 option years|sacramento native american health center inc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "SNAHC-HEALTH 2026 BASE PLUS 4 OPTION YEARS",
+   "org": "SACRAMENTO NATIVE AMERICAN HEALTH CENTER INC",
+   "location": null
+  },
+  "nahc contract|native american health center, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "NAHC CONTRACT",
+   "org": "NATIVE AMERICAN HEALTH CENTER, INC.",
+   "location": null
+  },
+  "cms cybersecurity integration center operations (ccicops)|iron vine security llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "CMS CYBERSECURITY INTEGRATION CENTER OPERATIONS (CCICOPS)",
+   "org": "IRON VINE SECURITY LLC",
+   "location": null
+  },
+  "medicare a & b claims data to part d plan sponsors api (ab2d), beneficiary claims data api (bcda), and data the point of|nava pbc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "MEDICARE A & B CLAIMS DATA TO PART D PLAN SPONSORS API (AB2D), BENEFICIARY CLAIMS DATA API (BCDA), AND DATA THE POINT OF CARE API (DPC)",
+   "org": "NAVA PBC",
+   "location": null
+  },
+  "veterinary clinical and technical services for the white oak animal program (woap)|priority one services, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "VETERINARY CLINICAL AND TECHNICAL SERVICES FOR THE WHITE OAK ANIMAL PROGRAM (WOAP)",
+   "org": "PRIORITY ONE SERVICES, INC.",
+   "location": null
+  },
+  "administrative support services animal care and vivarium management for the white oak animal program (woap)|priority one services, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "ADMINISTRATIVE SUPPORT SERVICES ANIMAL CARE AND VIVARIUM MANAGEMENT FOR THE WHITE OAK ANIMAL PROGRAM (WOAP)",
+   "org": "PRIORITY ONE SERVICES, INC.",
+   "location": null
+  },
+  "transportation and transit services campus onsite shuttle circulator|c2 alaska, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "TRANSPORTATION AND TRANSIT SERVICES CAMPUS ONSITE SHUTTLE CIRCULATOR",
+   "org": "C2 ALASKA, LLC",
+   "location": null
+  },
+  "to provide schedule shuttle services for fda?s white oak campus.|c2 alaska, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "TO PROVIDE SCHEDULE SHUTTLE SERVICES FOR FDA?S WHITE OAK CAMPUS.",
+   "org": "C2 ALASKA, LLC",
+   "location": null
+  },
+  "region xi and xii customer service improvement project (csip)|guardians of honor, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "REGION XI AND XII CUSTOMER SERVICE IMPROVEMENT PROJECT (CSIP)",
+   "org": "GUARDIANS OF HONOR, LLC",
+   "location": null
+  },
+  "the purpose of this task order is to procure storage and stability for antigens and adjuvants from prior contracts for t|glaxosmithkline, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE STORAGE AND STABILITY FOR ANTIGENS AND ADJUVANTS FROM PRIOR CONTRACTS FOR THE DEPARTMENT OF HEALTH AND HUMAN SERVICES UNDER IDIQ 75A50122D000002 DURING BASE PERIOD YR. 3. PERIOD OF PERFORMANCE: F",
+   "org": "GLAXOSMITHKLINE, LLC",
+   "location": null
+  },
+  "pca-ors-11602 elsevier - sciencedirect, embase and scopus|elsevier inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "PCA-ORS-11602 ELSEVIER - SCIENCEDIRECT, EMBASE AND SCOPUS",
+   "org": "ELSEVIER INC.",
+   "location": null
+  },
+  "information technology solutions at aspe: development, operations, and maintenance support|booz allen hamilton inc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "INFORMATION TECHNOLOGY SOLUTIONS AT ASPE: DEVELOPMENT, OPERATIONS, AND MAINTENANCE SUPPORT",
+   "org": "BOOZ ALLEN HAMILTON INC",
+   "location": null
+  },
+  "ohs central office customer service support|the bizzell group llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "OHS CENTRAL OFFICE CUSTOMER SERVICE SUPPORT",
+   "org": "THE BIZZELL GROUP LLC",
+   "location": null
+  },
+  "hippa investigative and administrative support|government solutions group, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "HIPPA INVESTIGATIVE AND ADMINISTRATIVE SUPPORT",
+   "org": "GOVERNMENT SOLUTIONS GROUP, LLC",
+   "location": null
+  },
+  "leidit servicenow apec support|leidit, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "LEIDIT SERVICENOW APEC SUPPORT",
+   "org": "LEIDIT, LLC",
+   "location": null
+  },
+  "vendor to provide lodging and vehicles for ecs in singapore|parsh marine (s) pte. ltd.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "VENDOR TO PROVIDE LODGING AND VEHICLES FOR ECS IN SINGAPORE",
+   "org": "PARSH MARINE (S) PTE. LTD.",
+   "location": null
+  },
+  "major m&r yaquina bay housing phase i, uscg station yaquina bay, lincoln, or|bristol design build services, llc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "MAJOR M&R YAQUINA BAY HOUSING PHASE I, USCG STATION YAQUINA BAY, LINCOLN, OR",
+   "org": "BRISTOL DESIGN BUILD SERVICES, LLC",
+   "location": null
+  },
+  "stratton 24k mpde overhaul|rolls-royce solutions america inc|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "STRATTON 24K MPDE OVERHAUL",
+   "org": "ROLLS-ROYCE SOLUTIONS AMERICA INC",
+   "location": null
+  },
+  "award for janitorial and mess services at air station clearwater.|global connections to employment, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "AWARD FOR JANITORIAL AND MESS SERVICES AT AIR STATION CLEARWATER.",
+   "org": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
+   "location": null
+  },
+  "r21 coastal firm fixed price task order server 2019 upgrade and consolidation re (recurring engineering)|general dynamics mission systems, inc.|": {
+   "first_seen": "2027-01-01T00:34:15+00:00",
+   "last_seen": "2027-01-01T00:34:15+00:00",
+   "title": "R21 COASTAL FIRM FIXED PRICE TASK ORDER SERVER 2019 UPGRADE AND CONSOLIDATION RE (RECURRING ENGINEERING)",
+   "org": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
    "location": null
   }
  }
