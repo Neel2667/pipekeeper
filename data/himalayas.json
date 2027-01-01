@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2027-01-01T17:24:11+00:00",
+ "collected_at": "2027-01-01T23:37:00+00:00",
  "jobs_on_board": 20,
- "new_this_run": 17,
- "total_tracked": 2778,
+ "new_this_run": 20,
+ "total_tracked": 2798,
  "jobs": [
   {
-   "title": "Home Services Operations Manager",
-   "org": "Welbe Health",
-   "location": "United States",
-   "detail": "$99,309\u2013$131,088/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Remote GCSE/A-Level Maths Tutor",
-   "org": "FairTutors",
-   "location": "United Kingdom",
+   "title": "Associate Sales Engineer, SE Desk- Mexico",
+   "org": "Samsara",
+   "location": "Mexico",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Integrations Engineer",
-   "org": "BEON.tech",
-   "location": "Brazil",
-   "detail": "$5,000\u2013$5,000/m",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Security/Threat Engineer",
-   "org": "DecisionPoint Corporation",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Electrical Engineer",
-   "org": "ASR International",
-   "location": "United States",
-   "detail": "$115,000\u2013$155,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "District Sales Representative",
-   "org": "Ecolab Inc.",
-   "location": "United Kingdom",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Est\u00e1gio em CRM",
-   "org": "Grupo Consci\u00eancia",
-   "location": "Brazil",
-   "detail": "Intern",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Cloud and Identity Security Engineer",
-   "org": "Dragonfli Group",
-   "location": "United States",
-   "detail": "Contractor",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Data Integration Engineer",
-   "org": "ICF",
-   "location": "United States",
-   "detail": "$81,499\u2013$138,549/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Implementation Analyst",
-   "org": "GovPilot",
-   "location": "Canada",
-   "detail": "$90,000\u2013$120,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Data Architect",
-   "org": "SDG Group",
-   "location": "Spain",
-   "detail": "$60,000\u2013$90,000/a",
-   "url": null,
-   "new_this_run": false
-  },
-  {
-   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
-   "org": "INDG",
+   "title": "Mid Market Account Executive - Benelux",
+   "org": "Samsara",
    "location": "Netherlands",
-   "detail": "Contractor",
+   "detail": "$132,000\u2013$132,000/a",
    "url": null,
-   "new_this_run": false
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Product Operations Manager",
+   "org": "Assembly Software",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Customer Service Rep",
+   "org": "Mutual Of Omaha",
+   "location": "United States",
+   "detail": "$21\u2013$21/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Remote Leadership Development & Client Support Associate",
+   "org": "Fisher Agencies American Income",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Workday Associate Project Manager (Mexico)",
+   "org": "TopBloc",
+   "location": "Mexico",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Sales Sponsorship Specialist",
+   "org": "Forge",
+   "location": "United States",
+   "detail": "$55,000\u2013$60,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Proposal Development Consultant",
+   "org": "CLEAResult",
+   "location": "United States",
+   "detail": "$77,000\u2013$87,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Android Engineer \u2014 Kotlin/Jetpack Compose | Social, Messaging & Video",
+   "org": "Travoom",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "TMC Lead",
+   "org": "TailorMed",
+   "location": "United States",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Data Engineer (Databricks)",
+   "org": "Fluent",
+   "location": "Canada",
+   "detail": "$110,000\u2013$135,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Infrastructure Engineer, Kubernetes Platform \u2013 EDA",
+   "org": "NVIDIA",
+   "location": "United States",
+   "detail": "$187,500\u2013$442,000/a",
+   "url": null,
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-19T18:25:07+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-19T22:07:49+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2027-01-01T17:24:11+00:00",
    "jobs": 20,
    "new": 17
+  },
+  {
+   "at": "2027-01-01T23:37:00+00:00",
+   "jobs": 20,
+   "new": 20
   }
  ],
  "jobs_seen": {
@@ -19802,6 +19802,146 @@
    "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "SVP Global Customer Organization",
    "org": "OX Security",
+   "location": "United States"
+  },
+  "associate sales engineer, se desk- mexico|samsara|mexico": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Associate Sales Engineer, SE Desk- Mexico",
+   "org": "Samsara",
+   "location": "Mexico"
+  },
+  "mid market account executive - benelux|samsara|netherlands": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Mid Market Account Executive - Benelux",
+   "org": "Samsara",
+   "location": "Netherlands"
+  },
+  "senior product operations manager|assembly software|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Product Operations Manager",
+   "org": "Assembly Software",
+   "location": "United States"
+  },
+  "customer service rep|mutual of omaha|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Customer Service Rep",
+   "org": "Mutual Of Omaha",
+   "location": "United States"
+  },
+  "remote leadership development & client support associate|fisher agencies american income|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Remote Leadership Development & Client Support Associate",
+   "org": "Fisher Agencies American Income",
+   "location": "United States"
+  },
+  "workday associate project manager (mexico)|topbloc|mexico": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Workday Associate Project Manager (Mexico)",
+   "org": "TopBloc",
+   "location": "Mexico"
+  },
+  "sales sponsorship specialist|forge|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Sales Sponsorship Specialist",
+   "org": "Forge",
+   "location": "United States"
+  },
+  "proposal development consultant|clearesult|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Proposal Development Consultant",
+   "org": "CLEAResult",
+   "location": "United States"
+  },
+  "senior android engineer \u2014 kotlin/jetpack compose | social, messaging & video|travoom|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Android Engineer \u2014 Kotlin/Jetpack Compose | Social, Messaging & Video",
+   "org": "Travoom",
+   "location": "United States"
+  },
+  "tmc lead|tailormed|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "TMC Lead",
+   "org": "TailorMed",
+   "location": "United States"
+  },
+  "senior data engineer (databricks)|fluent|canada": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Data Engineer (Databricks)",
+   "org": "Fluent",
+   "location": "Canada"
+  },
+  "senior infrastructure engineer, kubernetes platform \u2013 eda|nvidia|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Infrastructure Engineer, Kubernetes Platform \u2013 EDA",
+   "org": "NVIDIA",
+   "location": "United States"
+  },
+  "partnerships performance coordinator|entreprenista|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Partnerships Performance Coordinator",
+   "org": "Entreprenista",
+   "location": "United States"
+  },
+  "senior commercial account executive|zayo group|canada": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Commercial Account Executive",
+   "org": "Zayo Group",
+   "location": "Canada"
+  },
+  "enterprise account executive|wintermeyer ventures|united kingdom, united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Enterprise Account Executive",
+   "org": "Wintermeyer Ventures",
+   "location": "United Kingdom, United States"
+  },
+  "supervisor de log\u00edstica y reparto \u2013 100% remoto \u2013 tuxtla guti\u00e9rrez|smarthire|mexico": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Supervisor de Log\u00edstica y Reparto \u2013 100% Remoto \u2013 Tuxtla Guti\u00e9rrez",
+   "org": "SmartHire",
+   "location": "Mexico"
+  },
+  "operations manager|reworks solutions|south africa": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Operations Manager",
+   "org": "ReWorks Solutions",
+   "location": "South Africa"
+  },
+  "senior linux systems engineer \u2013 infrastructure & operations|nationwide it services|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Linux Systems Engineer \u2013 Infrastructure & Operations",
+   "org": "Nationwide IT Services",
+   "location": "United States"
+  },
+  "customer care representative|resolv.global|mexico": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Customer Care Representative",
+   "org": "Resolv.Global",
+   "location": "Mexico"
+  },
+  "senior records information management (rim) specialist|decisionpoint corporation|united states": {
+   "first_seen": "2027-01-01T23:37:00+00:00",
+   "last_seen": "2027-01-01T23:37:00+00:00",
+   "title": "Senior Records Information Management (RIM) Specialist",
+   "org": "DecisionPoint Corporation",
    "location": "United States"
   }
  }
