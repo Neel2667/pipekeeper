@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2027-01-01T08:17:56+00:00",
+ "collected_at": "2027-01-01T17:24:11+00:00",
  "jobs_on_board": 50,
- "new_this_run": 45,
- "total_tracked": 4877,
+ "new_this_run": 43,
+ "total_tracked": 4920,
  "jobs": [
   {
-   "title": "BSA Compliance Manager - Affirm Bank",
-   "org": "Affirm",
+   "title": "Project Architect V - Healthcare",
+   "org": "CannonDesign",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174127-bsa-compliance-manager-affirm-bank",
+   "url": "https://jobicy.com/jobs/174251-project-architect-v-healthcare",
    "new_this_run": true
   },
   {
-   "title": "Delaware Notary Public - Digital Reporter",
-   "org": "Filevine",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/174126-delaware-notary-public-digital-reporter",
-   "new_this_run": true
-  },
-  {
-   "title": "HVAC Career Coach",
-   "org": "CourseCareers",
-   "location": "USA",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/174125-hvac-career-coach-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Analytics Manager, Full Stack",
-   "org": "Affirm",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Marketing Manager",
-   "org": "Filevine",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/174122-customer-marketing-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Omnichannel Strategist",
-   "org": "Inizio Evoke",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174121-senior-omnichannel-strategist",
-   "new_this_run": true
-  },
-  {
-   "title": "Sales Development Representative Career Coach",
-   "org": "CourseCareers",
-   "location": "USA",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/174120-sales-development-representative-career-coach-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Analytics Lead, Full Stack (Merchant Pricing)",
-   "org": "Affirm",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174118-analytics-lead-full-stack-merchant-pricing",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Engagement Manager",
-   "org": "Inizio Evoke",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174117-senior-engagement-manager",
-   "new_this_run": true
-  },
-  {
-   "title": "Plumbing Career Coach",
-   "org": "CourseCareers",
-   "location": "USA",
-   "detail": "Entry-Level, Junior",
-   "url": "https://jobicy.com/jobs/174116-plumbing-career-coach-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Art Director",
-   "org": "Inizio Evoke",
+   "title": "VP, Strategic Alliances - USA",
+   "org": "EDB",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174112-senior-art-director",
+   "url": "https://jobicy.com/jobs/174250-vp-strategic-alliances-usa",
    "new_this_run": true
   },
   {
-   "title": "Engineering Manager - Stock Trading App",
-   "org": "BJAK",
-   "location": "Hong Kong",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174110-engineering-manager-stock-trading-app-2",
+   "title": "Mechanical III",
+   "org": "CannonDesign",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/174248-mechanical-iii",
+   "new_this_run": true
+  },
+  {
+   "title": "Global Director, Total Rewards",
+   "org": "Babylist",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174246-global-director-total-rewards",
+   "new_this_run": true
+  },
+  {
+   "title": "VP, Architecture",
+   "org": "D2L",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174245-vp-architecture",
+   "new_this_run": true
+  },
+  {
+   "title": "Content Marketing Writer (Contract)",
+   "org": "Intro",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/174244-content-marketing-writer-contract",
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Human Resources Business Partnerships",
+   "org": "CannonDesign",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174243-director-human-resources-business-partnerships",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
+   "org": "Rush Street Interactive",
+   "location": "Canada, USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174242-principal-engineer-ai-agents-harnesses-and-applied-ai",
+   "new_this_run": true
+  },
+  {
+   "title": "Principal Counsel, Litigation and Regulatory",
+   "org": "AppLovin",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174241-principal-counsel-litigation-and-regulatory",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Account Executive - Public Sector (FedCiv)",
+   "org": "EDB",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174240-senior-account-executive-public-sector-fedciv",
+   "new_this_run": true
+  },
+  {
+   "title": "Corporate Finance Manager",
+   "org": "Babylist",
+   "location": "Canada",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174239-corporate-finance-manager-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Principal Financial Analyst, Financial Planning & Analysis",
+   "org": "Mission Lane",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174237-principal-financial-analyst-financial-planning-analysis",
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-19T14:09:53+00:00",
-   "jobs": 50,
-   "new": 19
-  },
   {
    "at": "2026-12-19T18:25:07+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2027-01-01T08:17:56+00:00",
    "jobs": 50,
    "new": 45
+  },
+  {
+   "at": "2027-01-01T17:24:11+00:00",
+   "jobs": 50,
+   "new": 43
   }
  ],
  "jobs_seen": {
@@ -6884,7 +6884,7 @@
   },
   "enterprise sales director|chili piper|usa": {
    "first_seen": "2026-11-24T00:50:42+00:00",
-   "last_seen": "2026-11-24T00:50:42+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Enterprise Sales Director",
    "org": "Chili Piper",
    "location": "USA"
@@ -7444,7 +7444,7 @@
   },
   "member support specialist|fruitful ventures|usa": {
    "first_seen": "2026-11-24T21:11:15+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Member Support Specialist",
    "org": "Fruitful Ventures",
    "location": "USA"
@@ -8270,7 +8270,7 @@
   },
   "senior software engineer|bigid|argentina": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Senior Software Engineer",
    "org": "BigID",
    "location": "Argentina"
@@ -8382,7 +8382,7 @@
   },
   "business development lead|fin|usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Business Development Lead",
    "org": "Fin",
    "location": "USA"
@@ -8417,7 +8417,7 @@
   },
   "account executive, field sales|fin|usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Account Executive, Field Sales",
    "org": "Fin",
    "location": "USA"
@@ -10699,7 +10699,7 @@
   },
   "contract and billing specialist - usa|samsara|usa": {
    "first_seen": "2026-11-29T08:51:17+00:00",
-   "last_seen": "2026-11-29T08:51:17+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Contract and Billing Specialist - USA",
    "org": "Samsara",
    "location": "USA"
@@ -12274,7 +12274,7 @@
   },
   "corporate finance manager|babylist|canada": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
    "title": "Corporate Finance Manager",
    "org": "Babylist",
    "location": "Canada"
@@ -34496,6 +34496,307 @@
    "title": "Senior Software Engineer, Full Stack | Product Engineering",
    "org": "TRM Labs",
    "location": "USA"
+  },
+  "project architect v - healthcare|cannondesign|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Project Architect V - Healthcare",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "vp, strategic alliances - usa|edb|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "VP, Strategic Alliances - USA",
+   "org": "EDB",
+   "location": "USA"
+  },
+  "mechanical iii|cannondesign|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Mechanical III",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "global director, total rewards|babylist|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Global Director, Total Rewards",
+   "org": "Babylist",
+   "location": "USA"
+  },
+  "vp, architecture|d2l|canada": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "VP, Architecture",
+   "org": "D2L",
+   "location": "Canada"
+  },
+  "content marketing writer (contract)|intro|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Content Marketing Writer (Contract)",
+   "org": "Intro",
+   "location": "USA"
+  },
+  "director, human resources business partnerships|cannondesign|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Director, Human Resources Business Partnerships",
+   "org": "CannonDesign",
+   "location": "USA"
+  },
+  "principal engineer, ai agents, harnesses and applied ai|rush street interactive|canada, usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
+   "org": "Rush Street Interactive",
+   "location": "Canada, USA"
+  },
+  "principal counsel, litigation and regulatory|applovin|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Counsel, Litigation and Regulatory",
+   "org": "AppLovin",
+   "location": "USA"
+  },
+  "senior account executive - public sector (fedciv)|edb|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Account Executive - Public Sector (FedCiv)",
+   "org": "EDB",
+   "location": "USA"
+  },
+  "principal financial analyst, financial planning & analysis|mission lane|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Financial Analyst, Financial Planning & Analysis",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "sales executive|common thread collective|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Sales Executive",
+   "org": "Common Thread Collective",
+   "location": "USA"
+  },
+  "senior channel account manager|hackerone|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Channel Account Manager",
+   "org": "HackerOne",
+   "location": "USA"
+  },
+  "business development representative (bdr/sdr), automotive|conversica|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Business Development Representative (BDR/SDR), Automotive",
+   "org": "Conversica",
+   "location": "USA"
+  },
+  "principal associate compliance manager|mission lane|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Associate Compliance Manager",
+   "org": "Mission Lane",
+   "location": "USA"
+  },
+  "dtc growth strategist|common thread collective|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "DTC Growth Strategist",
+   "org": "Common Thread Collective",
+   "location": "USA"
+  },
+  "senior security engineer, incident response|hackerone|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Security Engineer, Incident Response",
+   "org": "HackerOne",
+   "location": "USA"
+  },
+  "account executive, automotive|conversica|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Account Executive, Automotive",
+   "org": "Conversica",
+   "location": "USA"
+  },
+  "principal cloud engineer, gcp|brain co.|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Cloud Engineer, GCP",
+   "org": "Brain Co.",
+   "location": "USA"
+  },
+  "recruiting operations associate|casa|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Recruiting Operations Associate",
+   "org": "Casa",
+   "location": "USA"
+  },
+  "associate account executive|common thread collective|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Associate Account Executive",
+   "org": "Common Thread Collective",
+   "location": "USA"
+  },
+  "core enterprise account executive est/cst|samsara|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Core Enterprise Account Executive EST/CST",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "mobile engineer|fin|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Mobile Engineer",
+   "org": "Fin",
+   "location": "USA"
+  },
+  "senior machine learning engineer|mozilla|canada": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Machine Learning Engineer",
+   "org": "Mozilla",
+   "location": "Canada"
+  },
+  "core account executive|samsara|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Core Account Executive",
+   "org": "Samsara",
+   "location": "USA"
+  },
+  "head of marketing operations, firefox marketing|mozilla|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Head of Marketing Operations, Firefox Marketing",
+   "org": "Mozilla",
+   "location": "USA"
+  },
+  "executive communications lead|mozilla|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Executive Communications Lead",
+   "org": "Mozilla",
+   "location": "USA"
+  },
+  "regional sales manager - midwest|bigid|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Regional Sales Manager - Midwest",
+   "org": "BigID",
+   "location": "USA"
+  },
+  "community engagement manager, data centers (ohio)|anthropic|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Community Engagement Manager, Data Centers (Ohio)",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "chief of staff to cto|dropbox|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Chief of Staff to CTO",
+   "org": "Dropbox",
+   "location": "USA"
+  },
+  "community engagement manager, data centers (montana & utah)|anthropic|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Community Engagement Manager, Data Centers (Montana & Utah)",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "business development representative, dbx agent cloud|dropbox|canada": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Business Development Representative, DBX Agent Cloud",
+   "org": "Dropbox",
+   "location": "Canada"
+  },
+  "community engagement manager, data centers (louisiana)|anthropic|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Community Engagement Manager, Data Centers (Louisiana)",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "creative technologist|superside|latam": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Creative Technologist",
+   "org": "Superside",
+   "location": "LATAM"
+  },
+  "account executive, acquisition|dropbox|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Account Executive, Acquisition",
+   "org": "Dropbox",
+   "location": "USA"
+  },
+  "cmc & manufacturing lead, life sciences|anthropic|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "CMC & Manufacturing Lead, Life Sciences",
+   "org": "Anthropic",
+   "location": "USA"
+  },
+  "senior revenue operations manager|seon|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Revenue Operations Manager",
+   "org": "SEON",
+   "location": "USA"
+  },
+  "revenue accounting manager | united states | remote|grafana labs|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Revenue Accounting Manager | United States | Remote",
+   "org": "Grafana Labs",
+   "location": "USA"
+  },
+  "principal frontend engineer|clickup|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Principal Frontend Engineer",
+   "org": "ClickUp",
+   "location": "USA"
+  },
+  "senior growth manager, demand|liftoff|canada": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Growth Manager, Demand",
+   "org": "Liftoff",
+   "location": "Canada"
+  },
+  "senior software engineer, internally deployed products|clickup|usa": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Senior Software Engineer, Internally Deployed Products",
+   "org": "ClickUp",
+   "location": "USA"
+  },
+  "content marketing strategist (canada)|brafton|canada": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Content Marketing Strategist (Canada)",
+   "org": "Brafton",
+   "location": "Canada"
+  },
+  "account manager, japan|stackadapt|japan": {
+   "first_seen": "2027-01-01T17:24:11+00:00",
+   "last_seen": "2027-01-01T17:24:11+00:00",
+   "title": "Account Manager, Japan",
+   "org": "StackAdapt",
+   "location": "Japan"
   }
  }
 }
