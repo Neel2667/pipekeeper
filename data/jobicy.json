@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2027-01-02T06:11:19+00:00",
+ "collected_at": "2027-01-02T13:45:29+00:00",
  "jobs_on_board": 50,
- "new_this_run": 42,
+ "new_this_run": 41,
  "total_tracked": 5000,
  "jobs": [
   {
-   "title": "Enterprise Partnership Sales Representative",
-   "org": "LendingTree",
+   "title": "Lead Instructor",
+   "org": "TRM Labs",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174491-enterprise-partnership-sales-representative",
+   "url": "https://jobicy.com/jobs/174636-lead-instructor",
    "new_this_run": true
   },
   {
-   "title": "Staff MLOps Engineer",
-   "org": "Quilter",
+   "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
+   "org": "TRM Labs",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174490-staff-mlops-engineer",
+   "url": "https://jobicy.com/jobs/174635-senior-staff-threat-intelligence-engagement-lead-critical-infrastructure",
    "new_this_run": true
   },
   {
-   "title": "Account Executive - Enterprise - Healthcare",
-   "org": "Elevenlabs",
+   "title": "Senior Software Engineer, AI Engineer",
+   "org": "TRM Labs",
+   "location": "Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
+   "new_this_run": true
+  },
+  {
+   "title": "Account Director, National Security",
+   "org": "TRM Labs",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174489-account-executive-enterprise-healthcare",
+   "url": "https://jobicy.com/jobs/174633-account-director-national-security",
    "new_this_run": true
   },
   {
-   "title": "Cybersecurity Consultant - USA",
-   "org": "CloudSEK",
+   "title": "Backend Engineer, Agent Tools",
+   "org": "TRM Labs",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa",
+   "url": "https://jobicy.com/jobs/174631-backend-engineer-agent-tools",
    "new_this_run": true
   },
   {
-   "title": "Regional Alliance Manager, Enterprise West",
-   "org": "Okta",
+   "title": "Senior Vice President of Product Management",
+   "org": "Cyware",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174487-regional-alliance-manager-enterprise-west",
+   "url": "https://jobicy.com/jobs/174630-senior-vice-president-of-product-management-2",
    "new_this_run": true
   },
   {
-   "title": "L1 Support Engineer - Spanish Bilingual",
-   "org": "Instructure",
+   "title": "Tax Lead, Nino",
+   "org": "CoinTracker",
    "location": "USA",
    "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2",
+   "url": "https://jobicy.com/jobs/174629-tax-lead-nino-2",
+   "new_this_run": false
+  },
+  {
+   "title": "Risk Controls Manager",
+   "org": "Branch",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174628-risk-controls-manager-3",
    "new_this_run": true
   },
   {
-   "title": "Product Engineer",
-   "org": "GovSignals",
+   "title": "Customer Success Manager, Public Sector (Law Enforcement)",
+   "org": "TRM Labs",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/174485-product-engineer-5",
+   "url": "https://jobicy.com/jobs/174626-customer-success-manager-public-sector-law-enforcement",
    "new_this_run": true
   },
   {
-   "title": "Senior ML Engineer",
-   "org": "Quilter",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174483-senior-ml-engineer-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Deal Operations Strategist",
-   "org": "Elevenlabs",
-   "location": "USA",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/174482-deal-operations-strategist",
-   "new_this_run": true
-  },
-  {
-   "title": "Channel Sales Manager - SEA",
-   "org": "CloudSEK",
-   "location": "APAC",
+   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
+   "org": "Welo Global",
+   "location": "Netherlands",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174481-channel-sales-manager-sea",
+   "url": "https://jobicy.com/jobs/174625-hydrus-voice-contributor-dutch-netherlands-2",
    "new_this_run": true
   },
   {
-   "title": "Key Accounts Director",
-   "org": "Okta",
+   "title": "Senior Channel Manager - Spain",
+   "org": "Lightspeed Commerce",
+   "location": "Spain",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174624-senior-channel-manager-spain-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Manager, Commercial Learning and Development",
+   "org": "Elation Health",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174480-key-accounts-director",
-   "new_this_run": true
-  },
-  {
-   "title": "VIP & Institutional Sales",
-   "org": "Binance",
-   "location": "Australia",
-   "detail": "Any",
-   "url": "https://jobicy.com/jobs/174479-vip-institutional-sales",
-   "new_this_run": true
+   "url": "https://jobicy.com/jobs/174623-senior-manager-commercial-learning-and-development-2",
+   "new_this_run": false
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-20T00:56:56+00:00",
-   "jobs": 50,
-   "new": 0
-  },
   {
    "at": "2026-12-20T06:18:31+00:00",
    "jobs": 50,
@@ -355,280 +350,19 @@
    "at": "2027-01-02T06:11:19+00:00",
    "jobs": 50,
    "new": 42
+  },
+  {
+   "at": "2027-01-02T13:45:29+00:00",
+   "jobs": 50,
+   "new": 41
   }
  ],
  "jobs_seen": {
-  "facility security officer|cribl|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Facility Security Officer",
-   "org": "Cribl",
-   "location": "USA"
-  },
-  "principal software engineer - xtm one|filigran|france, germany, italy, portugal, spain, uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Principal Software Engineer - XTM One",
-   "org": "Filigran",
-   "location": "France, Germany, Italy, Portugal, Spain, UK"
-  },
-  "board certified assistant behavior analyst (bcaba) sign on bonus!|above and beyond therapy|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!",
-   "org": "Above and Beyond Therapy",
-   "location": "USA"
-  },
-  "customer support manager|mercury|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Customer Support Manager",
-   "org": "Mercury",
-   "location": "USA"
-  },
-  "federal climate policy director|pacific environment|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Federal Climate Policy Director",
-   "org": "Pacific Environment",
-   "location": "USA"
-  },
-  "coveware - incident response director (remote: west coast / pacific time)|veeam software|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Coveware - Incident response Director (Remote: West Coast / Pacific Time)",
-   "org": "Veeam Software",
-   "location": "USA"
-  },
-  "customer support manager|cribl|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Customer Support Manager",
-   "org": "Cribl",
-   "location": "USA"
-  },
-  "account executive - na|filigran|canada, usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Account Executive - NA",
-   "org": "Filigran",
-   "location": "Canada, USA"
-  },
-  "bcba - clinical assessor|above and beyond therapy|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "BCBA - Clinical Assessor",
-   "org": "Above and Beyond Therapy",
-   "location": "USA"
-  },
-  "corporate development lead|mercury|canada, usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Corporate Development Lead",
-   "org": "Mercury",
-   "location": "Canada, USA"
-  },
-  "strategic alliance director|actian|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Strategic Alliance Director",
-   "org": "Actian",
-   "location": "USA"
-  },
-  "head of data science|paddle|ireland, portugal, uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Head of Data Science",
-   "org": "Paddle",
-   "location": "Ireland, Portugal, UK"
-  },
-  "senior account executive|paddle|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Account Executive",
-   "org": "Paddle",
-   "location": "USA"
-  },
-  "mid-market account executive, new business (api/cpaas)|vonage|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Mid-Market Account Executive, New Business (API/CPaaS)",
-   "org": "Vonage",
-   "location": "USA"
-  },
-  "senior analytics engineer|paddle|ireland, portugal, uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Analytics Engineer",
-   "org": "Paddle",
-   "location": "Ireland, Portugal, UK"
-  },
-  "enterprise account director, new business (api/cpaas)|vonage|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Enterprise Account Director, New Business (API/CPaaS)",
-   "org": "Vonage",
-   "location": "USA"
-  },
-  "executive assistant to the ceo|supabase|apac": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Executive Assistant to the CEO",
-   "org": "Supabase",
-   "location": "APAC"
-  },
-  "site reliability engineer|supabase|anywhere": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Site Reliability Engineer",
-   "org": "Supabase",
-   "location": "Anywhere"
-  },
-  "platform engineer, managed postgres|supabase|anywhere": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Platform Engineer, Managed Postgres",
-   "org": "Supabase",
-   "location": "Anywhere"
-  },
-  "ai platform engineer|supabase|anywhere": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "AI Platform Engineer",
-   "org": "Supabase",
-   "location": "Anywhere"
-  },
-  "community engagement lead (brightlife kids - sf bay area)|brightline|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Community Engagement Lead (BrightLife Kids - SF Bay Area)",
-   "org": "Brightline",
-   "location": "USA"
-  },
-  "solutions architect f/m/d|apaleo|france": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Solutions Architect f/m/d",
-   "org": "Apaleo",
-   "location": "France"
-  },
-  "senior people solutions analyst|collibra|poland": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior People Solutions Analyst",
-   "org": "Collibra",
-   "location": "Poland"
-  },
-  "principal gsi partner manager - accenture (emea)|datadog|uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "org": "Datadog",
-   "location": "UK"
-  },
-  "junior software engineer|policyme|canada": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Junior Software Engineer",
-   "org": "PolicyMe",
-   "location": "Canada"
-  },
-  "customer success specialist|policyme|canada": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Customer Success Specialist",
-   "org": "PolicyMe",
-   "location": "Canada"
-  },
-  "principal customer success manager - pharma|h1|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Principal Customer Success Manager - Pharma",
-   "org": "H1",
-   "location": "USA"
-  },
-  "systems engineer belgium & luxembourg|veeam software|belgium": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Systems Engineer Belgium & Luxembourg",
-   "org": "Veeam Software",
-   "location": "Belgium"
-  },
   "business operations manager|motive|usa": {
    "first_seen": "2026-11-15T10:13:35+00:00",
    "last_seen": "2026-12-28T06:30:18+00:00",
    "title": "Business Operations Manager",
    "org": "Motive",
-   "location": "USA"
-  },
-  "sales engineer - data & ai security|veeam software|spain": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Sales Engineer - Data & AI Security",
-   "org": "Veeam Software",
-   "location": "Spain"
-  },
-  "solutions engineer, veeam data cloud vault|veeam software|france": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Solutions Engineer, Veeam Data Cloud Vault",
-   "org": "Veeam Software",
-   "location": "France"
-  },
-  "senior counsel, emea employment|veeam software|uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Counsel, EMEA Employment",
-   "org": "Veeam Software",
-   "location": "UK"
-  },
-  "senior account executive, enterprise (private accounts)|veeam software|germany": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Account Executive, Enterprise (Private Accounts)",
-   "org": "Veeam Software",
-   "location": "Germany"
-  },
-  "senior field marketing manager|fleetio|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Field Marketing Manager",
-   "org": "Fleetio",
-   "location": "USA"
-  },
-  "technical account manager|veeam software|france": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Technical Account Manager",
-   "org": "Veeam Software",
-   "location": "France"
-  },
-  "senior director, brand marketing|fleetio|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Director, Brand Marketing",
-   "org": "Fleetio",
-   "location": "USA"
-  },
-  "administrative officer / legal administrative officer - financial services|axiom|apac, hong kong": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Administrative Officer / Legal Administrative Officer - Financial Services",
-   "org": "Axiom",
-   "location": "APAC, Hong Kong"
-  },
-  "senior demand generation manager - international|tremendous|ireland, portugal, uk": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Demand Generation Manager - International",
-   "org": "Tremendous",
-   "location": "Ireland, Portugal, UK"
-  },
-  "senior platform engineer|fleetio|usa": {
-   "first_seen": "2026-11-15T10:13:35+00:00",
-   "last_seen": "2026-11-15T12:05:29+00:00",
-   "title": "Senior Platform Engineer",
-   "org": "Fleetio",
    "location": "USA"
   },
   "senior account executive, new logo|temporal technologies|germany": {
@@ -958,27 +692,6 @@
    "last_seen": "2026-12-16T12:24:55+00:00",
    "title": "Paid Search Specialist (PPC) - Brazil",
    "org": "Brafton",
-   "location": "Brazil"
-  },
-  "sr. software engineer - pat assist|qventus|latam": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Sr. Software Engineer - PAT Assist",
-   "org": "Qventus",
-   "location": "LATAM"
-  },
-  "senior software engineer (full stack | node.js & react | ai focus)|oowlish technology|argentina, brazil, mexico": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
-   "org": "Oowlish Technology",
-   "location": "Argentina, Brazil, Mexico"
-  },
-  "salesforce developer (f/m/x)|caronsale|brazil": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Salesforce Developer (f/m/x)",
-   "org": "CarOnSale",
    "location": "Brazil"
   },
   "product & technical communications|elevenlabs|usa": {
@@ -1914,7 +1627,7 @@
   },
   "sr. systems engineer \u2013 flight management system (fms)|quest defense systems &#038; solutions, inc.|usa": {
    "first_seen": "2026-11-17T13:26:09+00:00",
-   "last_seen": "2026-11-17T13:26:09+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Sr. Systems Engineer \u2013 Flight Management System (FMS)",
    "org": "Quest Defense Systems &#038; Solutions, Inc.",
    "location": "USA"
@@ -7626,7 +7339,7 @@
   },
   "tax lead, nino|cointracker|usa": {
    "first_seen": "2026-11-25T04:12:46+00:00",
-   "last_seen": "2026-11-25T04:12:46+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Tax Lead, Nino",
    "org": "CoinTracker",
    "location": "USA"
@@ -8179,7 +7892,7 @@
   },
   "global account manager|acquia, inc.|usa": {
    "first_seen": "2026-11-25T23:36:50+00:00",
-   "last_seen": "2026-11-25T23:36:50+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Global Account Manager",
    "org": "Acquia, Inc.",
    "location": "USA"
@@ -8746,7 +8459,7 @@
   },
   "sales director - wirehouse (southeast)|wisdomtree|usa": {
    "first_seen": "2026-11-26T18:59:48+00:00",
-   "last_seen": "2026-11-27T02:10:24+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Sales Director - Wirehouse (Southeast)",
    "org": "WisdomTree",
    "location": "USA"
@@ -9656,7 +9369,7 @@
   },
   "senior manager, commercial learning and development|elation health|usa": {
    "first_seen": "2026-11-27T19:56:36+00:00",
-   "last_seen": "2026-11-28T02:40:28+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Senior Manager, Commercial Learning and Development",
    "org": "Elation Health",
    "location": "USA"
@@ -12407,7 +12120,7 @@
   },
   "sales recruiter|edb|japan": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Sales Recruiter",
    "org": "EDB",
    "location": "Japan"
@@ -12463,7 +12176,7 @@
   },
   "senior solutions consultant - philippines|d2l|philippines": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Senior Solutions Consultant - Philippines",
    "org": "D2L",
    "location": "Philippines"
@@ -12498,7 +12211,7 @@
   },
   "software engineer in hardware infrastructure|nebius|europe": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Software Engineer in Hardware Infrastructure",
    "org": "Nebius",
    "location": "Europe"
@@ -12554,7 +12267,7 @@
   },
   "enterprise applications engineer|nebius|europe": {
    "first_seen": "2026-12-02T10:52:38+00:00",
-   "last_seen": "2026-12-02T10:52:38+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
    "title": "Enterprise Applications Engineer",
    "org": "Nebius",
    "location": "Europe"
@@ -35357,6 +35070,293 @@
    "title": "Senior GTM Recruiter",
    "org": "Talentful",
    "location": "USA"
+  },
+  "lead instructor|trm labs|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Lead Instructor",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "senior / staff threat intelligence engagement lead (critical infrastructure)|trm labs|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "senior software engineer, ai engineer|trm labs|canada, usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Software Engineer, AI Engineer",
+   "org": "TRM Labs",
+   "location": "Canada, USA"
+  },
+  "account director, national security|trm labs|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Account Director, National Security",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "backend engineer, agent tools|trm labs|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Backend Engineer, Agent Tools",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "senior vice president of product management|cyware|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Vice President of Product Management",
+   "org": "Cyware",
+   "location": "USA"
+  },
+  "risk controls manager|branch|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Risk Controls Manager",
+   "org": "Branch",
+   "location": "USA"
+  },
+  "customer success manager, public sector (law enforcement)|trm labs|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Customer Success Manager, Public Sector (Law Enforcement)",
+   "org": "TRM Labs",
+   "location": "USA"
+  },
+  "hydrus - voice contributor - dutch (netherlands)|welo global|netherlands": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
+   "org": "Welo Global",
+   "location": "Netherlands"
+  },
+  "senior channel manager - spain|lightspeed commerce|spain": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Channel Manager - Spain",
+   "org": "Lightspeed Commerce",
+   "location": "Spain"
+  },
+  "engineering manager - bank accounts|mercury|canada, usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Engineering Manager - Bank Accounts",
+   "org": "Mercury",
+   "location": "Canada, USA"
+  },
+  "senior partner programs manager|acquia, inc.|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Partner Programs Manager",
+   "org": "Acquia, Inc.",
+   "location": "USA"
+  },
+  "key account manager|acquia, inc.|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Key Account Manager",
+   "org": "Acquia, Inc.",
+   "location": "USA"
+  },
+  "senior director, gtm analytics|kaseya|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Director, GTM Analytics",
+   "org": "Kaseya",
+   "location": "USA"
+  },
+  "peer success manager|kaseya|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Peer Success Manager",
+   "org": "Kaseya",
+   "location": "USA"
+  },
+  "product manager|fin|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Product Manager",
+   "org": "Fin",
+   "location": "USA"
+  },
+  "customer success manager, enterprise|kontakt.io|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Customer Success Manager, Enterprise",
+   "org": "Kontakt.io",
+   "location": "USA"
+  },
+  "director, analyst relations and communications|acquia, inc.|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Director, Analyst Relations and Communications",
+   "org": "Acquia, Inc.",
+   "location": "USA"
+  },
+  "associate general counsel|kaseya|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Associate General Counsel",
+   "org": "Kaseya",
+   "location": "USA"
+  },
+  "revops business automation manager (ai workflows & gtm systems)|twilio|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "org": "Twilio",
+   "location": "USA"
+  },
+  "senior, ml engineer - vlm|torc robotics|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior, ML Engineer - VLM",
+   "org": "Torc Robotics",
+   "location": "USA"
+  },
+  "regulated verticals senior strategic account executive|twilio|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Regulated Verticals Senior Strategic Account Executive",
+   "org": "Twilio",
+   "location": "USA"
+  },
+  "senior, ml engineer - tracking|torc robotics|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior, ML Engineer - Tracking",
+   "org": "Torc Robotics",
+   "location": "USA"
+  },
+  "principal, product manager ( l5)|twilio|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Principal, Product Manager ( L5)",
+   "org": "Twilio",
+   "location": "USA"
+  },
+  "senior, ml engineer - 3d reconstruction|torc robotics|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior, ML Engineer - 3D Reconstruction",
+   "org": "Torc Robotics",
+   "location": "USA"
+  },
+  "senior nuclear systems engineer \u2013 i&c / bwr|quest defense systems &#038; solutions, inc.|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Nuclear Systems Engineer \u2013 I&C / BWR",
+   "org": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA"
+  },
+  "principal product manager|twilio|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Principal Product Manager",
+   "org": "Twilio",
+   "location": "USA"
+  },
+  "hil v&v manager|torc robotics|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "HiL V&V Manager",
+   "org": "Torc Robotics",
+   "location": "USA"
+  },
+  "telemedicine physician consultant|carrot|anywhere": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Telemedicine Physician Consultant",
+   "org": "Carrot",
+   "location": "Anywhere"
+  },
+  "senior quality assurance engineer|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Quality Assurance Engineer",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "senior legal counsel|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Legal Counsel",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "senior finops analyst|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior FinOps Analyst",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "product manager - ice hockey|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Product Manager - Ice Hockey",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "order management system administrator|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Order Management System Administrator",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "lead hris analyst|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Lead HRIS Analyst",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "engineering manager|hudl|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Engineering Manager",
+   "org": "Hudl",
+   "location": "USA"
+  },
+  "people business partner|karbon|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "People Business Partner",
+   "org": "Karbon",
+   "location": "USA"
+  },
+  "quality assurance supervisor|career team|usa": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Quality Assurance Supervisor",
+   "org": "Career Team",
+   "location": "USA"
+  },
+  "senior software engineer|3y health|canada": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Software Engineer",
+   "org": "3Y Health",
+   "location": "Canada"
+  },
+  "ads quality rater - vietnamese (vietnam)|welo global|vietnam": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Ads Quality Rater - Vietnamese (Vietnam)",
+   "org": "Welo Global",
+   "location": "Vietnam"
+  },
+  "development lead|nebius|europe": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Development Lead",
+   "org": "Nebius",
+   "location": "Europe"
   }
  }
 }

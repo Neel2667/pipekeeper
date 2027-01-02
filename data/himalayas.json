@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2027-01-02T06:11:19+00:00",
+ "collected_at": "2027-01-02T13:45:29+00:00",
  "jobs_on_board": 20,
  "new_this_run": 20,
- "total_tracked": 2818,
+ "total_tracked": 2838,
  "jobs": [
   {
-   "title": "SENIOR LITIGATION COUNSEL",
-   "org": "State of Arizona",
+   "title": "Enterprise Client Partner, Enterprise AI",
+   "org": "micro1",
    "location": "United States",
-   "detail": "$133,000\u2013$133,000/a",
+   "detail": "$275,000\u2013$400,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Facility Condition Assessor - Energy Auditor",
-   "org": "JG Management Systems (JGMS)",
+   "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$90\u2013$155/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Software Engineer, Platform Engineering",
+   "org": "micro1",
    "location": "United States",
-   "detail": "Full Time",
+   "detail": "$200,000\u2013$300,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Customer Support Manager",
-   "org": "Renaissance",
-   "location": "United States",
-   "detail": "$68,000\u2013$85,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Sr Analyst: Information Systems (Remote, Remote, US)",
-   "org": "Vail Resorts",
-   "location": "United States",
-   "detail": "$89,348\u2013$127,640/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Engineer (Greek speaking)",
-   "org": "Open",
-   "location": "Greece",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Staff Customer Success Manager - Veterans Affairs",
-   "org": "Rise8",
-   "location": "United States",
-   "detail": "$205,318\u2013$256,647/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "VP, Broker and Partner Channel",
-   "org": "Libra Solutions",
-   "location": "United States",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Senior DevOps Engineer",
-   "org": "o9 Solutions, Inc.",
-   "location": "India",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
-   "org": "Mindrift",
-   "location": "United States",
-   "detail": "$60\u2013$60/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Technical Account Manager - Openshift Container Platform",
-   "org": "Red Hat",
-   "location": "Czechia",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Offsite Digital Trading Director",
-   "org": "Sainsbury's",
+   "title": "Bridging Loan Advisor - Fully Remote, UK",
+   "org": "MyWork",
    "location": "United Kingdom",
+   "detail": "$30,000\u2013$35,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Automotive Porsche Warranty Administrator",
+   "org": "Automotive Warranty Network, Inc.",
+   "location": "United States",
+   "detail": "$45,000\u2013$65,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Director, Applied AI",
+   "org": "Wintermeyer Ventures",
+   "location": "United States",
+   "detail": "$185,000\u2013$225,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "EAP Counsellor",
+   "org": "Workplace Options",
+   "location": "United Kingdom",
+   "detail": "$33,000\u2013$36,600/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Global Lead, Red Teaming",
+   "org": "Danaher",
+   "location": "Brazil",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "SOLUTIONS ANALYST, CLEARINGHOUSE (3614)",
-   "org": "OCHIN",
+   "title": "Cloudflare Security Engineer, Asia",
+   "org": "Vigilbase",
+   "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Le",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Craft Support Administrator",
+   "org": "SOLV Energy",
    "location": "United States",
+   "detail": "$25\u2013$32/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Behavioral Health Intake Coordinator",
+   "org": "LifeStance Health",
+   "location": "United States",
+   "detail": "$19\u2013$21/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Legal Counsel (d/m/w)",
+   "org": "AUTO1 Group",
+   "location": "Germany",
    "detail": "Full Time",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-20T00:56:57+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-20T06:18:31+00:00",
    "jobs": 20,
@@ -353,6 +348,11 @@
   },
   {
    "at": "2027-01-02T06:11:19+00:00",
+   "jobs": 20,
+   "new": 20
+  },
+  {
+   "at": "2027-01-02T13:45:29+00:00",
    "jobs": 20,
    "new": 20
   }
@@ -20083,6 +20083,146 @@
    "title": "Account Manager",
    "org": "Quavo, Inc.",
    "location": "United States"
+  },
+  "enterprise client partner, enterprise ai|micro1|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Enterprise Client Partner, Enterprise AI",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "senior mechanical design engineer - consumer hardware|micro1|remote": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "software engineer, platform engineering|micro1|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Software Engineer, Platform Engineering",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "bridging loan advisor - fully remote, uk|mywork|united kingdom": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Bridging Loan Advisor - Fully Remote, UK",
+   "org": "MyWork",
+   "location": "United Kingdom"
+  },
+  "automotive porsche warranty administrator|automotive warranty network, inc.|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Automotive Porsche Warranty Administrator",
+   "org": "Automotive Warranty Network, Inc.",
+   "location": "United States"
+  },
+  "director, applied ai|wintermeyer ventures|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Director, Applied AI",
+   "org": "Wintermeyer Ventures",
+   "location": "United States"
+  },
+  "eap counsellor|workplace options|united kingdom": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "EAP Counsellor",
+   "org": "Workplace Options",
+   "location": "United Kingdom"
+  },
+  "global lead, red teaming|danaher|brazil": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Global Lead, Red Teaming",
+   "org": "Danaher",
+   "location": "Brazil"
+  },
+  "cloudflare security engineer, asia|vigilbase|afghanistan, armenia, azerbaijan, bahrain, bangladesh, bhutan, brunei darussalam, cambodia, china, georgia, hong kong, i": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Cloudflare Security Engineer, Asia",
+   "org": "Vigilbase",
+   "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Le"
+  },
+  "craft support administrator|solv energy|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Craft Support Administrator",
+   "org": "SOLV Energy",
+   "location": "United States"
+  },
+  "behavioral health intake coordinator|lifestance health|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Behavioral Health Intake Coordinator",
+   "org": "LifeStance Health",
+   "location": "United States"
+  },
+  "legal counsel (d/m/w)|auto1 group|germany": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Legal Counsel (d/m/w)",
+   "org": "AUTO1 Group",
+   "location": "Germany"
+  },
+  "insegnante di fisica - part time|letuelezioni|italy": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Insegnante di Fisica - Part Time",
+   "org": "LeTueLezioni",
+   "location": "Italy"
+  },
+  "controller|lmsi, llc dba lighthouse lab services|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Controller",
+   "org": "LMSI, LLC dba Lighthouse Lab Services",
+   "location": "United States"
+  },
+  "security / firewall network engineer|koniag government services|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Security / Firewall Network Engineer",
+   "org": "Koniag Government Services",
+   "location": "United States"
+  },
+  "req 5967|alliant insurance services, inc.|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Req 5967",
+   "org": "Alliant Insurance Services, Inc.",
+   "location": "United States"
+  },
+  "senior product marketing manager|evidence based associates|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Senior Product Marketing Manager",
+   "org": "Evidence Based Associates",
+   "location": "United States"
+  },
+  "cardiac device specialist - weekend availability needed|pacemate\u2122|united states": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Cardiac Device Specialist - Weekend Availability Needed",
+   "org": "PaceMate\u2122",
+   "location": "United States"
+  },
+  "consultor sap sd s\u00eanior|softtek|brazil": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Consultor SAP SD S\u00eanior",
+   "org": "Softtek",
+   "location": "Brazil"
+  },
+  "deal desk manager - hybrid|palo alto networks|brazil": {
+   "first_seen": "2027-01-02T13:45:29+00:00",
+   "last_seen": "2027-01-02T13:45:29+00:00",
+   "title": "Deal Desk Manager - Hybrid",
+   "org": "Palo Alto Networks",
+   "location": "Brazil"
   }
  }
 }
