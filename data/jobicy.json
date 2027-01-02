@@ -3,114 +3,109 @@
  "name": "Jobicy \u2014 remote jobs",
  "category": "jobs",
  "source": "https://jobicy.com/api/v2/remote-jobs",
- "collected_at": "2027-01-02T13:45:29+00:00",
+ "collected_at": "2027-01-02T19:26:34+00:00",
  "jobs_on_board": 50,
- "new_this_run": 41,
+ "new_this_run": 48,
  "total_tracked": 5000,
  "jobs": [
   {
-   "title": "Lead Instructor",
-   "org": "TRM Labs",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174636-lead-instructor",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
-   "org": "TRM Labs",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174635-senior-staff-threat-intelligence-engagement-lead-critical-infrastructure",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Software Engineer, AI Engineer",
-   "org": "TRM Labs",
-   "location": "Canada, USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
-   "new_this_run": true
-  },
-  {
-   "title": "Account Director, National Security",
-   "org": "TRM Labs",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/174633-account-director-national-security",
-   "new_this_run": true
-  },
-  {
-   "title": "Backend Engineer, Agent Tools",
-   "org": "TRM Labs",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174631-backend-engineer-agent-tools",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Vice President of Product Management",
-   "org": "Cyware",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/174630-senior-vice-president-of-product-management-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Tax Lead, Nino",
-   "org": "CoinTracker",
-   "location": "USA",
-   "detail": "Senior",
-   "url": "https://jobicy.com/jobs/174629-tax-lead-nino-2",
-   "new_this_run": false
-  },
-  {
-   "title": "Risk Controls Manager",
-   "org": "Branch",
-   "location": "USA",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/174628-risk-controls-manager-3",
-   "new_this_run": true
-  },
-  {
-   "title": "Customer Success Manager, Public Sector (Law Enforcement)",
-   "org": "TRM Labs",
+   "title": "Knowledge Base & Content Program Manager",
+   "org": "Imprint",
    "location": "USA",
    "detail": "Any",
-   "url": "https://jobicy.com/jobs/174626-customer-success-manager-public-sector-law-enforcement",
+   "url": "https://jobicy.com/jobs/174705-knowledge-base-content-program-manager",
    "new_this_run": true
   },
   {
-   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
-   "org": "Welo Global",
-   "location": "Netherlands",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/174625-hydrus-voice-contributor-dutch-netherlands-2",
+   "title": "Founding Product Manager",
+   "org": "infisical",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/174704-founding-product-manager-2",
    "new_this_run": true
   },
   {
-   "title": "Senior Channel Manager - Spain",
-   "org": "Lightspeed Commerce",
-   "location": "Spain",
-   "detail": "Director",
-   "url": "https://jobicy.com/jobs/174624-senior-channel-manager-spain-2",
-   "new_this_run": true
-  },
-  {
-   "title": "Senior Manager, Commercial Learning and Development",
-   "org": "Elation Health",
+   "title": "Mid-Enterprise Account Executive, Ohio Valley",
+   "org": "Horizon3.ai",
    "location": "USA",
    "detail": "Director",
-   "url": "https://jobicy.com/jobs/174623-senior-manager-commercial-learning-and-development-2",
+   "url": "https://jobicy.com/jobs/174703-mid-enterprise-account-executive-ohio-valley",
    "new_this_run": false
+  },
+  {
+   "title": "Senior Lifecycle Marketing Manager",
+   "org": "Imprint",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/174702-senior-lifecycle-marketing-manager-2",
+   "new_this_run": true
+  },
+  {
+   "title": "Pricing & Packaging Director",
+   "org": "Yubico",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174701-pricing-packaging-director",
+   "new_this_run": true
+  },
+  {
+   "title": "Engineering Manager",
+   "org": "infisical",
+   "location": "Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/174700-engineering-manager-6",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Sales Engineer (Ohio Valley)",
+   "org": "Horizon3.ai",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174699-senior-sales-engineer-ohio-valley",
+   "new_this_run": true
+  },
+  {
+   "title": "Marketing Ops Specialist",
+   "org": "Imprint",
+   "location": "USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/174698-marketing-ops-specialist",
+   "new_this_run": true
+  },
+  {
+   "title": "Enterprise Account Director, Department of Defense",
+   "org": "Yubico",
+   "location": "USA",
+   "detail": "Director",
+   "url": "https://jobicy.com/jobs/174697-enterprise-account-director-department-of-defense",
+   "new_this_run": true
+  },
+  {
+   "title": "Recruiter",
+   "org": "infisical",
+   "location": "Canada, USA",
+   "detail": "Any",
+   "url": "https://jobicy.com/jobs/174696-recruiter",
+   "new_this_run": true
+  },
+  {
+   "title": "Senior Software Engineer, Data Platform",
+   "org": "Doximity",
+   "location": "LATAM, Canada, USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/174694-senior-software-engineer-data-platform",
+   "new_this_run": false
+  },
+  {
+   "title": "Staff Software Engineer, AI/ML",
+   "org": "Maven Clinic",
+   "location": "USA",
+   "detail": "Senior",
+   "url": "https://jobicy.com/jobs/174693-staff-software-engineer-ai-ml",
+   "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-20T06:18:31+00:00",
-   "jobs": 50,
-   "new": 14
-  },
   {
    "at": "2026-12-20T13:18:34+00:00",
    "jobs": 50,
@@ -355,6 +350,11 @@
    "at": "2027-01-02T13:45:29+00:00",
    "jobs": 50,
    "new": 41
+  },
+  {
+   "at": "2027-01-02T19:26:34+00:00",
+   "jobs": 50,
+   "new": 48
   }
  ],
  "jobs_seen": {
@@ -379,13 +379,6 @@
    "org": "Temporal Technologies",
    "location": "France, UK"
   },
-  "senior platform architect - uk|temporal technologies|uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Platform Architect - UK",
-   "org": "Temporal Technologies",
-   "location": "UK"
-  },
   "staff developer advocate, enterprise - emea|temporal technologies|germany": {
    "first_seen": "2026-11-15T17:10:38+00:00",
    "last_seen": "2026-12-16T12:24:55+00:00",
@@ -399,20 +392,6 @@
    "title": "Business Development Representative, EMEA",
    "org": "Temporal Technologies",
    "location": "UK"
-  },
-  "sales engineer - spain|zscaler|spain": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Sales Engineer - Spain",
-   "org": "Zscaler",
-   "location": "Spain"
-  },
-  "sales account executive 3 - enterprise|zscaler|poland": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Sales Account Executive 3 - Enterprise",
-   "org": "Zscaler",
-   "location": "Poland"
   },
   "commercial account executive|zscaler|norway": {
    "first_seen": "2026-11-15T17:10:38+00:00",
@@ -428,13 +407,6 @@
    "org": "Zscaler",
    "location": "Austria"
   },
-  "senior solutions engineer | switzerland | remote|grafana labs|switzerland": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Solutions Engineer | Switzerland | Remote",
-   "org": "Grafana Labs",
-   "location": "Switzerland"
-  },
   "senior manager, contracts - data center|sb energy|usa": {
    "first_seen": "2026-11-15T17:10:38+00:00",
    "last_seen": "2026-12-16T12:24:55+00:00",
@@ -447,20 +419,6 @@
    "last_seen": "2026-12-16T12:24:55+00:00",
    "title": "ESI Director, Suitability",
    "org": "National Life Insurance Company",
-   "location": "USA"
-  },
-  "director, gtm operations|zapier|canada, usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Director, GTM Operations",
-   "org": "Zapier",
-   "location": "Canada, USA"
-  },
-  "senior associate, client success|maven clinic|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Associate, Client Success",
-   "org": "Maven Clinic",
    "location": "USA"
   },
   "clinical growth sdr|prosper health|usa": {
@@ -477,60 +435,11 @@
    "org": "Smartling",
    "location": "USA"
   },
-  "esi associate vice president, suitability review|national life insurance company|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "ESI Associate Vice President, Suitability Review",
-   "org": "National Life Insurance Company",
-   "location": "USA"
-  },
   "business intelligence analytics engineer|carrot|usa": {
    "first_seen": "2026-11-15T17:10:38+00:00",
    "last_seen": "2026-12-16T12:24:55+00:00",
    "title": "Business Intelligence Analytics Engineer",
    "org": "Carrot",
-   "location": "USA"
-  },
-  "junior sales development representative (early career)|eventbrite|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Junior Sales Development Representative (Early Career)",
-   "org": "Eventbrite",
-   "location": "USA"
-  },
-  "demand generation manager|documo inc.|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Demand Generation Manager",
-   "org": "Documo Inc.",
-   "location": "USA"
-  },
-  "senior actuary, outcomes|maven clinic|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Actuary, Outcomes",
-   "org": "Maven Clinic",
-   "location": "USA"
-  },
-  "senior paid search manager, make & manage money|launch potato|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Paid Search Manager, Make & Manage Money",
-   "org": "Launch Potato",
-   "location": "USA"
-  },
-  "coordinator, legal support (intern)|cogstate|australia": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Coordinator, Legal Support (Intern)",
-   "org": "Cogstate",
-   "location": "Australia"
-  },
-  "senior account executive|6sense|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Account Executive",
-   "org": "6sense",
    "location": "USA"
   },
   "regional vice president, taft-hartley & labor|maven clinic|usa": {
@@ -540,32 +449,11 @@
    "org": "Maven Clinic",
    "location": "USA"
   },
-  "lead, paid marketing, make & manage money|launch potato|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Lead, Paid Marketing, Make & Manage Money",
-   "org": "Launch Potato",
-   "location": "USA"
-  },
   "virtual lab manager|quartzy|usa": {
    "first_seen": "2026-11-15T17:10:38+00:00",
    "last_seen": "2026-12-16T12:24:55+00:00",
    "title": "Virtual Lab Manager",
    "org": "Quartzy",
-   "location": "USA"
-  },
-  "clinical trial associate (associate, rater services)|cogstate|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Clinical Trial Associate (Associate, Rater Services)",
-   "org": "Cogstate",
-   "location": "USA"
-  },
-  "advertising account executive|6sense|usa": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Advertising Account Executive",
-   "org": "6sense",
    "location": "USA"
   },
   "product manager, care delivery|maven clinic|usa": {
@@ -574,69 +462,6 @@
    "title": "Product Manager, Care Delivery",
    "org": "Maven Clinic",
    "location": "USA"
-  },
-  "senior full stack engineer | experimentation - product analytics | uk | remote|grafana labs|germany, ireland, spain, sweden, uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
-   "org": "Grafana Labs",
-   "location": "Germany, Ireland, Spain, Sweden, UK"
-  },
-  "junior performance marketer (remote - romania)|everai|romania": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Junior Performance Marketer (Remote - Romania)",
-   "org": "EverAI",
-   "location": "Romania"
-  },
-  "senior full stack engineer | experimentation - product analytics | sweden | remote|grafana labs|germany, ireland, spain, sweden, uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Sweden | Remote",
-   "org": "Grafana Labs",
-   "location": "Germany, Ireland, Spain, Sweden, UK"
-  },
-  "junior performance marketer (remote - turkey)|everai|t\u00fcrkiye": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Junior Performance Marketer (Remote - Turkey)",
-   "org": "EverAI",
-   "location": "T\u00fcrkiye"
-  },
-  "senior full stack engineer | experimentation - product analytics | spain | remote|grafana labs|germany, ireland, spain, sweden, uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Spain | Remote",
-   "org": "Grafana Labs",
-   "location": "Germany, Ireland, Spain, Sweden, UK"
-  },
-  "junior performance marketer (remote - poland)|everai|poland": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Junior Performance Marketer (Remote - Poland)",
-   "org": "EverAI",
-   "location": "Poland"
-  },
-  "senior full stack engineer | experimentation - product analytics | ireland | remote|grafana labs|germany, ireland, spain, sweden, uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Ireland | Remote",
-   "org": "Grafana Labs",
-   "location": "Germany, Ireland, Spain, Sweden, UK"
-  },
-  "junior performance marketer (remote - ukraine)|everai|ukraine": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Junior Performance Marketer (Remote - Ukraine)",
-   "org": "EverAI",
-   "location": "Ukraine"
-  },
-  "senior full stack engineer | experimentation - product analytics | germany | remote|grafana labs|germany, ireland, spain, sweden, uk": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Germany | Remote",
-   "org": "Grafana Labs",
-   "location": "Germany, Ireland, Spain, Sweden, UK"
   },
   "senior sales engineer, nordics|horizon3.ai|sweden": {
    "first_seen": "2026-11-15T17:10:38+00:00",
@@ -652,26 +477,12 @@
    "org": "Alimentiv",
    "location": "Brazil"
   },
-  "web automation test engineer|caylent|brazil": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Web Automation Test Engineer",
-   "org": "Caylent",
-   "location": "Brazil"
-  },
   "senior backend engineer (f/m/x)|caronsale|brazil": {
    "first_seen": "2026-11-15T17:10:38+00:00",
    "last_seen": "2026-12-16T12:24:55+00:00",
    "title": "Senior Backend Engineer (f/m/x)",
    "org": "CarOnSale",
    "location": "Brazil"
-  },
-  "senior site reliability engineer|monks|costa rica": {
-   "first_seen": "2026-11-15T17:10:38+00:00",
-   "last_seen": "2026-11-16T05:55:21+00:00",
-   "title": "Senior Site Reliability Engineer",
-   "org": "Monks",
-   "location": "Costa Rica"
   },
   "human resources generalist|alimentiv|brazil": {
    "first_seen": "2026-11-15T17:10:38+00:00",
@@ -896,153 +707,6 @@
    "title": "Sales Manager, SMB & Mid-Market",
    "org": "Documo Inc.",
    "location": "USA"
-  },
-  "business strategy & operations manager|motive|usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Business Strategy & Operations Manager",
-   "org": "Motive",
-   "location": "USA"
-  },
-  "sales solutions manager (f/m/d)|apaleo|germany": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Sales Solutions Manager (f/m/d)",
-   "org": "Apaleo",
-   "location": "Germany"
-  },
-  "regional sales director|tenable|belgium, france, netherlands": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Regional Sales Director",
-   "org": "Tenable",
-   "location": "Belgium, France, Netherlands"
-  },
-  "backend engineer (python),ai engineering: agent foundations|gitlab|canada, poland, uk": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
-   "org": "GitLab",
-   "location": "Canada, Poland, UK"
-  },
-  "gtm systems analyst|ashby|canada, europe, usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "GTM Systems Analyst",
-   "org": "Ashby",
-   "location": "Canada, Europe, USA"
-  },
-  "senior product manager, ai receptionist|boulevard|usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Senior Product Manager, AI Receptionist",
-   "org": "Boulevard",
-   "location": "USA"
-  },
-  "senior ai creative innovator (paid ads)|okx|apac": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Senior AI Creative Innovator (Paid Ads)",
-   "org": "OKX",
-   "location": "APAC"
-  },
-  "software engineer, ai/ml infrastructure|thumbtack|canada": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Software Engineer, AI/ML Infrastructure",
-   "org": "Thumbtack",
-   "location": "Canada"
-  },
-  "ui artist|moon active|spain": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "UI Artist",
-   "org": "Moon Active",
-   "location": "Spain"
-  },
-  "strategic customer success manager - emea|ashby|europe": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Strategic Customer Success Manager - EMEA",
-   "org": "Ashby",
-   "location": "Europe"
-  },
-  "client success manager|maven clinic|usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Client Success Manager",
-   "org": "Maven Clinic",
-   "location": "USA"
-  },
-  "1 on 1 amc 8 tutor (remote in us)|think academy us|usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "1 on 1 AMC 8 Tutor (Remote in US)",
-   "org": "Think Academy US",
-   "location": "USA"
-  },
-  "institutional relationship management|okx|apac": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Institutional Relationship Management",
-   "org": "OKX",
-   "location": "APAC"
-  },
-  "chief information security officer|upguard|australia": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Chief Information Security Officer",
-   "org": "UpGuard",
-   "location": "Australia"
-  },
-  "analytics lead, full stack|affirm|uk": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Analytics Lead, Full Stack",
-   "org": "Affirm",
-   "location": "UK"
-  },
-  "account executive, emea|socket|europe": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Account Executive, EMEA",
-   "org": "Socket",
-   "location": "Europe"
-  },
-  "customer solutions consultant, ada accelerate|ada|uk": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Customer Solutions Consultant, Ada Accelerate",
-   "org": "Ada",
-   "location": "UK"
-  },
-  "principal ml platform engineer|synthesia|europe": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Principal ML Platform Engineer",
-   "org": "Synthesia",
-   "location": "Europe"
-  },
-  "senior backend engineer (boosters)|playson|europe": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Senior Backend Engineer (Boosters)",
-   "org": "Playson",
-   "location": "Europe"
-  },
-  "head of product, conversations|help scout|usa": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Head of Product, Conversations",
-   "org": "Help Scout",
-   "location": "USA"
-  },
-  "group financial controller|canonical|emea, uk": {
-   "first_seen": "2026-11-16T09:42:19+00:00",
-   "last_seen": "2026-11-16T09:42:19+00:00",
-   "title": "Group Financial Controller",
-   "org": "Canonical",
-   "location": "EMEA, UK"
   },
   "clx property advocate, uk|lemonade|uk": {
    "first_seen": "2026-11-16T20:29:23+00:00",
@@ -4049,7 +3713,7 @@
   },
   "mid-enterprise account executive, ohio valley|horizon3.ai|usa": {
    "first_seen": "2026-11-20T20:17:29+00:00",
-   "last_seen": "2026-11-21T02:13:51+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
    "title": "Mid-Enterprise Account Executive, Ohio Valley",
    "org": "Horizon3.ai",
    "location": "USA"
@@ -11980,7 +11644,7 @@
   },
   "senior software engineer, data platform|doximity|latam, canada, usa": {
    "first_seen": "2026-12-01T11:50:25+00:00",
-   "last_seen": "2026-12-01T11:50:25+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
    "title": "Senior Software Engineer, Data Platform",
    "org": "Doximity",
    "location": "LATAM, Canada, USA"
@@ -35357,6 +35021,342 @@
    "title": "Development Lead",
    "org": "Nebius",
    "location": "Europe"
+  },
+  "knowledge base & content program manager|imprint|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Knowledge Base & Content Program Manager",
+   "org": "Imprint",
+   "location": "USA"
+  },
+  "founding product manager|infisical|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Founding Product Manager",
+   "org": "infisical",
+   "location": "USA"
+  },
+  "senior lifecycle marketing manager|imprint|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Lifecycle Marketing Manager",
+   "org": "Imprint",
+   "location": "USA"
+  },
+  "pricing & packaging director|yubico|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Pricing & Packaging Director",
+   "org": "Yubico",
+   "location": "USA"
+  },
+  "engineering manager|infisical|canada, usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Engineering Manager",
+   "org": "infisical",
+   "location": "Canada, USA"
+  },
+  "senior sales engineer (ohio valley)|horizon3.ai|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Sales Engineer (Ohio Valley)",
+   "org": "Horizon3.ai",
+   "location": "USA"
+  },
+  "marketing ops specialist|imprint|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Marketing Ops Specialist",
+   "org": "Imprint",
+   "location": "USA"
+  },
+  "enterprise account director, department of defense|yubico|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Enterprise Account Director, Department of Defense",
+   "org": "Yubico",
+   "location": "USA"
+  },
+  "recruiter|infisical|canada, usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Recruiter",
+   "org": "infisical",
+   "location": "Canada, USA"
+  },
+  "staff software engineer, ai/ml|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Staff Software Engineer, AI/ML",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "staff security engineer, detection & response|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Staff Security Engineer, Detection & Response",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "staff product manager, growth|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Staff Product Manager, Growth",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "smb account executive|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "SMB Account Executive",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "cyber security operations center (csoc) analyst (english speaker)|btse|apac": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Cyber Security Operations Center (CSOC) Analyst (English Speaker)",
+   "org": "BTSE",
+   "location": "APAC"
+  },
+  "senior software engineer, backend engineering|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Software Engineer, Backend Engineering",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "senior security engineer, detection & response|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Security Engineer, Detection & Response",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "senior revenue strategy & operations associate|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Revenue Strategy & Operations Associate",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "sales development representative (sdr)|swoogo|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Sales Development Representative (SDR)",
+   "org": "Swoogo",
+   "location": "USA"
+  },
+  "manager, payments & reconciliation|maven clinic|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Manager, Payments & Reconciliation",
+   "org": "Maven Clinic",
+   "location": "USA"
+  },
+  "sales development representative manager|swoogo|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Sales Development Representative Manager",
+   "org": "Swoogo",
+   "location": "USA"
+  },
+  "senior/principal local llm & generative ai platform engineer|parallel wireless|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior/Principal Local LLM & Generative AI Platform Engineer",
+   "org": "Parallel Wireless",
+   "location": "USA"
+  },
+  "cpc processor customer support i|datavant|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "CPC Processor Customer Support I",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "director, sales engineering|veeam software|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Director, Sales Engineering",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "senior program manager - us defense and federal group|parallel wireless|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Program Manager - US Defense and Federal Group",
+   "org": "Parallel Wireless",
+   "location": "USA"
+  },
+  "cpc- processor customer support- 9197|datavant|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "CPC- Processor Customer Support- 9197",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "director, revenue intelligence (sales ai strategy & operations)|veeam software|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Director, Revenue Intelligence (Sales AI Strategy & Operations)",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "sales director / customer executive - pacific region|parallel wireless|apac": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Sales Director / Customer Executive - Pacific Region",
+   "org": "Parallel Wireless",
+   "location": "APAC"
+  },
+  "cpc- processor customer support- 9160|datavant|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "CPC- Processor Customer Support- 9160",
+   "org": "Datavant",
+   "location": "USA"
+  },
+  "technical support engineer|plaid|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Technical Support Engineer",
+   "org": "Plaid",
+   "location": "USA"
+  },
+  "head of risk|payoneer|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Head of Risk",
+   "org": "Payoneer",
+   "location": "USA"
+  },
+  "director, commercial accounts|veeam software|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Director, Commercial Accounts",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "technical solutions manager|unite us|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Technical Solutions Manager",
+   "org": "Unite Us",
+   "location": "USA"
+  },
+  "physician liaison - illinois|metro vein centers|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Physician Liaison - Illinois",
+   "org": "Metro Vein Centers",
+   "location": "USA"
+  },
+  "principal financial analyst, fp&a|workwave|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Principal Financial Analyst, FP&A",
+   "org": "WorkWave",
+   "location": "USA"
+  },
+  "manager - public policy - government relations|dailypay|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Manager - Public Policy - Government Relations",
+   "org": "DailyPay",
+   "location": "USA"
+  },
+  "staff cloud security engineer|unite us|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Staff Cloud Security Engineer",
+   "org": "Unite Us",
+   "location": "USA"
+  },
+  "solutions engineering integration specialist|echodyne|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Solutions Engineering Integration Specialist",
+   "org": "Echodyne",
+   "location": "USA"
+  },
+  "physician liaison - fort worth, texas|metro vein centers|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Physician Liaison - Fort Worth, Texas",
+   "org": "Metro Vein Centers",
+   "location": "USA"
+  },
+  "manager - sales trainer|dailypay|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Manager - Sales Trainer",
+   "org": "DailyPay",
+   "location": "USA"
+  },
+  "senior customer success manager - hawaii|unite us|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Customer Success Manager - Hawaii",
+   "org": "Unite Us",
+   "location": "USA"
+  },
+  "enterprise account executive - usa|cloudsek|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Enterprise Account Executive - USA",
+   "org": "CloudSEK",
+   "location": "USA"
+  },
+  "regional sales manager - latam|echodyne|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Regional Sales Manager - LATAM",
+   "org": "Echodyne",
+   "location": "USA"
+  },
+  "group product manager, investor experience|yipitdata|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Group Product Manager, Investor Experience",
+   "org": "YipitData",
+   "location": "USA"
+  },
+  "mental health therapist|valera health|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Mental Health Therapist",
+   "org": "Valera Health",
+   "location": "USA"
+  },
+  "data analyst|veeam software|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Data Analyst",
+   "org": "Veeam Software",
+   "location": "USA"
+  },
+  "senior content marketing manager|influ2|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Senior Content Marketing Manager",
+   "org": "Influ2",
+   "location": "USA"
+  },
+  "regional sales manager (south central)|standard bots|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Regional Sales Manager (South Central)",
+   "org": "Standard Bots",
+   "location": "USA"
+  },
+  "employment counsel|yipitdata|usa": {
+   "first_seen": "2027-01-02T19:26:34+00:00",
+   "last_seen": "2027-01-02T19:26:34+00:00",
+   "title": "Employment Counsel",
+   "org": "YipitData",
+   "location": "USA"
   }
  }
 }

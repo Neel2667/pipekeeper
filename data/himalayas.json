@@ -3,114 +3,109 @@
  "name": "Himalayas \u2014 remote jobs",
  "category": "jobs",
  "source": "https://himalayas.app/jobs/api",
- "collected_at": "2027-01-02T13:45:29+00:00",
+ "collected_at": "2027-01-02T19:26:35+00:00",
  "jobs_on_board": 20,
- "new_this_run": 20,
- "total_tracked": 2838,
+ "new_this_run": 19,
+ "total_tracked": 2857,
  "jobs": [
   {
-   "title": "Enterprise Client Partner, Enterprise AI",
-   "org": "micro1",
+   "title": "Lead Quality Engineer",
+   "org": "Natera",
    "location": "United States",
-   "detail": "$275,000\u2013$400,000/a",
+   "detail": "$164,505\u2013$205,631/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+   "title": "Community Manager (Vietnam)",
+   "org": "Selkirk Sport",
+   "location": "Vietnam",
+   "detail": "Full Time",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Head of Paid Media \u2013 100% Remote",
+   "org": "O'Connell Digital Media Group",
+   "location": "United States",
+   "detail": "$150,000\u2013$200,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Benefits Specialist | Remote",
+   "org": "Third Party CS",
+   "location": "United States",
+   "detail": "$25,000\u2013$75,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Development Operations Intern",
+   "org": "Colorectal Cancer Alliance",
+   "location": "United States",
+   "detail": "$15\u2013$20/h",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Member of Technical Staff, Vulnerability Researcher",
    "org": "micro1",
    "location": "remote",
-   "detail": "$90\u2013$155/h",
+   "detail": "$400,000\u2013$600,000/a",
+   "url": null,
+   "new_this_run": false
+  },
+  {
+   "title": "Member of Technical Staff, Reverse Engineering",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$350,000\u2013$500,000/a",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Software Engineer, Platform Engineering",
+   "title": "Member of Technical Staff, Offensive Security & Penetration Testing",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$350,000\u2013$500,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "Member of Technical Staff, Digital Forensics",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$350,000\u2013$500,000/a",
+   "url": null,
+   "new_this_run": true
+  },
+  {
+   "title": "M&A Attorney",
    "org": "micro1",
    "location": "United States",
-   "detail": "$200,000\u2013$300,000/a",
+   "detail": "$90\u2013$110/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Bridging Loan Advisor - Fully Remote, UK",
-   "org": "MyWork",
-   "location": "United Kingdom",
-   "detail": "$30,000\u2013$35,000/a",
+   "title": "Single-Cell & Transcriptomics Bioinformatics Expert",
+   "org": "micro1",
+   "location": "remote",
+   "detail": "$60\u2013$110/h",
    "url": null,
    "new_this_run": true
   },
   {
-   "title": "Automotive Porsche Warranty Administrator",
-   "org": "Automotive Warranty Network, Inc.",
+   "title": "Distinguished Researcher, Research Program (US)",
+   "org": "micro1",
    "location": "United States",
-   "detail": "$45,000\u2013$65,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Director, Applied AI",
-   "org": "Wintermeyer Ventures",
-   "location": "United States",
-   "detail": "$185,000\u2013$225,000/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "EAP Counsellor",
-   "org": "Workplace Options",
-   "location": "United Kingdom",
-   "detail": "$33,000\u2013$36,600/a",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Global Lead, Red Teaming",
-   "org": "Danaher",
-   "location": "Brazil",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Cloudflare Security Engineer, Asia",
-   "org": "Vigilbase",
-   "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Le",
-   "detail": "Full Time",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Craft Support Administrator",
-   "org": "SOLV Energy",
-   "location": "United States",
-   "detail": "$25\u2013$32/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Behavioral Health Intake Coordinator",
-   "org": "LifeStance Health",
-   "location": "United States",
-   "detail": "$19\u2013$21/h",
-   "url": null,
-   "new_this_run": true
-  },
-  {
-   "title": "Legal Counsel (d/m/w)",
-   "org": "AUTO1 Group",
-   "location": "Germany",
-   "detail": "Full Time",
+   "detail": "$200\u2013$400/h",
    "url": null,
    "new_this_run": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-20T06:18:31+00:00",
-   "jobs": 20,
-   "new": 20
-  },
   {
    "at": "2026-12-20T13:18:34+00:00",
    "jobs": 20,
@@ -355,6 +350,11 @@
    "at": "2027-01-02T13:45:29+00:00",
    "jobs": 20,
    "new": 20
+  },
+  {
+   "at": "2027-01-02T19:26:35+00:00",
+   "jobs": 20,
+   "new": 19
   }
  ],
  "jobs_seen": {
@@ -9607,7 +9607,7 @@
   },
   "member of technical staff, vulnerability researcher|micro1|remote": {
    "first_seen": "2026-12-09T20:56:49+00:00",
-   "last_seen": "2026-12-09T20:56:49+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
    "title": "Member of Technical Staff, Vulnerability Researcher",
    "org": "micro1",
    "location": "remote"
@@ -20223,6 +20223,139 @@
    "title": "Deal Desk Manager - Hybrid",
    "org": "Palo Alto Networks",
    "location": "Brazil"
+  },
+  "lead quality engineer|natera|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Lead Quality Engineer",
+   "org": "Natera",
+   "location": "United States"
+  },
+  "community manager (vietnam)|selkirk sport|vietnam": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Community Manager (Vietnam)",
+   "org": "Selkirk Sport",
+   "location": "Vietnam"
+  },
+  "head of paid media \u2013 100% remote|o'connell digital media group|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Head of Paid Media \u2013 100% Remote",
+   "org": "O'Connell Digital Media Group",
+   "location": "United States"
+  },
+  "benefits specialist | remote|third party cs|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Benefits Specialist | Remote",
+   "org": "Third Party CS",
+   "location": "United States"
+  },
+  "development operations intern|colorectal cancer alliance|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Development Operations Intern",
+   "org": "Colorectal Cancer Alliance",
+   "location": "United States"
+  },
+  "member of technical staff, reverse engineering|micro1|remote": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Member of Technical Staff, Reverse Engineering",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "member of technical staff, offensive security & penetration testing|micro1|remote": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Member of Technical Staff, Offensive Security & Penetration Testing",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "member of technical staff, digital forensics|micro1|remote": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Member of Technical Staff, Digital Forensics",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "m&a attorney|micro1|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "M&A Attorney",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "single-cell & transcriptomics bioinformatics expert|micro1|remote": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Single-Cell & Transcriptomics Bioinformatics Expert",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "distinguished researcher, research program (us)|micro1|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Distinguished Researcher, Research Program (US)",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "computational biology & bioinformatics expert - remote|micro1|remote": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Computational Biology & Bioinformatics Expert - Remote",
+   "org": "micro1",
+   "location": "remote"
+  },
+  "senior digital sales director, passenger rail|wabtec|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Senior Digital Sales Director, Passenger Rail",
+   "org": "Wabtec",
+   "location": "United States"
+  },
+  "corporate recruiter|neumo|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Corporate Recruiter",
+   "org": "Neumo",
+   "location": "United States"
+  },
+  "data analyst|hobbs madison|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Data Analyst",
+   "org": "Hobbs Madison",
+   "location": "United States"
+  },
+  "insegnante di fisica - part time - liceo scientifico|letuelezioni|italy": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Insegnante di Fisica - Part Time - Liceo Scientifico",
+   "org": "LeTueLezioni",
+   "location": "Italy"
+  },
+  "corporate finance - systems|surge ai|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Corporate Finance - Systems",
+   "org": "Surge AI",
+   "location": "United States"
+  },
+  "funds attorney|micro1|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Funds Attorney",
+   "org": "micro1",
+   "location": "United States"
+  },
+  "work from home life insurance agent - pembroke pines|kimbrell agency|united states": {
+   "first_seen": "2027-01-02T19:26:35+00:00",
+   "last_seen": "2027-01-02T19:26:35+00:00",
+   "title": "Work From Home Life Insurance Agent - Pembroke Pines",
+   "org": "Kimbrell Agency",
+   "location": "United States"
   }
  }
 }
